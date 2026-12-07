@@ -1,0 +1,3 @@
+Archival paleographic note for BHL folio ``0346`` (*Kunstformen der Natur*, Siebente Lieferung, 1902, Tafel 65 descriptive text, page 2).
+
+Two-column Fraktur continuation inside a double-line frame closing with a centered typographic ornament. Column 1 covers **Fig. 3** (*Constantinea rosamarina*), **Fig. 4** (*Ptilota serrata*), **Fig. 5** (*Ptilota densa*), and **Fig. 6** (*Rissonella verruculosa*); column 2 covers **Fig. 7** (*Delesseria involvens*), **Fig. 8** (*Delesseria sanguinea*), **Fig. 9** (*Nemastoma cervicorne*), **Fig. 10** (*Solieria chordalis*), and **Fig. 11** (*Binderella neglecta*). Verbatim German transcription is deferred (``transcription_blocked: true``).

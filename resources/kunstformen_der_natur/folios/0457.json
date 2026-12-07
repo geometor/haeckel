@@ -1,0 +1,22 @@
+{
+  "folio": "0457",
+  "pdf_page": 457,
+  "bhl_label": "Tafel 85",
+  "issue": 9,
+  "kind": "plate",
+  "role": "main_plate",
+  "plate_num": 85,
+  "graphics": [
+    {
+      "id": "g1",
+      "file": "0457.g1.jpg",
+      "type": "plate",
+      "label": "Tafel 85",
+      "caption": "Kunstformen der Natur, Tafel 85 (Adolf Giltsch, 1899–1904)",
+      "publish_png": true,
+      "invert_png": false
+    }
+  ],
+  "unit": "decade_09/plate_085",
+  "transcription_blocked": false
+}

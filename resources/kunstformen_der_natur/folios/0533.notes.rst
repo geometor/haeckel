@@ -1,0 +1,5 @@
+Archival paleographic note for BHL folio ``0533`` (*Kunstformen der Natur*, Zehnte Lieferung, 1903, Tafel 100 descriptive text, page 1).
+
+Set inside a ruled double-line frame under the Antiqua running header *Tafel 100. — Antilope.*, headed *Antilopina. Antilopen.* with the full nine-rank vertebrate systematic lineage (*Vertebrata / Gnathostoma / Mammalia / Placentalia / Ungulata / Artiodactyla / Ruminantia / Cavicornia / Antilopina*). Contains one full-width introductory paragraph on hollow-horned ruminants (*Cavicornia*) and antelope biogeography, followed by two-column descriptions for **Fig. 1** (*Tetraceros quadricornis*), **Fig. 2** (*Catoblepas gnu*), **Fig. 3** (*Tragelaphus gratus*), and the opening of **Fig. 4** (*Antilocapra americana*).
+
+Note: Verbatim German transcription of this folio is deferred (``transcription_blocked: true``); consult the preserved BHL archival scan (``0533.png``) directly.

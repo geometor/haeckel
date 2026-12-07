@@ -1,0 +1,5 @@
+Archival paleographic note for BHL folio ``0583`` (*Kunstformen der Natur*, Elfte Lieferung / Supplement-Heft, 1904, p. 43; bottom-right signature ``6*``).
+
+Two-column Fraktur/Antiqua leaf inside a double-lined border concluding **Fische** (*Teleostei*, *Ganoides*, *Selachii*), presenting **Lurchfische oder Lungenfische** (*Dipneusta* / *Dipnoi* — lung-adapted swim bladder, divided auricle, Devonian *Crossopterygii* ancestry, living *Ceratodus*, *Protopterus*, *Lepidosiren*), and opening **Lurche** (*Amphibia*; Tafel 68 — *Pentadactylia*/*Tetrapoda*, Carboniferous *Stegocephala*/*Phractamphibia* vs. *Lissamphibia*).
+
+Note: Verbatim German transcription of this leaf is deferred (``transcription_blocked: true``); consult the preserved BHL archival scan (``0583.png``) directly alongside the complete English translation in the ``en`` track.

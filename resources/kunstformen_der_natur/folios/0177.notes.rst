@@ -1,0 +1,5 @@
+Archival paleographic note for BHL folio ``0177`` (*Kunstformen der Natur*, Vierte Lieferung, 1899, *Tafel 34 — Pediastrum*, text page 1).
+
+Set inside a double-ruled typographic border with rounded inner corners under the centered running header ``Tafel 34. — Pediastrum.``. Features the bold heading *Melethallia. Gesellige Algetten.*, a two-line systematic lineage (*Protophyta / Zoosporata / Coenobiotica / Hydrodictyea*), a single-column introductory paragraph explaining *Pediastrum* planar coenobia, pyrenoids, multinucleate cells, and zoospore vesicle reproduction in powers of two (4, 8, 16, 32, 64), and two-column species entries covering **Figs. 1–6** (with **Fig. 6**, *Pediastrum selenaea*, breaking across to folio ``0178``).
+
+Note: Verbatim transcription of this leaf is deferred (``transcription_blocked: true``); consult the preserved BHL archival scan (``0177.png``) directly.

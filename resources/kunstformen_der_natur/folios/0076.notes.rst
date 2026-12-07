@@ -1,0 +1,5 @@
+Archival paleographic note for BHL folio ``0076`` (*Kunstformen der Natur*, Zweite Lieferung, 1899, *Tafel 13 — Dinobryon*, text page 2).
+
+Verso continuation of the Plate 13 species catalog inside the double-ruled typographic border, divided into two columns by a vertical hair rule and closed below by a centered horizontal floral fleuron. Completes **Fig. 6** (*Rhipidodendron splendidum*) and covers **Figs. 7–11** (*Codonosiga*, *Phalansterium*, *Dinobryon*, *Poteriodendron*, *Uvella*).
+
+Note: Verbatim transcription of this leaf is deferred (``transcription_blocked: true``); consult the preserved BHL archival scan (``0076.png``) directly.

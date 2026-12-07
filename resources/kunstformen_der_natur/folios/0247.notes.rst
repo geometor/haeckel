@@ -1,0 +1,5 @@
+Archival paleographic note for BHL folio ``0247`` (*Kunstformen der Natur*, Fünfte Lieferung, 1900, *Tafel 48 — Lucernaria*, text page 1).
+
+Set inside a double-ruled typographic border with rounded inner corners under the centered running header ``Tafel 48. — Lucernaria.``. Displays the bold heading *Stauromedusae. Becherquallen.*, a two-line systematic lineage (*Cnidaria / Acraspedae / Stauromedusae*), a full-width Fraktur introductory paragraph presenting *Stauromedusae* as the most primitive scyphozoans bridging free-swimming *Tesseridae* and secondarily sessile stalked *Lucernaridae*, and two-column descriptions for **Figs. 1, 2** (*Tesserantha connectens* Haeckel, *Familie der Tesseriden*, printing a turned ``n`` as ``connecteus`` in the species heading).
+
+Note: Verbatim transcription of this leaf is deferred (``transcription_blocked: true``); consult the preserved BHL archival scan (``0247.png``) directly.

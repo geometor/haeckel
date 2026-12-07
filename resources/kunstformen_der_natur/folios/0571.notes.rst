@@ -1,0 +1,5 @@
+Archival paleographic note for BHL folio ``0571`` (*Kunstformen der Natur*, Elfte Lieferung / Supplement-Heft, 1904, p. 31).
+
+Two-column Fraktur/Antiqua leaf inside a double-lined border continuing **D. 2) Sterntiere**, arguing that pentaradial *Astrozoon* symmetry is secondary and absent in Paleozoic *Amphoridea* (Tafel 95) and bilateral larvae, followed by **Die Sternlarven** (*Astrolarvae*/*Echinopaedia*; Tafeln 10, 30, 40, 50, 95 — *Scaphularia*, *Brachiolaria*, *Pluteus*, *Plutellus*) and **Verwandlung der Sterntiere (Astrogenesis)** introducing the *Ambulakralsystem*.
+
+Note: Verbatim German transcription of this leaf is deferred (``transcription_blocked: true``); consult the preserved BHL archival scan (``0571.png``) directly alongside the complete English translation in the ``en`` track.

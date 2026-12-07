@@ -1,0 +1,5 @@
+Archival paleographic note for BHL folio ``0315`` (*Kunstformen der Natur*, Sechste Lieferung, 1901, Tafel 60 descriptive text, page 1).
+
+Set inside a double-lined ruled border under the Antiqua running header *Tafel 60. — Cidaris.*, featuring the bold Antiqua/Fraktur heading *Echinidea. Igelsterne.*, systematic lineage (*Echinoderma / Pentorchonia / Echinidea / Autechinida / Cidaronia*), and two full-width introductory paragraphs expounding regular pentamerous urchin architecture: 20 meridian plate rows (alternating pairs of perradial ambulacral and interradial interambulacral columns), fluted spines and radial cross-sections, pedicellariae, the 10-plate apical wreath (5 ocellar + 5 genital plates including the sieve-like *Madreporen-Platte*), and the five-toothed *Laterne des Aristoteles* (Fig. 11).
+
+Note: Verbatim transcription of this leaf is deferred (``transcription_blocked: true``); consult the preserved BHL archival scan (``0315.png``) directly.

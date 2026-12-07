@@ -1,0 +1,5 @@
+Archival paleographic note for BHL folio ``0026`` (*Kunstformen der Natur*, Erste Lieferung, 1899, Tafel 3 descriptive text, page 2).
+
+Two-column Fraktur continuation inside the double-ruled border closing above a centered decorative tailpiece ornament. Covers **Fig. 9** (*Freia ampulla*), **Fig. 10** (*Vorticella convallaria*), **Figs. 11 and 12** (*Carchesium polypinum*, spanning column 1 into column 2), **Fig. 13** (*Epistylis flavicans*), and **Figs. 14 and 15** (*Zoothamnium arbuscula*).
+
+Note: Verbatim transcription of this leaf is deferred (``transcription_blocked: true``); consult the preserved BHL archival scan (``0026.png``) directly.

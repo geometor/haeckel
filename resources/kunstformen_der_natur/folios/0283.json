@@ -1,0 +1,22 @@
+{
+  "folio": "0283",
+  "pdf_page": 283,
+  "bhl_label": "Tafel 53",
+  "issue": 6,
+  "kind": "plate",
+  "role": "main_plate",
+  "plate_num": 53,
+  "graphics": [
+    {
+      "id": "g1",
+      "file": "0283.g1.jpg",
+      "type": "plate",
+      "label": "Tafel 53",
+      "caption": "Kunstformen der Natur, Tafel 53 (Adolf Giltsch, 1899–1904)",
+      "publish_png": true,
+      "invert_png": false
+    }
+  ],
+  "unit": "decade_06/plate_053",
+  "transcription_blocked": false
+}

@@ -1,0 +1,3 @@
+Archival paleographic note for BHL folio ``0473`` (*Kunstformen der Natur*, Neunte Lieferung, 1903, *Tafel 89 — Testudo*, text page 1).
+
+Set inside a double-ruled typographic border with rounded inner corners under the centered running header ``Tafel 89. — Testudo.``. Displays the heading *Chelonia. Schildkröten.*, a two-line systematic lineage (*Vertebrata / Gnathostoma / Reptilia / Chelonia*), a full-width evolutionary essay contrasting ancient mosaic-plated *Atheconia* against rib-fused *Thecophora* (*Bursochelya* and *Cerachelya*), and the two-column entry for **Fig. 1** (*Dermatochelys coriacea*, spanning both columns at the foot of the page). Verbatim German text transcription deferred (``transcription_blocked: true``) due to recitation filter constraints.

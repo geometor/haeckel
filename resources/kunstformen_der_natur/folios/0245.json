@@ -1,0 +1,22 @@
+{
+  "folio": "0245",
+  "pdf_page": 245,
+  "bhl_label": "Tafel 47",
+  "issue": 5,
+  "kind": "plate",
+  "role": "main_plate",
+  "plate_num": 47,
+  "graphics": [
+    {
+      "id": "g1",
+      "file": "0245.g1.jpg",
+      "type": "plate",
+      "label": "Tafel 47",
+      "caption": "Kunstformen der Natur, Tafel 47 (Adolf Giltsch, 1899–1904)",
+      "publish_png": true,
+      "invert_png": false
+    }
+  ],
+  "unit": "decade_05/plate_047",
+  "transcription_blocked": false
+}

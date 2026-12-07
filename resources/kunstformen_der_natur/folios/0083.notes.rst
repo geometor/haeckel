@@ -1,0 +1,5 @@
+Archival paleographic note for BHL folio ``0083`` (*Kunstformen der Natur*, Zweite Lieferung, 1899, *Tafel 15 — Zonaria*, single-page text leaf).
+
+Set inside a double-ruled typographic border with rounded inner corners under the centered running header ``Tafel 15. — Zonaria.`` Displays the bilingual Antiqua/Fraktur title *Fucoideae. Brauntange.*, a single-line systematic lineage (*Algae / Fucoideae oder Phaeophyceae*), a concise full-width introductory paragraph on marine brown seaweeds, and two columns separated by a vertical hair rule covering all seven species (**Figs. 1–7**: *Nereocystis*, *Cutleria*, *Cystosira*, *Thalassophyllum*, *Scaberia*, *Zonaria*, *Turbinaria*), closed below by a centered printer's fleuron.
+
+Note: Verbatim transcription of this leaf is deferred (``transcription_blocked: true``); consult the preserved BHL archival scan (``0083.png``) directly.

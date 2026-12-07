@@ -1,0 +1,5 @@
+Archival paleographic note for BHL folio ``0549`` (*Kunstformen der Natur*, *Supplement-Heft*, 1904, *II. Die Grundformen der Organismen*, page 9, signature ``2``, left footer *Kunstformen, Suppl.*).
+
+Two-column German Fraktur page opening Part II (*II. Die Grundformen der Organismen*) inside the double-ruled border. Introduces the mathematical determination of organic and inorganic fundamental forms through ideal axes, angles, and symmetry planes (*Symplanen*), summarizes the six inorganic crystal systems under *Anorganische Grundformen* (asymmetric/0, monosymmetric/1, rhombic/3, tetragonal/5 at 45°, hexagonal/7 at 30°, and regular/cubic/9 symmetry planes), introduces organic Promorphology (*Organische Grundformen*) as the younger and far more complex sister science of crystallography, and opens *Die Grundformen der Moneren* at the lower right with *Chroococcus* and *Aphanocapsa*.
+
+Note: Verbatim transcription of this leaf is deferred (``transcription_blocked: true``); consult the preserved BHL archival scan (``0549.png``) directly.

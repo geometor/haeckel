@@ -1,0 +1,5 @@
+Archival paleographic note for BHL folio ``0506`` (*Kunstformen der Natur*, Zehnte Lieferung, 1903, Tafel 94 descriptive text, page 2).
+
+Set in two balanced columns inside a double-line typographic border terminating in a centered ornamental tailpiece. Continues the conifer figure entries with **Fig. 5** (*Thujopsis dolabrata*), **Fig. 6** (*Juniperus communis*), **Fig. 7** (*Libocedrus decurrens*), **Fig. 8** (*Phyllocladus rhomboidalis*), and **Fig. 9** (*Ginkgo biloba*, spanning columns 1 and 2, noting its motile spermatozoids and separation as *Ginkgoaceae*), followed by **Fig. 10** (*Sequoya gigantea*), **Fig. 11** (*Cupressus sempervirens*), **Fig. 12** (*Taxodium distichum*), and **Fig. 13** (*Pinus serotina*).
+
+Note: Verbatim German transcription of this folio is deferred (``transcription_blocked: true``); consult the preserved BHL archival scan (``0506.png``) directly.

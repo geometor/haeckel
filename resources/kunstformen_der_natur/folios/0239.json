@@ -1,0 +1,22 @@
+{
+  "folio": "0239",
+  "pdf_page": 239,
+  "bhl_label": "Tafel 46",
+  "issue": 5,
+  "kind": "plate",
+  "role": "main_plate",
+  "plate_num": 46,
+  "graphics": [
+    {
+      "id": "g1",
+      "file": "0239.g1.jpg",
+      "type": "plate",
+      "label": "Tafel 46",
+      "caption": "Kunstformen der Natur, Tafel 46 (Adolf Giltsch, 1899–1904)",
+      "publish_png": true,
+      "invert_png": false
+    }
+  ],
+  "unit": "decade_05/plate_046",
+  "transcription_blocked": false
+}

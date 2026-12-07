@@ -1,0 +1,5 @@
+Archival paleographic note for BHL folio ``0011`` (*Kunstformen der Natur*, Erste Lieferung, 1899, *Vorwort*, page 1).
+
+Set in single-column German Fraktur inside a ruled typographic frame with an ornamental drop-cap initial *D*. Opens with Ernst Haeckel's statement of purpose explaining why hidden marine and microscopic protist forms (Radiolaria, Thalamophora, Infusoria, Diatomea, Cosmarieae, Peridineae, algae, fungi, mosses, polyps, corals, and medusae) remain largely unknown to fine artists despite surpassing terrestrial flora and vertebrates in formal variety, and outlines his forty-five years of zoological travels across Europe, North Africa, and South Asia.
+
+Note: Verbatim transcription of this widely circulated preface leaf is deferred (``transcription_blocked: true``); consult the preserved BHL archival scan (``0011.png``) directly.

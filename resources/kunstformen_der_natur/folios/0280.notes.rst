@@ -1,0 +1,5 @@
+Archival paleographic note for BHL folio ``0280`` (*Kunstformen der Natur*, Sechste Lieferung, 1901, Tafel 53 descriptive text, page 2).
+
+Two-column Fraktur continuation inside the double-lined border with a centered horizontal fleuron tailpiece below. Completes **Fig. 3** (*Harpa ventricosa*) at top of column 1, followed by **Fig. 4** (*Murex tenuispinus*) and **Fig. 5** (*Murex inflatus*) in column 1, and **Fig. 6** (*Fusus longicauda*, longitudinally sectioned to expose the central *Columella*) and **Fig. 7, 8** (*Astralium imperiale*, basal umbilicus and apical views) in column 2.
+
+Note: Verbatim transcription of this leaf is deferred (``transcription_blocked: true``); consult the preserved BHL archival scan (``0280.png``) directly.

@@ -1,0 +1,5 @@
+Archival paleographic note for BHL folio ``0025`` (*Kunstformen der Natur*, Erste Lieferung, 1899, Tafel 3 descriptive text, page 1).
+
+Set inside the double-ruled border under running header *Tafel 3. — Stentor.* with main title *Ciliata. Wimperlinge.*, taxonomic lineage (*Protozoa / Infusoria / Ciliata*), a full-width introductory paragraph on free-swimming, temporarily attached, and sessile colonial ciliates, and two-column figure entries for **Fig. 1** (*Codonella campanella*), **Fig. 2** (*Dictyocysta tiara*), **Fig. 3** (*Dictyocysta templum*), **Fig. 4** (*Tintinnopsis campanula*), **Fig. 5** (*Cyttarocylis cistellula*), **Fig. 6** (*Petalotricha galea*), **Fig. 7** (*Stentor polymorphus*), and **Fig. 8** (*Stentor polymorphus* colony).
+
+Note: Verbatim transcription of this leaf is deferred (``transcription_blocked: true``); consult the preserved BHL archival scan (``0025.png``) directly.

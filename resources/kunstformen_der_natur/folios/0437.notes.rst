@@ -1,0 +1,3 @@
+Archival paleographic note for BHL folio ``0437`` (*Kunstformen der Natur*, Neunte Lieferung, 1903, *Tafel 82 — Marchantia*, text page 1).
+
+Set inside a double-ruled typographic border with rounded inner corners under the centered running header ``Tafel 82. — Marchantia.``. Opens with the bilingual heading *Hepaticae. Lebermoose.*, a two-line systematic lineage (*Diaphyta / Bryophyta / Hepaticae*), two full-width introductory paragraphs detailing thallose vs. leafy liverworts and bryophyte alternation of generations (*Metagenesis*), and the opening two-column entries for **Fig. 1** (*Marchantia nitida*) and **Fig. 2** (*Marchantia polymorpha*). Verbatim German text transcription deferred (``transcription_blocked: true``) due to recitation filter constraints.

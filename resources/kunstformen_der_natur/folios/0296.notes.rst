@@ -1,0 +1,5 @@
+Archival paleographic note for BHL folio ``0296`` (*Kunstformen der Natur*, Sechste Lieferung, 1901, Tafel 56 descriptive text, page 2).
+
+Ruled continuation leaf completing paragraph 2 on copepod mouthparts, biramous thoracic swimming legs, telson furca, egg-sacs, and spermatophores, followed by the centered magnification line (*Alle Figuren dieser Tafel sind stark vergrößert.*) and a compact two-column species roster listing **Fig. 1** (*Calanus pavo*, male) through **Fig. 8** (*Augaptilus filigerus*, male), including **Fig. 7** (*Sapphirina Darwinii*, Haeckel, female), above a centered fleuron tailpiece.
+
+Note: Verbatim transcription of this leaf is deferred (``transcription_blocked: true``); consult the preserved BHL archival scan (``0296.png``) directly.

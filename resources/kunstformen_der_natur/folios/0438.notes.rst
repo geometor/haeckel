@@ -1,0 +1,3 @@
+Archival paleographic note for BHL folio ``0438`` (*Kunstformen der Natur*, Neunte Lieferung, 1903, *Tafel 82 — Marchantia*, text page 2).
+
+Verso continuation of the Plate 82 species catalog inside the double-ruled typographic border, divided by a vertical center hair rule and terminated below by a centered floral printer's fleuron. Lists Figs. 3–8 (*Fimbriaria*, *Lunularia*, *Jungermannia ventricosa*) in the left column and Figs. 9–17 (*Jungermannia connivens*, *Lepidozia*, *Jubula*, *Harpalejeunia*, and five *Scapania* species) in the right column; note the missing period after ``Fig. 3`` at the end of Fig. 5. Verbatim German text transcription deferred (``transcription_blocked: true``) due to recitation filter constraints.

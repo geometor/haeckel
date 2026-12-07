@@ -1,0 +1,5 @@
+Archival paleographic note for BHL folio ``0312`` (*Kunstformen der Natur*, Sechste Lieferung, 1901, Tafel 59 descriptive text, page 2).
+
+Ruled continuation leaf concluding the essay on *Strobalia cupola* (*"Dieser Tierstaat besitzt vollkommenen Kommunismus."*) and detailing the five specialized zooid forms of each *Cormidium* (*Siphon*, *Palpon*, *Cyston*, male *Androphora*, female *Gynophora*), followed by a two-column key to **Fig. 1** through **Fig. 9** (including the 8-striped octagonal siphon in Fig. 3, spiral nematocyst battery in Fig. 6, and tetramerous female medusa in Figs. 7–8) above a centered fleuron tailpiece.
+
+Note: Verbatim transcription of this leaf is deferred (``transcription_blocked: true``); consult the preserved BHL archival scan (``0312.png``) directly.

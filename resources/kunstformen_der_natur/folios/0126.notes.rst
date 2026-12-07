@@ -1,0 +1,5 @@
+Archival paleographic note for BHL folio ``0126`` (*Kunstformen der Natur*, Dritte Lieferung, 1899, *Tafel 24 — Staurastrum*, text page 2).
+
+Two-column Fraktur/Antiqua continuation within the double-ruled border finishing **Fig. 4b** and cataloging **Fig. 5** (*Staurastrum spinosum* zygospore formation), **Figs. 6–8** (*Micrasterias*), **Fig. 9** (*Spirotaenia condensata*), **Fig. 10** (*Closterium costatum* with terminal gypsum-crystal vesicles), and **Figs. 11–13** (*Euastrum*), closed by a centered horizontal rule.
+
+Note: Verbatim transcription of this leaf is deferred (``transcription_blocked: true``); consult the preserved BHL archival scan (``0126.png``) directly.

@@ -1,0 +1,5 @@
+Archival paleographic note for BHL folio ``0029`` (*Kunstformen der Natur*, Erste Lieferung, 1899, Tafel 4 descriptive text, single page).
+
+Complete single-page Fraktur/Antiqua text inside the double-ruled border under running header *Tafel 4. — Triceratium.* and title *Diatomea. Schachtellinge.* Contains the taxonomic lineage (*Protophyta / Algarien / Diatomeen*), one long introductory paragraph explaining the overlapping box-and-lid frustule geometry (preserving the 1899 first-printing slip *der unteren größeren Hälfte* for *unteren kleineren Hälfte*), and a compact two-column species index of **Figs. 1–22** (*Triceratium*, *Navicula*, *Actinoptychus*, *Aulacodiscus*, *Auliscus*, *Biddulphia*, *Surirella*, *Denticella*, *Asterolampra*, *Plagiogramma*, *Pinnularia*) terminating in a centered horizontal ornament.
+
+Note: Verbatim transcription of this leaf is deferred (``transcription_blocked: true``); consult the preserved BHL archival scan (``0029.png``) directly.

@@ -1,0 +1,5 @@
+Archival paleographic note for BHL folio ``0257`` (*Kunstformen der Natur*, Fünfte Lieferung, 1900, *Tafel 50 — Sporadipus*, text page 1).
+
+Set inside a double-ruled typographic border with rounded inner corners under the centered running header ``Tafel 50. — Sporadipus.``. Displays the bold heading *Thuroidea. Gurkensterne.*, a two-line systematic lineage (*Echinoderma / Monorchonia / Thuroidea oder Holothuria*, where the German Fraktur rendering of *Monorchen* is visibly garbled by the compositor into ``Moncincten``), one full-width Fraktur introductory paragraph linking holothurians via their single gonad pair to ancestral *Amphoridea* and summarizing dermal ossicles and *Auricularia*-to-*Doliolaria* metamorphosis, followed by two-column accounts of **Fig. 1** (*Phyllophorus urna* Grube) and **Fig. 2** (*Sporadipus botellus* Selenka).
+
+Note: Verbatim transcription of this leaf is deferred (``transcription_blocked: true``); consult the preserved BHL archival scan (``0257.png``) directly.

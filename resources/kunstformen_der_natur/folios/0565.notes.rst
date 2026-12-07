@@ -1,0 +1,5 @@
+Archival paleographic note for BHL folio ``0565`` (*Kunstformen der Natur*, Elfte Lieferung / Supplement-Heft, 1904, p. 25; bottom gathering line *Kunstformen, Suppl.* and signature ``4``).
+
+Two-column Fraktur/Antiqua text inside a double-lined frame completing **C. 3, d) Staatsquallen** (*Diskonanthen* and *Siphonanthen*, Tafeln 7, 17, 37, 59, 77), presenting **C. 3, e) Kammquallen** (*Ctenophorae*; Tafel 27, analyzing their rhombic-pyramidal biradial fundamental form with eight comb rows and unequal sagittal/transverse axes), and opening **C. 3, f) Lappenquallen** (*Scyphomedusae* / *Acraspedae*).
+
+Note: Verbatim German transcription of this leaf is deferred (``transcription_blocked: true``); consult the preserved BHL archival scan (``0565.png``) directly alongside the complete English translation in the ``en`` track.

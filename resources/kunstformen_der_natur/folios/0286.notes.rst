@@ -1,0 +1,5 @@
+Archival paleographic note for BHL folio ``0286`` (*Kunstformen der Natur*, Sechste Lieferung, 1901, Tafel 54 descriptive text, page 2).
+
+Two-column Fraktur figure descriptions inside the double-lined border over a centered typographic tailpiece. Left column describes the ten-armed squids (*Decolenae*) **Fig. 1** (*Chiroteuthis Veranyi*) and **Fig. 2** (*Histioteuthis Rüppellii*); right column describes the eight-armed octopuses (*Octolenae*) **Fig. 3** (*Pinnoctopus cordiformis*, Indian Ocean), **Fig. 4** (*Octopus vulgaris*), and **Fig. 5** (*Octopus granulatus*).
+
+Note: Verbatim transcription of this leaf is deferred (``transcription_blocked: true``); consult the preserved BHL archival scan (``0286.png``) directly.

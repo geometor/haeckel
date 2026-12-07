@@ -1,0 +1,5 @@
+Archival paleographic note for BHL folio ``0204`` (*Kunstformen der Natur*, Vierte Lieferung, 1899, *Tafel 40 — Asterias*, text page 2).
+
+Two-column German Fraktur continuation inside a double-ruled border with rounded inner corners, closed by a centered ornamental tailpiece rule. Traces larval metamorphosis across **Figs. 3–8** (*Bipinnaria*, *Brachiolaria*, and the *Pentapalmar* stage, bridging into column 2) and concludes in the right column with two deep-sea brooding sea-stars described by Percy Sladen: **Figs. 9 and 11** (*Hymenaster echinulatus*) and **Figs. 10 and 12** (*Pteraster stellifer*).
+
+Note: Verbatim transcription of this leaf is deferred (``transcription_blocked: true``); consult the preserved BHL archival scan (``0204.png``) directly.

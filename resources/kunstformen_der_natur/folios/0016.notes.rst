@@ -1,0 +1,5 @@
+Archival paleographic note for BHL folio ``0016`` (*Kunstformen der Natur*, Erste Lieferung, 1899, Tafel 1 descriptive text, page 2).
+
+Two-column Fraktur continuation inside the ruled typographic frame with an ornamental horizontal tailpiece divider below the balanced half-page columns. Completes **Fig. 3** (*Haeckeliana porcellana*) and **Fig. 3a**, followed by **Fig. 4** (*Cortinetta tripodiscus*) in the left column and **Fig. 5** (*Medusetta tetranema*) and **Fig. 6** (*Challengeria murrayi*) in the right column.
+
+Note: Verbatim transcription of this leaf is deferred (``transcription_blocked: true``); consult the preserved BHL archival scan (``0016.png``) directly.

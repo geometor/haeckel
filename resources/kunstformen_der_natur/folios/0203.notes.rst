@@ -1,0 +1,5 @@
+Archival paleographic note for BHL folio ``0203`` (*Kunstformen der Natur*, Vierte Lieferung, 1899, *Tafel 40 — Asterias*, text page 1).
+
+Set inside a double-ruled typographic border with rounded inner corners under the centered running header ``Tafel 40. — Asterias.``. Features the bold heading *Asteridea. Seesterne.*, two-line systematic hierarchy (*Echinoderma / Pygocincten (Pentorchonia) / Asteridea / Colasteriden*), two full-width introductory paragraphs contrasting the bilateral swimming *Astrolarva* with the pentaradial creeping *Astrozoon*, and two-column figure captions covering **Fig. 1** (*Asterias rubens*, spanning both columns) and the opening of **Figs. 2–8** (noting the original print typo *Astrozooon*) and **Fig. 2** (*Scaphularia*).
+
+Note: Verbatim transcription of this leaf is deferred (``transcription_blocked: true``); consult the preserved BHL archival scan (``0203.png``) directly.

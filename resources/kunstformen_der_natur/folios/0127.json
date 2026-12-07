@@ -1,0 +1,22 @@
+{
+  "folio": "0127",
+  "pdf_page": 127,
+  "bhl_label": "Tafel 24",
+  "issue": 3,
+  "kind": "plate",
+  "role": "main_plate",
+  "plate_num": 24,
+  "graphics": [
+    {
+      "id": "g1",
+      "file": "0127.g1.jpg",
+      "type": "plate",
+      "label": "Tafel 24",
+      "caption": "Kunstformen der Natur, Tafel 24 (Adolf Giltsch, 1899–1904)",
+      "publish_png": true,
+      "invert_png": false
+    }
+  ],
+  "unit": "decade_03/plate_024",
+  "transcription_blocked": false
+}

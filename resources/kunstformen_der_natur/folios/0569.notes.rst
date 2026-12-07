@@ -1,0 +1,5 @@
+Archival paleographic note for BHL folio ``0569`` (*Kunstformen der Natur*, Elfte Lieferung / Supplement-Heft, 1904, p. 29).
+
+Two-column Fraktur/Antiqua leaf inside a double-lined border completing the six coelomate phyla list (*Echinoderma*, *Mollusca*, *Articulata*, *Tunicata*, *Vertebrata*, uniting the last two as *Chordonia*), presenting **D. 1) Wurmtiere** (*Vermalia*: *Rotatoria*, Tafel 32) and **Moostiere** (*Bryozoa*; Tafeln 23, 33 — horseshoe *Lophophor*, *Prosopygia*, and polymorphic calcareous *Cormi*), and opening **Spiralkiemer** (*Spirobranchia*, *Brachiopoda*; Tafel 97).
+
+Note: Verbatim German transcription of this leaf is deferred (``transcription_blocked: true``); consult the preserved BHL archival scan (``0569.png``) directly alongside the complete English translation in the ``en`` track.

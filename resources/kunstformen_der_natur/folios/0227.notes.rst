@@ -1,0 +1,5 @@
+Archival paleographic note for BHL folio ``0227`` (*Kunstformen der Natur*, Fünfte Lieferung, 1900, *Tafel 44 — Ammonites*, text page 1).
+
+Set inside a double-ruled typographic border with rounded inner corners under the centered running header ``Tafel 44. — Ammonites.``. Features the bold heading *Ammonitida. Ammonshörner.*, a two-line systematic lineage (*Mollusca / Cephalopoda / Ammonitida oder Ammonoidea*), two full-width Fraktur introductory paragraphs summarizing Paleozoic–Mesozoic stratigraphic range, Cretaceous extinction, planispiral chambered hydrostatics (*Sipho*), and undulating septal suture lines (*Lobenlinien*, *Lappen und Sättel*), and two-column species accounts for **Figs. 1, 2** (*Ammonites (Cardioceras) cordatus* Quenstedt) and **Figs. 3, 4** (*Ammonites (Schloenbachia) Coupei*, printing ``Brogniart`` for Brongniart).
+
+Note: Verbatim transcription of this leaf is deferred (``transcription_blocked: true``); consult the preserved BHL archival scan (``0227.png``) directly.

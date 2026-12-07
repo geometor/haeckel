@@ -1,0 +1,22 @@
+{
+  "folio": "0249",
+  "pdf_page": 249,
+  "bhl_label": "Tafel 48",
+  "issue": 5,
+  "kind": "plate",
+  "role": "main_plate",
+  "plate_num": 48,
+  "graphics": [
+    {
+      "id": "g1",
+      "file": "0249.g1.jpg",
+      "type": "plate",
+      "label": "Tafel 48",
+      "caption": "Kunstformen der Natur, Tafel 48 (Adolf Giltsch, 1899–1904)",
+      "publish_png": true,
+      "invert_png": false
+    }
+  ],
+  "unit": "decade_05/plate_048",
+  "transcription_blocked": false
+}

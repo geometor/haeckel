@@ -1,0 +1,5 @@
+Archival paleographic note for BHL folio ``0122`` (*Kunstformen der Natur*, Dritte Lieferung, 1899, *Tafel 23 — Cristatella*, text page 2).
+
+Two-column Fraktur/Antiqua continuation within the double-ruled border completing **Fig. 4** and **Fig. 5** (*Cristatella mucedo*), followed by **Figs. 6–8** (*Plumatella repens*, with Fig. 6 breaking across columns), **Fig. 9** (*Alcyonella flabellum*), and **Figs. 10–12** (*Lophopus crystallinus*), ending with a centered ornamental tailpiece rule.
+
+Note: Verbatim transcription of this leaf is deferred (``transcription_blocked: true``); consult the preserved BHL archival scan (``0122.png``) directly.

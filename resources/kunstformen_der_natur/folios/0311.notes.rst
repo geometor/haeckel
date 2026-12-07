@@ -1,0 +1,5 @@
+Archival paleographic note for BHL folio ``0311`` (*Kunstformen der Natur*, Sechste Lieferung, 1901, Tafel 59 descriptive text, page 1).
+
+Set inside a double-lined ruled border beneath the Antiqua running header *Tafel 59. — Strobalia.*, bearing the bold Antiqua/Fraktur heading *Siphonophorae. Staatsquallen.*, systematic lineage (*Cnidaria / Siphonophorae / Physonectae*), centered species subtitle *Fig. 1—9. Strobalia cupola (Haeckel).*, and four full-width paragraphs recounting Haeckel's 1881 live capture and drawing at Matara (Ceylon), polymorphism and division of labor (*Ergonomia*), the pine-cone-like spiral *Nectosoma* crowned by an 8-rayed *Pneumatophora* pigment star (Fig. 2), and the bract-shielded *Siphosoma* with helically ordered *Cormidia* (continuing onto ``0312``).
+
+Note: Verbatim transcription of this leaf is deferred (``transcription_blocked: true``); consult the preserved BHL archival scan (``0311.png``) directly.

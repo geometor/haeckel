@@ -1,0 +1,5 @@
+Archival paleographic note for BHL folio ``0152`` (*Kunstformen der Natur*, Dritte Lieferung, 1899, *Tafel 30 — Clypeaster*, text page 2).
+
+Two-column Fraktur/Antiqua continuation within the double-ruled border completing **Figs. 3–4** (*Encope emarginata*, noting the posterior lunule perforation and branching ventral ambulacral grooves) and detailing the five developmental metamorphosis stages of **Figs. 5–9** (*Echinocyamus pusillus*: 48-hour and 10-day bilateral *Plutellus* larvae transitioning into 45-, 50-, and 60-day pentamerous juveniles), closed by a centered ornamental tailpiece rule.
+
+Note: Verbatim transcription of this leaf is deferred (``transcription_blocked: true``); consult the preserved BHL archival scan (``0152.png``) directly.

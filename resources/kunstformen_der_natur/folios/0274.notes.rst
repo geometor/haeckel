@@ -1,0 +1,5 @@
+Archival paleographic note for BHL folio ``0274`` (*Kunstformen der Natur*, Sechste Lieferung, 1901, Tafel 52 descriptive text, page 2).
+
+Set in two columns inside a double-lined border over a centered fleuron tailpiece. Lists all seven figures across three *Platycerium* species with provenance lines: **Fig. 1–4** (*Platycerium grande*, *Insulinde* — young stock at 1/8 natural size plus fan-, Nautilus-, and cornucopia-shaped niche fronds), **Fig. 5, 6** (*Platycerium stemmaria*, Southwest Africa), and **Fig. 7** (*Platycerium Hilli*, Queensland, Australia).
+
+Note: Verbatim transcription of this leaf is deferred (``transcription_blocked: true``); consult the preserved BHL archival scan (``0274.png``) directly.

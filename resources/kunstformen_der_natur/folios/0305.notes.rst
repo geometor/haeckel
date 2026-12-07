@@ -1,0 +1,5 @@
+Archival paleographic note for BHL folio ``0305`` (*Kunstformen der Natur*, Sechste Lieferung, 1901, Tafel 58 descriptive text, page 1).
+
+Set inside a double-lined border beneath the Antiqua running header *Tafel 58. — Alucita.*, presenting the bold Antiqua/Fraktur heading *Tineida. Motten.*, systematic lineage (*Articulata / Tracheata / Insecta / Lepidoptera / Microlepidoptera / Pterophorida & Tineida*), and three full-width introductory paragraphs praising microscopic beauty in microlepidoptera, striated wing scales ("butterfly-dust", Figs. 2a, 2b, 5a, 5b), undivided *Tineida* wings, and radial wing-fission plus elongated hind tibiae (> 2.5× femora) in *Pterophorida* (*Pterophorus*, *Alucita*).
+
+Note: Verbatim transcription of this leaf is deferred (``transcription_blocked: true``); consult the preserved BHL archival scan (``0305.png``) directly.

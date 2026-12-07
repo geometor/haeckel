@@ -1,0 +1,5 @@
+Archival paleographic note for BHL folio ``0300`` (*Kunstformen der Natur*, Sechste Lieferung, 1901, Tafel 57 descriptive text, page 2).
+
+Two-column Fraktur continuation inside the double-lined border above a centered fleuron tailpiece. Left column describes **Fig. 3** (*Conchoderma auritum*), **Fig. 4** (*Pentalasmis vitrea*), **Fig. 5, 6** (*Scalpellum eximium*, 15 plates), **Fig. 7, 8** (*Scalpellum vitreum*, 13 plates), and the start of **Fig. 9, 10** (*Coronula diadema*); right column finishes *Coronula diadema* and details **Fig. 11** (*Coronula reginae*, Darwin), **Fig. 12** (*Chthamalus antennatus*, Darwin), **Fig. 13** (*Catophragmus polymerus*, Darwin), **Fig. 14** (*Octomeris angulosa*), and **Fig. 15** (*Sacculina carcini* parasitizing *Carcinus maenas*).
+
+Note: Verbatim transcription of this leaf is deferred (``transcription_blocked: true``); consult the preserved BHL archival scan (``0300.png``) directly.

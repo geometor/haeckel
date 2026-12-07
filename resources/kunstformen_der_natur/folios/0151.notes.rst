@@ -1,0 +1,5 @@
+Archival paleographic note for BHL folio ``0151`` (*Kunstformen der Natur*, Dritte Lieferung, 1899, *Tafel 30 — Clypeaster*, text page 1).
+
+Set inside a double-ruled border beneath the centered running header ``Tafel 30. — Clypeaster.``. Features the bilingual title *Echinidea. Igelsterne.*, systematic lineage (*Echinoderma / Pygocinkten (Pentorchonia) / Echinidea / Autechinida / Clypeastronia*), a full-width introductory paragraph analyzing the five-rayed-yet-bilateral test, the 20 meridional plate columns, and bilateral *Plutellus* larvae (preserving the minor 1899 typesetting quirk *ausgezeichnet* for *auszeichnet*), plus two-column entries for **Figs. 1–2** (*Clypeaster rosaceus*, including Aristotle's Lantern) and the opening of **Fig. 3** (*Encope emarginata*).
+
+Note: Verbatim transcription of this leaf is deferred (``transcription_blocked: true``); consult the preserved BHL archival scan (``0151.png``) directly.

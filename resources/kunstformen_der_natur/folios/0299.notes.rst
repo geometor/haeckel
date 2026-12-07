@@ -1,0 +1,5 @@
+Archival paleographic note for BHL folio ``0299`` (*Kunstformen der Natur*, Sechste Lieferung, 1901, Tafel 57 descriptive text, page 1).
+
+Set inside a double-lined ruled border under the Antiqua running header *Tafel 57. — Lepas.*, bearing the bold Antiqua/Fraktur heading *Cirripedia. Rankenkrebse.*, systematic lineage (*Articulata / Crustacea / Caridonia / Cirripedia*), two full-width paragraphs tracing sessile regression, hermaphroditism, pedunculate Lepadina vs. radially plated Balanida shells (cross-referencing Tafel 55), cirral feeding, and rhizocephalan mycelium-like parasitism (*Sacculina*), followed by two-column descriptions of **Fig. 1, 2** (*Lepas anatifera*, intact and dissected).
+
+Note: Verbatim transcription of this leaf is deferred (``transcription_blocked: true``); consult the preserved BHL archival scan (``0299.png``) directly.

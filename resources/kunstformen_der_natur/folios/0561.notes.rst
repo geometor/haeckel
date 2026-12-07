@@ -1,0 +1,5 @@
+Archival paleographic note for BHL folio ``0561`` (*Kunstformen der Natur*, Elfte Lieferung / Supplement-Heft, 1904, p. 21).
+
+Two-column Fraktur body text with Antiqua scientific names inside a double-lined typographic border, divided by a central vertical hair rule. The top ten lines of column 1 conclude Section III.B (*Metaphyta*, referencing p. 12), followed by the centered Fraktur heading *C. Die Kunstformen der Niedertiere (Coelenteria).* introducing multicellular *Metazoa*, the ancestral *Gastraea*/*Gastrula* archetype (Tafel 76, Fig. 1), primary germ layers (*Ektoderm*, *Entoderm*), and the fundamental division between *Coelenteria* and *Coelomaria*.
+
+Note: Verbatim German transcription of this leaf is deferred (``transcription_blocked: true``); consult the preserved BHL archival scan (``0561.png``) directly alongside the complete English translation in the ``en`` track.

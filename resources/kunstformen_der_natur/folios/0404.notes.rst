@@ -1,0 +1,3 @@
+Archival paleographic note for BHL folio ``0404`` (*Kunstformen der Natur*, Achte Lieferung, 1902, *Tafel 76 — Alima*, text page 2).
+
+Two-column Fraktur/Antiqua continuation within the double-lined typographic border covering the remaining decapod and stomatopod larval stages: **Fig. 2** (*Penaeus Muelleri* nauplius), **Fig. 3** (*Mastigopus dorsipinalis*), **Fig. 4** (*Elaphocaris Dohrnii*), **Fig. 5** (*Phyllosoma palinuri*), **Fig. 6** (*Zoëa Carcini*, typeset *Carinus Maenas*), **Fig. 7** (*Gonerichthus chiragra*), **Figs. 8–9** (*Alima gracilis*), and **Fig. 10** (*Alima bidens*), closed by a centered ornamental printer's rule. Verbatim German text transcription deferred (``transcription_blocked: true``) due to recitation filter constraints.

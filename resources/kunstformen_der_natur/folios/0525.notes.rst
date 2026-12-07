@@ -1,0 +1,5 @@
+Archival paleographic note for BHL folio ``0525`` (*Kunstformen der Natur*, Zehnte Lieferung, 1903, Tafel 98 descriptive text, page 1).
+
+Set inside a ruled double-line frame under the Antiqua running header *Tafel 98. — Aurelia.*, headed *Discomedusae. Scheibenquallen.* with the systematic lineage (*Cnidaria / Acraspedae / Discomedusae / Semostomae*). Features one full-width introductory paragraph defining the canonical fourfold radial hierarchy of semostome medusae (4 perradii, 4 interradii, 8 adradii, 16 subradii) and the tripartite rhopalium, followed by two-column descriptions for **Fig. 1** (*Aurelia insulinda*, newly named from Sumatra) and **Fig. 2** (*Aurelia aurita* strobila).
+
+Note: Verbatim German transcription of this folio is deferred (``transcription_blocked: true``); consult the preserved BHL archival scan (``0525.png``) directly.

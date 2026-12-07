@@ -1,0 +1,5 @@
+Archival paleographic note for BHL folio ``0194`` (*Kunstformen der Natur*, Vierte Lieferung, 1899, *Tafel 38 — Periphylla*, text page 2).
+
+Two-column German Fraktur continuation inside a double-ruled border with rounded inner corners, closed by a centered ornamental tailpiece rule. Completes **Fig. 2** (*Periphylla mirabilis*) and presents **Fig. 3** (*Periphylla Peronii*) and **Fig. 4** (*Periphylla hyacinthina*, breaking into column 2) in the left column, followed by the anatomical details **Figs. 5–7** (*Periphylla mirabilis*: schematic 4/8/16-fold cross-section, tri-ocular rhopalium, and pleated tentacle-root muscle) in the right column.
+
+Note: Verbatim transcription of this leaf is deferred (``transcription_blocked: true``); consult the preserved BHL archival scan (``0194.png``) directly.

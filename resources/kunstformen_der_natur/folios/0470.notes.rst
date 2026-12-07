@@ -1,0 +1,3 @@
+Archival paleographic note for BHL folio ``0470`` (*Kunstformen der Natur*, Neunte Lieferung, 1903, *Tafel 88 — Pilema*, text page 2).
+
+Verso continuation of the Plate 88 species catalog inside the double-ruled typographic border, divided by a vertical center hair rule and terminated below by a centered floral printer's fleuron. Completes **Figs. 1–3** (*Pilema Giltschii*, including Haeckel's explicit tribute to lithographer Dr. Adolf Giltsch), followed by **Fig. 4** (*Rhopilema Frida*, dedicated to Frida von Uslar-Gleichen and spanning the column break), **Fig. 5** (*Brachiolophus collaris*), and **Figs. 6–7** (*Cannorrhiza connexa*). Verbatim German text transcription deferred (``transcription_blocked: true``) due to recitation filter constraints.

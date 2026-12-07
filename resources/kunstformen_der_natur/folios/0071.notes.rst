@@ -1,0 +1,5 @@
+Archival paleographic note for BHL folio ``0071`` (*Kunstformen der Natur*, Zweite Lieferung, 1899, *Tafel 12 — Miliola*, text page 1).
+
+Set inside a double-ruled typographic border with rounded inner corners under the centered running header ``Tafel 12. — Miliola.`` Features the bilingual Antiqua/Fraktur title *Thalamophora. Kammerlinge.*, a three-line systematic hierarchy (*Protozoa / Rhizopoda / Thalamophora / Eforaminia oder Imperforata / Miliolida*), a full-width introductory paragraph contrasting imperforate porcelaneous Miliolida with perforate Foraminifera (Plate 2), and two columns separated by a vertical hair rule covering **Figs. 1–6** (*Miliola*, *Cornuspira*, *Articulina*, *Spiroloculina*).
+
+Note: Verbatim transcription of this leaf is deferred (``transcription_blocked: true``); consult the preserved BHL archival scan (``0071.png``) directly.

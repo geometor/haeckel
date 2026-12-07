@@ -1,0 +1,82 @@
+{
+  "haeckel:1899-1904": {
+    "author": "Ernst Haeckel",
+    "work": "Kunstformen der Natur (Erste und Zweite Sammlung, 100 Illustrationstafeln mit beschreibendem Text + Supplement-Heft)",
+    "locus": "Lieferungen 1–10 (Tafeln 1–100) & Elfte Lieferung / Supplement-Heft (51 pp., incl. Tabelle 2, p. 49)",
+    "year": "1899–1904",
+    "publisher": "Bibliographisches Institut, Leipzig und Wien (Lithography by Adolf Giltsch, Jena)",
+    "note": "Primary archival witness digitized by the Smithsonian Libraries / Biodiversity Heritage Library (bhl.title.102214, Item 182319; Internet Archive KunstformenderN00Haec, 600 scans)."
+  },
+  "haeckel:1866": {
+    "author": "Ernst Haeckel",
+    "work": "Generelle Morphologie der Organismen, Band I: Allgemeine Anatomie der Organismen (Viertes Buch: Allgemeine Grundformenlehre / Promorphologie)",
+    "locus": "Book IV, Chs. 12–15, pp. 375–574, Tafeln I–II",
+    "year": "1866",
+    "publisher": "Georg Reimer, Berlin",
+    "note": "Founding treatise of stereometric Promorphologie classifying living organisms by symmetry axes and point groups (Anaxonia, Homaxonia, Centropolyeder, Monaxonia, Stauraxonia, Amphithecta, Eudipleura)."
+  },
+  "haeckel:1887": {
+    "author": "Ernst Haeckel",
+    "work": "Report on the Radiolaria Collected by H.M.S. Challenger during the Years 1873–1876",
+    "locus": "Zoology Vol. XVIII, Parts 1–2 (Text, clxxxviii + 1803 pp.) & Atlas (140 Plates, incl. Plate 63 Callimitra & Plate 117 Circoporidae)",
+    "year": "1887",
+    "publisher": "H.M. Stationery Office, London",
+    "note": "Taxonomic monument introducing Circoporus octahedrus, Circogonia icosahedra, and Circorrhegma dodecahedra; primary radiolarian source for both D'Arcy Thompson (1917, Ch. IX) and Turing/Richards (1954)."
+  },
+  "haeckel:1862": {
+    "author": "Ernst Haeckel",
+    "work": "Die Radiolarien (Rhizopoda Radiaria): Eine Monographie",
+    "locus": "Text + Atlas (35 Copperplates)",
+    "year": "1862",
+    "publisher": "Georg Reimer, Berlin",
+    "note": "Haeckel's breakthrough Mediterranean monograph dedicated to Johannes Müller, documenting Acantharia, Spumellaria, and Nassellaria from Messina."
+  },
+  "haeckel:1917": {
+    "author": "Ernst Haeckel",
+    "work": "Kristallseelen: Studien über das anorganische Leben",
+    "locus": "Leipzig",
+    "year": "1917",
+    "publisher": "Alfred Kröner Verlag, Leipzig",
+    "note": "Haeckel's late synthesis comparing Otto Lehmann's liquid crystals, mineral polyhedra, and organic promorphology—published the same year as Thompson's On Growth and Form."
+  },
+  "thompson:1917": {
+    "author": "D'Arcy Wentworth Thompson",
+    "work": "On Growth and Form",
+    "locus": "Chapter IX (The Forms of Cells, and of Tissues, and of Radiolaria, pp. 412–492)",
+    "year": "1917",
+    "publisher": "Cambridge University Press, Cambridge",
+    "note": "Critiques Haeckel's radiolarian plates via Plateau foam physics and proves the Euler topological obstruction against a purely hexagonal spherical cage (Aulonia hexagona)."
+  },
+  "turing:1952": {
+    "author": "Alan Mathison Turing",
+    "work": "The Chemical Basis of Morphogenesis",
+    "locus": "Philosophical Transactions of the Royal Society of London B, Vol. 237, No. 641, pp. 37–72 (esp. § 12 Spherical Symmetry)",
+    "year": "1952",
+    "publisher": "The Royal Society, London (DOI: 10.1098/rstb.1952.0012)",
+    "note": "Establishes reaction-diffusion instabilities on rings and spheres, launching Bernard Richards's 1954 spherical-harmonic derivation of Haeckel's Challenger Radiolaria."
+  },
+  "richards:1954": {
+    "author": "Bernard Richards",
+    "work": "The Morphogenesis of Radiolaria",
+    "locus": "M.Sc. Thesis (supervised by Alan M. Turing; summarized in Collected Works of A. M. Turing: Morphogenesis, 1992)",
+    "year": "1954",
+    "publisher": "University of Manchester",
+    "note": "Computes l = 2, 4, 6 spherical harmonics on the Ferranti Mark I to match Haeckel's polyhedral Radiolaria."
+  },
+  "euclid:elements-xiii": {
+    "author": "Euclid of Alexandria",
+    "work": "Elements (Stoicheia)",
+    "locus": "Book XIII, Propositions 13–18",
+    "year": "c. 300 BC",
+    "publisher": "GEOMETOR Digital Scriptorium (geometor/euclid)",
+    "note": "Exact construction and comparison of the five regular convex polyhedra inscribed in a single sphere."
+  },
+  "kepler:1611": {
+    "author": "Johannes Kepler",
+    "work": "Strena seu De Nive Sexangula (On the Six-Cornered Snowflake)",
+    "locus": "Frankfurt am Main",
+    "year": "1611",
+    "publisher": "Gottfried Tampach (GEOMETOR Digital Scriptorium: geometor/kepler)",
+    "note": "Contrasts inorganic hexagonal/cubic crystal packing with living pentamerous symmetry."
+  }
+}

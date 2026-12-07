@@ -1,0 +1,86 @@
+{
+  "haeckel": {
+    "name": "Ernst Heinrich Philipp August Haeckel",
+    "dates": "1834 – 1919",
+    "role": "German Zoologist, Morphologist, Natural Philosopher & Scientific Artist (University of Jena)",
+    "bio": "Professor of Zoology at Jena from 1862 to 1909. Author of Die Radiolarien (1862), Generelle Morphologie der Organismen (1866, founding Promorphologie — the stereometric geometry of living symmetry), the 140-plate H.M.S. Challenger Report on the Radiolaria (1887), Kunstformen der Natur (1899–1904 + 1904 Supplement-Heft), and Kristallseelen (1917)."
+  },
+  "giltsch": {
+    "name": "Adolf Giltsch",
+    "dates": "1852 – 1911",
+    "role": "German Master Lithographer (Jena)",
+    "bio": "Head of the Jena lithographic workshop that translated Haeckel's field watercolors, camera-lucida microscope drawings, and pencil compositions into the 100 chromolithographic and dark-ground lithographic plates of Kunstformen der Natur (1899–1904) as well as the Challenger Radiolaria atlas (1887)."
+  },
+  "muller-johannes": {
+    "name": "Johannes Peter Müller",
+    "dates": "1801 – 1858",
+    "role": "German Physiologist, Marine Biologist & Comparative Anatomist (Berlin)",
+    "bio": "Haeckel's beloved mentor in Berlin who introduced him to marine plankton at Helgoland and coined the name Radiolaria (1858), launching Haeckel's lifelong geometric study of siliceous and acantharian marine protists."
+  },
+  "darwin": {
+    "name": "Charles Robert Darwin",
+    "dates": "1809 – 1882",
+    "role": "English Naturalist & Evolutionary Theorist",
+    "bio": "Author of On the Origin of Species (1859), whose evolutionary synthesis Haeckel combined with comparative embryology, phylogeny, and stereometric Promorphology across Generelle Morphologie (1866) and Kunstformen der Natur (1899–1904)."
+  },
+  "goethe": {
+    "name": "Johann Wolfgang von Goethe",
+    "dates": "1749 – 1832",
+    "role": "German Poet, Naturalist & Coiner of 'Morphologie'",
+    "bio": "Coined the term Morphologie and sought unified formative principles across botanical and osteological metamorphosis—an intellectual ancestor explicitly invoked throughout Haeckel's Supplement-Heft (1904)."
+  },
+  "thompson": {
+    "name": "Sir D'Arcy Wentworth Thompson",
+    "dates": "1860 – 1948",
+    "role": "Scottish Biologist, Mathematician & Classical Scholar",
+    "bio": "Author of On Growth and Form (1917), whose Chapter IX ('On the Forms of Cells, and of Tissues, and of Radiolaria') reinterprets Haeckel's Challenger and Kunstformen radiolarians (Circogonia, Circoporus, Circorrhegma, Callimitra, Aulonia hexagona) through Plateau minimal-surface physics and Euler's polyhedral obstruction."
+  },
+  "turing": {
+    "name": "Alan Mathison Turing",
+    "dates": "1912 – 1954",
+    "role": "British Mathematician & Theoretical Morphologist",
+    "bio": "In 'The Chemical Basis of Morphogenesis' (1952, § 12) and the posthumous Morphogen Theory of Phyllotaxis Part III (with Bernard Richards, 1954), derived Haeckel's icosahedral and octahedral radiolarian skeletons as exact spherical-harmonic reaction-diffusion eigenmodes (l = 4, 6) on S²."
+  },
+  "richards": {
+    "name": "Bernard Richards",
+    "dates": "1931 – 2024",
+    "role": "British Mathematician & Computing Pioneer (University of Manchester)",
+    "bio": "Turing's final graduate student, whose 1954 Manchester M.Sc. thesis 'The Morphogenesis of Radiolaria' used the Ferranti Mark I computer to reproduce Ernst Haeckel's Challenger polyhedral Radiolaria from l = 2, 4, 6 spherical harmonics."
+  },
+  "plateau": {
+    "name": "Joseph Antoine Ferdinand Plateau",
+    "dates": "1801 – 1883",
+    "role": "Belgian Experimental Physicist",
+    "bio": "Established the laws of minimal soap-film equilibrium (120° film junctions and the 109° 28′ 16″ Maraldi–Plateau tetrahedral vertex angle, spread s = 8/9) realized in the siliceous tetrahedral frame of Haeckel's Callimitra carolotae (Tafel 31)."
+  },
+  "euclid": {
+    "name": "Euclid of Alexandria",
+    "dates": "fl. c. 300 BC",
+    "role": "Ancient Greek Geometer (Author of the Elements)",
+    "bio": "Constructed the five regular convex polyhedra in Elements Book XIII and proved their exhaustiveness—the exact stereometric archetypes rediscovered by Haeckel in the floating Phaeodaria of Tafel 1 and Challenger Plate 117."
+  },
+  "kepler": {
+    "name": "Johannes Kepler",
+    "dates": "1571 – 1630",
+    "role": "German Astronomer & Geometer",
+    "bio": "Investigated sixfold snow-crystal symmetry, close-packed spheres, and fivefold botanical geometry in Strena seu De Nive Sexangula (1611) and Harmonices Mundi (1619), anticipating Haeckel's contrast between inorganic crystals and icosahedral/pentamerous living forms."
+  },
+  "pacioli": {
+    "name": "Fra Luca Pacioli",
+    "dates": "c. 1447 – 1517",
+    "role": "Italian Franciscan Mathematician",
+    "bio": "Published De Divina Proportione (1509) with Leonardo da Vinci's hollow skeletal polyhedra (Corpora Vacua)—the exact Renaissance architectural counterpart to the hollow fenestrated siliceous skeletons of Circogonia icosahedra and Circorrhegma dodecahedra."
+  },
+  "goldschmidt": {
+    "name": "Victor Mordechai Goldschmidt",
+    "dates": "1853 – 1933",
+    "role": "German Mineralogist & Crystallographer (Heidelberg)",
+    "bio": "Formulated the Law of Complication (Über Harmonie und Complication, 1901) bridging mineral crystallography and harmonic ratios, conversing directly with the stereometric morphology of Haeckel and Hans Kayser."
+  },
+  "lehmann": {
+    "name": "Otto Lehmann",
+    "dates": "1855 – 1922",
+    "role": "German Physicist & Pioneer of Liquid Crystals",
+    "bio": "Discovered anisotropic fluid 'liquid crystals' (Flüssige Kristalle, 1904), inspiring Haeckel's final morphological book Kristallseelen (1917)."
+  }
+}

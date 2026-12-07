@@ -1,0 +1,5 @@
+Archival paleographic note for BHL folio ``0197`` (*Kunstformen der Natur*, Vierte Lieferung, 1899, *Tafel 39 — Gorgonia*, text page 1).
+
+Set inside a double-ruled typographic border with rounded inner corners under the centered running header ``Tafel 39. — Gorgonia.``. Features the bold heading *Gorgonida. Rindenkorallen.*, systematic hierarchy (*Cnidaria / Anthozoa / Alcyonaria / Octocoralla*), a full-width introductory paragraph explaining the dual axial and spicule-armored bark skeletons of eight-rayed gorgonian corals, and two-column species entries covering **Figs. 1–5** (*Gorgonia verrucosa*, *Platycaulos Danielsseni*, *Euplexaura parciclados*, *Primnoella biserialis*, and the opening of *Primnoella Murrayi*).
+
+Note: Verbatim transcription of this leaf is deferred (``transcription_blocked: true``); consult the preserved BHL archival scan (``0197.png``) directly.

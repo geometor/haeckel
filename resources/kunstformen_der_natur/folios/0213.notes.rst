@@ -1,0 +1,5 @@
+Archival paleographic note for BHL folio ``0213`` (*Kunstformen der Natur*, Fünfte Lieferung, 1900, *Tafel 41 — Dorataspis*, text page 1).
+
+Set inside a double-ruled typographic border with rounded inner corners under the centered Fraktur/Antiqua running header ``Tafel 41. — Dorataspis.``. Opens with the bilingual heading *Acanthophracta. Wunderstrahlinge.*, a three-line systematic lineage (*Protozoa / Rhizopoda / Radiolaria / Aktipyleen (Acantharia) / Acanthophracta*), two full-width Fraktur introductory paragraphs explaining the twenty-spine *Ikosakanthen-Gesetz* and the split between *Diporaspida* and *Tessaraspida*, and a two-column species entry opening **Fig. 1** (*Dorataspis typica*, breaking mid-sentence across the foot of column 2 onto folio ``0214``).
+
+Note: Verbatim transcription of this leaf is deferred (``transcription_blocked: true``); consult the preserved BHL archival scan (``0213.png``) directly.

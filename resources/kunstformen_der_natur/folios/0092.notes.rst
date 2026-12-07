@@ -1,0 +1,5 @@
+Archival paleographic note for BHL folio ``0092`` (*Kunstformen der Natur*, Zweite Lieferung, 1899, *Tafel 17 — Porpema*, text page 2).
+
+Verso continuation of the Plate 17 species catalog inside the double-ruled typographic border, divided into two columns by a vertical hair rule and closed below by a centered horizontal printer's fleuron. Covers **Figs. 6–7** (*Discalia medusina*) and **Figs. 8–12** (*Disconalia gastroblasta*, including larval view **Fig. 9**, split horizontal cross-sections **Figs. 10–11**, and isolated gonopalpon **Fig. 12**).
+
+Note: Verbatim transcription of this leaf is deferred (``transcription_blocked: true``); consult the preserved BHL archival scan (``0092.png``) directly.

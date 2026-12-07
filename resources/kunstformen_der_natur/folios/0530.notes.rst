@@ -1,0 +1,5 @@
+Archival paleographic note for BHL folio ``0530`` (*Kunstformen der Natur*, Zehnte Lieferung, 1903, Tafel 99 descriptive text, page 2).
+
+Set inside a double-line typographic border with full-width prose above and a two-column figure register below separated by a hair rule and finished with a centered tailpiece ornament. Concludes Haeckel's comparative essay on hummingbird–flower coevolution (bill curvature, cleft tongue, insectivory, diminutive feet, and powerful wings), followed by brief binomial, German vernacular, and geographic captions for **Fig. 1** (*Trochilus colubris*) through **Fig. 12** (*Steganura underwoodi*).
+
+Note: Verbatim German transcription of this folio is deferred (``transcription_blocked: true``); consult the preserved BHL archival scan (``0530.png``) directly.

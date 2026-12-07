@@ -1,0 +1,5 @@
+Archival paleographic note for BHL folio ``0584`` (*Kunstformen der Natur*, Elfte Lieferung / Supplement-Heft, 1904, p. 44).
+
+Two-column Fraktur/Antiqua leaf inside a double-lined border concluding **Lurche** (*Labyrinthodonta*, *Sozura*/*Caudata*, *Anura*/*Batrachia*, Tafel 68), and opening **Schleicher** (*Reptilia*; Tafeln 79, 89 — *Amniota* egg membranes, keratinous epidermal derivatives and dermal coloration, and Permian stem-reptiles *Tocosauria* including living *Hatteria* and fossil *Proterosaurus* of Eisenach).
+
+Note: Verbatim German transcription of this leaf is deferred (``transcription_blocked: true``); consult the preserved BHL archival scan (``0584.png``) directly alongside the complete English translation in the ``en`` track.

@@ -1,0 +1,5 @@
+Archival paleographic note for BHL folio ``0186`` (*Kunstformen der Natur*, Vierte Lieferung, 1899, *Tafel 36 — Aequorea*, text page 2).
+
+Two-column German Fraktur continuation inside a double-ruled border with rounded inner corners, closed by an ornamental tailpiece rule. Completes **Figs. 2 and 3** (*Zygocanna diploconus*) and presents **Fig. 4** (*Polycanna germanica*) and the opening of **Fig. 5** (*Zygocannula diploconus*) in the left column, finishing **Fig. 5** and presenting **Fig. 6** (*Orchistoma elegans*, a new species collected near the Azores) in the right column.
+
+Note: Verbatim transcription of this leaf is deferred (``transcription_blocked: true``); consult the preserved BHL archival scan (``0186.png``) directly.

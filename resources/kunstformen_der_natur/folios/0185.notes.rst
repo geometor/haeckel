@@ -1,0 +1,5 @@
+Archival paleographic note for BHL folio ``0185`` (*Kunstformen der Natur*, Vierte Lieferung, 1899, *Tafel 36 — Aequorea*, text page 1).
+
+Set inside a double-ruled typographic border with rounded inner corners under the centered running header ``Tafel 36. — Aequorea.``. Features the bold heading *Leptomedusae. Faltenquallen.*, systematic hierarchy (*Cnidaria / Craspedotae / Leptomedusae / Aequoridae*), a full-width introductory paragraph explaining the polymerous 32–100+ radial canals, velum, statocysts, and gonads of sun-jellies, and two-column figure captions covering **Fig. 1** (*Aequorea discus*) and the opening of **Figs. 2 and 3** (*Zygocanna diploconus*).
+
+Note: Verbatim transcription of this leaf is deferred (``transcription_blocked: true``); consult the preserved BHL archival scan (``0185.png``) directly.

@@ -1,0 +1,5 @@
+Archival paleographic note for BHL folio ``0219`` (*Kunstformen der Natur*, Fünfte Lieferung, 1900, *Tafel 42 — Ostracion*, text page 1).
+
+Set inside a double-ruled typographic border with rounded inner corners under the centered running header ``Tafel 42. — Ostracion.``. Displays the bold bilingual heading *Ostraciontes. Kofferfische.*, a three-line systematic lineage (*Vertebrata / Gnathostoma / Pisces / Teleostei / Plectognathi / Sclerodermi / Ostraciontes*), two full-width Fraktur introductory paragraphs detailing the rigid hexagonal bony carapace, fused jaw beak, 14-vertebra spine, and radial pearl-like osteoderm sculpture, and two-column species accounts covering **Figs. 1–5** (*Ostracion cornutus* Linné) and the opening of **Figs. 6–8** (*Ostracion quadricornis* Linné, breaking across the foot of column 2 onto folio ``0220``).
+
+Note: Verbatim transcription of this leaf is deferred (``transcription_blocked: true``); consult the preserved BHL archival scan (``0219.png``) directly.

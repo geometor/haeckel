@@ -1,0 +1,22 @@
+{
+  "folio": "0271",
+  "pdf_page": 271,
+  "bhl_label": "Tafel 51",
+  "issue": 6,
+  "kind": "plate",
+  "role": "main_plate",
+  "plate_num": 51,
+  "graphics": [
+    {
+      "id": "g1",
+      "file": "0271.g1.jpg",
+      "type": "plate",
+      "label": "Tafel 51",
+      "caption": "Kunstformen der Natur, Tafel 51 (Adolf Giltsch, 1899–1904)",
+      "publish_png": true,
+      "invert_png": false
+    }
+  ],
+  "unit": "decade_06/plate_051",
+  "transcription_blocked": false
+}

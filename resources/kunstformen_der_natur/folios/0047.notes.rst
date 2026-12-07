@@ -1,0 +1,5 @@
+Archival paleographic note for BHL folio ``0047`` (*Kunstformen der Natur*, Erste Lieferung, 1899, Tafel 8 descriptive text, page 1).
+
+Set inside the double-ruled border under running header *Tafel 8. — Desmonema.* with title *Discomedusae. Scheibenquallen.*, taxonomic lineage (*Cnidaria / Acraspedae / Discomedusae / Semostomae*), a full-width introductory paragraph describing the four perradial oral arms, four interradial gonads, and 8–16 marginal sensory rhopalia, and two-column descriptions for **Fig. 1** (*Desmonema Annasethe*, including Haeckel's famous memorial dedication to his first wife Anna Sethe, 1835–1864, spanning column 1 into column 2) and the opening of **Fig. 2** (*Desmonema Annasethe* subumbrellar dissection).
+
+Note: Verbatim transcription of this leaf is deferred (``transcription_blocked: true``); consult the preserved BHL archival scan (``0047.png``) directly.

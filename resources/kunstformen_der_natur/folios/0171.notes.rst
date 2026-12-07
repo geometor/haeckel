@@ -1,0 +1,5 @@
+Archival paleographic note for BHL folio ``0171`` (*Kunstformen der Natur*, Vierte Lieferung, 1899, *Tafel 33 — Flustra*, text page 1).
+
+Set inside a double-ruled typographic border with rounded inner corners under the centered running header ``Tafel 33. — Flustra.``. Displays the bold heading *Bryozoa. Moostiere.* above a three-line systematic hierarchy (*Vermalia / Prosopygia / Bryozoa / Stelmatopoda / Cheilostomata*), two full-width introductory paragraphs describing bryozoan calcareous zooecia, colonial cormi, and polymorphic *vibracula* and bird's-head *avicularia*, and a two-column species catalog covering **Figs. 1–6** (*Lepralia*, *Cribrilina*, *Umbonula*, *Bugula*).
+
+Note: Verbatim transcription of this leaf is deferred (``transcription_blocked: true``); consult the preserved BHL archival scan (``0171.png``) directly.

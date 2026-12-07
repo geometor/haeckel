@@ -1,0 +1,5 @@
+Archival paleographic note for BHL folio ``0499`` (*Kunstformen der Natur*, Zehnte Lieferung, 1903, Tafel 93 descriptive text, page 1).
+
+Set inside a ruled double-line frame under the Antiqua running header *Tafel 93. — Arcyria.*, headed *Mycetozoa. Pilztiere.* with the systematic lineage (*Protozoa / Rhizopoda / Mycetozoa*). Comprises three full-width introductory paragraphs tracing the 1858 developmental reclassification of slime molds from fungi to rhizopod protists, their two-phase life cycle (*Kinesis* motile plasmodia vs. *Paulosis* sessile sporangia with peridium and capillitium), and two-column figure entries for **Fig. 1** (*Arcyria punicea*) and **Fig. 2** (*Trichia varia*).
+
+Note: Verbatim German transcription of this folio is deferred (``transcription_blocked: true``); consult the preserved BHL archival scan (``0499.png``) directly.

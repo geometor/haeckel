@@ -1,0 +1,5 @@
+Archival paleographic note for BHL folio ``0563`` (*Kunstformen der Natur*, Elfte Lieferung / Supplement-Heft, 1904, p. 23).
+
+Two-column Fraktur/Antiqua leaf inside a double-lined typographic border continuing **C. 3) Nesseltiere** (*Cnidaria*, polyp-medusa alternation of generations and biogenetic recapitulation), followed by **C. 3, a) Hydratiere** (*Hydrozoa*) und **Bechertiere** (*Scyphozoa*) (cross-referencing Tafeln 6, 8, 9, 16, 18, 19, 25, 26, 28, 29, 36, 38, 39, 45, 46, 48, 49, 69, 78, 88, 98) and **C. 3, b) Hydroiden** (*Hydropolypi*; Tafeln 6, 25, 45).
+
+Note: Verbatim German transcription of this leaf is deferred (``transcription_blocked: true``); consult the preserved BHL archival scan (``0563.png``) directly alongside the complete English translation in the ``en`` track.

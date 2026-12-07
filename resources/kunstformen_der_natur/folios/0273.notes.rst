@@ -1,0 +1,5 @@
+Archival paleographic note for BHL folio ``0273`` (*Kunstformen der Natur*, Sechste Lieferung, 1901, Tafel 52 descriptive text, page 1).
+
+Set inside a double-lined ruled border beneath the Antiqua running header *Tafel 52. — Platycerium.*, presenting the bold Antiqua/Fraktur heading *Filicinae. Laubfarne.*, systematic lineage (*Diaphyta/Archegoniata / Pteridophyta / Filicinae / Polypodiaceae*), and two full-width introductory paragraphs describing tropical epiphytic staghorn ferns (*Platycerium*) from *Insulinde* and their foliar division of labor (*Arbeitsteilung oder Ergonomie*) into sterile foliage fronds (*Laubblätter*), spore fronds (*Sporenblätter*), and humus-forming niche/mantle fronds (*Nischenblätter oder Mantelblätter*).
+
+Note: Verbatim transcription of this leaf is deferred (``transcription_blocked: true``); consult the preserved BHL archival scan (``0273.png``) directly.

@@ -1,0 +1,22 @@
+{
+  "folio": "0395",
+  "pdf_page": 395,
+  "bhl_label": "Tafel 74",
+  "issue": 8,
+  "kind": "plate",
+  "role": "main_plate",
+  "plate_num": 74,
+  "graphics": [
+    {
+      "id": "g1",
+      "file": "0395.g1.jpg",
+      "type": "plate",
+      "label": "Tafel 74",
+      "caption": "Kunstformen der Natur, Tafel 74 (Adolf Giltsch, 1899–1904)",
+      "publish_png": true,
+      "invert_png": false
+    }
+  ],
+  "unit": "decade_08/plate_074",
+  "transcription_blocked": false
+}

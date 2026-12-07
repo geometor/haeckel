@@ -1,0 +1,5 @@
+Archival paleographic note for BHL folio ``0137`` (*Kunstformen der Natur*, Dritte Lieferung, 1899, *Tafel 27 — Hormiphora*, text page 1).
+
+Set inside a double-ruled border beneath the running header ``Tafel 27. — Hormiphora.``. Presents the heading *Ctenophorae. Kammquallen.*, taxonomic lineage (*Cnidaria / Ctenophorae / Cannocteniae / Saccatae (Cydippeae)*), and four full-width introductory paragraphs—including Haeckel's explicit promorphological derivation of the ctenophore body as a four-rayed, two-edged rhombic pyramid (*Rhombenpyramide*) defined by one heteropolar principal axis and two unequal homopolar transverse axes, plus the optical rainbow interference of the eight adradial comb rows.
+
+Note: Verbatim transcription of this leaf is deferred (``transcription_blocked: true``); consult the preserved BHL archival scan (``0137.png``) directly.

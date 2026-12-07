@@ -1,0 +1,5 @@
+Archival paleographic note for BHL folio ``0526`` (*Kunstformen der Natur*, Zehnte Lieferung, 1903, Tafel 98 descriptive text, page 2).
+
+Set in two balanced columns inside a double-line typographic border ending in a centered ornamental divider. Column 1 covers **Fig. 3** (*Undosa undulata*), **Fig. 4** (*Floresca parthenia*), and **Figs. 5–7** (*Pelagia perla*, with Fig. 6 spanning into column 2); column 2 completes **Fig. 6** and details **Fig. 7** (magnified tripartite rhopalium), **Fig. 8** (*Drymonema victoria*), and **Fig. 9** (*Procyanea protosema*, composite subumbrella/exumbrella diagram with octagonal ring muscle and 16 pentagonal marginal lobes).
+
+Note: Verbatim German transcription of this folio is deferred (``transcription_blocked: true``); consult the preserved BHL archival scan (``0526.png``) directly.

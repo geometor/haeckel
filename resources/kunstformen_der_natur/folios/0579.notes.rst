@@ -1,0 +1,5 @@
+Archival paleographic note for BHL folio ``0579`` (*Kunstformen der Natur*, Elfte Lieferung / Supplement-Heft, 1904, p. 39).
+
+Two-column Fraktur/Antiqua leaf inside a double-lined border completing **Spinnentiere** (*Solifugae*, *Scorpionea*, *Araneae*, *Acarinea*, Tafel 66, Fig. 1–15), and presenting **Kerbtiere** (*Insecta*; Tafel 58 — over 200,000 described species, 17–19 somites across head, thorax, and abdomen, hereditary *Pleopodia* linking insects to *Myriapoda*, and aesthetic appraisal opening with *Lepidoptera* and *Coleoptera*).
+
+Note: Verbatim German transcription of this leaf is deferred (``transcription_blocked: true``); consult the preserved BHL archival scan (``0579.png``) directly alongside the complete English translation in the ``en`` track.

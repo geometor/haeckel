@@ -1,0 +1,5 @@
+Archival paleographic note for BHL folio ``0306`` (*Kunstformen der Natur*, Sechste Lieferung, 1901, Tafel 58 descriptive text, page 2).
+
+Two-column Fraktur figure descriptions inside the ruled border over a centered fleuron tailpiece, pairing each scientific binomen with synonymy, German vernacular name, actual wingspan in millimeters, magnification factor, family, and subfamily. Left column covers *Pterophorida*: **Fig. 1** (*Alucita hexadactyla*, 24 plumes), **Fig. 2** (*Pterophorus pentadactylus*, with **2a, 2b**), and **Fig. 3** (*Pterophorus rhododactylus*); right column covers *Tineida*: **Fig. 4** (*Lithocolletis populifolia*), **Fig. 5** (*Plutella xylostella*, with **5a, 5b**), and **Fig. 6** (*Harpella geoffroyella*).
+
+Note: Verbatim transcription of this leaf is deferred (``transcription_blocked: true``); consult the preserved BHL archival scan (``0306.png``) directly.

@@ -1,0 +1,5 @@
+Archival paleographic note for BHL folio ``0520`` (*Kunstformen der Natur*, Zehnte Lieferung, 1903, Tafel 97 descriptive text, page 2).
+
+Set in two balanced columns inside a double-line typographic border terminating in a centered ornamental divider. Column 1 describes **Fig. 5** (*Rhynchonella nympha*) through **Fig. 9** (*Lingula anatina*, `9a`–`9b`, detailing soft anatomy and vascular triangles); column 2 covers **Fig. 10** (*Terebratula flavescens* = *Waldheimia australis*, `10a`–`10c`) through **Fig. 18** (*Atrypa marginata*), including interior calcareous brachidia (*Spiralkiemen*) of Paleozoic and living articulate brachiopods.
+
+Note: Verbatim German transcription of this folio is deferred (``transcription_blocked: true``); consult the preserved BHL archival scan (``0520.png``) directly.

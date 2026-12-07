@@ -1,0 +1,5 @@
+Archival paleographic note for BHL folio ``0251`` (*Kunstformen der Natur*, Fünfte Lieferung, 1900, *Tafel 49 — Heliactis*, text page 1).
+
+Set inside a double-ruled typographic border with rounded inner corners under the centered running header ``Tafel 49. — Heliactis.``. Displays the bold heading *Actiniae. Seeanemonen.*, a three-line systematic lineage (*Cnidaria / Anthozoa / Zoantharia / Hexacoralla / Actiniae, Actiniaria*), a full-width Fraktur introductory paragraph distinguishing soft-bodied muscular actinians from calcareous stony corals (*Hexacoralla*, Plate 9; *Tetracoralla*, Plate 29) and praising their predatory vigor and aquarium popularity, followed by two-column species notes for **Fig. 1** (*Heliactis bellis* Thompson, Figs. 1a–b), **Fig. 2** (*Mesacmaea stellata* Andres), **Fig. 3** (*Aiptasia Couchii* Gosse), **Fig. 4** (*Cylista impatiens* Dana), and **Fig. 5** (*Bunodes thallia* Gosse).
+
+Note: Verbatim transcription of this leaf is deferred (``transcription_blocked: true``); consult the preserved BHL archival scan (``0251.png``) directly.

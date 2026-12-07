@@ -1,0 +1,5 @@
+Archival paleographic note for BHL folio ``0130`` (*Kunstformen der Natur*, Dritte Lieferung, 1899, *Tafel 25 — Diphasia*, text page 2).
+
+Brief two-column Fraktur/Antiqua continuation inside the double-ruled border completing **Fig. 6** (*Synthecium campylocarpum*) and cataloging **Fig. 7** (*Desmoscyphus acanthocarpus*), **Fig. 8** (*Diphasia pinaster*, breaking across columns), **Fig. 9** (*Eusertularia exserta*), **Fig. 10** (*Dynamena argentea*), and **Fig. 11** (*Thecocladium flabellum*), ending with a centered ornamental finial rule.
+
+Note: Verbatim transcription of this leaf is deferred (``transcription_blocked: true``); consult the preserved BHL archival scan (``0130.png``) directly.

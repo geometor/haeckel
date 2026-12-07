@@ -1,0 +1,5 @@
+Archival paleographic note for BHL folio ``0496`` (*Kunstformen der Natur*, Zehnte Lieferung, 1903, Tafel 92 descriptive text, page 2).
+
+Set in single-column German Fraktur inside a double-line typographic border terminating in a centered ornamental rule. Concludes Haeckel's Javanese rainforest sketch with two full-width paragraphs describing the epiphytic bird's-nest fern (*Asplenium nidus*, right center) and the humus-dwelling arthropod and giant violet earthworm fauna inside its funnel-shaped rosette, followed by the red-veined *Pteris quadriaurita* (lower right), ground-hugging *Angiopteris* (lower left), epiphytic *Polypodium*, delicate *Hymenophyllum*, and grass-like *Monogramma*.
+
+Note: Verbatim German transcription of this folio is deferred (``transcription_blocked: true``); consult the preserved BHL archival scan (``0496.png``) directly.

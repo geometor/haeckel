@@ -1,0 +1,5 @@
+Archival paleographic note for BHL folio ``0570`` (*Kunstformen der Natur*, Elfte Lieferung / Supplement-Heft, 1904, p. 30).
+
+Two-column Fraktur/Antiqua leaf inside a double-lined border concluding **Spiralkiemer** (dorsal/ventral shell orientation vs. bilateral *Acephala*, Tafel 55), presenting **Manteltiere** (*Tunicata*; Tafel 85 — the six primitive organs of the *Chordula* larva shared with vertebrates, *Enteropneusta*/*Balanoglossus*, *Copelata*, *Ascidiae*, and *Thalidiae*), and opening **D. 2) Sterntiere oder Stachelhäuter** (*Echinoderma*; Tafeln 10, 40, 60, 70, 80).
+
+Note: Verbatim German transcription of this leaf is deferred (``transcription_blocked: true``); consult the preserved BHL archival scan (``0570.png``) directly alongside the complete English translation in the ``en`` track.

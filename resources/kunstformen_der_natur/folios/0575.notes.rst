@@ -1,0 +1,5 @@
+Archival paleographic note for BHL folio ``0575`` (*Kunstformen der Natur*, Elfte Lieferung / Supplement-Heft, 1904, p. 35; bottom-right signature ``5*``).
+
+Two-column Fraktur/Antiqua leaf inside a double-lined border completing **Kraken** (*Gamochonia*, shell series from *Patella* through *Orthoceraden* to planispiral *Nautilus*, *Spirula*, and *Ammonitida* on Tafel 44, and shell regression in *Sepia* and *Octolenae* on Tafel 54), and opening **D. 4) Gliedertiere** (*Articulata*; Tafeln 47, 56, 57, 58, 66, 76, 86, 96, contrasting external *Articulatio* with vertebrate *Vertebratio*).
+
+Note: Verbatim German transcription of this leaf is deferred (``transcription_blocked: true``); consult the preserved BHL archival scan (``0575.png``) directly alongside the complete English translation in the ``en`` track.

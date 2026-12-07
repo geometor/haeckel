@@ -1,0 +1,5 @@
+Archival paleographic note for BHL folio ``0190`` (*Kunstformen der Natur*, Vierte Lieferung, 1899, *Tafel 37 — Discolabe*, text page 2).
+
+Two-column German Fraktur continuation inside a double-ruled border with rounded inner corners, closed by a centered ornamental rule. Completes the physiological account of *Discolabe quadrigata* (**Fig. 1**) in column 1 and top of column 2—describing the 10–20 yellow eight-lobed gastrozooids (*Siphonen*), the shared hollow stem (*kommunistischer Tierstaat*), and coiled nematocyst batteries (*Nesselbatterien*)—followed by dedicated anatomical captions for **Fig. 2**, **Fig. 3**, and **Figs. 4 and 5**.
+
+Note: Verbatim transcription of this leaf is deferred (``transcription_blocked: true``); consult the preserved BHL archival scan (``0190.png``) directly.

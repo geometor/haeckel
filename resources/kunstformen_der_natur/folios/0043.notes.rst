@@ -1,0 +1,5 @@
+Archival paleographic note for BHL folio ``0043`` (*Kunstformen der Natur*, Erste Lieferung, 1899, Tafel 7 descriptive text, page 1).
+
+Set inside the double-ruled border under running header *Tafel 7. — Epibulia.* with title *Siphonophorae. Staatsquallen.*, taxonomic lineage (*Cnidaria / Siphonophorae / Cystonectae*), a full-width introductory paragraph on colonial division of labor (*Ergonomie*) and polymorphism, and two-column figure descriptions for **Fig. 1** (*Epibulia Ritteriana*, spanning column 1 into column 2 and explicitly honoring Jena benefactor Dr. Paul von Ritter) and **Fig. 2** (*Cystalia monogastrica*).
+
+Note: Verbatim transcription of this leaf is deferred (``transcription_blocked: true``); consult the preserved BHL archival scan (``0043.png``) directly.

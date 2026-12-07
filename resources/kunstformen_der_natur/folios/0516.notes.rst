@@ -1,0 +1,5 @@
+Archival paleographic note for BHL folio ``0516`` (*Kunstformen der Natur*, Zehnte Lieferung, 1903, Tafel 96 descriptive text, page 2).
+
+Set in two balanced columns inside a double-line typographic border. Column 1 covers the four tube-worms (*Tubicolae*): **Fig. 1** (*Sabella spectabilis*), **Fig. 2** (*Serpula contortuplicata*), **Fig. 3** (*Spirographis Spallanzanii*), and **Fig. 4** (*Terebella emmalina*); column 2 covers the three predatory polychaetes (*Errantia*): **Fig. 5** (*Eunice magnifica*), **Fig. 6** (*Hermione hystricella*), and **Fig. 7** (*Chloëia euglochis*), each paired with a German vernacular subtitle.
+
+Note: Verbatim German transcription of this folio is deferred (``transcription_blocked: true``); consult the preserved BHL archival scan (``0516.png``) directly.

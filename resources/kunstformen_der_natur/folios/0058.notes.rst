@@ -1,0 +1,5 @@
+Archival paleographic note for BHL folio ``0058`` (*Kunstformen der Natur*, Erste Lieferung, 1899, Tafel 10 descriptive text, page 2).
+
+Two-column Fraktur continuation inside the double-ruled border closing above a centered decorative rule ornament. Devoted entirely to **Fig. 8** and **Fig. 9** (*Pluteus paradoxus*, Johannes Müller), documenting the remarkable embryological metamorphosis of the purely bilaterally symmetrical eight-armed pelagic pluteus larva into the regular five-rayed adult brittle star.
+
+Note: Verbatim transcription of this leaf is deferred (``transcription_blocked: true``); consult the preserved BHL archival scan (``0058.png``) directly.

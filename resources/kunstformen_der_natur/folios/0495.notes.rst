@@ -1,0 +1,5 @@
+Archival paleographic note for BHL folio ``0495`` (*Kunstformen der Natur*, Zehnte Lieferung, 1903, Tafel 92 descriptive text, page 1).
+
+Set in single-column German Fraktur inside a ruled double-line frame under the Antiqua running header *Tafel 92. — Alsophila.*, headed *Filicinae. Laubfarne.* with the systematic lineage (*Diaphyta / Pteridophyta / Filicinae*). Comprises two full-width prose paragraphs contrasting temperate herbaceous ferns with the towering tree ferns (*Alsophila*, 12–15 m tall) and giant *Angiopteris* and diminutive *Hymenophylleae* of the Javanese montane rainforests, explicitly documenting that Plate 92 was drawn from nature on 4 January 1901 at the Tjiburrum waterfalls at the foot of the Pangerango volcano.
+
+Note: Verbatim German transcription of this folio is deferred (``transcription_blocked: true``); consult the preserved BHL archival scan (``0495.png``) directly.

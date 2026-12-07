@@ -1,0 +1,3 @@
+Archival paleographic note for BHL folio ``0432`` (*Kunstformen der Natur*, Neunte Lieferung, 1903, *Tafel 81 — Lagena*, text page 2).
+
+Verso continuation of the Plate 81 descriptive text inside the double-ruled typographic border, divided by a vertical center hair rule and closed at bottom by a centered horizontal rule with floral printer's fleuron. Covers the polythalamous species catalog in two columns: Figs. 11–16 (*Bulimina*, *Bolivina*, *Uvigerina*, *Truncatulina*) on the left and Figs. 17–22 (*Rotalia*, *Polystomella*, *Cristellaria*, *Bifarina*, *Lingulina*, *Mimosina*) on the right, with explicit cross-references to Plate 2. Verbatim German text transcription deferred (``transcription_blocked: true``) due to recitation filter constraints.

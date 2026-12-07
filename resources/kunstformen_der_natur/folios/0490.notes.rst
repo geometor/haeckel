@@ -1,0 +1,5 @@
+Archival paleographic note for BHL folio ``0490`` (*Kunstformen der Natur*, Zehnte Lieferung, 1903, Tafel 91 descriptive text, page 2).
+
+Set in two balanced columns inside a double-line typographic border with a centered decorative tailpiece ornament below. Continues the *Spumellaria* figure descriptions across **Fig. 5** (*Cannartiscus amphiconiscus*) through **Fig. 10** (*Peripanicium amphicorona*) in column 1 (Prunoïdea) and **Fig. 11** (*Trochodiscus stellaris*) through **Fig. 15** (*Tholoma metallasson*) in column 2 (Discoïdea and Larcoïdea).
+
+Note: Verbatim German transcription of this folio is deferred (``transcription_blocked: true``); consult the preserved BHL archival scan (``0490.png``) directly.

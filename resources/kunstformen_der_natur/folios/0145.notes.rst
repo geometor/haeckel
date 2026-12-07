@@ -1,0 +1,5 @@
+Archival paleographic note for BHL folio ``0145`` (*Kunstformen der Natur*, Dritte Lieferung, 1899, *Tafel 29 — Cyathophyllum*, text page 1).
+
+Set inside a double-ruled border beneath the running header ``Tafel 29. — Cyathophyllum.``. Presents the bilingual title *Tetracoralla. Vierstrahlige Sternkorallen.*, systematic lineage (*Cnidaria / Anthozoa / Zoantharia / Tetracoralla*), a full-width introductory paragraph on Paleozoic (Silurian–Permian) tetramerous rugose corals and their extinction before Mesozoic hexacorals (Plate 9), and two-column species entries with family headers covering **Figs. 1–6** (*Omphyma turbinata* through *Zaphrentis cornicula*).
+
+Note: Verbatim transcription of this leaf is deferred (``transcription_blocked: true``); consult the preserved BHL archival scan (``0145.png``) directly.

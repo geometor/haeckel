@@ -1,0 +1,5 @@
+Archival paleographic note for BHL folio ``0020`` (*Kunstformen der Natur*, Erste Lieferung, 1899, Tafel 2 descriptive text, page 2).
+
+Full two-column Fraktur continuation inside the ruled frame terminating in a centered horizontal rule ornament. Describes **Fig. 9** (*Nummulites orbiculatus*), **Fig. 10** (*Globigerina bulloides*), **Fig. 11** (*Pavonina flabelliformis*), **Fig. 12** (*Bulimina inflata*), and **Fig. 13** (*Frondicularia alata*, carrying a printed chevron symbol ``∧`` at the top of column 2), followed in the right column by **Fig. 14** (*Calcarina clavigera*), **Fig. 15** (*Tinoporus baculatus*), **Fig. 16** (*Orbulina universa*), **Fig. 17** (*Lagena alata*), **Fig. 18** (*Lagena interrupta*, with **Fig. 18a**), **Fig. 19** (*Lagena acuticosta*), and **Fig. 20** (*Lagena spiralis*).
+
+Note: Verbatim transcription of this leaf is deferred (``transcription_blocked: true``); consult the preserved BHL archival scan (``0020.png``) directly.

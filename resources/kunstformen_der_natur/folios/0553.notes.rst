@@ -1,0 +1,5 @@
+Archival paleographic note for BHL folio ``0553`` (*Kunstformen der Natur*, *Supplement-Heft*, 1904, *III.A. Protista* — classes A.1–A.3, page 13).
+
+Two-column German Fraktur page with Antiqua genus and class names enumerating the 22 protist plates (6 Protophyta, 16 Protozoa: 2 Infusoria and 14 Rhizopoda including 10 Radiolaria), highlighting that the Radiolaria alone realize in silica every stereometric form theoretical geometry can distinguish, and distinguishing active soft *Cytosoma*/*Protoplast* from passive mineralized *Cytotheka* (cellulose or chitin reinforced with silica or lime). Treats classes **A. 1) Chromacea** (*Chroococcus*, *Oscillaria*, *Nostoc*, and bacteria derived by *Metasitismus*), **A. 2) Paulotomea** (nucleated spherical *Xanthellen* symbionts on Plates 51 and 71, *Palmellaceen*, and pelagic calcareous *Calcocyteen*/coccolithophores), and opens **A. 3) Diatomea** (Plates 4 and 84; >2,000 species of bivalve siliceous box-like shells).
+
+Note: Verbatim transcription of this leaf is deferred (``transcription_blocked: true``); consult the preserved BHL archival scan (``0553.png``) directly.

@@ -1,0 +1,5 @@
+Archival paleographic note for BHL folio ``0099`` (*Kunstformen der Natur*, Zweite Lieferung, 1899, *Tafel 19 — Pennatula*, text page 1).
+
+Set inside a double-ruled typographic border with rounded inner corners under the centered running header ``Tafel 19. — Pennatula.`` Displays the bilingual Antiqua/Fraktur heading *Pennatulida. Federkorallen.*, a two-line systematic hierarchy (*Cnidaria / Anthozoa / Alcyonaria / Octocoralla*), a full-width introductory paragraph on symmetrical colonial sea-pen cormi and eight-tentacled polyps, and two columns divided by a vertical hair rule covering **Figs. 1–6** (*Umbellula encrinus*, *Stylatula Finmarchica*, *Virgularia Leuckarti*, and three ontogenetic stages of *Renilla reniformis*).
+
+Note: Verbatim transcription of this leaf is deferred (``transcription_blocked: true``); consult the preserved BHL archival scan (``0099.png``) directly.

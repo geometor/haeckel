@@ -1,0 +1,5 @@
+Archival paleographic note for BHL folio ``0572`` (*Kunstformen der Natur*, Elfte Lieferung / Supplement-Heft, 1904, p. 32).
+
+Two-column Fraktur/Antiqua leaf inside a double-lined border completing **Verwandlung der Sterntiere** (*Hydrocircus*, five primary oral tentacles, articulated crinoid skeletons on Tafel 20, and holothurian dermal ossicles on Tafel 50, Fig. 8–22) and opening **Stammesgeschichte der Sterntiere** (Paleozoic *Amphoridea* on Tafel 95, *Cystoidea* on Tafel 90, *Blastoidea* on Tafel 80, the pentaradial *Anthodium*, and *Pleuropygia*).
+
+Note: Verbatim German transcription of this leaf is deferred (``transcription_blocked: true``); consult the preserved BHL archival scan (``0572.png``) directly alongside the complete English translation in the ``en`` track.

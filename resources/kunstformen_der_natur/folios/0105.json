@@ -1,0 +1,22 @@
+{
+  "folio": "0105",
+  "pdf_page": 105,
+  "bhl_label": "Tafel 20",
+  "issue": 2,
+  "kind": "plate",
+  "role": "main_plate",
+  "plate_num": 20,
+  "graphics": [
+    {
+      "id": "g1",
+      "file": "0105.g1.jpg",
+      "type": "plate",
+      "label": "Tafel 20",
+      "caption": "Kunstformen der Natur, Tafel 20 (Adolf Giltsch, 1899–1904)",
+      "publish_png": true,
+      "invert_png": false
+    }
+  ],
+  "unit": "decade_02/plate_020",
+  "transcription_blocked": false
+}

@@ -1,0 +1,5 @@
+Archival paleographic note for BHL folio ``0546`` (*Kunstformen der Natur*, *Supplement-Heft*, 1904, *Bemerkung über die Größenverhältnisse der Figuren*, page 6).
+
+Set inside the double-lined typographic frame with an introductory Fraktur paragraph followed by a four-column tabular index of all 100 plates (*1. Circogonia* through *100. Antilope*) in Antiqua type with italicized Roman magnification class indicators (*I* = strong magnification 50–500× and above; *II* = weak magnification 2–50×; *III* = natural size; *IV* = weak reduction 2–10×; *V* = strong reduction). Serves as the master scale key compensating for plates whose captions omit explicit magnification ratios.
+
+Note: Verbatim transcription of this leaf is deferred (``transcription_blocked: true``); consult the preserved BHL archival scan (``0546.png``) directly.

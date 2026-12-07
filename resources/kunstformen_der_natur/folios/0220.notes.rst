@@ -1,0 +1,5 @@
+Archival paleographic note for BHL folio ``0220`` (*Kunstformen der Natur*, Fünfte Lieferung, 1900, *Tafel 42 — Ostracion*, text page 2).
+
+Two-column Fraktur/Antiqua continuation within the double-ruled border, occupying the upper third of the page above a centered ornamental tailpiece rule. Completes **Figs. 6–8** (*Ostracion quadricornis* Linné) and describes **Fig. 9** (*Ostracion auritus* Shaw, spanning the break between columns 1 and 2) and **Fig. 10** (*Ostracion turritus* Swainson).
+
+Note: Verbatim transcription of this leaf is deferred (``transcription_blocked: true``); consult the preserved BHL archival scan (``0220.png``) directly.

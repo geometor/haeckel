@@ -1,0 +1,5 @@
+Archival paleographic note for BHL folio ``0181`` (*Kunstformen der Natur*, Vierte Lieferung, 1899, *Tafel 35 — Farrea*, text page 1).
+
+Set inside a double-ruled typographic border with rounded inner corners under the centered running header ``Tafel 35. — Farrea.``. Features the bold heading *Hexactinellae. Glasschwämme.* above the systematic lineage (*Spongiae / Silicispongiae / Hexactinellae oder Hyalospongiae*), a full-width introductory paragraph explicitly defining the triaxial cubic-octahedral axial star (*Achsenstern des Würfels und des regulären Oktaeders*) and contrasting Lyssacina with Dictyonina, and two-column species descriptions covering **Fig. 1** and **Fig. 2** (*Farrea Haeckelii*, spanning both columns) and the opening of **Fig. 3** (*Euplectella aspergillum*).
+
+Note: Verbatim transcription of this leaf is deferred (``transcription_blocked: true``); consult the preserved BHL archival scan (``0181.png``) directly.

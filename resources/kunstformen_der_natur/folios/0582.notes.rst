@@ -1,0 +1,5 @@
+Archival paleographic note for BHL folio ``0582`` (*Kunstformen der Natur*, Elfte Lieferung / Supplement-Heft, 1904, p. 42).
+
+Two-column Fraktur/Antiqua leaf inside a double-lined border concluding **Rundmäuler** (*Archicrania*) and presenting **Fische** (*Pisces*; Tafeln 42, 87 — opening *Gnathostoma*, jawed cranium, paired fins, ornamental dermal scales on Tafel 87, Fig. 5–16, unusual teleost body plans on Tafeln 42 and 87, and asymmetric flatfishes *Pleuronectides* as an illustration of functionally acquired asymmetry).
+
+Note: Verbatim German transcription of this leaf is deferred (``transcription_blocked: true``); consult the preserved BHL archival scan (``0582.png``) directly alongside the complete English translation in the ``en`` track.

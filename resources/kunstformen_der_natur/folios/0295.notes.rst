@@ -1,0 +1,5 @@
+Archival paleographic note for BHL folio ``0295`` (*Kunstformen der Natur*, Sechste Lieferung, 1901, Tafel 56 descriptive text, page 1).
+
+Set inside a double-lined border beneath the Antiqua running header *Tafel 56. — Calanus.*, presenting the bold Antiqua/Fraktur heading *Copepoda. Ruderkrebse.*, systematic lineage (*Articulata / Crustacea / Caridonia / Copepoda*), and two full-width paragraphs describing marine plankton ecology, parasitic fish-lice, plumose flotation organs (*Schwebe-Apparate*), and the conserved 15-metamere copepod body plan (5 head + 5 thorax + 5 abdomen segments), continuing mid-sentence onto ``0296``.
+
+Note: Verbatim transcription of this leaf is deferred (``transcription_blocked: true``); consult the preserved BHL archival scan (``0295.png``) directly.

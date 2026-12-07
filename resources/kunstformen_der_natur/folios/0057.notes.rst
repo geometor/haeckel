@@ -1,0 +1,5 @@
+Archival paleographic note for BHL folio ``0057`` (*Kunstformen der Natur*, Erste Lieferung, 1899, Tafel 10 descriptive text, page 1).
+
+Set inside the double-ruled border under running header *Tafel 10. — Ophiothrix.* with title *Ophiodea. Schlangensterne.*, taxonomic lineage (*Echinoderma / Pentorchonia / Ophiodea / Colophiura*), a concise full-width introductory paragraph on five-rayed calcareous brittle stars, and two-column figure entries for **Fig. 1** (*Ophiothrix capillaris*), **Fig. 2** (*Ophiotholia supplicans*), **Fig. 3** (*Ophiocoma rosula*, spanning column 1 into column 2), **Fig. 4** (*Astroschema brachiatum*), **Fig. 5** (*Astroschema horridum*), **Fig. 6** (*Astroschema rubrum*), and **Fig. 7** (*Ophiocreas oedipus*).
+
+Note: Verbatim transcription of this leaf is deferred (``transcription_blocked: true``); consult the preserved BHL archival scan (``0057.png``) directly.

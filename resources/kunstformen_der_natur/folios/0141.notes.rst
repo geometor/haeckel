@@ -1,0 +1,5 @@
+Archival paleographic note for BHL folio ``0141`` (*Kunstformen der Natur*, Dritte Lieferung, 1899, *Tafel 28 — Toreuma*, text page 1).
+
+Set inside a double-ruled border under the running header ``Tafel 28. — Toreuma.``. Displays the bilingual heading *Discomedusae. Scheibenquallen.*, taxonomic hierarchy (*Cnidaria / Acraspedae / Discomedusae / Rhizostomae*), and two full-width introductory paragraphs tracing the evolutionary transformation of the four oral flags (*Semostomae*) into eight dichotomously forked, fused cauliflower oral arms bearing thousands of tiny *Saugmündchen*, the cruciform *Mundkreuz* and *Geschlechtskreuz*, and the 8–16 marginal sensory *rhopalia*.
+
+Note: Verbatim transcription of this leaf is deferred (``transcription_blocked: true``); consult the preserved BHL archival scan (``0141.png``) directly.

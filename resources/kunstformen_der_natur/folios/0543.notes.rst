@@ -1,0 +1,5 @@
+Archival paleographic note for BHL folio ``0543`` (*Kunstformen der Natur*, *Supplement-Heft*, 1904, *Nachwort*, page 3, signature ``1*``).
+
+Set in single-column German Fraktur inside a double-ruled typographic frame with an ornamental drop-cap initial *D* under the centered heading *Nachwort.* Introduces the Supplement-Heft as the promised general introduction accompanying the tenth and final delivery of the hundred plates, outlines its three parts (Natural Forms, Fundamental Forms / Promorphology pointing back to Book IV of *Generelle Morphologie* 1866, and the systematic class-by-class survey), contrasts unicellular Protista (22 plates) with multicellular Histona (Metaphyta and Metazoa), and tallies the distribution of the 100 plates across the major groups (Urpflanzen 6, Gewebpflanzen 12, Urtiere 16, Niedertiere 30, Wurmtiere 5, Sterntiere 10, Weichtiere 5, Gliedertiere 8, Wirbeltiere 8).
+
+Note: Verbatim transcription of this leaf is deferred (``transcription_blocked: true``); consult the preserved BHL archival scan (``0543.png``) directly.

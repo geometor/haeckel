@@ -1,0 +1,5 @@
+Archival paleographic note for BHL folio ``0237`` (*Kunstformen der Natur*, Fünfte Lieferung, 1900, *Tafel 46 — Gemmaria*, text page 1).
+
+Set inside a double-ruled typographic border with rounded inner corners under the centered running header ``Tafel 46. — Gemmaria.``. Displays the bold heading *Anthomedusae. Blumenquallen.*, a two-line systematic lineage (*Cnidaria / Craspedotae / Anthomedusae*), two full-width Fraktur introductory paragraphs distinguishing Anthomedusae from other craspedote orders by marginal ocelli, manubrial gonads, oral styles (*Mundgriffel*), and metagenesis with *Tubulariae* (Plate 6), followed by the opening two-column entry for **Fig. 1** (*Gemmaria sagittaria* Haeckel, *Familie der Cladonemiden*, continuing onto folio ``0238``).
+
+Note: Verbatim transcription of this leaf is deferred (``transcription_blocked: true``); consult the preserved BHL archival scan (``0237.png``) directly.

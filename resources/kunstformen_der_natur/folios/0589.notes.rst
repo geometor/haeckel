@@ -1,0 +1,5 @@
+Archival paleographic note for BHL folio ``0589`` (*Kunstformen der Natur*, Elfte Lieferung / Supplement-Heft, 1904, p. 49; bottom gathering line *Kunstformen, Suppl.* and signature ``7``).
+
+Full-page four-column typographic table framed by a double-lined border, headed *Zweite Tabelle: Übersicht über die Hauptgruppen der geometrischen Grundformen (Promorphologisches System; vergleiche S. 11).* Uses vertical typographic curly braces and horizontal rules to align Haeckel's four Classes (*Centrostigma*, *Centraxonia*, *Centroplana*, *Centraporia*), six Subclasses (*Homaxonia* through *Anaxonia*), and nine Orders (1. *Holosphärische* through 9. *Irreguläre*, with paired subdivisions ``5a/5b``, ``6a/6b``, ``7a/7b``, ``8a/8b``) against representative living realizations.
+
+Note: Verbatim German transcription of this leaf is deferred (``transcription_blocked: true``); consult the preserved BHL archival scan (``0589.png``) directly alongside the complete English translation in the ``en`` track and Schoenflies group-theoretic mapping in ``notes``.

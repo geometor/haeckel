@@ -1,0 +1,5 @@
+Archival paleographic note for BHL folio ``0198`` (*Kunstformen der Natur*, Vierte Lieferung, 1899, *Tafel 39 — Gorgonia*, text page 2).
+
+Two-column German Fraktur continuation inside a double-ruled border with rounded inner corners, closed by a centered ornamental tailpiece rule. Completes **Fig. 5** and presents **Figs. 6–11** (*Stenella*, *Juncella*, *Calyptrophora japonica*, *Gorgonia verrucosa*, *Acanthogorgia*, and the opening of *Primnoella Australasiae*) in the left column, finishing **Fig. 11** and covering **Figs. 12–16** (*Calypterinus*, *Paramuricea*, *Juncea barbadensis*, *Anthomuricea*, *Calyptrophora Wyvillei*) in the right column.
+
+Note: Verbatim transcription of this leaf is deferred (``transcription_blocked: true``); consult the preserved BHL archival scan (``0198.png``) directly.

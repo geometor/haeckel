@@ -1,0 +1,5 @@
+Archival paleographic note for BHL folio ``0214`` (*Kunstformen der Natur*, Fünfte Lieferung, 1900, *Tafel 41 — Dorataspis*, text page 2).
+
+Two-column Fraktur/Antiqua continuation within the double-ruled border, completing **Fig. 1** (*Dorataspis typica*) and cataloging **Figs. 2–10**: *Diporaspis nephropora* (Fig. 2), *Lychnaspis miranda* (Fig. 3, noting its September 1899 discovery at Ajaccio, Corsica), *Lychnaspis polyancistra* (Fig. 4), *Echinaspis echinoides* (Fig. 5), *Diplocolpus costatatus* (Fig. 6, printing the dittographic epithet *costatatus* for *costatus*), *Diploconus hexaphyllus* (Fig. 7), *Icosaspis elegans* (Fig. 8), *Hexaconus serratus* (Fig. 9), and *Hexacolpus nivalis* (Fig. 10), closed by a centered floral rule ornament at the base of column 2.
+
+Note: Verbatim transcription of this leaf is deferred (``transcription_blocked: true``); consult the preserved BHL archival scan (``0214.png``) directly.

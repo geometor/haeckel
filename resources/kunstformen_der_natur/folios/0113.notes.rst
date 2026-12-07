@@ -1,0 +1,5 @@
+Archival paleographic note for BHL folio ``0113`` (*Kunstformen der Natur*, Dritte Lieferung, 1899, *Tafel 21 — Xiphacantha*, text page 1).
+
+Set inside a double-ruled typographic frame with rounded inner corners under the centered running header ``Tafel 21. — Xiphacantha.``. Features the bilingual heading *Acanthometra. Stachelstrahlinge.*, three-line systematic hierarchy (*Protozoa / Rhizopoda / Radiolaria / Aktipyleen (Acantharia) / Acanthometra*), a single-column introductory paragraph expounding the twenty-spine *Ikosakanthengesetz* (five latitudinal circles across four meridian planes separated by 45°), and two-column species entries covering **Fig. 1** (*Xiphacantha ciliata*, spanning both columns) and the opening of **Fig. 2** (*Xiphacantha spinulosa*).
+
+Note: Verbatim transcription of this leaf is deferred (``transcription_blocked: true``); consult the preserved BHL archival scan (``0113.png``) directly.

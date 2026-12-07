@@ -1,0 +1,5 @@
+Archival paleographic note for BHL folio ``0574`` (*Kunstformen der Natur*, Elfte Lieferung / Supplement-Heft, 1904, p. 34).
+
+Two-column Fraktur/Antiqua leaf inside a double-lined border continuing **D. 3) Weichtiere** (persymmetric *Chiton* vs. helical asymmetry from imbalanced antimera growth), presenting **Schnecken** (*Gasteropoda* / *Cochlides*; Tafeln 43, 53) and **Muscheln** (*Acephala* / *Bivalva*; Tafel 55), and opening **Kraken** (*Cephalopoda*; Tafeln 44, 54 — *Octolenae*, *Decolenae*, *Infundibulum*, and *Tomochonia*/*Nautilus*).
+
+Note: Verbatim German transcription of this leaf is deferred (``transcription_blocked: true``); consult the preserved BHL archival scan (``0574.png``) directly alongside the complete English translation in the ``en`` track.

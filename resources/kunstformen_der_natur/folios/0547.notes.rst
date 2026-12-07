@@ -1,0 +1,5 @@
+Archival paleographic note for BHL folio ``0547`` (*Kunstformen der Natur*, *Supplement-Heft*, 1904, *I. Die Naturformen*, page 7).
+
+Two-column German Fraktur page with Antiqua scientific terms inside the double-ruled typographic border under the centered Fraktur heading *I. Die Naturformen.* Opens with *Das Plasma (die bildende „lebendige Substanz“)*, synthesizing four foundational nineteenth-century biological theories: (I) the cell theory (1838), (II) the plasma theory (1858) differentiating karyoplasm (nucleus) from cytoplasm (cytosoma), (III) the theory of descent (1859), and (IV) the protist theory (1866) introducing structureless anucleate Monera and spontaneous generation (Archigonie) from inorganic compounds. Near the foot of the right column opens the subsection *Die Natur des Plasma.*
+
+Note: Verbatim transcription of this leaf is deferred (``transcription_blocked: true``); consult the preserved BHL archival scan (``0547.png``) directly.

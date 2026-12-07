@@ -1,0 +1,5 @@
+Archival paleographic note for BHL folio ``0142`` (*Kunstformen der Natur*, Dritte Lieferung, 1899, *Tafel 28 — Toreuma*, text page 2).
+
+Two-column Fraktur/Antiqua continuation within the double-ruled frame cataloging **Figs. 1–4** (*Toreuma bellagemma*, drawn from life at Belligemma, Ceylon, December 1881, spanning both columns), **Fig. 5** (*Toreuma thamnostoma*), and **Fig. 6** (*Cassiopeja cyclobalia*, attributed to Leo Schultze, noting 16 marginal rhopalia versus 8 in *Toreuma*), ending with a centered ornamental tailpiece rule.
+
+Note: Verbatim transcription of this leaf is deferred (``transcription_blocked: true``); consult the preserved BHL archival scan (``0142.png``) directly.

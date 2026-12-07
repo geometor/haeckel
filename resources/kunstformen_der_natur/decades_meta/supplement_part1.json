@@ -1,0 +1,62 @@
+[
+  {
+    "path": "supplement/nachwort",
+    "canonical_id": "supplement-nachwort",
+    "order": 1,
+    "title_de": "Nachwort, Inhalt und Größenverhältnisse",
+    "title_en": "Afterword, Contents & Scale Proportions",
+    "breadcrumb_de": "Nachwort",
+    "breadcrumb_en": "Afterword",
+    "folios": ["0543", "0544", "0545", "0546"],
+    "text_folios": ["0543", "0544", "0545", "0546"],
+    "blocked_folios": ["0543", "0544", "0546"]
+  },
+  {
+    "path": "supplement/naturformen",
+    "canonical_id": "supplement-naturformen",
+    "order": 2,
+    "title_de": "I. Die Naturformen",
+    "title_en": "I. Natural Forms",
+    "breadcrumb_de": "I. Naturformen",
+    "breadcrumb_en": "I. Natural Forms",
+    "folios": ["0547", "0548"],
+    "text_folios": ["0547", "0548"],
+    "blocked_folios": ["0547", "0548"]
+  },
+  {
+    "path": "supplement/grundformen",
+    "canonical_id": "supplement-grundformen",
+    "order": 3,
+    "title_de": "II. Die Grundformen der Organismen",
+    "title_en": "II. The Fundamental Forms of Organisms",
+    "breadcrumb_de": "II. Grundformen",
+    "breadcrumb_en": "II. Fundamental Forms",
+    "folios": ["0549", "0550", "0551"],
+    "text_folios": ["0549", "0550", "0551"],
+    "blocked_folios": ["0549", "0550", "0551"]
+  },
+  {
+    "path": "supplement/protista",
+    "canonical_id": "supplement-protista",
+    "order": 4,
+    "title_de": "III.A. Die Kunstformen der Zellinge (Protista)",
+    "title_en": "III.A. Art Forms of the Unicellular Protists (Protista)",
+    "breadcrumb_de": "III.A. Protista",
+    "breadcrumb_en": "III.A. Protista",
+    "folios": ["0552", "0553", "0554", "0555", "0556", "0557"],
+    "text_folios": ["0552", "0553", "0554", "0555", "0556", "0557"],
+    "blocked_folios": ["0552", "0553", "0555"]
+  },
+  {
+    "path": "supplement/metaphyta",
+    "canonical_id": "supplement-metaphyta",
+    "order": 5,
+    "title_de": "III.B. Die Kunstformen der Gewebpflanzen (Metaphyta)",
+    "title_en": "III.B. Art Forms of the Multicellular Plants (Metaphyta)",
+    "breadcrumb_de": "III.B. Metaphyta",
+    "breadcrumb_en": "III.B. Metaphyta",
+    "folios": ["0558", "0559", "0560"],
+    "text_folios": ["0558", "0559", "0560"],
+    "blocked_folios": ["0558", "0559", "0560"]
+  }
+]

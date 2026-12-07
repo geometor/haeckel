@@ -1,0 +1,5 @@
+Archival paleographic note for BHL folio ``0048`` (*Kunstformen der Natur*, Erste Lieferung, 1899, Tafel 8 descriptive text, page 2).
+
+Two-column Fraktur continuation inside the double-ruled border ending above a centered ornamental horizontal bar. Completes **Fig. 2** (*Desmonema Annasethe*), followed by **Fig. 3** (*Floscula Promethea*, spanning column 1 into column 2) and **Fig. 4** (*Chrysaora mediterranea*).
+
+Note: Verbatim transcription of this leaf is deferred (``transcription_blocked: true``); consult the preserved BHL archival scan (``0048.png``) directly.

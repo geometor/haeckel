@@ -1,0 +1,5 @@
+Archival paleographic note for BHL folio ``0566`` (*Kunstformen der Natur*, Elfte Lieferung / Supplement-Heft, 1904, p. 26).
+
+Two-column Fraktur/Antiqua leaf inside a double-lined border completing **C. 3, f) Lappenquallen** (detailing the radial hierarchy of 4 perradii, 4 interradii, 8 adradii, and 16 subradii, the *Tessera* square-pyramidal archetype for decorative art, and the four orders *Stauromedusae*, *Peromedusae*, *Cubomedusae*, and *Discomedusae* across Tafeln 8, 18, 28, 38, 48, 78, 88, 98), and opening **C. 3, g) Korallen** (*Anthozoa*; Tafeln 9, 19, 29, 39, 49, 69).
+
+Note: Verbatim German transcription of this leaf is deferred (``transcription_blocked: true``); consult the preserved BHL archival scan (``0566.png``) directly alongside the complete English translation in the ``en`` track.

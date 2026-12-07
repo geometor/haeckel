@@ -1,0 +1,5 @@
+Archival paleographic note for BHL folio ``0228`` (*Kunstformen der Natur*, Fünfte Lieferung, 1900, *Tafel 44 — Ammonites*, text page 2).
+
+Two-column Fraktur/Antiqua continuation occupying the upper half of the double-ruled page above a centered ornamental tailpiece rule. Catalogs **Figs. 5, 6** (*Ammonites (Ptychites) opulentus*, spelling the author ``Mojsisovich`` for Mojsisovics, and noting how ground-down shell walls expose the arborescent ammonitic sutures), **Fig. 7** (*Ammonites (ornatus) mammillaris* Schlotheim), **Fig. 8** (*Ammonites (planulatus) cavernosus* Quenstedt), **Fig. 9** (*Ammonites (amaltheus) rotula* Schlotheim), and **Fig. 10** (*Ammonites (stephanoceras) Humphryi* Sowerby).
+
+Note: Verbatim transcription of this leaf is deferred (``transcription_blocked: true``); consult the preserved BHL archival scan (``0228.png``) directly.

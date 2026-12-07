@@ -1,0 +1,5 @@
+Archival paleographic note for BHL folio ``0316`` (*Kunstformen der Natur*, Sechste Lieferung, 1901, Tafel 60 descriptive text, page 2).
+
+Two-column Fraktur figure descriptions inside the ruled border over a centered typographic tailpiece. Left column describes **Fig. 1** (*Cidaris tribuloïdes*, living oral view) and **Fig. 2 u. 3** (*Cidaris baculosa*, oral peristome and start of apical periproct); right column completes **Fig. 3** (madreporite plate) and details **Fig. 4** (*Dorocidaris papillata*), **Fig. 5** (*Strongylocentrus nudus*), **Fig. 6** (*Phyllacanthus annulifera*), **Fig. 7** (*Phyllacanthus baculosa*), **Fig. 8** (*Psammechinus miliaris*, 5-plated tube-foot endplate), **Fig. 9** (*Centrostephanus longispinus*, spine cross-section), and **Fig. 10 u. 11** (*Sphaerechinus esculentus*, pedicellaria and Aristotle's Lantern).
+
+Note: Verbatim transcription of this leaf is deferred (``transcription_blocked: true``); consult the preserved BHL archival scan (``0316.png``) directly.

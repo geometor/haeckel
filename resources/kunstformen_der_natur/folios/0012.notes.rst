@@ -1,0 +1,5 @@
+Archival paleographic note for BHL folio ``0012`` (*Kunstformen der Natur*, Erste Lieferung, 1899, *Vorwort*, page 2).
+
+Continues the single-column Fraktur preface under running header *Vorwort.*, announcing the initial plan of fifty plates in five deliveries (with an option to expand to ten deliveries of 100 plates plus a general morphological introduction and aesthetic commentary), emphasizing nature-faithful scientific drawing left to visual artists for decorative adaptation, and thanking master lithographer Adolf Giltsch in Jena, patron Dr. Paul von Ritter in Basel (founder of the 1886 *Paul von Ritter'sche Stiftung für phylogenetische Zoologie*), and the Bibliographisches Institut in Leipzig. Dated *Jena, am 16. Februar 1899* and signed *Ernst Haeckel*.
+
+Note: Verbatim transcription of this leaf is deferred (``transcription_blocked: true``); consult the preserved BHL archival scan (``0012.png``) directly.

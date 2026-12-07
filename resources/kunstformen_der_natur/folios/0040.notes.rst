@@ -1,0 +1,5 @@
+Archival paleographic note for BHL folio ``0040`` (*Kunstformen der Natur*, Erste Lieferung, 1899, Tafel 6 descriptive text, page 2).
+
+Two-column Fraktur continuation inside the double-ruled frame closing with a centered horizontal divider ornament. Completes **Fig. 6** and **Fig. 7** (*Thamnocnidia coronata* Actinula larva), followed by **Fig. 8** (*Monocaulus pendulus*), **Fig. 9** (*Corymorpha nutans*), **Fig. 10** (*Tubuletta splendida*, spanning column 1 into column 2), **Fig. 11** (*Syncoryne pulchella*), and **Fig. 12** (*Myriothela phrygia*).
+
+Note: Verbatim transcription of this leaf is deferred (``transcription_blocked: true``); consult the preserved BHL archival scan (``0040.png``) directly.

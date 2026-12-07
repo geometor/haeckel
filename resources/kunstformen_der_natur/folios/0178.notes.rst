@@ -1,0 +1,5 @@
+Archival paleographic note for BHL folio ``0178`` (*Kunstformen der Natur*, Vierte Lieferung, 1899, *Tafel 34 — Pediastrum*, text page 2).
+
+Two-column German Fraktur continuation inside a double-ruled border with rounded inner corners, closed by a centered ornamental rule. Completes **Fig. 6** and presents **Figs. 7–9** in the left column—including the extended description of daughter-colony birth vesicles in **Fig. 8** (*Pediastrum elegans*)—and **Figs. 10–15** in the right column (including **Fig. 11** *Pediastrum Braunii*, dedicated to Alexander Braun, **Fig. 13** *Pediastrum Darwinii*, and the 64-cell **Fig. 15** *Pediastrum solare*).
+
+Note: Verbatim transcription of this leaf is deferred (``transcription_blocked: true``); consult the preserved BHL archival scan (``0178.png``) directly.

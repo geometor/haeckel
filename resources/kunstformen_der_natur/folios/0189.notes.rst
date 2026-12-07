@@ -1,0 +1,5 @@
+Archival paleographic note for BHL folio ``0189`` (*Kunstformen der Natur*, Vierte Lieferung, 1899, *Tafel 37 — Discolabe*, text page 1).
+
+Set inside a double-ruled typographic border with rounded inner corners under the centered running header ``Tafel 37. — Discolabe.``. Features the bold heading *Siphonophorae. Staatsquallen.*, systematic hierarchy (*Cnidaria / Siphonophorae / Physonectae*), a full-width introductory paragraph comparing Physonectae with Cystonectae (Plate 7) and Disconectae (Plate 17), and a two-column monograph on **Figs. 1–5** (*Discolabe quadrigata*, drawn from life at Belligemma/Weligama in December 1881), detailing its four-rowed *nectosome*, rose-red *palpons*, and *gonodendra*.
+
+Note: Verbatim transcription of this leaf is deferred (``transcription_blocked: true``); consult the preserved BHL archival scan (``0189.png``) directly.

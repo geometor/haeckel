@@ -1,0 +1,5 @@
+Archival paleographic note for BHL folio ``0573`` (*Kunstformen der Natur*, Elfte Lieferung / Supplement-Heft, 1904, p. 33; bottom gathering line *Kunstformen, Suppl.* and signature ``5``).
+
+Two-column Fraktur/Antiqua leaf inside a double-lined border concluding **D. 2) Sterntiere** (*Monorchonia* vs. *Pentorchonia*, *Orocincten* vs. *Pygocincten*, and the geometric shift from regular pentagonal pyramid in *Cidaronia* on Tafel 60 to amphipleure/bilateral *Clypeastronia* on Tafel 30), and opening **D. 3) Weichtiere** (*Mollusca*; Tafeln 43, 44, 53, 54, 55 — *Pallium*, *Podium*, *Veliger*, bilateral *zygopleure* ground-plan).
+
+Note: Verbatim German transcription of this leaf is deferred (``transcription_blocked: true``); consult the preserved BHL archival scan (``0573.png``) directly alongside the complete English translation in the ``en`` track.

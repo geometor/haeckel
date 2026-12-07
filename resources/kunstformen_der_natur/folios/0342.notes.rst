@@ -1,0 +1,3 @@
+Archival paleographic note for BHL folio ``0342`` (*Kunstformen der Natur*, Siebente Lieferung, 1902, Tafel 64 descriptive text, page 2).
+
+Two-column Fraktur continuation inside a double-line frame ending with a centered floral tailpiece ornament. Column 1 covers **Fig. 3** (*Caulerpa pinnata* Weber van Bosse), **Fig. 4** (*Caulerpa peltata*), **Fig. 5** (*Caulerpa paspaloïdes*), **Fig. 6** (*Caulerpa macrodisca*), and **Fig. 7** (*Struvea plumosa*); column 2 covers **Fig. 8, 9** (*Neomeris Kelleri*), **Fig. 10** (*Acetabularia mediterranea*), and **Fig. 11** (*Bornetella capitata*). Verbatim German transcription is deferred (``transcription_blocked: true``).

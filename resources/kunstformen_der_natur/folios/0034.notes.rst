@@ -1,0 +1,5 @@
+Archival paleographic note for BHL folio ``0034`` (*Kunstformen der Natur*, Erste Lieferung, 1899, Tafel 5 descriptive text, page 2).
+
+Two-column Fraktur continuation inside the double-ruled frame closing with a centered floral horizontal divider. Completes **Fig. 8** (*Sycarium elegans*), followed by **Fig. 9** (*Sycortis quadrangulata*), **Fig. 10** (*Sycandra compressa*), **Fig. 11** (*Sycarium elegans* magnified octagonal radial-tube section, spanning column 1 into column 2), **Fig. 12** (*Sycultis perforata*), and **Fig. 13** (*Sycetta strobilus*).
+
+Note: Verbatim transcription of this leaf is deferred (``transcription_blocked: true``); consult the preserved BHL archival scan (``0034.png``) directly.

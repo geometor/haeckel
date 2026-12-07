@@ -1,0 +1,5 @@
+Archival paleographic note for BHL folio ``0075`` (*Kunstformen der Natur*, Zweite Lieferung, 1899, *Tafel 13 — Dinobryon*, text page 1).
+
+Set inside a double-ruled typographic border with rounded inner corners under the centered running header ``Tafel 13. — Dinobryon.`` Displays the bilingual Antiqua/Fraktur title *Flagellata. Geißlinge.*, a two-line systematic lineage (*Protozoa / Infusoria / Flagellata*), a full-width introductory paragraph on solitary and colonial flagellates (*Coenobia*), and two columns divided by a vertical hair rule covering **Figs. 1–5** (*Anthophysa*, *Cephalothamnium*, *Codonocladium*, *Trichomonas*, *Tetramitus*) and the opening lines of **Fig. 6** (*Rhipidodendron splendidum*).
+
+Note: Verbatim transcription of this leaf is deferred (``transcription_blocked: true``); consult the preserved BHL archival scan (``0075.png``) directly.

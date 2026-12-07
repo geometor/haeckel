@@ -1,0 +1,5 @@
+Archival paleographic note for BHL folio ``0577`` (*Kunstformen der Natur*, Elfte Lieferung / Supplement-Heft, 1904, p. 37).
+
+Two-column Fraktur/Antiqua leaf inside a double-lined border concluding **Ringeltiere** (*Polychaeta*, *Rapacia*, *Tubicolae*, Tafel 96), and presenting **Krustentiere** (*Crustacea*; Tafeln 47, 56, 57, 76, 86 — *Aspidonia* including *Limulus*, *Pterygotus*, and *Trilobita*/*Triarthrus*; *Caridonia* united by the *Nauplius* larva on Tafel 76, Fig. 2; *Entomostraca*/*Copepoda* on Tafel 56; and opening *Pectostraca*/*Cirripedia* on Tafel 57).
+
+Note: Verbatim German transcription of this leaf is deferred (``transcription_blocked: true``); consult the preserved BHL archival scan (``0577.png``) directly alongside the complete English translation in the ``en`` track.

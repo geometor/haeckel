@@ -1,0 +1,5 @@
+Archival paleographic note for BHL folio ``0167`` (*Kunstformen der Natur*, Vierte Lieferung, 1899, *Tafel 32 — Pedalion*, text page 1).
+
+Set inside a double-ruled typographic border with rounded inner corners under the centered running header ``Tafel 32. — Pedalion.``. Displays the bold heading *Rotatoria. Rädertiere.* above the systematic lineage (*Vermalia / Rotatoria*), a full-width introductory paragraph describing rotifer anabiosis, ciliary wheel-organs, articulated feet, internal anatomy, and chitinous loricae, and a two-column species catalog covering **Fig. 1** (*Pedalion mirum*, spanning both columns) and **Fig. 2** (*Lacinularia socialis*).
+
+Note: Verbatim transcription of this leaf is deferred (``transcription_blocked: true``); consult the preserved BHL archival scan (``0167.png``) directly.

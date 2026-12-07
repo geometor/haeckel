@@ -1,0 +1,5 @@
+Archival paleographic note for BHL folio ``0519`` (*Kunstformen der Natur*, Zehnte Lieferung, 1903, Tafel 97 descriptive text, page 1).
+
+Set inside a ruled double-line border under the Antiqua running header *Tafel 97. — Terebratula.*, headed *Spirobranchia. Spiralkiemer.* with the systematic lineage (*Vermalia / Prosopygia / Spirobranchia oder Brachiopoda*). Contains one full-width introductory paragraph distinguishing dorsal-ventral brachiopod shell symmetry from left-right molluscan bivalves, explaining the coiled ciliated lophophore (*Brachia*) and its bryozoan affinity, and noting ~3,000 fossil vs. ~100 living species, followed by two-column descriptions for **Fig. 1** (*Dayia navicula*), **Fig. 2** (*Strophomena rhomboidalis*), **Fig. 3** (*Cyrtina heteroclita*), and **Fig. 4** (*Spirifer gibbosus*, `4a`–`4c`).
+
+Note: Verbatim German transcription of this folio is deferred (``transcription_blocked: true``); consult the preserved BHL archival scan (``0519.png``) directly.

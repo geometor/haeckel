@@ -1,0 +1,5 @@
+Archival paleographic note for BHL folio ``0162`` (*Kunstformen der Natur*, Vierte Lieferung, 1899, *Tafel 31 — Calocyclas*, text page 2).
+
+Two-column German Fraktur continuation inside a double-ruled border with rounded inner corners, closed by a centered ornamental rule at the bottom. Contains Figs. 6–8 in the left column (including the dedication of *Alacorys Bismarckii* to Otto von Bismarck and the description of the living pseudopodia in *Calocyclas monumentum*) and Figs. 9–11 in the right column (including the dedications of *Stichophaena Ritteriana* to Dr. Paul von Ritter and *Dictyocodon Annasethe* to Anna Haeckel, née Sethe).
+
+Note: Verbatim transcription of this leaf is deferred (``transcription_blocked: true``); consult the preserved BHL archival scan (``0162.png``) directly.

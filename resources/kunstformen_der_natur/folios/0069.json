@@ -1,0 +1,22 @@
+{
+  "folio": "0069",
+  "pdf_page": 69,
+  "bhl_label": "Tafel 11",
+  "issue": 2,
+  "kind": "plate",
+  "role": "main_plate",
+  "plate_num": 11,
+  "graphics": [
+    {
+      "id": "g1",
+      "file": "0069.g1.jpg",
+      "type": "plate",
+      "label": "Tafel 11",
+      "caption": "Kunstformen der Natur, Tafel 11 (Adolf Giltsch, 1899–1904)",
+      "publish_png": true,
+      "invert_png": false
+    }
+  ],
+  "unit": "decade_02/plate_011",
+  "transcription_blocked": false
+}

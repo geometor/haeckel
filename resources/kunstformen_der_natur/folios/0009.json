@@ -1,0 +1,22 @@
+{
+  "folio": "0009",
+  "pdf_page": 9,
+  "bhl_label": "Issue Start, Title Page",
+  "issue": 1,
+  "kind": "archive_boilerplate",
+  "role": "issue_cover",
+  "plate_num": null,
+  "graphics": [
+    {
+      "id": "g1",
+      "file": "0009.g1.jpg",
+      "type": "plate",
+      "label": "Erste Lieferung — Title Cover (1899)",
+      "caption": "Kunstformen der Natur, Erste Lieferung cover (Bibliographisches Institut, 1899)",
+      "publish_png": true,
+      "invert_png": false
+    }
+  ],
+  "unit": null,
+  "transcription_blocked": false
+}

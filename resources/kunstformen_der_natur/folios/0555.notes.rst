@@ -1,0 +1,5 @@
+Archival paleographic note for BHL folio ``0555`` (*Kunstformen der Natur*, *Supplement-Heft*, 1904, *III.A. Protista* — classes A.9–A.12, page 15).
+
+Two-column German Fraktur page with Antiqua genus names completing **A. 9) Sporozoa** (simple monaxial cells with rare polyaxial radial envelopes) and presenting **A. 10) Lobosa** (opening the Rhizopoda with naked amoebae *Amoeba*/*Dinamoeba* and monaxial shelled *Arcellinen*), **A. 11) Mycetozoa** (Plate 93, slime molds shifting from amoeboid plasmodium net to monaxial sporangium), and **A. 12) Radiolaria (Strahlinge)** (heralded as the richest of all organic classes in embodying every conceivable geometric fundamental form of Promorphology across >4,000 species; describing abyssal *Radiolarienschlamm* at 4,000–9,000 m depth, the separation of inner central capsule from outer gelatinous *Kalymma* colored red, dark yellow, or blue on Plates 11, 21, 51, and 71, and radiating contractile pseudopodia).
+
+Note: Verbatim transcription of this leaf is deferred (``transcription_blocked: true``); consult the preserved BHL archival scan (``0555.png``) directly.

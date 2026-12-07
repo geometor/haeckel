@@ -1,0 +1,5 @@
+Archival paleographic note for BHL folio ``0019`` (*Kunstformen der Natur*, Erste Lieferung, 1899, Tafel 2 descriptive text, page 1).
+
+Set in Fraktur with Antiqua binomials inside the double-ruled border under running header *Tafel 2. — Globigerina.* and main title *Thalamophora. Kammerlinge.* Includes the systematic taxonomic line (*Protozoa / Rhizopoda / Thalamophora / Foraminifera oder Perforata*), a full-width introductory paragraph distinguishing monothalamous and polythalamous calcareous shells, and two-column figure descriptions for **Fig. 1** (*Nodosaria spinicosta*, with **Fig. 1a**), **Fig. 2** (*Uvigerina aculeata*), **Fig. 3** (*Bolivina alata*), **Fig. 4** (*Cristellaria echinata*, with **Fig. 4a** continuing into column 2), **Fig. 5** (*Cristellaria siddalliana*), **Fig. 6** (*Cristellaria compressa*), **Fig. 7** (*Polystomella aculeata*, with **Fig. 7a**), and **Fig. 8** (*Polystomella venusta*).
+
+Note: Verbatim transcription of this leaf is deferred (``transcription_blocked: true``); consult the preserved BHL archival scan (``0019.png``) directly.

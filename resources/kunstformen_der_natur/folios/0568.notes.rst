@@ -1,0 +1,5 @@
+Archival paleographic note for BHL folio ``0568`` (*Kunstformen der Natur*, Elfte Lieferung / Supplement-Heft, 1904, p. 28).
+
+Two-column Fraktur/Antiqua leaf inside a double-lined border. The upper half of column 1 concludes Section III.C.4 (*Plattentiere*: *Trematoda* and *Cestoda*, Tafel 75, Fig. 1–14), followed by the centered Fraktur section heading *D. Die Kunstformen der Obertiere (Coelomaria).* introducing coelomate anatomy (*Coeloma*, vascular system, two-opening gut), primary bilateral vs. secondary radial and asymmetric ground-plans, and the division of *Coelomaria* into six phyla derived from *Vermalia*.
+
+Note: Verbatim German transcription of this leaf is deferred (``transcription_blocked: true``); consult the preserved BHL archival scan (``0568.png``) directly alongside the complete English translation in the ``en`` track.

@@ -1,0 +1,5 @@
+Archival paleographic note for BHL folio ``0509`` (*Kunstformen der Natur*, Zehnte Lieferung, 1903, Tafel 95 descriptive text, page 1).
+
+Set inside a ruled double-line border under the Antiqua running header *Tafel 95. — Placocystis.*, headed *Amphoridea. Urnensterne.* with the systematic lineage (*Echinoderma / Monorchonia [Noncincten] / Amphoridea*). Presents two full-width introductory paragraphs arguing for the phylogenetic descent of pentaradial echinoderms from bilateral worm-like ancestors (*Vermalia*) via Cambrian–Devonian fossil urn-stars and bilateral living *Astrolarvae*, followed by two-column text for **Fig. 1** (*Placocystis crustacea*).
+
+Note: Verbatim German transcription of this folio is deferred (``transcription_blocked: true``); consult the preserved BHL archival scan (``0509.png``) directly.

@@ -1,0 +1,445 @@
+:order: 8
+:layout: book
+:type: de
+:language: de
+:title: Vier Tabellen: Systematische und Promorphologische Übersichten
+:breadcrumb_title: Vier Tabellen
+:canonical_id: supplement-tables
+:original_id: supplement-tables
+:folio: 0588
+:folios: 0588, 0589, 0590, 0591
+:tracks: English: index | German: de | Summary: summary | Notes: notes
+
+.. _kunstformen_der_natur-supplement-tables-de:
+
+==============================================================
+Vier Tabellen: Systematische und Promorphologische Übersichten
+==============================================================
+
+.. rubric:: Kunstformen der Natur (Leipzig und Wien, Bibliographisches Institut, 1899–1904)
+
+Erste Tabelle: Ordnung der hundert Tafeln der „Kunstformen der Natur“ nach der systematischen Reihenfolge der Klassen.
+-----------------------------------------------------------------------------------------------------------------------
+
+*(Für jede Tafel ist links der Name der Klasse des Systems angegeben, rechts die Bezeichnung der Tafel und ihre laufende Nummer.)*
+
+.. list-table:: Erste Tabelle — Systematische Ordnung der hundert Tafeln
+   :header-rows: 1
+   :widths: 28 24 36 12
+
+   * - Hauptgruppe
+     - Klasse des Systems
+     - Bezeichnung der Tafel
+     - Nummer
+   * - **I. Urpflanzen. Protophyta.**
+     - Diatomea
+     - Triceratium
+     - 4
+   * -
+     - —
+     - Navicula
+     - 84
+   * -
+     - Desmidiea
+     - Staurastrum
+     - 24
+   * -
+     - Peridinea
+     - Peridinium
+     - 14
+   * -
+     - Melethallia
+     - Pediastrum
+     - 34
+   * -
+     - Siphoneae
+     - Caulerpa
+     - 64
+   * - **II. Urtiere. Protozoa.**
+     - Spumellaria
+     - Heliodiscus
+     - 11
+   * -
+     - —
+     - Astrosphaera
+     - 91
+   * -
+     - —
+     - Collosphaera
+     - 51
+   * -
+     - Acantharia
+     - Xiphacantha
+     - 21
+   * -
+     - —
+     - Dorataspis
+     - 41
+   * -
+     - Nassellaria
+     - Tympanidium
+     - 71
+   * -
+     - —
+     - Calocyclas
+     - 31
+   * -
+     - —
+     - Elaphospyris
+     - 22
+   * -
+     - Phaeodaria
+     - Aulographis
+     - 61
+   * -
+     - —
+     - Circogonia
+     - 1
+   * -
+     - Thalamophora
+     - Miliola
+     - 12
+   * -
+     - —
+     - Lagena
+     - 81
+   * -
+     - —
+     - Globigerina
+     - 2
+   * -
+     - Mycetozoa
+     - Arcyria
+     - 93
+   * -
+     - Flagellata
+     - Dinobryon
+     - 13
+   * -
+     - Ciliata
+     - Stentor
+     - 3
+   * - **III. Gewebpflanzen. Metaphyta.**
+     - Algae
+     - Zonaria
+     - 15
+   * -
+     - —
+     - Delesseria
+     - 65
+   * -
+     - Fungi
+     - Dictyophora
+     - 63
+   * -
+     - —
+     - Erysiphe
+     - 73
+   * -
+     - Lichenes
+     - Cladonia
+     - 83
+   * -
+     - Muscinae
+     - Polytrichum
+     - 72
+   * -
+     - Hepaticae
+     - Marchantia
+     - 82
+   * -
+     - Filicinae
+     - Platycerium
+     - 52
+   * -
+     - —
+     - Alsophila
+     - 92
+   * -
+     - Gymnospermae
+     - Araucaria
+     - 94
+   * -
+     - Angiospermae
+     - Nepenthes
+     - 62
+   * -
+     - —
+     - Cypripedium
+     - 74
+   * - **IV. Niedertiere. Coelenteria.**
+     - Spongiae
+     - Ascandra
+     - 5
+   * -
+     - —
+     - Farrea
+     - 35
+   * -
+     - Hydroidae
+     - Diphasia
+     - 25
+   * -
+     - —
+     - Campanulina
+     - 45
+   * -
+     - —
+     - Tubuletta
+     - 6
+   * -
+     - Craspedotae
+     - Gemmaria
+     - 46
+   * -
+     - —
+     - Aequorea
+     - 36
+   * -
+     - —
+     - Carmaris
+     - 26
+   * -
+     - —
+     - Pegantha
+     - 16
+   * -
+     - Siphonophorae
+     - Porpema
+     - 17
+   * -
+     - —
+     - Epibulia
+     - 7
+   * -
+     - —
+     - Discolabe
+     - 37
+   * -
+     - —
+     - Strobalia
+     - 59
+   * -
+     - —
+     - Bassia
+     - 77
+   * -
+     - Ctenophorae
+     - Hormiphora
+     - 27
+   * -
+     - Stauromedusae
+     - Lucernaria
+     - 48
+   * -
+     - Peromedusae
+     - Periphylla
+     - 38
+   * -
+     - Cubomedusae
+     - Charybdea
+     - 78
+   * -
+     - Discomedusae
+     - Linantha
+     - 18
+   * -
+     - —
+     - Desmonema
+     - 8
+   * -
+     - —
+     - Aurelia
+     - 98
+   * -
+     - —
+     - Toreuma
+     - 28
+   * -
+     - —
+     - Pilema
+     - 88
+   * -
+     - Tetracoralla
+     - Cyathophyllum
+     - 29
+   * -
+     - Octocoralla
+     - Gorgonia
+     - 39
+   * -
+     - —
+     - Pennatula
+     - 19
+   * -
+     - Hexacoralla
+     - Heliactis
+     - 49
+   * -
+     - —
+     - Turbinaria
+     - 69
+   * -
+     - —
+     - Maeandrina
+     - 9
+   * -
+     - Platodes
+     - Diplozoon
+     - 75
+   * - **V. Wurmtiere. Vermalia.**
+     - Rotatoria
+     - Pedalion
+     - 32
+   * -
+     - Bryozoa
+     - Cristatella
+     - 23
+   * -
+     - —
+     - Flustra
+     - 33
+   * -
+     - Spirobranchia
+     - Terebratula
+     - 97
+   * -
+     - Ascidiae
+     - Cynthia
+     - 85
+   * - **VI. Sterntiere. Echinoderma.**
+     - Amphoridea
+     - Placocystis
+     - 95
+   * -
+     - Thuroidea
+     - Sporadipus
+     - 50
+   * -
+     - Cystoidea
+     - Callocystis
+     - 90
+   * -
+     - Blastoidea
+     - Pentremites
+     - 80
+   * -
+     - Crinoidea
+     - Pentacrinus
+     - 20
+   * -
+     - Asteridea
+     - Asterias
+     - 40
+   * -
+     - Ophiodea
+     - Ophiothrix
+     - 10
+   * -
+     - —
+     - Astrophyton
+     - 70
+   * -
+     - Echinidea
+     - Cidaris
+     - 60
+   * -
+     - —
+     - Clypeaster
+     - 30
+   * - **VII. Weichtiere. Mollusca.**
+     - Acephala
+     - Cytherea
+     - 55
+   * -
+     - Gasteropoda
+     - Murex
+     - 53
+   * -
+     - —
+     - Aeolis
+     - 43
+   * -
+     - Cephalopoda
+     - Ammonites
+     - 44
+   * -
+     - —
+     - Octopus
+     - 54
+   * - **VIII. Gliedertiere. Articulata.**
+     - Annelida
+     - Sabella
+     - 96
+   * -
+     - Crustacea
+     - Limulus
+     - 47
+   * -
+     - —
+     - Calanus
+     - 56
+   * -
+     - —
+     - Lepas
+     - 57
+   * -
+     - —
+     - Alima
+     - 76
+   * -
+     - —
+     - Parthenope
+     - 86
+   * -
+     - Arachnida
+     - Epeira
+     - 66
+   * -
+     - Insecta
+     - Alucita
+     - 58
+   * - **IX. Wirbeltiere. Vertebrata.**
+     - Pisces
+     - Ostracion
+     - 42
+   * -
+     - —
+     - Pegasus
+     - 87
+   * -
+     - Amphibia
+     - Hyla
+     - 68
+   * -
+     - Reptilia
+     - Basiliscus
+     - 79
+   * -
+     - —
+     - Testudo
+     - 89
+   * -
+     - Aves
+     - Trochilus
+     - 99
+   * -
+     - Mammalia
+     - Vampyrus
+     - 67
+   * -
+     - —
+     - Antilope
+     - 100
+
+.. note::
+
+   **Kunstformen der Natur, Folio 0589** (Page 49) — Die wörtliche Transkription dieses Blattes ist zurückgestellt (``transcription_blocked: true``). Vergleiche das Smithsonian/BHL-Digitalisat (`Internet Archive <https://archive.org/details/KunstformenderN00Haec>`_), den Archiv-Scan (`0589.png <https://github.com/geometor/haeckel/blob/main/resources/kunstformen_der_natur/folios/0589.png>`_) sowie die paläographischen Anmerkungen (`0589.notes.rst <https://github.com/geometor/haeckel/blob/main/resources/kunstformen_der_natur/folios/0589.notes.rst>`_).
+
+.. note::
+
+   **Kunstformen der Natur, Folio 0590** (Page 50) — Die wörtliche Transkription dieses Blattes ist zurückgestellt (``transcription_blocked: true``). Vergleiche das Smithsonian/BHL-Digitalisat (`Internet Archive <https://archive.org/details/KunstformenderN00Haec>`_), den Archiv-Scan (`0590.png <https://github.com/geometor/haeckel/blob/main/resources/kunstformen_der_natur/folios/0590.png>`_) sowie die paläographischen Anmerkungen (`0590.notes.rst <https://github.com/geometor/haeckel/blob/main/resources/kunstformen_der_natur/folios/0590.notes.rst>`_).
+
+.. note::
+
+   **Kunstformen der Natur, Folio 0591** (Page 51) — Die wörtliche Transkription dieses Blattes ist zurückgestellt (``transcription_blocked: true``). Vergleiche das Smithsonian/BHL-Digitalisat (`Internet Archive <https://archive.org/details/KunstformenderN00Haec>`_), den Archiv-Scan (`0591.png <https://github.com/geometor/haeckel/blob/main/resources/kunstformen_der_natur/folios/0591.png>`_) sowie die paläographischen Anmerkungen (`0591.notes.rst <https://github.com/geometor/haeckel/blob/main/resources/kunstformen_der_natur/folios/0591.notes.rst>`_).

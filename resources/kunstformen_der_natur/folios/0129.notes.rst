@@ -1,0 +1,5 @@
+Archival paleographic note for BHL folio ``0129`` (*Kunstformen der Natur*, Dritte Lieferung, 1899, *Tafel 25 — Diphasia*, text page 1).
+
+Set inside a double-ruled typographic border beneath the running header ``Tafel 25. — Diphasia.``. Features the heading *Sertulariae. Reihenpolypen.*, systematic hierarchy (*Cnidaria / Hydrozoa / Hydroidea / Sertulariae*), a full-width introductory paragraph contrasting feeding *hydranths* (in biseriate *hydrothecae*) with mouthless reproductive *gonophores* (in urn-like *gonangia*), and two-column figure descriptions covering **Figs. 1–5** and the opening of **Fig. 6** (*Synthecium campylocarpum*).
+
+Note: Verbatim transcription of this leaf is deferred (``transcription_blocked: true``); consult the preserved BHL archival scan (``0129.png``) directly.

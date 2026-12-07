@@ -1,0 +1,3 @@
+Archival plate note for BHL folio ``0283`` (Tafel 53, *Prosobranchia — Vorderkiemen-Schnecken*, running header *Tafel 53 — Murex*).
+
+High-contrast monochrome lithograph by Adolf Giltsch printed on a solid black ground inside a fine single-line rule without printed figure numerals (keyed via tissue *Deckblatt* ``0281``). Note the systematic caption divergence: the lithographic plate reads *Prosobranchia. — Vorderkiemen-Schnecken.* (legion rank), whereas the accompanying descriptive text leaf (``0279``) carries the narrower ordinal heading *Ctenobranchia. Kammkiemen-Schnecken.*

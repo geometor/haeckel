@@ -1,0 +1,5 @@
+Archival paleographic note for BHL folio ``0088`` (*Kunstformen der Natur*, Zweite Lieferung, 1899, *Tafel 16 — Pegantha*, text page 2).
+
+Verso continuation of the Plate 16 species catalog inside the double-ruled typographic border, divided into two columns by a vertical hair rule and closed below by a centered horizontal fleuron. Completes **Fig. 4** (*Solmaris Godeffroyi*) and covers **Figs. 5–7** (*Cunarcha aeginoides*, including magnified statocyst **Fig. 7**), **Fig. 8** (*Cunantha primigenia*), and **Fig. 9** (*Cunoctantha discoidalis*).
+
+Note: Verbatim transcription of this leaf is deferred (``transcription_blocked: true``); consult the preserved BHL archival scan (``0088.png``) directly.

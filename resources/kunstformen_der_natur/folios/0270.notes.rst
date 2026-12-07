@@ -1,0 +1,5 @@
+Archival paleographic note for BHL folio ``0270`` (*Kunstformen der Natur*, Sechste Lieferung, 1901, Tafel 51 descriptive text, page 2).
+
+Set in two balanced columns inside a double-lined ruled border with a centered typographic fleuron tailpiece below. Completes the figure descriptions for Plate 51 across **Fig. 3** (*Sphaerozoum ovodimare*), **Fig. 4** (*Thalassoxanthium cervicorne*), **Fig. 5** (*Sphaerozoum spinosissimum*), **Fig. 6** (*Coronosphaera diadema*), **Fig. 7** (*Trypanosphaera trepanata*), **Fig. 8** (*Acrosphaera inflata*), **Fig. 9** (*Mazosphaera lagotis*), **Fig. 10** (*Caminosphaera dendrophora*), **Fig. 11** (*Coronosphaera calycina*), and **Fig. 12** (*Solenosphaera familiaris*, observed alive in the Sunda Sea).
+
+Note: Verbatim transcription of this leaf is deferred (``transcription_blocked: true``); consult the preserved BHL archival scan (``0270.png``) directly.

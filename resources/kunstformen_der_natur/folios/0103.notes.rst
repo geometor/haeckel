@@ -1,0 +1,5 @@
+Archival paleographic note for BHL folio ``0103`` (*Kunstformen der Natur*, Zweite Lieferung, 1899, *Tafel 20 — Pentacrinus*, single-page text leaf).
+
+Set inside a double-ruled typographic border with rounded inner corners under the centered running header ``Tafel 20. — Pentacrinus.`` Features the bilingual Antiqua/Fraktur heading *Crinoidea. Palmensterne.*, a three-line systematic hierarchy (*Echinoderma / Crinoidea / Neocrinida / Canalicata / Pentacrinacea*), a full-width introductory paragraph on stalked sea-lilies and their millions of articulated calcareous ossicles, and two columns separated by a vertical hair rule covering **Figs. 1–8** (*Metacrinus angulatus*, *Pentacrinus Maclearanus*, *Pentacrinus Wyville-Thomsonii*, plus pentagonal stem-joint faces **Figs. 4–8**), closed below by a centered printer's fleuron.
+
+Note: Verbatim transcription of this leaf is deferred (``transcription_blocked: true``); consult the preserved BHL archival scan (``0103.png``) directly.

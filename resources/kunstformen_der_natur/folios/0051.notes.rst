@@ -1,0 +1,5 @@
+Archival paleographic note for BHL folio ``0051`` (*Kunstformen der Natur*, Erste Lieferung, 1899, Tafel 9 descriptive text, page 1).
+
+Single-column full-width Fraktur treatise page inside the double-ruled border under running header *Tafel 9. — Maeandrina.* and title *Hexacoralla. Sechsstrahlige Sternkorallen.*, with taxonomic lineage (*Cnidaria / Anthozoa / Zoantharia / Hexacoralla*). Comprises five full-width explanatory paragraphs analyzing solitary vs. colonial coral skeletons, exact sixfold septal hierarchy (6 perradii, 6 interradii, 12 adradii, 24 subradii), colonial gastrocanal circulation, and tropical reefs alongside Upper Jurassic *Korallenkalk* formations.
+
+Note: Verbatim transcription of this leaf is deferred (``transcription_blocked: true``); consult the preserved BHL archival scan (``0051.png``) directly.

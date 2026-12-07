@@ -1,0 +1,5 @@
+Archival paleographic note for BHL folio ``0168`` (*Kunstformen der Natur*, Vierte Lieferung, 1899, *Tafel 32 — Pedalion*, text page 2).
+
+Two-column German Fraktur continuation inside a double-ruled border with rounded inner corners, closed by a centered ornamental tailpiece rule. Covers **Figs. 3–5** (*Polyarthra platyptera*, *Pterodina patina*, and the opening of *Stephanoceros Eichhornii*) in the left column and the closing of **Fig. 5** together with **Figs. 6–8** (*Euchlanis dilatata*, *Noteus Leydigii*, and *Brachionus Bakeri*) in the right column.
+
+Note: Verbatim transcription of this leaf is deferred (``transcription_blocked: true``); consult the preserved BHL archival scan (``0168.png``) directly.

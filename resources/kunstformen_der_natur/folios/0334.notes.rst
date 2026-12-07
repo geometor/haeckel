@@ -1,0 +1,3 @@
+Archival paleographic note for BHL folio ``0334`` (*Kunstformen der Natur*, Siebente Lieferung, 1902, Tafel 62 descriptive text, page 2).
+
+Full-width Fraktur prose continuation inside a double-line frame terminating in a centered floral tailpiece ornament. Opens flush-left continuing the trap-physiology paragraph from folio ``0333`` (nectar-secreting ribbed peristome, waxy upper-third slip zone, and acid/pepsin-like digestive fluid), followed by a final indented paragraph describing the inconspicuous lilac-like flowers (omitted from the plate), climbing stem with fine brown roots, whorled pitcher arrangement, and captured insect and spider prey observed in the illustrated Java specimen. Verbatim German transcription is deferred (``transcription_blocked: true``).

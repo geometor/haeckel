@@ -1,0 +1,5 @@
+Archival paleographic note for BHL folio ``0587`` (*Kunstformen der Natur*, Elfte Lieferung / Supplement-Heft, 1904, p. 47).
+
+Two-column Fraktur/Antiqua leaf inside a double-lined border concluding **Säugetiere** and the prose body of Section III.D (*Monotrema*, *Marsupialia*, and Tertiary *Placentalia* across *Rodentia*, *Ungulata*, *Carnassia*, *Primates*, *Cetacea*, and *Chiroptera* on Tafel 67, closing with the human form as the summit of primate art forms).
+
+Note: Verbatim German transcription of this leaf is deferred (``transcription_blocked: true``); consult the preserved BHL archival scan (``0587.png``) directly alongside the complete English translation in the ``en`` track.

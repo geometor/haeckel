@@ -1,0 +1,5 @@
+Archival paleographic note for BHL folio ``0125`` (*Kunstformen der Natur*, Dritte Lieferung, 1899, *Tafel 24 — Staurastrum*, text page 1).
+
+Set inside a double-ruled typographic border beneath the running header ``Tafel 24. — Staurastrum.``. Presents the bilingual heading *Desmidiea. Zierdinge.*, systematic lineage (*Protophyta / Algaria (Paulosporata) / Desmidiacea*), two full-width introductory paragraphs describing desmid chloroplasts (*Chromatell*), pyrenoids, asexual semicell division, and sexual zygospore conjugation, plus two-column figure notes for **Figs. 1–4a** (*Staurastrum furcatum*, *S. vestitum*, *S. aculeatum*, and *S. paradoxum*).
+
+Note: Verbatim transcription of this leaf is deferred (``transcription_blocked: true``); consult the preserved BHL archival scan (``0125.png``) directly.

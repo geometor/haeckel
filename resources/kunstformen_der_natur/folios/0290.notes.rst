@@ -1,0 +1,5 @@
+Archival paleographic note for BHL folio ``0290`` (*Kunstformen der Natur*, Sechste Lieferung, 1901, Tafel 55 descriptive text, page 2).
+
+Two-column Fraktur continuation inside the ruled border over a centered fleuron tailpiece. Left column covers *Cardiada*: **Fig. 4 u. 5** (*Cardium aculeatum*, Mediterranean) and **Fig. 6–9** (*Hemicardium cardissa*, Indian Ocean); right column covers *Tridacnida*: **Fig. 10–13** (*Tridacna squamosa*, Indian Ocean) and **Fig. 14** (*Hippopus maculatus*, half natural size, dorsal *Area* and *Lunula* views).
+
+Note: Verbatim transcription of this leaf is deferred (``transcription_blocked: true``); consult the preserved BHL archival scan (``0290.png``) directly.

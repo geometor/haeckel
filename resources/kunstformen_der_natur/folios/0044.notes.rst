@@ -1,0 +1,5 @@
+Archival paleographic note for BHL folio ``0044`` (*Kunstformen der Natur*, Erste Lieferung, 1899, Tafel 7 descriptive text, page 2).
+
+Two-column Fraktur continuation inside the double-ruled border ending above a centered ornamental rule. Covers **Figs. 3–6** (*Salacia polygastrica*): the elongated trailing colonial stem (**Fig. 3**), eightfold horizontal cross-section and apical view of the pneumatophore (**Figs. 4 and 5**, spanning column 1 into column 2), and an enlarged single cormidium (**Fig. 6**).
+
+Note: Verbatim transcription of this leaf is deferred (``transcription_blocked: true``); consult the preserved BHL archival scan (``0044.png``) directly.

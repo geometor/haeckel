@@ -1,0 +1,5 @@
+Archival paleographic note for BHL folio ``0515`` (*Kunstformen der Natur*, Zehnte Lieferung, 1903, Tafel 96 descriptive text, page 1).
+
+Set in single-column German Fraktur inside a ruled double-line frame under the Antiqua running header *Tafel 96. — Sabella.*, headed *Chaetopoda. Borstenwürmer.* with the systematic lineage (*Articulata / Annelida / Chaetopoda / Polychaeta*). Comprises three full-width prose paragraphs explaining annelid homonomous metamerism versus arthropod heteronomy, contrasting bristle-poor *Oligochaeta* with parapodia-bearing *Polychaeta*, and dividing marine polychaetes into predatory *Errantia* and sessile tube-dwelling *Tubicolae*.
+
+Note: Verbatim German transcription of this folio is deferred (``transcription_blocked: true``); consult the preserved BHL archival scan (``0515.png``) directly.

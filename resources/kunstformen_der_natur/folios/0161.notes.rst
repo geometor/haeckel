@@ -1,0 +1,5 @@
+Archival paleographic note for BHL folio ``0161`` (*Kunstformen der Natur*, Vierte Lieferung, 1899, *Tafel 31 — Calocyclas*, text page 1).
+
+Set inside a double-ruled typographic border with rounded inner corners under the centered running header ``Tafel 31. — Calocyclas.``. Displays the bold heading *Cyrtoidea. Flaschenstrahlinge.* above a three-line systematic classification (*Protozoa / Rhizopoda / Radiolaria / Nassellaria / Cyrtoidea*), a full-width introductory paragraph defining *Monocyrtida*, *Dicyrtida*, *Tricyrtida*, and *Polycyrtida* (*Cephalis*, *Thorax*, *Abdomen*), and a two-column species catalog covering Figs. 1–5 (with Fig. 3 breaking across the foot of column 1 into column 2).
+
+Note: Verbatim transcription of this leaf is deferred (``transcription_blocked: true``); consult the preserved BHL archival scan (``0161.png``) directly.

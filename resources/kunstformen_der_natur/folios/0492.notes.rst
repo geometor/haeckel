@@ -1,0 +1,3 @@
+Archival paleographic note for BHL folio ``0492`` (*Kunstformen der Natur*, Zehnte Lieferung, 1903, verso of Tafel 91 tissue key overlay).
+
+Unprinted reverse side (verso) of the translucent tissue-paper key overlay ``0491``, folded leftward over text page ``0490`` during BHL scanning; the mirrored black-ink outlines and reversed numerals of *Zur Tafel 91* appear superimposed above the legible bleed-through of text folio ``0490``. Although the BHL metadata automatically labelled this scan ``Blank, Text``, it contains no independent primary text and is excluded from ``text_folios``.

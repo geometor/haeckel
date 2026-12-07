@@ -1,0 +1,5 @@
+Archival paleographic note for BHL folio ``0567`` (*Kunstformen der Natur*, Elfte Lieferung / Supplement-Heft, 1904, p. 27; bottom-right signature ``4*``).
+
+Two-column Fraktur/Antiqua text inside a double-lined border concluding **C. 3, g) Korallen** (coralline limestone reefs, *Pharynx* and radial septa across 4-rayed *Tetracoralla*, 8-rayed *Octocoralla*, and 6-rayed *Hexacoralla*; Tafeln 9, 19, 29, 39, 49, 69), and opening **C. 4) Plattentiere** (*Platodes*; Tafel 75, discussing bilateral acoelomate symmetry and *Turbellaria*).
+
+Note: Verbatim German transcription of this leaf is deferred (``transcription_blocked: true``); consult the preserved BHL archival scan (``0567.png``) directly alongside the complete English translation in the ``en`` track.

@@ -1,0 +1,5 @@
+Archival paleographic note for BHL folio ``0072`` (*Kunstformen der Natur*, Zweite Lieferung, 1899, *Tafel 12 — Miliola*, text page 2).
+
+Verso continuation of the Plate 12 species catalog set in two columns within the double-ruled typographic border, divided by a vertical hair rule and terminated below by a centered horizontal floral fleuron. Covers **Figs. 7–17** (*Alveolina*, *Peneroplis*, *Hauerina*, *Vertebralina*, *Biloculina*, *Orbiculina*, *Orbitolites*), including edge and apertural inset views (**Figs. 9a, 10a, 12a**).
+
+Note: Verbatim transcription of this leaf is deferred (``transcription_blocked: true``); consult the preserved BHL archival scan (``0072.png``) directly.

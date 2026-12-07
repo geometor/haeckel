@@ -1,0 +1,5 @@
+Archival paleographic note for BHL folio ``0087`` (*Kunstformen der Natur*, Zweite Lieferung, 1899, *Tafel 16 — Pegantha*, text page 1).
+
+Set inside a double-ruled typographic border with rounded inner corners under the centered running header ``Tafel 16. — Pegantha.`` Displays the bilingual Antiqua/Fraktur title *Narcomedusae. Spangenquallen.*, a two-line systematic hierarchy (*Cnidaria / Craspedotae / Narcomedusae*), a full-width introductory paragraph on solid tentacles and free auditory clubs (*Hörspangen*), and two columns divided by a vertical hair rule covering **Figs. 1–2** (*Pegantha pantheon*), **Fig. 3** (*Aeginura myosura*), and the opening of **Fig. 4** (*Solmaris Godeffroyi*).
+
+Note: Verbatim transcription of this leaf is deferred (``transcription_blocked: true``); consult the preserved BHL archival scan (``0087.png``) directly.

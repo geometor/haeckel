@@ -1,0 +1,5 @@
+Archival paleographic note for BHL folio ``0234`` (*Kunstformen der Natur*, Fünfte Lieferung, 1900, *Tafel 45 — Campanulina*, text page 2).
+
+Two-column Fraktur/Antiqua continuation within the double-ruled frame above a centered ornamental tailpiece rule. Completes **Fig. 3** (*Campanularia ptychocyathus* Allman) and catalogs **Fig. 4** (*Opercularella lacerata* Hincks), **Fig. 5** (*Ophiodes mirabilis* Hincks, detailing its threefold polyp polymorphism including snake-like *Waffenpolypen*), **Fig. 6** (*Hypanthea hemisphaerica* Allman), **Fig. 7** (*Obelaria geniculata* Haeckel), and **Fig. 8** (*Obelia lucifera* Haeckel, the free-swimming medusa budded from Fig. 7).
+
+Note: Verbatim transcription of this leaf is deferred (``transcription_blocked: true``); consult the preserved BHL archival scan (``0234.png``) directly.

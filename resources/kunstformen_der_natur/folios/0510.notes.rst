@@ -1,0 +1,5 @@
+Archival paleographic note for BHL folio ``0510`` (*Kunstformen der Natur*, Zehnte Lieferung, 1903, Tafel 95 descriptive text, page 2).
+
+Set in two balanced columns inside a double-line frame ending with a centered ornamental rule. Covers fossil cystoid armor and body forms in **Fig. 2** (*Pleurocystis filitexta*) through **Fig. 7** (*Aristocystis bohemica*), the freshly metamorphosed pentaradial brittle star **Fig. 8** (*Ophiothrix fragilis*), and a dedicated subheading *Fig. 9–12. Larven von Pentorchonien* describing the four classic bilateral echinoderm larval types (**Fig. 9** *Pluteus*, **Fig. 10** *Plutellus*, **Fig. 11** *Bipinnaria*, **Fig. 12** *Auricularia*).
+
+Note: Verbatim German transcription of this folio is deferred (``transcription_blocked: true``); consult the preserved BHL archival scan (``0510.png``) directly.

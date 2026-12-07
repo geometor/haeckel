@@ -1,0 +1,22 @@
+{
+  "folio": "0475",
+  "pdf_page": 475,
+  "bhl_label": "Tafel 89",
+  "issue": 9,
+  "kind": "plate",
+  "role": "main_plate",
+  "plate_num": 89,
+  "graphics": [
+    {
+      "id": "g1",
+      "file": "0475.g1.jpg",
+      "type": "plate",
+      "label": "Tafel 89",
+      "caption": "Kunstformen der Natur, Tafel 89 (Adolf Giltsch, 1899–1904)",
+      "publish_png": true,
+      "invert_png": false
+    }
+  ],
+  "unit": "decade_09/plate_089",
+  "transcription_blocked": false
+}

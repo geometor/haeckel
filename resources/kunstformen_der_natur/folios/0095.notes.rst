@@ -1,0 +1,5 @@
+Archival paleographic note for BHL folio ``0095`` (*Kunstformen der Natur*, Zweite Lieferung, 1899, *Tafel 18 — Linantha*, text page 1).
+
+Set inside a double-ruled typographic border with rounded inner corners under the centered running header ``Tafel 18. — Linantha.`` Features the bilingual Antiqua/Fraktur heading *Discomedusae. Scheibenquallen.*, a three-line systematic lineage (*Cnidaria / Acraspedae / Discomedusae / Cannostomae*), a full-width introductory paragraph defining tube-mouthed scyphozoans and their 4/8/16-fold radial anatomy, and two columns divided by a vertical hair rule covering **Figs. 1–2** (*Linantha lunulata*) and **Figs. 3–5** (*Palephyra primigenia*, drawn from life in the Red Sea in 1873).
+
+Note: Verbatim transcription of this leaf is deferred (``transcription_blocked: true``); consult the preserved BHL archival scan (``0095.png``) directly.

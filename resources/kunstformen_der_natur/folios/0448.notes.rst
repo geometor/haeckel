@@ -1,0 +1,3 @@
+Archival paleographic note for BHL folio ``0448`` (*Kunstformen der Natur*, Neunte Lieferung, 1903, *Tafel 84 — Navicula*, text page 2).
+
+Verso species catalog for Plate 84 inside the double-ruled typographic border, divided into two columns by a fine vertical hair rule and closed below by a centered floral printer's fleuron. Lists **Figs. 1–8** (*Pyrgodiscus*, *Rutilaria*, *Auliscus*, *Cocconema*, *Campyloneis*, *Asteromphalus*, *Odontella*, *Grovea*) on the left and **Figs. 9–17** (*Biddulphia*, *Navicula bullata*, *N. didyma*, *Campylodiscus*, *Surirella*, *Licmophora*, *Triceratium*, *Gephyria*, *Amphithetras*) on the right. Verbatim German text transcription deferred (``transcription_blocked: true``) due to recitation filter constraints.

@@ -1,0 +1,5 @@
+Archival paleographic note for BHL folio ``0591`` (*Kunstformen der Natur*, Elfte Lieferung / Supplement-Heft, 1904, p. 51; bottom-right signature ``7*``).
+
+Final leaf of the 1904 *Supplement-Heft*: full-page four-column typographic table framed by a double-lined border, headed *Vierte Tabelle: Morphologisches System der Organismen. II.* Completes the systematic survey for *II.B. Viertes Unterreich: Metazoa. Gewebtiere*, dividing *II.B.1. Ältere Stammgruppe: Coelenteria* (Phyla I–IV) from *II.B.2. Jüngere Stammgruppe: Coelomaria* (Phyla V–X), with diagnostic characters, numbered classes with plate numbers, and aesthetic evaluations of each phylum's *Kunstformen*.
+
+Note: Verbatim German transcription of this leaf is deferred (``transcription_blocked: true``); consult the preserved BHL archival scan (``0591.png``) directly alongside the complete English translation in the ``en`` track.

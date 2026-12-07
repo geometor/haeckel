@@ -1,0 +1,5 @@
+Archival paleographic note for BHL folio ``0138`` (*Kunstformen der Natur*, Dritte Lieferung, 1899, *Tafel 27 — Hormiphora*, text page 2).
+
+Continuation leaf within the double-ruled border finishing the introductory canal description (noting hermaphroditic male/female gonads flanking each rib canal), followed by two-column species accounts grouped by family for **Figs. 1–2** (*Haeckelia rubra*, drawn at Messina in Nov. 1859), **Fig. 3** (*Hormiphora foliosa*, drawn at Gibraltar in March 1867, breaking across columns), **Fig. 4** (*Callianira bialata*), **Fig. 5** (*Tinerfe cyanea*), and **Fig. 6** (*Lampetia pancerina*), closed by a centered ornamental rule.
+
+Note: Verbatim transcription of this leaf is deferred (``transcription_blocked: true``); consult the preserved BHL archival scan (``0138.png``) directly.

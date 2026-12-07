@@ -1,0 +1,5 @@
+Archival paleographic note for BHL folio ``0146`` (*Kunstformen der Natur*, Dritte Lieferung, 1899, *Tafel 29 — Cyathophyllum*, text page 2).
+
+Two-column Fraktur/Antiqua continuation inside the double-ruled border finishing the fossil *Tetracoralla* catalog with **Figs. 7–15** (*Cyathophyllum expansum*, *Cyathaxonia cynodon*, *Lithostrotion irregulare*, *Alveolites Battersbyi*, *Hadrophyllum multiradiatum* breaking across columns, *Clisiophyllum turbinatum*, *Acervularia ananas*, *Syringophyllum organum*, and *Cyathophyllum articulatum*), closed by a centered ornamental rule.
+
+Note: Verbatim transcription of this leaf is deferred (``transcription_blocked: true``); consult the preserved BHL archival scan (``0146.png``) directly.

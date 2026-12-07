@@ -1,0 +1,5 @@
+Archival paleographic note for BHL folio ``0548`` (*Kunstformen der Natur*, *Supplement-Heft*, 1904, *I. Die Naturformen* conclusion, page 8).
+
+Two-column German Fraktur page continuing *Die Natur des Plasma* (left column), arguing from Chromacea, Rhizopoda, and Radiolaria (*Actissa*, over 4,000 radiolarian species) and metazoan egg cells that visible microscopic plasma structures are secondary products of life activity while the causal structure must be sub-microscopic and molecular (giant labile albuminoid protein molecules of >1,000 atoms in a plastic solid-fluid colloidal state). The right column presents *Die Seele des Plasma* (proposing an unconscious *Plasmopsyche* with cellular memory/heredity contrasted with conscious purposive animal and human artistic mind) and concludes Part I with *Die Zweckmäßigkeit der Naturformen* (tracing functional purposiveness from unicellular protist *Organelle* to multicellular Histona organs).
+
+Note: Verbatim transcription of this leaf is deferred (``transcription_blocked: true``); consult the preserved BHL archival scan (``0548.png``) directly.

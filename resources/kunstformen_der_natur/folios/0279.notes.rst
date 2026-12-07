@@ -1,0 +1,5 @@
+Archival paleographic note for BHL folio ``0279`` (*Kunstformen der Natur*, Sechste Lieferung, 1901, Tafel 53 descriptive text, page 1).
+
+Set within a double-lined ruled border beneath the Antiqua running header *Tafel 53. — Murex.*, bearing the bold Antiqua/Fraktur heading *Ctenobranchia. Kammkiemen-Schnecken.* (narrower ordinal rank than the plate caption *Prosobranchia. — Vorderkiemen-Schnecken.* on ``0283``), systematic lineage (*Mollusca / Gasteropoda / Prosobranchia / Ctenobranchia*), a single full-width introductory paragraph explaining asymmetric antimere growth and gastropod visceral torsion, and two-column figure entries covering **Fig. 1** (*Calcar triumphans*), **Fig. 2** (*Conus imperialis*, wrapping into column 2), and the start of **Fig. 3** (*Harpa ventricosa*).
+
+Note: Verbatim transcription of this leaf is deferred (``transcription_blocked: true``); consult the preserved BHL archival scan (``0279.png``) directly.

@@ -1,0 +1,3 @@
+Archival paleographic note for BHL folio ``0392`` (*Kunstformen der Natur*, Achte Lieferung, 1902, *Tafel 74 — Cypripedium*, text page 2).
+
+Full-width Fraktur/Antiqua continuation within the double-lined typographic border describing tropical epiphytic orchids, the two three-membered perianth whorls, the enlarged median *Labellum*, the fused reproductive *Columna* (*Gynandria*), and the note that all figures are rendered at life size and natural color, followed by a two-column species key (**Figs. 1–16**, without author citations) and a centered ornamental printer's rule. Verbatim German text transcription deferred (``transcription_blocked: true``) due to recitation filter constraints.

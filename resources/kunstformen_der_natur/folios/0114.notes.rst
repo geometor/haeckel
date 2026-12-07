@@ -1,0 +1,5 @@
+Archival paleographic note for BHL folio ``0114`` (*Kunstformen der Natur*, Dritte Lieferung, 1899, *Tafel 21 — Xiphacantha*, text page 2).
+
+Two-column Fraktur/Antiqua continuation within the double-ruled border, completing **Fig. 2** (*Xiphacantha spinulosa*) and cataloging **Fig. 3** (*Stauracantha quadrifurca*), **Fig. 4** (*Pristacantha polyodon*), **Fig. 5** (*Lithoptera dodecaptera*, breaking across columns), **Fig. 6** (*Acantholonche peripolaris*), and **Fig. 7** (*Acantholonche favosa*, preserving 1899 orthography *Theil*), closed by a centered ornamental rule.
+
+Note: Verbatim transcription of this leaf is deferred (``transcription_blocked: true``); consult the preserved BHL archival scan (``0114.png``) directly.

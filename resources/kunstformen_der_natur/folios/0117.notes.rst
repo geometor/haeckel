@@ -1,0 +1,5 @@
+Archival paleographic note for BHL folio ``0117`` (*Kunstformen der Natur*, Dritte Lieferung, 1899, *Tafel 22 — Elaphospyris*, text page 1).
+
+Set within a double-ruled typographic border beneath the running header ``Tafel 22. — Elaphospyris.``. Displays the bilingual heading *Spyroidea. Nüßchenstrahlinge.*, systematic lineage (*Protozoa / Rhizopoda / Radiolaria / Nassellaria / Spyroidea*), two full-width introductory paragraphs describing the walnut-like bilobed siliceous lattice test and sagittal ring, and a two-column species list covering **Figs. 1–7** (*Triceraspyris gazella* through *Elaphospyris cervicornis*).
+
+Note: Verbatim transcription of this leaf is deferred (``transcription_blocked: true``); consult the preserved BHL archival scan (``0117.png``) directly.

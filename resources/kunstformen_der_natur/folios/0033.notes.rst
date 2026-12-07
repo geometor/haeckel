@@ -1,0 +1,5 @@
+Archival paleographic note for BHL folio ``0033`` (*Kunstformen der Natur*, Erste Lieferung, 1899, Tafel 5 descriptive text, page 1).
+
+Set inside the double-ruled border under running header *Tafel 5. — Ascandra.* with title *Calcispongiae. Kalkschwämme.*, taxonomic lineage (*Spongiae / Calcispongiae*), three introductory paragraphs contrasting Ascones and Sycones, and two-column figure entries for **Fig. 1** (*Ascandra pinus*), **Fig. 2** (*Ascandra sertularia*), **Fig. 3** (*Ascilla gracilis*), **Figs. 4, 5** (*Syculmis synapta*), **Fig. 6** (*Sycurus primitivus*), **Fig. 7** (*Sycodendron ampulla*), and the start of **Fig. 8** (*Sycarium elegans*).
+
+Note: Verbatim transcription of this leaf is deferred (``transcription_blocked: true``); consult the preserved BHL archival scan (``0033.png``) directly.

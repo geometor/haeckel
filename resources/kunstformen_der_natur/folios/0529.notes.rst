@@ -1,0 +1,5 @@
+Archival paleographic note for BHL folio ``0529`` (*Kunstformen der Natur*, Zehnte Lieferung, 1903, Tafel 99 descriptive text, page 1).
+
+Set in single-column German Fraktur inside a ruled double-line border under the Antiqua running header *Tafel 99. — Trochilus.*, headed *Trochilidae. Kolibris.* with the systematic lineage (*Vertebrata / Gnathostoma / Aves / Carinatae / Macrochires / Trochilidae*). Presents a sustained lyrical essay celebrating Neotropical hummingbirds and advancing Darwinian sexual selection (*geschlechtliche Zuchtwahl*) as the physiological engine generating feathered ornamental crests, leg puffs, forked tails, and courtship flights.
+
+Note: Verbatim German transcription of this folio is deferred (``transcription_blocked: true``); consult the preserved BHL archival scan (``0529.png``) directly.

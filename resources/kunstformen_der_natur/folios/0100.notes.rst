@@ -1,0 +1,5 @@
+Archival paleographic note for BHL folio ``0100`` (*Kunstformen der Natur*, Zweite Lieferung, 1899, *Tafel 19 — Pennatula*, text page 2).
+
+Compact verso continuation of the Plate 19 species catalog inside the double-ruled typographic border, set in two short columns separated by a vertical hair rule and closed by a centered horizontal printer's fleuron. Lists five brief rod-coral plume excerpts (**Figs. 7–11**: *Stylatula elegans*, *S. Kinbergii*, *Virgularia glacialis*, *V. Rumphii*, *V. mirabilis*) and concludes with **Fig. 12** (*Pennatula spinosa*), noting its bioluminescent gastric bands.
+
+Note: Verbatim transcription of this leaf is deferred (``transcription_blocked: true``); consult the preserved BHL archival scan (``0100.png``) directly.

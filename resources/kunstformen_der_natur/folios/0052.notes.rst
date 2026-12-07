@@ -1,0 +1,5 @@
+Archival paleographic note for BHL folio ``0052`` (*Kunstformen der Natur*, Erste Lieferung, 1899, Tafel 9 descriptive text, page 2).
+
+Full two-column Fraktur figure-description page inside the double-ruled border ending above a centered horizontal ornament. Covers **Fig. 1** (*Lophohelia prolifera*), **Fig. 2 / 2a** (*Leptocyathus elegans*), **Fig. 3** (*Cyathina cylindrica*), **Fig. 4** (*Balanophyllia floridana*), **Fig. 5** (*Rhizotrochus fragilis*), **Fig. 6** (*Stephanophyllia elegans*), **Fig. 7** (*Astrocyathus paradoxus*, spanning column 1 into column 2), **Fig. 8** (*Maeandrina filograna*), **Fig. 9** (*Madrepora fruticosa*), **Fig. 10** (*Flabellum australe*), **Fig. 11** (*Flabellum alabastrum*), **Fig. 12** (*Thamnastraea arachnoides*), **Fig. 13** (*Porites furcata*), **Fig. 14 / 14a** (*Stephanophyllia complicata*), and **Fig. 15** (*Leptopenus discus*).
+
+Note: Verbatim transcription of this leaf is deferred (``transcription_blocked: true``); consult the preserved BHL archival scan (``0052.png``) directly.

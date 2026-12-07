@@ -1,0 +1,5 @@
+Archival paleographic note for BHL folio ``0242`` (*Kunstformen der Natur*, Fünfte Lieferung, 1900, *Tafel 47 — Limulus*, text page 2).
+
+Two-column Fraktur/Antiqua continuation within the double-ruled border above a tiny centered rule ornament. Completes **Fig. 2** and **Fig. 3** (*Limulus* trilobite larva, printing the transposition typo ``Triboliten`` on line 6 before spelling ``Trilobiten`` correctly below), describes the eurypterids **Fig. 4** (*Eurypterus Fischeri* Eichwald) and **Fig. 5** (*Pterygotus anglicus* Agassiz), and introduces the trilobites under the header ``Fig. 6—21. Trilobita oder Palaeades.`` (printing ``21`` although only Figs. 6–20a/b are listed and engraved on folio ``0243``/``0245``), cataloging **Figs. 6–20** (*Trinucleus* through *Triarthrus Becki* Beecher).
+
+Note: Verbatim transcription of this leaf is deferred (``transcription_blocked: true``); consult the preserved BHL archival scan (``0242.png``) directly.

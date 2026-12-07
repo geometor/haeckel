@@ -1,0 +1,5 @@
+Archival paleographic note for BHL folio ``0252`` (*Kunstformen der Natur*, Fünfte Lieferung, 1900, *Tafel 49 — Heliactis*, text page 2).
+
+Two-column Fraktur/Antiqua continuation within the double-ruled border above a centered ornamental tailpiece rule. Catalogs **Fig. 6** (*Metridium praetextum* Couthouy), **Fig. 7** (*Heliactis troglodytes* Thompson), **Fig. 8** (*Anthea cereus* Gosse), **Fig. 9** (*Aiptasia undata* Martens), **Fig. 10** (*Aiptasia diaphana* Andres), **Fig. 11** (*Bunodes monilifera* Dana, breaking across columns 1 and 2), **Fig. 12** (*Corynactis viridis* Allman, Figs. 12a–b), **Fig. 13** (*Metridium concinnatum* Dana), **Fig. 14** (*Sagartia chrysosplenium* Gosse), and **Fig. 15** (*Actinoloba dianthus* Blainville).
+
+Note: Verbatim transcription of this leaf is deferred (``transcription_blocked: true``); consult the preserved BHL archival scan (``0252.png``) directly.

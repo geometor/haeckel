@@ -1,0 +1,5 @@
+Archival paleographic note for BHL folio ``0544`` (*Kunstformen der Natur*, *Supplement-Heft*, 1904, *Nachwort* conclusion, page 4).
+
+Continues and concludes the single-column Fraktur *Nachwort* inside the double-ruled typographic border. States the dual aesthetic and scientific aim of the atlas (popularizing microscopic and deep-sea marine organisms), lists Haeckel's prior monographs on Radiolaria, Calcispongiae, Medusae, Siphonophora, and Corals (totaling over 400 plates) and notes the work's companion role to the 10th edition of *Natürliche Schöpfungsgeschichte* (1902) together with four appended synoptic tables, explains why a planned bibliography was omitted, affirms strict natural truth without idealization or stylization, and records thanks to Adolf Giltsch in Jena and the technical department of the Bibliographisches Institut in Leipzig. Dated *Jena, im Frühjahr 1904.* and signed *Ernst Haeckel.*
+
+Note: Verbatim transcription of this leaf is deferred (``transcription_blocked: true``); consult the preserved BHL archival scan (``0544.png``) directly.

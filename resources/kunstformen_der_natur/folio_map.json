@@ -1,0 +1,5264 @@
+{
+  "edition": "kunstformen_der_natur",
+  "title": "Kunstformen der Natur",
+  "author": "Ernst Haeckel",
+  "year": "1899-1904",
+  "source_pdf": "pdfs/KunstformenderN00Haec.pdf",
+  "source_archive": "https://archive.org/details/KunstformenderN00Haec",
+  "bhl_bibliography": "https://www.biodiversitylibrary.org/bibliography/102214",
+  "bhl_item": "https://www.biodiversitylibrary.org/item/182319",
+  "total_pdf_pages": 600,
+  "non_blank_folios": 423,
+  "folios": {
+    "0001": {
+      "folio": "0001",
+      "pdf_page": 1,
+      "bhl_label": "Cover",
+      "issue": 0,
+      "kind": "cover",
+      "role": "front_cover",
+      "plate_num": null,
+      "graphics": []
+    },
+    "0007": {
+      "folio": "0007",
+      "pdf_page": 7,
+      "bhl_label": "Title Page",
+      "issue": 0,
+      "kind": "title_page",
+      "role": "title_page",
+      "plate_num": null,
+      "graphics": []
+    },
+    "0009": {
+      "folio": "0009",
+      "pdf_page": 9,
+      "bhl_label": "Issue Start, Title Page",
+      "issue": 1,
+      "kind": "cover",
+      "role": "issue_cover",
+      "plate_num": null,
+      "graphics": [
+        {
+          "id": "g1",
+          "file": "0009.g1.jpg",
+          "type": "plate",
+          "label": "Erste Lieferung — Title Cover (1899)",
+          "caption": "Kunstformen der Natur, Erste Lieferung cover (Bibliographisches Institut, 1899)",
+          "publish_png": true,
+          "invert_png": false
+        }
+      ]
+    },
+    "0010": {
+      "folio": "0010",
+      "pdf_page": 10,
+      "bhl_label": "Text",
+      "issue": 1,
+      "kind": "frontmatter",
+      "role": "wrapper",
+      "plate_num": null,
+      "graphics": []
+    },
+    "0011": {
+      "folio": "0011",
+      "pdf_page": 11,
+      "bhl_label": "Text",
+      "issue": 1,
+      "kind": "frontmatter",
+      "role": "wrapper",
+      "plate_num": null,
+      "graphics": []
+    },
+    "0012": {
+      "folio": "0012",
+      "pdf_page": 12,
+      "bhl_label": "Text",
+      "issue": 1,
+      "kind": "frontmatter",
+      "role": "wrapper",
+      "plate_num": null,
+      "graphics": []
+    },
+    "0013": {
+      "folio": "0013",
+      "pdf_page": 13,
+      "bhl_label": "Table of Contents",
+      "issue": 1,
+      "kind": "frontmatter",
+      "role": "toc",
+      "plate_num": null,
+      "graphics": []
+    },
+    "0015": {
+      "folio": "0015",
+      "pdf_page": 15,
+      "bhl_label": "Text",
+      "issue": 1,
+      "kind": "body",
+      "role": "plate_text",
+      "plate_num": null,
+      "graphics": []
+    },
+    "0016": {
+      "folio": "0016",
+      "pdf_page": 16,
+      "bhl_label": "Text",
+      "issue": 1,
+      "kind": "body",
+      "role": "plate_text",
+      "plate_num": null,
+      "graphics": []
+    },
+    "0017": {
+      "folio": "0017",
+      "pdf_page": 17,
+      "bhl_label": "Tafel 1",
+      "issue": 1,
+      "kind": "plate",
+      "role": "main_plate",
+      "plate_num": 1,
+      "graphics": [
+        {
+          "id": "g1",
+          "file": "0017.g1.jpg",
+          "type": "plate",
+          "label": "Tafel 1",
+          "caption": "Kunstformen der Natur, Tafel 1 (Adolf Giltsch, 1899–1904)",
+          "publish_png": true,
+          "invert_png": false
+        }
+      ]
+    },
+    "0019": {
+      "folio": "0019",
+      "pdf_page": 19,
+      "bhl_label": "Text",
+      "issue": 1,
+      "kind": "body",
+      "role": "plate_text",
+      "plate_num": null,
+      "graphics": []
+    },
+    "0020": {
+      "folio": "0020",
+      "pdf_page": 20,
+      "bhl_label": "Text",
+      "issue": 1,
+      "kind": "body",
+      "role": "plate_text",
+      "plate_num": null,
+      "graphics": []
+    },
+    "0021": {
+      "folio": "0021",
+      "pdf_page": 21,
+      "bhl_label": "Tafel 2",
+      "issue": 1,
+      "kind": "plate",
+      "role": "tissue_overlay",
+      "plate_num": 2,
+      "graphics": []
+    },
+    "0023": {
+      "folio": "0023",
+      "pdf_page": 23,
+      "bhl_label": "Tafel 2",
+      "issue": 1,
+      "kind": "plate",
+      "role": "main_plate",
+      "plate_num": 2,
+      "graphics": [
+        {
+          "id": "g1",
+          "file": "0023.g1.jpg",
+          "type": "plate",
+          "label": "Tafel 2",
+          "caption": "Kunstformen der Natur, Tafel 2 (Adolf Giltsch, 1899–1904)",
+          "publish_png": true,
+          "invert_png": false
+        }
+      ]
+    },
+    "0025": {
+      "folio": "0025",
+      "pdf_page": 25,
+      "bhl_label": "Text",
+      "issue": 1,
+      "kind": "body",
+      "role": "plate_text",
+      "plate_num": null,
+      "graphics": []
+    },
+    "0026": {
+      "folio": "0026",
+      "pdf_page": 26,
+      "bhl_label": "Text",
+      "issue": 1,
+      "kind": "body",
+      "role": "plate_text",
+      "plate_num": null,
+      "graphics": []
+    },
+    "0027": {
+      "folio": "0027",
+      "pdf_page": 27,
+      "bhl_label": "Tafel 3",
+      "issue": 1,
+      "kind": "plate",
+      "role": "main_plate",
+      "plate_num": 3,
+      "graphics": [
+        {
+          "id": "g1",
+          "file": "0027.g1.jpg",
+          "type": "plate",
+          "label": "Tafel 3",
+          "caption": "Kunstformen der Natur, Tafel 3 (Adolf Giltsch, 1899–1904)",
+          "publish_png": true,
+          "invert_png": false
+        }
+      ]
+    },
+    "0029": {
+      "folio": "0029",
+      "pdf_page": 29,
+      "bhl_label": "Text",
+      "issue": 1,
+      "kind": "body",
+      "role": "plate_text",
+      "plate_num": null,
+      "graphics": []
+    },
+    "0031": {
+      "folio": "0031",
+      "pdf_page": 31,
+      "bhl_label": "Tafel 4",
+      "issue": 1,
+      "kind": "plate",
+      "role": "main_plate",
+      "plate_num": 4,
+      "graphics": [
+        {
+          "id": "g1",
+          "file": "0031.g1.jpg",
+          "type": "plate",
+          "label": "Tafel 4",
+          "caption": "Kunstformen der Natur, Tafel 4 (Adolf Giltsch, 1899–1904)",
+          "publish_png": true,
+          "invert_png": false
+        }
+      ]
+    },
+    "0033": {
+      "folio": "0033",
+      "pdf_page": 33,
+      "bhl_label": "Text",
+      "issue": 1,
+      "kind": "body",
+      "role": "plate_text",
+      "plate_num": null,
+      "graphics": []
+    },
+    "0034": {
+      "folio": "0034",
+      "pdf_page": 34,
+      "bhl_label": "Text",
+      "issue": 1,
+      "kind": "body",
+      "role": "plate_text",
+      "plate_num": null,
+      "graphics": []
+    },
+    "0035": {
+      "folio": "0035",
+      "pdf_page": 35,
+      "bhl_label": "Tafel 5",
+      "issue": 1,
+      "kind": "plate",
+      "role": "tissue_overlay",
+      "plate_num": 5,
+      "graphics": []
+    },
+    "0037": {
+      "folio": "0037",
+      "pdf_page": 37,
+      "bhl_label": "Tafel 5",
+      "issue": 1,
+      "kind": "plate",
+      "role": "main_plate",
+      "plate_num": 5,
+      "graphics": [
+        {
+          "id": "g1",
+          "file": "0037.g1.jpg",
+          "type": "plate",
+          "label": "Tafel 5",
+          "caption": "Kunstformen der Natur, Tafel 5 (Adolf Giltsch, 1899–1904)",
+          "publish_png": true,
+          "invert_png": false
+        }
+      ]
+    },
+    "0039": {
+      "folio": "0039",
+      "pdf_page": 39,
+      "bhl_label": "Text",
+      "issue": 1,
+      "kind": "body",
+      "role": "plate_text",
+      "plate_num": null,
+      "graphics": []
+    },
+    "0040": {
+      "folio": "0040",
+      "pdf_page": 40,
+      "bhl_label": "Text",
+      "issue": 1,
+      "kind": "body",
+      "role": "plate_text",
+      "plate_num": null,
+      "graphics": []
+    },
+    "0041": {
+      "folio": "0041",
+      "pdf_page": 41,
+      "bhl_label": "Tafel 6",
+      "issue": 1,
+      "kind": "plate",
+      "role": "main_plate",
+      "plate_num": 6,
+      "graphics": [
+        {
+          "id": "g1",
+          "file": "0041.g1.jpg",
+          "type": "plate",
+          "label": "Tafel 6",
+          "caption": "Kunstformen der Natur, Tafel 6 (Adolf Giltsch, 1899–1904)",
+          "publish_png": true,
+          "invert_png": false
+        }
+      ]
+    },
+    "0043": {
+      "folio": "0043",
+      "pdf_page": 43,
+      "bhl_label": "Text",
+      "issue": 1,
+      "kind": "body",
+      "role": "plate_text",
+      "plate_num": null,
+      "graphics": []
+    },
+    "0044": {
+      "folio": "0044",
+      "pdf_page": 44,
+      "bhl_label": "Text",
+      "issue": 1,
+      "kind": "body",
+      "role": "plate_text",
+      "plate_num": null,
+      "graphics": []
+    },
+    "0045": {
+      "folio": "0045",
+      "pdf_page": 45,
+      "bhl_label": "Tafel 7",
+      "issue": 1,
+      "kind": "plate",
+      "role": "main_plate",
+      "plate_num": 7,
+      "graphics": [
+        {
+          "id": "g1",
+          "file": "0045.g1.jpg",
+          "type": "plate",
+          "label": "Tafel 7",
+          "caption": "Kunstformen der Natur, Tafel 7 (Adolf Giltsch, 1899–1904)",
+          "publish_png": true,
+          "invert_png": false
+        }
+      ]
+    },
+    "0047": {
+      "folio": "0047",
+      "pdf_page": 47,
+      "bhl_label": "Text",
+      "issue": 1,
+      "kind": "body",
+      "role": "plate_text",
+      "plate_num": null,
+      "graphics": []
+    },
+    "0048": {
+      "folio": "0048",
+      "pdf_page": 48,
+      "bhl_label": "Text",
+      "issue": 1,
+      "kind": "body",
+      "role": "plate_text",
+      "plate_num": null,
+      "graphics": []
+    },
+    "0049": {
+      "folio": "0049",
+      "pdf_page": 49,
+      "bhl_label": "Tafel 8",
+      "issue": 1,
+      "kind": "plate",
+      "role": "main_plate",
+      "plate_num": 8,
+      "graphics": [
+        {
+          "id": "g1",
+          "file": "0049.g1.jpg",
+          "type": "plate",
+          "label": "Tafel 8",
+          "caption": "Kunstformen der Natur, Tafel 8 (Adolf Giltsch, 1899–1904)",
+          "publish_png": true,
+          "invert_png": false
+        }
+      ]
+    },
+    "0051": {
+      "folio": "0051",
+      "pdf_page": 51,
+      "bhl_label": "Text",
+      "issue": 1,
+      "kind": "body",
+      "role": "plate_text",
+      "plate_num": null,
+      "graphics": []
+    },
+    "0052": {
+      "folio": "0052",
+      "pdf_page": 52,
+      "bhl_label": "Text",
+      "issue": 1,
+      "kind": "body",
+      "role": "plate_text",
+      "plate_num": null,
+      "graphics": []
+    },
+    "0053": {
+      "folio": "0053",
+      "pdf_page": 53,
+      "bhl_label": "Tafel 9",
+      "issue": 1,
+      "kind": "plate",
+      "role": "tissue_overlay",
+      "plate_num": 9,
+      "graphics": []
+    },
+    "0055": {
+      "folio": "0055",
+      "pdf_page": 55,
+      "bhl_label": "Tafel 9",
+      "issue": 1,
+      "kind": "plate",
+      "role": "main_plate",
+      "plate_num": 9,
+      "graphics": [
+        {
+          "id": "g1",
+          "file": "0055.g1.jpg",
+          "type": "plate",
+          "label": "Tafel 9",
+          "caption": "Kunstformen der Natur, Tafel 9 (Adolf Giltsch, 1899–1904)",
+          "publish_png": true,
+          "invert_png": false
+        }
+      ]
+    },
+    "0057": {
+      "folio": "0057",
+      "pdf_page": 57,
+      "bhl_label": "Text",
+      "issue": 1,
+      "kind": "body",
+      "role": "plate_text",
+      "plate_num": null,
+      "graphics": []
+    },
+    "0058": {
+      "folio": "0058",
+      "pdf_page": 58,
+      "bhl_label": "Text",
+      "issue": 1,
+      "kind": "body",
+      "role": "plate_text",
+      "plate_num": null,
+      "graphics": []
+    },
+    "0059": {
+      "folio": "0059",
+      "pdf_page": 59,
+      "bhl_label": "Tafel 10",
+      "issue": 1,
+      "kind": "plate",
+      "role": "main_plate",
+      "plate_num": 10,
+      "graphics": [
+        {
+          "id": "g1",
+          "file": "0059.g1.jpg",
+          "type": "plate",
+          "label": "Tafel 10",
+          "caption": "Kunstformen der Natur, Tafel 10 (Adolf Giltsch, 1899–1904)",
+          "publish_png": true,
+          "invert_png": false
+        }
+      ]
+    },
+    "0062": {
+      "folio": "0062",
+      "pdf_page": 62,
+      "bhl_label": "Text",
+      "issue": 1,
+      "kind": "frontmatter",
+      "role": "wrapper",
+      "plate_num": null,
+      "graphics": []
+    },
+    "0063": {
+      "folio": "0063",
+      "pdf_page": 63,
+      "bhl_label": "Issue Start, Title Page",
+      "issue": 2,
+      "kind": "frontmatter",
+      "role": "issue_cover",
+      "plate_num": null,
+      "graphics": []
+    },
+    "0064": {
+      "folio": "0064",
+      "pdf_page": 64,
+      "bhl_label": "Text",
+      "issue": 2,
+      "kind": "frontmatter",
+      "role": "wrapper",
+      "plate_num": null,
+      "graphics": []
+    },
+    "0065": {
+      "folio": "0065",
+      "pdf_page": 65,
+      "bhl_label": "Table of Contents",
+      "issue": 2,
+      "kind": "frontmatter",
+      "role": "toc",
+      "plate_num": null,
+      "graphics": []
+    },
+    "0067": {
+      "folio": "0067",
+      "pdf_page": 67,
+      "bhl_label": "Text",
+      "issue": 2,
+      "kind": "body",
+      "role": "plate_text",
+      "plate_num": null,
+      "graphics": []
+    },
+    "0068": {
+      "folio": "0068",
+      "pdf_page": 68,
+      "bhl_label": "Text",
+      "issue": 2,
+      "kind": "body",
+      "role": "plate_text",
+      "plate_num": null,
+      "graphics": []
+    },
+    "0069": {
+      "folio": "0069",
+      "pdf_page": 69,
+      "bhl_label": "Tafel 11",
+      "issue": 2,
+      "kind": "plate",
+      "role": "main_plate",
+      "plate_num": 11,
+      "graphics": [
+        {
+          "id": "g1",
+          "file": "0069.g1.jpg",
+          "type": "plate",
+          "label": "Tafel 11",
+          "caption": "Kunstformen der Natur, Tafel 11 (Adolf Giltsch, 1899–1904)",
+          "publish_png": true,
+          "invert_png": false
+        }
+      ]
+    },
+    "0071": {
+      "folio": "0071",
+      "pdf_page": 71,
+      "bhl_label": "Text",
+      "issue": 2,
+      "kind": "body",
+      "role": "plate_text",
+      "plate_num": null,
+      "graphics": []
+    },
+    "0072": {
+      "folio": "0072",
+      "pdf_page": 72,
+      "bhl_label": "Text",
+      "issue": 2,
+      "kind": "body",
+      "role": "plate_text",
+      "plate_num": null,
+      "graphics": []
+    },
+    "0073": {
+      "folio": "0073",
+      "pdf_page": 73,
+      "bhl_label": "Tafel 12",
+      "issue": 2,
+      "kind": "plate",
+      "role": "main_plate",
+      "plate_num": 12,
+      "graphics": [
+        {
+          "id": "g1",
+          "file": "0073.g1.jpg",
+          "type": "plate",
+          "label": "Tafel 12",
+          "caption": "Kunstformen der Natur, Tafel 12 (Adolf Giltsch, 1899–1904)",
+          "publish_png": true,
+          "invert_png": false
+        }
+      ]
+    },
+    "0075": {
+      "folio": "0075",
+      "pdf_page": 75,
+      "bhl_label": "Text",
+      "issue": 2,
+      "kind": "body",
+      "role": "plate_text",
+      "plate_num": null,
+      "graphics": []
+    },
+    "0076": {
+      "folio": "0076",
+      "pdf_page": 76,
+      "bhl_label": "Text",
+      "issue": 2,
+      "kind": "body",
+      "role": "plate_text",
+      "plate_num": null,
+      "graphics": []
+    },
+    "0077": {
+      "folio": "0077",
+      "pdf_page": 77,
+      "bhl_label": "Tafel 13",
+      "issue": 2,
+      "kind": "plate",
+      "role": "main_plate",
+      "plate_num": 13,
+      "graphics": [
+        {
+          "id": "g1",
+          "file": "0077.g1.jpg",
+          "type": "plate",
+          "label": "Tafel 13",
+          "caption": "Kunstformen der Natur, Tafel 13 (Adolf Giltsch, 1899–1904)",
+          "publish_png": true,
+          "invert_png": false
+        }
+      ]
+    },
+    "0079": {
+      "folio": "0079",
+      "pdf_page": 79,
+      "bhl_label": "Text",
+      "issue": 2,
+      "kind": "body",
+      "role": "plate_text",
+      "plate_num": null,
+      "graphics": []
+    },
+    "0080": {
+      "folio": "0080",
+      "pdf_page": 80,
+      "bhl_label": "Text",
+      "issue": 2,
+      "kind": "body",
+      "role": "plate_text",
+      "plate_num": null,
+      "graphics": []
+    },
+    "0081": {
+      "folio": "0081",
+      "pdf_page": 81,
+      "bhl_label": "Tafel 14",
+      "issue": 2,
+      "kind": "plate",
+      "role": "main_plate",
+      "plate_num": 14,
+      "graphics": [
+        {
+          "id": "g1",
+          "file": "0081.g1.jpg",
+          "type": "plate",
+          "label": "Tafel 14",
+          "caption": "Kunstformen der Natur, Tafel 14 (Adolf Giltsch, 1899–1904)",
+          "publish_png": true,
+          "invert_png": false
+        }
+      ]
+    },
+    "0083": {
+      "folio": "0083",
+      "pdf_page": 83,
+      "bhl_label": "Text",
+      "issue": 2,
+      "kind": "body",
+      "role": "plate_text",
+      "plate_num": null,
+      "graphics": []
+    },
+    "0085": {
+      "folio": "0085",
+      "pdf_page": 85,
+      "bhl_label": "Tafel 15",
+      "issue": 2,
+      "kind": "plate",
+      "role": "main_plate",
+      "plate_num": 15,
+      "graphics": [
+        {
+          "id": "g1",
+          "file": "0085.g1.jpg",
+          "type": "plate",
+          "label": "Tafel 15",
+          "caption": "Kunstformen der Natur, Tafel 15 (Adolf Giltsch, 1899–1904)",
+          "publish_png": true,
+          "invert_png": false
+        }
+      ]
+    },
+    "0087": {
+      "folio": "0087",
+      "pdf_page": 87,
+      "bhl_label": "Text",
+      "issue": 2,
+      "kind": "body",
+      "role": "plate_text",
+      "plate_num": null,
+      "graphics": []
+    },
+    "0088": {
+      "folio": "0088",
+      "pdf_page": 88,
+      "bhl_label": "Text",
+      "issue": 2,
+      "kind": "body",
+      "role": "plate_text",
+      "plate_num": null,
+      "graphics": []
+    },
+    "0089": {
+      "folio": "0089",
+      "pdf_page": 89,
+      "bhl_label": "Tafel 16",
+      "issue": 2,
+      "kind": "plate",
+      "role": "main_plate",
+      "plate_num": 16,
+      "graphics": [
+        {
+          "id": "g1",
+          "file": "0089.g1.jpg",
+          "type": "plate",
+          "label": "Tafel 16",
+          "caption": "Kunstformen der Natur, Tafel 16 (Adolf Giltsch, 1899–1904)",
+          "publish_png": true,
+          "invert_png": false
+        }
+      ]
+    },
+    "0091": {
+      "folio": "0091",
+      "pdf_page": 91,
+      "bhl_label": "Text",
+      "issue": 2,
+      "kind": "body",
+      "role": "plate_text",
+      "plate_num": null,
+      "graphics": []
+    },
+    "0092": {
+      "folio": "0092",
+      "pdf_page": 92,
+      "bhl_label": "Text",
+      "issue": 2,
+      "kind": "body",
+      "role": "plate_text",
+      "plate_num": null,
+      "graphics": []
+    },
+    "0093": {
+      "folio": "0093",
+      "pdf_page": 93,
+      "bhl_label": "Tafel 17",
+      "issue": 2,
+      "kind": "plate",
+      "role": "main_plate",
+      "plate_num": 17,
+      "graphics": [
+        {
+          "id": "g1",
+          "file": "0093.g1.jpg",
+          "type": "plate",
+          "label": "Tafel 17",
+          "caption": "Kunstformen der Natur, Tafel 17 (Adolf Giltsch, 1899–1904)",
+          "publish_png": true,
+          "invert_png": false
+        }
+      ]
+    },
+    "0095": {
+      "folio": "0095",
+      "pdf_page": 95,
+      "bhl_label": "Text",
+      "issue": 2,
+      "kind": "body",
+      "role": "plate_text",
+      "plate_num": null,
+      "graphics": []
+    },
+    "0096": {
+      "folio": "0096",
+      "pdf_page": 96,
+      "bhl_label": "Text",
+      "issue": 2,
+      "kind": "body",
+      "role": "plate_text",
+      "plate_num": null,
+      "graphics": []
+    },
+    "0097": {
+      "folio": "0097",
+      "pdf_page": 97,
+      "bhl_label": "Tafel 18",
+      "issue": 2,
+      "kind": "plate",
+      "role": "main_plate",
+      "plate_num": 18,
+      "graphics": [
+        {
+          "id": "g1",
+          "file": "0097.g1.jpg",
+          "type": "plate",
+          "label": "Tafel 18",
+          "caption": "Kunstformen der Natur, Tafel 18 (Adolf Giltsch, 1899–1904)",
+          "publish_png": true,
+          "invert_png": false
+        }
+      ]
+    },
+    "0099": {
+      "folio": "0099",
+      "pdf_page": 99,
+      "bhl_label": "Text",
+      "issue": 2,
+      "kind": "body",
+      "role": "plate_text",
+      "plate_num": null,
+      "graphics": []
+    },
+    "0100": {
+      "folio": "0100",
+      "pdf_page": 100,
+      "bhl_label": "Text",
+      "issue": 2,
+      "kind": "body",
+      "role": "plate_text",
+      "plate_num": null,
+      "graphics": []
+    },
+    "0101": {
+      "folio": "0101",
+      "pdf_page": 101,
+      "bhl_label": "Tafel 19",
+      "issue": 2,
+      "kind": "plate",
+      "role": "main_plate",
+      "plate_num": 19,
+      "graphics": [
+        {
+          "id": "g1",
+          "file": "0101.g1.jpg",
+          "type": "plate",
+          "label": "Tafel 19",
+          "caption": "Kunstformen der Natur, Tafel 19 (Adolf Giltsch, 1899–1904)",
+          "publish_png": true,
+          "invert_png": false
+        }
+      ]
+    },
+    "0103": {
+      "folio": "0103",
+      "pdf_page": 103,
+      "bhl_label": "Text",
+      "issue": 2,
+      "kind": "body",
+      "role": "plate_text",
+      "plate_num": null,
+      "graphics": []
+    },
+    "0105": {
+      "folio": "0105",
+      "pdf_page": 105,
+      "bhl_label": "Tafel 20",
+      "issue": 2,
+      "kind": "plate",
+      "role": "main_plate",
+      "plate_num": 20,
+      "graphics": [
+        {
+          "id": "g1",
+          "file": "0105.g1.jpg",
+          "type": "plate",
+          "label": "Tafel 20",
+          "caption": "Kunstformen der Natur, Tafel 20 (Adolf Giltsch, 1899–1904)",
+          "publish_png": true,
+          "invert_png": false
+        }
+      ]
+    },
+    "0108": {
+      "folio": "0108",
+      "pdf_page": 108,
+      "bhl_label": "Text",
+      "issue": 2,
+      "kind": "frontmatter",
+      "role": "wrapper",
+      "plate_num": null,
+      "graphics": []
+    },
+    "0109": {
+      "folio": "0109",
+      "pdf_page": 109,
+      "bhl_label": "Issue Start, Title Page",
+      "issue": 3,
+      "kind": "frontmatter",
+      "role": "issue_cover",
+      "plate_num": null,
+      "graphics": []
+    },
+    "0111": {
+      "folio": "0111",
+      "pdf_page": 111,
+      "bhl_label": "Table of Contents",
+      "issue": 3,
+      "kind": "frontmatter",
+      "role": "toc",
+      "plate_num": null,
+      "graphics": []
+    },
+    "0113": {
+      "folio": "0113",
+      "pdf_page": 113,
+      "bhl_label": "Text",
+      "issue": 3,
+      "kind": "body",
+      "role": "plate_text",
+      "plate_num": null,
+      "graphics": []
+    },
+    "0114": {
+      "folio": "0114",
+      "pdf_page": 114,
+      "bhl_label": "Text",
+      "issue": 3,
+      "kind": "body",
+      "role": "plate_text",
+      "plate_num": null,
+      "graphics": []
+    },
+    "0115": {
+      "folio": "0115",
+      "pdf_page": 115,
+      "bhl_label": "Tafel 21",
+      "issue": 3,
+      "kind": "plate",
+      "role": "main_plate",
+      "plate_num": 21,
+      "graphics": [
+        {
+          "id": "g1",
+          "file": "0115.g1.jpg",
+          "type": "plate",
+          "label": "Tafel 21",
+          "caption": "Kunstformen der Natur, Tafel 21 (Adolf Giltsch, 1899–1904)",
+          "publish_png": true,
+          "invert_png": false
+        }
+      ]
+    },
+    "0117": {
+      "folio": "0117",
+      "pdf_page": 117,
+      "bhl_label": "Text",
+      "issue": 3,
+      "kind": "body",
+      "role": "plate_text",
+      "plate_num": null,
+      "graphics": []
+    },
+    "0118": {
+      "folio": "0118",
+      "pdf_page": 118,
+      "bhl_label": "Text",
+      "issue": 3,
+      "kind": "body",
+      "role": "plate_text",
+      "plate_num": null,
+      "graphics": []
+    },
+    "0119": {
+      "folio": "0119",
+      "pdf_page": 119,
+      "bhl_label": "Tafel 22",
+      "issue": 3,
+      "kind": "plate",
+      "role": "main_plate",
+      "plate_num": 22,
+      "graphics": [
+        {
+          "id": "g1",
+          "file": "0119.g1.jpg",
+          "type": "plate",
+          "label": "Tafel 22",
+          "caption": "Kunstformen der Natur, Tafel 22 (Adolf Giltsch, 1899–1904)",
+          "publish_png": true,
+          "invert_png": false
+        }
+      ]
+    },
+    "0121": {
+      "folio": "0121",
+      "pdf_page": 121,
+      "bhl_label": "Text",
+      "issue": 3,
+      "kind": "body",
+      "role": "plate_text",
+      "plate_num": null,
+      "graphics": []
+    },
+    "0122": {
+      "folio": "0122",
+      "pdf_page": 122,
+      "bhl_label": "Text",
+      "issue": 3,
+      "kind": "body",
+      "role": "plate_text",
+      "plate_num": null,
+      "graphics": []
+    },
+    "0123": {
+      "folio": "0123",
+      "pdf_page": 123,
+      "bhl_label": "Tafel 23",
+      "issue": 3,
+      "kind": "plate",
+      "role": "main_plate",
+      "plate_num": 23,
+      "graphics": [
+        {
+          "id": "g1",
+          "file": "0123.g1.jpg",
+          "type": "plate",
+          "label": "Tafel 23",
+          "caption": "Kunstformen der Natur, Tafel 23 (Adolf Giltsch, 1899–1904)",
+          "publish_png": true,
+          "invert_png": false
+        }
+      ]
+    },
+    "0125": {
+      "folio": "0125",
+      "pdf_page": 125,
+      "bhl_label": "Text",
+      "issue": 3,
+      "kind": "body",
+      "role": "plate_text",
+      "plate_num": null,
+      "graphics": []
+    },
+    "0126": {
+      "folio": "0126",
+      "pdf_page": 126,
+      "bhl_label": "Text",
+      "issue": 3,
+      "kind": "body",
+      "role": "plate_text",
+      "plate_num": null,
+      "graphics": []
+    },
+    "0127": {
+      "folio": "0127",
+      "pdf_page": 127,
+      "bhl_label": "Tafel 24",
+      "issue": 3,
+      "kind": "plate",
+      "role": "main_plate",
+      "plate_num": 24,
+      "graphics": [
+        {
+          "id": "g1",
+          "file": "0127.g1.jpg",
+          "type": "plate",
+          "label": "Tafel 24",
+          "caption": "Kunstformen der Natur, Tafel 24 (Adolf Giltsch, 1899–1904)",
+          "publish_png": true,
+          "invert_png": false
+        }
+      ]
+    },
+    "0129": {
+      "folio": "0129",
+      "pdf_page": 129,
+      "bhl_label": "Text",
+      "issue": 3,
+      "kind": "body",
+      "role": "plate_text",
+      "plate_num": null,
+      "graphics": []
+    },
+    "0130": {
+      "folio": "0130",
+      "pdf_page": 130,
+      "bhl_label": "Text",
+      "issue": 3,
+      "kind": "body",
+      "role": "plate_text",
+      "plate_num": null,
+      "graphics": []
+    },
+    "0131": {
+      "folio": "0131",
+      "pdf_page": 131,
+      "bhl_label": "Tafel 25",
+      "issue": 3,
+      "kind": "plate",
+      "role": "main_plate",
+      "plate_num": 25,
+      "graphics": [
+        {
+          "id": "g1",
+          "file": "0131.g1.jpg",
+          "type": "plate",
+          "label": "Tafel 25",
+          "caption": "Kunstformen der Natur, Tafel 25 (Adolf Giltsch, 1899–1904)",
+          "publish_png": true,
+          "invert_png": false
+        }
+      ]
+    },
+    "0133": {
+      "folio": "0133",
+      "pdf_page": 133,
+      "bhl_label": "Text",
+      "issue": 3,
+      "kind": "body",
+      "role": "plate_text",
+      "plate_num": null,
+      "graphics": []
+    },
+    "0134": {
+      "folio": "0134",
+      "pdf_page": 134,
+      "bhl_label": "Text",
+      "issue": 3,
+      "kind": "body",
+      "role": "plate_text",
+      "plate_num": null,
+      "graphics": []
+    },
+    "0135": {
+      "folio": "0135",
+      "pdf_page": 135,
+      "bhl_label": "Tafel 26",
+      "issue": 3,
+      "kind": "plate",
+      "role": "main_plate",
+      "plate_num": 26,
+      "graphics": [
+        {
+          "id": "g1",
+          "file": "0135.g1.jpg",
+          "type": "plate",
+          "label": "Tafel 26",
+          "caption": "Kunstformen der Natur, Tafel 26 (Adolf Giltsch, 1899–1904)",
+          "publish_png": true,
+          "invert_png": false
+        }
+      ]
+    },
+    "0137": {
+      "folio": "0137",
+      "pdf_page": 137,
+      "bhl_label": "Text",
+      "issue": 3,
+      "kind": "body",
+      "role": "plate_text",
+      "plate_num": null,
+      "graphics": []
+    },
+    "0138": {
+      "folio": "0138",
+      "pdf_page": 138,
+      "bhl_label": "Text",
+      "issue": 3,
+      "kind": "body",
+      "role": "plate_text",
+      "plate_num": null,
+      "graphics": []
+    },
+    "0139": {
+      "folio": "0139",
+      "pdf_page": 139,
+      "bhl_label": "Tafel 27",
+      "issue": 3,
+      "kind": "plate",
+      "role": "main_plate",
+      "plate_num": 27,
+      "graphics": [
+        {
+          "id": "g1",
+          "file": "0139.g1.jpg",
+          "type": "plate",
+          "label": "Tafel 27",
+          "caption": "Kunstformen der Natur, Tafel 27 (Adolf Giltsch, 1899–1904)",
+          "publish_png": true,
+          "invert_png": false
+        }
+      ]
+    },
+    "0141": {
+      "folio": "0141",
+      "pdf_page": 141,
+      "bhl_label": "Text",
+      "issue": 3,
+      "kind": "body",
+      "role": "plate_text",
+      "plate_num": null,
+      "graphics": []
+    },
+    "0142": {
+      "folio": "0142",
+      "pdf_page": 142,
+      "bhl_label": "Text",
+      "issue": 3,
+      "kind": "body",
+      "role": "plate_text",
+      "plate_num": null,
+      "graphics": []
+    },
+    "0143": {
+      "folio": "0143",
+      "pdf_page": 143,
+      "bhl_label": "Tafel 28",
+      "issue": 3,
+      "kind": "plate",
+      "role": "main_plate",
+      "plate_num": 28,
+      "graphics": [
+        {
+          "id": "g1",
+          "file": "0143.g1.jpg",
+          "type": "plate",
+          "label": "Tafel 28",
+          "caption": "Kunstformen der Natur, Tafel 28 (Adolf Giltsch, 1899–1904)",
+          "publish_png": true,
+          "invert_png": false
+        }
+      ]
+    },
+    "0145": {
+      "folio": "0145",
+      "pdf_page": 145,
+      "bhl_label": "Text",
+      "issue": 3,
+      "kind": "body",
+      "role": "plate_text",
+      "plate_num": null,
+      "graphics": []
+    },
+    "0146": {
+      "folio": "0146",
+      "pdf_page": 146,
+      "bhl_label": "Text",
+      "issue": 3,
+      "kind": "body",
+      "role": "plate_text",
+      "plate_num": null,
+      "graphics": []
+    },
+    "0147": {
+      "folio": "0147",
+      "pdf_page": 147,
+      "bhl_label": "Tafel 29",
+      "issue": 3,
+      "kind": "plate",
+      "role": "tissue_overlay",
+      "plate_num": 29,
+      "graphics": []
+    },
+    "0149": {
+      "folio": "0149",
+      "pdf_page": 149,
+      "bhl_label": "Tafel 29",
+      "issue": 3,
+      "kind": "plate",
+      "role": "main_plate",
+      "plate_num": 29,
+      "graphics": [
+        {
+          "id": "g1",
+          "file": "0149.g1.jpg",
+          "type": "plate",
+          "label": "Tafel 29",
+          "caption": "Kunstformen der Natur, Tafel 29 (Adolf Giltsch, 1899–1904)",
+          "publish_png": true,
+          "invert_png": false
+        }
+      ]
+    },
+    "0151": {
+      "folio": "0151",
+      "pdf_page": 151,
+      "bhl_label": "Text",
+      "issue": 3,
+      "kind": "body",
+      "role": "plate_text",
+      "plate_num": null,
+      "graphics": []
+    },
+    "0152": {
+      "folio": "0152",
+      "pdf_page": 152,
+      "bhl_label": "Text",
+      "issue": 3,
+      "kind": "body",
+      "role": "plate_text",
+      "plate_num": null,
+      "graphics": []
+    },
+    "0153": {
+      "folio": "0153",
+      "pdf_page": 153,
+      "bhl_label": "Tafel 30",
+      "issue": 3,
+      "kind": "plate",
+      "role": "tissue_overlay",
+      "plate_num": 30,
+      "graphics": []
+    },
+    "0155": {
+      "folio": "0155",
+      "pdf_page": 155,
+      "bhl_label": "Tafel 30",
+      "issue": 3,
+      "kind": "plate",
+      "role": "main_plate",
+      "plate_num": 30,
+      "graphics": [
+        {
+          "id": "g1",
+          "file": "0155.g1.jpg",
+          "type": "plate",
+          "label": "Tafel 30",
+          "caption": "Kunstformen der Natur, Tafel 30 (Adolf Giltsch, 1899–1904)",
+          "publish_png": true,
+          "invert_png": false
+        }
+      ]
+    },
+    "0158": {
+      "folio": "0158",
+      "pdf_page": 158,
+      "bhl_label": "Text",
+      "issue": 3,
+      "kind": "frontmatter",
+      "role": "wrapper",
+      "plate_num": null,
+      "graphics": []
+    },
+    "0159": {
+      "folio": "0159",
+      "pdf_page": 159,
+      "bhl_label": "Issue Start, Title Page",
+      "issue": 4,
+      "kind": "frontmatter",
+      "role": "issue_cover",
+      "plate_num": null,
+      "graphics": []
+    },
+    "0161": {
+      "folio": "0161",
+      "pdf_page": 161,
+      "bhl_label": "Text",
+      "issue": 4,
+      "kind": "body",
+      "role": "plate_text",
+      "plate_num": null,
+      "graphics": []
+    },
+    "0162": {
+      "folio": "0162",
+      "pdf_page": 162,
+      "bhl_label": "Text",
+      "issue": 4,
+      "kind": "body",
+      "role": "plate_text",
+      "plate_num": null,
+      "graphics": []
+    },
+    "0163": {
+      "folio": "0163",
+      "pdf_page": 163,
+      "bhl_label": "Tafel 31",
+      "issue": 4,
+      "kind": "plate",
+      "role": "tissue_overlay",
+      "plate_num": 31,
+      "graphics": []
+    },
+    "0165": {
+      "folio": "0165",
+      "pdf_page": 165,
+      "bhl_label": "Tafel 31",
+      "issue": 4,
+      "kind": "plate",
+      "role": "main_plate",
+      "plate_num": 31,
+      "graphics": [
+        {
+          "id": "g1",
+          "file": "0165.g1.jpg",
+          "type": "plate",
+          "label": "Tafel 31",
+          "caption": "Kunstformen der Natur, Tafel 31 (Adolf Giltsch, 1899–1904)",
+          "publish_png": true,
+          "invert_png": false
+        }
+      ]
+    },
+    "0167": {
+      "folio": "0167",
+      "pdf_page": 167,
+      "bhl_label": "Text",
+      "issue": 4,
+      "kind": "body",
+      "role": "plate_text",
+      "plate_num": null,
+      "graphics": []
+    },
+    "0168": {
+      "folio": "0168",
+      "pdf_page": 168,
+      "bhl_label": "Text",
+      "issue": 4,
+      "kind": "body",
+      "role": "plate_text",
+      "plate_num": null,
+      "graphics": []
+    },
+    "0169": {
+      "folio": "0169",
+      "pdf_page": 169,
+      "bhl_label": "Tafel 32",
+      "issue": 4,
+      "kind": "plate",
+      "role": "main_plate",
+      "plate_num": 32,
+      "graphics": [
+        {
+          "id": "g1",
+          "file": "0169.g1.jpg",
+          "type": "plate",
+          "label": "Tafel 32",
+          "caption": "Kunstformen der Natur, Tafel 32 (Adolf Giltsch, 1899–1904)",
+          "publish_png": true,
+          "invert_png": false
+        }
+      ]
+    },
+    "0171": {
+      "folio": "0171",
+      "pdf_page": 171,
+      "bhl_label": "Text",
+      "issue": 4,
+      "kind": "body",
+      "role": "plate_text",
+      "plate_num": null,
+      "graphics": []
+    },
+    "0172": {
+      "folio": "0172",
+      "pdf_page": 172,
+      "bhl_label": "Text",
+      "issue": 4,
+      "kind": "body",
+      "role": "plate_text",
+      "plate_num": null,
+      "graphics": []
+    },
+    "0173": {
+      "folio": "0173",
+      "pdf_page": 173,
+      "bhl_label": "Tafel 33",
+      "issue": 4,
+      "kind": "plate",
+      "role": "tissue_overlay",
+      "plate_num": 33,
+      "graphics": []
+    },
+    "0175": {
+      "folio": "0175",
+      "pdf_page": 175,
+      "bhl_label": "Tafel 33",
+      "issue": 4,
+      "kind": "plate",
+      "role": "main_plate",
+      "plate_num": 33,
+      "graphics": [
+        {
+          "id": "g1",
+          "file": "0175.g1.jpg",
+          "type": "plate",
+          "label": "Tafel 33",
+          "caption": "Kunstformen der Natur, Tafel 33 (Adolf Giltsch, 1899–1904)",
+          "publish_png": true,
+          "invert_png": false
+        }
+      ]
+    },
+    "0177": {
+      "folio": "0177",
+      "pdf_page": 177,
+      "bhl_label": "Text",
+      "issue": 4,
+      "kind": "body",
+      "role": "plate_text",
+      "plate_num": null,
+      "graphics": []
+    },
+    "0178": {
+      "folio": "0178",
+      "pdf_page": 178,
+      "bhl_label": "Text",
+      "issue": 4,
+      "kind": "body",
+      "role": "plate_text",
+      "plate_num": null,
+      "graphics": []
+    },
+    "0179": {
+      "folio": "0179",
+      "pdf_page": 179,
+      "bhl_label": "Tafel 34",
+      "issue": 4,
+      "kind": "plate",
+      "role": "main_plate",
+      "plate_num": 34,
+      "graphics": [
+        {
+          "id": "g1",
+          "file": "0179.g1.jpg",
+          "type": "plate",
+          "label": "Tafel 34",
+          "caption": "Kunstformen der Natur, Tafel 34 (Adolf Giltsch, 1899–1904)",
+          "publish_png": true,
+          "invert_png": false
+        }
+      ]
+    },
+    "0181": {
+      "folio": "0181",
+      "pdf_page": 181,
+      "bhl_label": "Text",
+      "issue": 4,
+      "kind": "body",
+      "role": "plate_text",
+      "plate_num": null,
+      "graphics": []
+    },
+    "0182": {
+      "folio": "0182",
+      "pdf_page": 182,
+      "bhl_label": "Text",
+      "issue": 4,
+      "kind": "body",
+      "role": "plate_text",
+      "plate_num": null,
+      "graphics": []
+    },
+    "0183": {
+      "folio": "0183",
+      "pdf_page": 183,
+      "bhl_label": "Tafel 35",
+      "issue": 4,
+      "kind": "plate",
+      "role": "main_plate",
+      "plate_num": 35,
+      "graphics": [
+        {
+          "id": "g1",
+          "file": "0183.g1.jpg",
+          "type": "plate",
+          "label": "Tafel 35",
+          "caption": "Kunstformen der Natur, Tafel 35 (Adolf Giltsch, 1899–1904)",
+          "publish_png": true,
+          "invert_png": false
+        }
+      ]
+    },
+    "0185": {
+      "folio": "0185",
+      "pdf_page": 185,
+      "bhl_label": "Text",
+      "issue": 4,
+      "kind": "body",
+      "role": "plate_text",
+      "plate_num": null,
+      "graphics": []
+    },
+    "0186": {
+      "folio": "0186",
+      "pdf_page": 186,
+      "bhl_label": "Text",
+      "issue": 4,
+      "kind": "body",
+      "role": "plate_text",
+      "plate_num": null,
+      "graphics": []
+    },
+    "0187": {
+      "folio": "0187",
+      "pdf_page": 187,
+      "bhl_label": "Tafel 36",
+      "issue": 4,
+      "kind": "plate",
+      "role": "main_plate",
+      "plate_num": 36,
+      "graphics": [
+        {
+          "id": "g1",
+          "file": "0187.g1.jpg",
+          "type": "plate",
+          "label": "Tafel 36",
+          "caption": "Kunstformen der Natur, Tafel 36 (Adolf Giltsch, 1899–1904)",
+          "publish_png": true,
+          "invert_png": false
+        }
+      ]
+    },
+    "0189": {
+      "folio": "0189",
+      "pdf_page": 189,
+      "bhl_label": "Text",
+      "issue": 4,
+      "kind": "body",
+      "role": "plate_text",
+      "plate_num": null,
+      "graphics": []
+    },
+    "0190": {
+      "folio": "0190",
+      "pdf_page": 190,
+      "bhl_label": "Text",
+      "issue": 4,
+      "kind": "body",
+      "role": "plate_text",
+      "plate_num": null,
+      "graphics": []
+    },
+    "0191": {
+      "folio": "0191",
+      "pdf_page": 191,
+      "bhl_label": "Tafel 37",
+      "issue": 4,
+      "kind": "plate",
+      "role": "main_plate",
+      "plate_num": 37,
+      "graphics": [
+        {
+          "id": "g1",
+          "file": "0191.g1.jpg",
+          "type": "plate",
+          "label": "Tafel 37",
+          "caption": "Kunstformen der Natur, Tafel 37 (Adolf Giltsch, 1899–1904)",
+          "publish_png": true,
+          "invert_png": false
+        }
+      ]
+    },
+    "0193": {
+      "folio": "0193",
+      "pdf_page": 193,
+      "bhl_label": "Text",
+      "issue": 4,
+      "kind": "body",
+      "role": "plate_text",
+      "plate_num": null,
+      "graphics": []
+    },
+    "0194": {
+      "folio": "0194",
+      "pdf_page": 194,
+      "bhl_label": "Text",
+      "issue": 4,
+      "kind": "body",
+      "role": "plate_text",
+      "plate_num": null,
+      "graphics": []
+    },
+    "0195": {
+      "folio": "0195",
+      "pdf_page": 195,
+      "bhl_label": "Tafel 38",
+      "issue": 4,
+      "kind": "plate",
+      "role": "main_plate",
+      "plate_num": 38,
+      "graphics": [
+        {
+          "id": "g1",
+          "file": "0195.g1.jpg",
+          "type": "plate",
+          "label": "Tafel 38",
+          "caption": "Kunstformen der Natur, Tafel 38 (Adolf Giltsch, 1899–1904)",
+          "publish_png": true,
+          "invert_png": false
+        }
+      ]
+    },
+    "0197": {
+      "folio": "0197",
+      "pdf_page": 197,
+      "bhl_label": "Text",
+      "issue": 4,
+      "kind": "body",
+      "role": "plate_text",
+      "plate_num": null,
+      "graphics": []
+    },
+    "0198": {
+      "folio": "0198",
+      "pdf_page": 198,
+      "bhl_label": "Text",
+      "issue": 4,
+      "kind": "body",
+      "role": "plate_text",
+      "plate_num": null,
+      "graphics": []
+    },
+    "0199": {
+      "folio": "0199",
+      "pdf_page": 199,
+      "bhl_label": "Tafel 39",
+      "issue": 4,
+      "kind": "plate",
+      "role": "tissue_overlay",
+      "plate_num": 39,
+      "graphics": []
+    },
+    "0201": {
+      "folio": "0201",
+      "pdf_page": 201,
+      "bhl_label": "Tafel 39",
+      "issue": 4,
+      "kind": "plate",
+      "role": "main_plate",
+      "plate_num": 39,
+      "graphics": [
+        {
+          "id": "g1",
+          "file": "0201.g1.jpg",
+          "type": "plate",
+          "label": "Tafel 39",
+          "caption": "Kunstformen der Natur, Tafel 39 (Adolf Giltsch, 1899–1904)",
+          "publish_png": true,
+          "invert_png": false
+        }
+      ]
+    },
+    "0203": {
+      "folio": "0203",
+      "pdf_page": 203,
+      "bhl_label": "Text",
+      "issue": 4,
+      "kind": "body",
+      "role": "plate_text",
+      "plate_num": null,
+      "graphics": []
+    },
+    "0204": {
+      "folio": "0204",
+      "pdf_page": 204,
+      "bhl_label": "Text",
+      "issue": 4,
+      "kind": "body",
+      "role": "plate_text",
+      "plate_num": null,
+      "graphics": []
+    },
+    "0205": {
+      "folio": "0205",
+      "pdf_page": 205,
+      "bhl_label": "Tafel 40",
+      "issue": 4,
+      "kind": "plate",
+      "role": "main_plate",
+      "plate_num": 40,
+      "graphics": [
+        {
+          "id": "g1",
+          "file": "0205.g1.jpg",
+          "type": "plate",
+          "label": "Tafel 40",
+          "caption": "Kunstformen der Natur, Tafel 40 (Adolf Giltsch, 1899–1904)",
+          "publish_png": true,
+          "invert_png": false
+        }
+      ]
+    },
+    "0208": {
+      "folio": "0208",
+      "pdf_page": 208,
+      "bhl_label": "Illustration, Text",
+      "issue": 4,
+      "kind": "frontmatter",
+      "role": "wrapper",
+      "plate_num": null,
+      "graphics": []
+    },
+    "0209": {
+      "folio": "0209",
+      "pdf_page": 209,
+      "bhl_label": "Issue Start, Title Page",
+      "issue": 5,
+      "kind": "frontmatter",
+      "role": "issue_cover",
+      "plate_num": null,
+      "graphics": []
+    },
+    "0211": {
+      "folio": "0211",
+      "pdf_page": 211,
+      "bhl_label": "Table of Contents",
+      "issue": 5,
+      "kind": "frontmatter",
+      "role": "toc",
+      "plate_num": null,
+      "graphics": []
+    },
+    "0213": {
+      "folio": "0213",
+      "pdf_page": 213,
+      "bhl_label": "Text",
+      "issue": 5,
+      "kind": "body",
+      "role": "plate_text",
+      "plate_num": null,
+      "graphics": []
+    },
+    "0214": {
+      "folio": "0214",
+      "pdf_page": 214,
+      "bhl_label": "Text",
+      "issue": 5,
+      "kind": "body",
+      "role": "plate_text",
+      "plate_num": null,
+      "graphics": []
+    },
+    "0215": {
+      "folio": "0215",
+      "pdf_page": 215,
+      "bhl_label": "Tafel 41",
+      "issue": 5,
+      "kind": "plate",
+      "role": "tissue_overlay",
+      "plate_num": 41,
+      "graphics": []
+    },
+    "0217": {
+      "folio": "0217",
+      "pdf_page": 217,
+      "bhl_label": "Tafel 41",
+      "issue": 5,
+      "kind": "plate",
+      "role": "main_plate",
+      "plate_num": 41,
+      "graphics": [
+        {
+          "id": "g1",
+          "file": "0217.g1.jpg",
+          "type": "plate",
+          "label": "Tafel 41",
+          "caption": "Kunstformen der Natur, Tafel 41 (Adolf Giltsch, 1899–1904)",
+          "publish_png": true,
+          "invert_png": false
+        }
+      ]
+    },
+    "0219": {
+      "folio": "0219",
+      "pdf_page": 219,
+      "bhl_label": "Text",
+      "issue": 5,
+      "kind": "body",
+      "role": "plate_text",
+      "plate_num": null,
+      "graphics": []
+    },
+    "0220": {
+      "folio": "0220",
+      "pdf_page": 220,
+      "bhl_label": "Text",
+      "issue": 5,
+      "kind": "body",
+      "role": "plate_text",
+      "plate_num": null,
+      "graphics": []
+    },
+    "0221": {
+      "folio": "0221",
+      "pdf_page": 221,
+      "bhl_label": "Tafel 42",
+      "issue": 5,
+      "kind": "plate",
+      "role": "main_plate",
+      "plate_num": 42,
+      "graphics": [
+        {
+          "id": "g1",
+          "file": "0221.g1.jpg",
+          "type": "plate",
+          "label": "Tafel 42",
+          "caption": "Kunstformen der Natur, Tafel 42 (Adolf Giltsch, 1899–1904)",
+          "publish_png": true,
+          "invert_png": false
+        }
+      ]
+    },
+    "0223": {
+      "folio": "0223",
+      "pdf_page": 223,
+      "bhl_label": "Text",
+      "issue": 5,
+      "kind": "body",
+      "role": "plate_text",
+      "plate_num": null,
+      "graphics": []
+    },
+    "0224": {
+      "folio": "0224",
+      "pdf_page": 224,
+      "bhl_label": "Text",
+      "issue": 5,
+      "kind": "body",
+      "role": "plate_text",
+      "plate_num": null,
+      "graphics": []
+    },
+    "0225": {
+      "folio": "0225",
+      "pdf_page": 225,
+      "bhl_label": "Tafel 43",
+      "issue": 5,
+      "kind": "plate",
+      "role": "main_plate",
+      "plate_num": 43,
+      "graphics": [
+        {
+          "id": "g1",
+          "file": "0225.g1.jpg",
+          "type": "plate",
+          "label": "Tafel 43",
+          "caption": "Kunstformen der Natur, Tafel 43 (Adolf Giltsch, 1899–1904)",
+          "publish_png": true,
+          "invert_png": false
+        }
+      ]
+    },
+    "0227": {
+      "folio": "0227",
+      "pdf_page": 227,
+      "bhl_label": "Text",
+      "issue": 5,
+      "kind": "body",
+      "role": "plate_text",
+      "plate_num": null,
+      "graphics": []
+    },
+    "0228": {
+      "folio": "0228",
+      "pdf_page": 228,
+      "bhl_label": "Text",
+      "issue": 5,
+      "kind": "body",
+      "role": "plate_text",
+      "plate_num": null,
+      "graphics": []
+    },
+    "0229": {
+      "folio": "0229",
+      "pdf_page": 229,
+      "bhl_label": "Tafel 44",
+      "issue": 5,
+      "kind": "plate",
+      "role": "tissue_overlay",
+      "plate_num": 44,
+      "graphics": []
+    },
+    "0231": {
+      "folio": "0231",
+      "pdf_page": 231,
+      "bhl_label": "Tafel 44",
+      "issue": 5,
+      "kind": "plate",
+      "role": "main_plate",
+      "plate_num": 44,
+      "graphics": [
+        {
+          "id": "g1",
+          "file": "0231.g1.jpg",
+          "type": "plate",
+          "label": "Tafel 44",
+          "caption": "Kunstformen der Natur, Tafel 44 (Adolf Giltsch, 1899–1904)",
+          "publish_png": true,
+          "invert_png": false
+        }
+      ]
+    },
+    "0233": {
+      "folio": "0233",
+      "pdf_page": 233,
+      "bhl_label": "Text",
+      "issue": 5,
+      "kind": "body",
+      "role": "plate_text",
+      "plate_num": null,
+      "graphics": []
+    },
+    "0234": {
+      "folio": "0234",
+      "pdf_page": 234,
+      "bhl_label": "Text",
+      "issue": 5,
+      "kind": "body",
+      "role": "plate_text",
+      "plate_num": null,
+      "graphics": []
+    },
+    "0235": {
+      "folio": "0235",
+      "pdf_page": 235,
+      "bhl_label": "Tafel 45",
+      "issue": 5,
+      "kind": "plate",
+      "role": "main_plate",
+      "plate_num": 45,
+      "graphics": [
+        {
+          "id": "g1",
+          "file": "0235.g1.jpg",
+          "type": "plate",
+          "label": "Tafel 45",
+          "caption": "Kunstformen der Natur, Tafel 45 (Adolf Giltsch, 1899–1904)",
+          "publish_png": true,
+          "invert_png": false
+        }
+      ]
+    },
+    "0237": {
+      "folio": "0237",
+      "pdf_page": 237,
+      "bhl_label": "Text",
+      "issue": 5,
+      "kind": "body",
+      "role": "plate_text",
+      "plate_num": null,
+      "graphics": []
+    },
+    "0238": {
+      "folio": "0238",
+      "pdf_page": 238,
+      "bhl_label": "Text",
+      "issue": 5,
+      "kind": "body",
+      "role": "plate_text",
+      "plate_num": null,
+      "graphics": []
+    },
+    "0239": {
+      "folio": "0239",
+      "pdf_page": 239,
+      "bhl_label": "Tafel 46",
+      "issue": 5,
+      "kind": "plate",
+      "role": "main_plate",
+      "plate_num": 46,
+      "graphics": [
+        {
+          "id": "g1",
+          "file": "0239.g1.jpg",
+          "type": "plate",
+          "label": "Tafel 46",
+          "caption": "Kunstformen der Natur, Tafel 46 (Adolf Giltsch, 1899–1904)",
+          "publish_png": true,
+          "invert_png": false
+        }
+      ]
+    },
+    "0241": {
+      "folio": "0241",
+      "pdf_page": 241,
+      "bhl_label": "Text",
+      "issue": 5,
+      "kind": "body",
+      "role": "plate_text",
+      "plate_num": null,
+      "graphics": []
+    },
+    "0242": {
+      "folio": "0242",
+      "pdf_page": 242,
+      "bhl_label": "Text",
+      "issue": 5,
+      "kind": "body",
+      "role": "plate_text",
+      "plate_num": null,
+      "graphics": []
+    },
+    "0243": {
+      "folio": "0243",
+      "pdf_page": 243,
+      "bhl_label": "Tafel 47",
+      "issue": 5,
+      "kind": "plate",
+      "role": "tissue_overlay",
+      "plate_num": 47,
+      "graphics": []
+    },
+    "0245": {
+      "folio": "0245",
+      "pdf_page": 245,
+      "bhl_label": "Tafel 47",
+      "issue": 5,
+      "kind": "plate",
+      "role": "main_plate",
+      "plate_num": 47,
+      "graphics": [
+        {
+          "id": "g1",
+          "file": "0245.g1.jpg",
+          "type": "plate",
+          "label": "Tafel 47",
+          "caption": "Kunstformen der Natur, Tafel 47 (Adolf Giltsch, 1899–1904)",
+          "publish_png": true,
+          "invert_png": false
+        }
+      ]
+    },
+    "0247": {
+      "folio": "0247",
+      "pdf_page": 247,
+      "bhl_label": "Text",
+      "issue": 5,
+      "kind": "body",
+      "role": "plate_text",
+      "plate_num": null,
+      "graphics": []
+    },
+    "0248": {
+      "folio": "0248",
+      "pdf_page": 248,
+      "bhl_label": "Text",
+      "issue": 5,
+      "kind": "body",
+      "role": "plate_text",
+      "plate_num": null,
+      "graphics": []
+    },
+    "0249": {
+      "folio": "0249",
+      "pdf_page": 249,
+      "bhl_label": "Tafel 48",
+      "issue": 5,
+      "kind": "plate",
+      "role": "main_plate",
+      "plate_num": 48,
+      "graphics": [
+        {
+          "id": "g1",
+          "file": "0249.g1.jpg",
+          "type": "plate",
+          "label": "Tafel 48",
+          "caption": "Kunstformen der Natur, Tafel 48 (Adolf Giltsch, 1899–1904)",
+          "publish_png": true,
+          "invert_png": false
+        }
+      ]
+    },
+    "0251": {
+      "folio": "0251",
+      "pdf_page": 251,
+      "bhl_label": "Text",
+      "issue": 5,
+      "kind": "body",
+      "role": "plate_text",
+      "plate_num": null,
+      "graphics": []
+    },
+    "0252": {
+      "folio": "0252",
+      "pdf_page": 252,
+      "bhl_label": "Text",
+      "issue": 5,
+      "kind": "body",
+      "role": "plate_text",
+      "plate_num": null,
+      "graphics": []
+    },
+    "0253": {
+      "folio": "0253",
+      "pdf_page": 253,
+      "bhl_label": "Tafel 49",
+      "issue": 5,
+      "kind": "plate",
+      "role": "tissue_overlay",
+      "plate_num": 49,
+      "graphics": []
+    },
+    "0255": {
+      "folio": "0255",
+      "pdf_page": 255,
+      "bhl_label": "Tafel 49",
+      "issue": 5,
+      "kind": "plate",
+      "role": "main_plate",
+      "plate_num": 49,
+      "graphics": [
+        {
+          "id": "g1",
+          "file": "0255.g1.jpg",
+          "type": "plate",
+          "label": "Tafel 49",
+          "caption": "Kunstformen der Natur, Tafel 49 (Adolf Giltsch, 1899–1904)",
+          "publish_png": true,
+          "invert_png": false
+        }
+      ]
+    },
+    "0257": {
+      "folio": "0257",
+      "pdf_page": 257,
+      "bhl_label": "Text",
+      "issue": 5,
+      "kind": "body",
+      "role": "plate_text",
+      "plate_num": null,
+      "graphics": []
+    },
+    "0258": {
+      "folio": "0258",
+      "pdf_page": 258,
+      "bhl_label": "Text",
+      "issue": 5,
+      "kind": "body",
+      "role": "plate_text",
+      "plate_num": null,
+      "graphics": []
+    },
+    "0259": {
+      "folio": "0259",
+      "pdf_page": 259,
+      "bhl_label": "Tafel 50",
+      "issue": 5,
+      "kind": "plate",
+      "role": "tissue_overlay",
+      "plate_num": 50,
+      "graphics": []
+    },
+    "0261": {
+      "folio": "0261",
+      "pdf_page": 261,
+      "bhl_label": "Tafel 50",
+      "issue": 5,
+      "kind": "plate",
+      "role": "main_plate",
+      "plate_num": 50,
+      "graphics": [
+        {
+          "id": "g1",
+          "file": "0261.g1.jpg",
+          "type": "plate",
+          "label": "Tafel 50",
+          "caption": "Kunstformen der Natur, Tafel 50 (Adolf Giltsch, 1899–1904)",
+          "publish_png": true,
+          "invert_png": false
+        }
+      ]
+    },
+    "0264": {
+      "folio": "0264",
+      "pdf_page": 264,
+      "bhl_label": "Illustration, Text",
+      "issue": 5,
+      "kind": "frontmatter",
+      "role": "wrapper",
+      "plate_num": null,
+      "graphics": []
+    },
+    "0265": {
+      "folio": "0265",
+      "pdf_page": 265,
+      "bhl_label": "Issue Start, Title Page",
+      "issue": 6,
+      "kind": "frontmatter",
+      "role": "issue_cover",
+      "plate_num": null,
+      "graphics": []
+    },
+    "0267": {
+      "folio": "0267",
+      "pdf_page": 267,
+      "bhl_label": "Table of Contents",
+      "issue": 6,
+      "kind": "frontmatter",
+      "role": "toc",
+      "plate_num": null,
+      "graphics": []
+    },
+    "0269": {
+      "folio": "0269",
+      "pdf_page": 269,
+      "bhl_label": "Text",
+      "issue": 6,
+      "kind": "body",
+      "role": "plate_text",
+      "plate_num": null,
+      "graphics": []
+    },
+    "0270": {
+      "folio": "0270",
+      "pdf_page": 270,
+      "bhl_label": "Text",
+      "issue": 6,
+      "kind": "body",
+      "role": "plate_text",
+      "plate_num": null,
+      "graphics": []
+    },
+    "0271": {
+      "folio": "0271",
+      "pdf_page": 271,
+      "bhl_label": "Tafel 51",
+      "issue": 6,
+      "kind": "plate",
+      "role": "main_plate",
+      "plate_num": 51,
+      "graphics": [
+        {
+          "id": "g1",
+          "file": "0271.g1.jpg",
+          "type": "plate",
+          "label": "Tafel 51",
+          "caption": "Kunstformen der Natur, Tafel 51 (Adolf Giltsch, 1899–1904)",
+          "publish_png": true,
+          "invert_png": false
+        }
+      ]
+    },
+    "0273": {
+      "folio": "0273",
+      "pdf_page": 273,
+      "bhl_label": "Text",
+      "issue": 6,
+      "kind": "body",
+      "role": "plate_text",
+      "plate_num": null,
+      "graphics": []
+    },
+    "0274": {
+      "folio": "0274",
+      "pdf_page": 274,
+      "bhl_label": "Text",
+      "issue": 6,
+      "kind": "body",
+      "role": "plate_text",
+      "plate_num": null,
+      "graphics": []
+    },
+    "0275": {
+      "folio": "0275",
+      "pdf_page": 275,
+      "bhl_label": "Tafel 52",
+      "issue": 6,
+      "kind": "plate",
+      "role": "tissue_overlay",
+      "plate_num": 52,
+      "graphics": []
+    },
+    "0277": {
+      "folio": "0277",
+      "pdf_page": 277,
+      "bhl_label": "Tafel 52",
+      "issue": 6,
+      "kind": "plate",
+      "role": "main_plate",
+      "plate_num": 52,
+      "graphics": [
+        {
+          "id": "g1",
+          "file": "0277.g1.jpg",
+          "type": "plate",
+          "label": "Tafel 52",
+          "caption": "Kunstformen der Natur, Tafel 52 (Adolf Giltsch, 1899–1904)",
+          "publish_png": true,
+          "invert_png": false
+        }
+      ]
+    },
+    "0279": {
+      "folio": "0279",
+      "pdf_page": 279,
+      "bhl_label": "Text",
+      "issue": 6,
+      "kind": "body",
+      "role": "plate_text",
+      "plate_num": null,
+      "graphics": []
+    },
+    "0280": {
+      "folio": "0280",
+      "pdf_page": 280,
+      "bhl_label": "Text",
+      "issue": 6,
+      "kind": "body",
+      "role": "plate_text",
+      "plate_num": null,
+      "graphics": []
+    },
+    "0281": {
+      "folio": "0281",
+      "pdf_page": 281,
+      "bhl_label": "Tafel 53",
+      "issue": 6,
+      "kind": "plate",
+      "role": "tissue_overlay",
+      "plate_num": 53,
+      "graphics": []
+    },
+    "0283": {
+      "folio": "0283",
+      "pdf_page": 283,
+      "bhl_label": "Tafel 53",
+      "issue": 6,
+      "kind": "plate",
+      "role": "main_plate",
+      "plate_num": 53,
+      "graphics": [
+        {
+          "id": "g1",
+          "file": "0283.g1.jpg",
+          "type": "plate",
+          "label": "Tafel 53",
+          "caption": "Kunstformen der Natur, Tafel 53 (Adolf Giltsch, 1899–1904)",
+          "publish_png": true,
+          "invert_png": false
+        }
+      ]
+    },
+    "0285": {
+      "folio": "0285",
+      "pdf_page": 285,
+      "bhl_label": "Text",
+      "issue": 6,
+      "kind": "body",
+      "role": "plate_text",
+      "plate_num": null,
+      "graphics": []
+    },
+    "0286": {
+      "folio": "0286",
+      "pdf_page": 286,
+      "bhl_label": "Text",
+      "issue": 6,
+      "kind": "body",
+      "role": "plate_text",
+      "plate_num": null,
+      "graphics": []
+    },
+    "0287": {
+      "folio": "0287",
+      "pdf_page": 287,
+      "bhl_label": "Tafel 54",
+      "issue": 6,
+      "kind": "plate",
+      "role": "main_plate",
+      "plate_num": 54,
+      "graphics": [
+        {
+          "id": "g1",
+          "file": "0287.g1.jpg",
+          "type": "plate",
+          "label": "Tafel 54",
+          "caption": "Kunstformen der Natur, Tafel 54 (Adolf Giltsch, 1899–1904)",
+          "publish_png": true,
+          "invert_png": false
+        }
+      ]
+    },
+    "0289": {
+      "folio": "0289",
+      "pdf_page": 289,
+      "bhl_label": "Text",
+      "issue": 6,
+      "kind": "body",
+      "role": "plate_text",
+      "plate_num": null,
+      "graphics": []
+    },
+    "0290": {
+      "folio": "0290",
+      "pdf_page": 290,
+      "bhl_label": "Text",
+      "issue": 6,
+      "kind": "body",
+      "role": "plate_text",
+      "plate_num": null,
+      "graphics": []
+    },
+    "0291": {
+      "folio": "0291",
+      "pdf_page": 291,
+      "bhl_label": "Tafel 55",
+      "issue": 6,
+      "kind": "plate",
+      "role": "tissue_overlay",
+      "plate_num": 55,
+      "graphics": []
+    },
+    "0293": {
+      "folio": "0293",
+      "pdf_page": 293,
+      "bhl_label": "Tafel 55",
+      "issue": 6,
+      "kind": "plate",
+      "role": "main_plate",
+      "plate_num": 55,
+      "graphics": [
+        {
+          "id": "g1",
+          "file": "0293.g1.jpg",
+          "type": "plate",
+          "label": "Tafel 55",
+          "caption": "Kunstformen der Natur, Tafel 55 (Adolf Giltsch, 1899–1904)",
+          "publish_png": true,
+          "invert_png": false
+        }
+      ]
+    },
+    "0295": {
+      "folio": "0295",
+      "pdf_page": 295,
+      "bhl_label": "Text",
+      "issue": 6,
+      "kind": "body",
+      "role": "plate_text",
+      "plate_num": null,
+      "graphics": []
+    },
+    "0296": {
+      "folio": "0296",
+      "pdf_page": 296,
+      "bhl_label": "Text",
+      "issue": 6,
+      "kind": "body",
+      "role": "plate_text",
+      "plate_num": null,
+      "graphics": []
+    },
+    "0297": {
+      "folio": "0297",
+      "pdf_page": 297,
+      "bhl_label": "Tafel 56",
+      "issue": 6,
+      "kind": "plate",
+      "role": "main_plate",
+      "plate_num": 56,
+      "graphics": [
+        {
+          "id": "g1",
+          "file": "0297.g1.jpg",
+          "type": "plate",
+          "label": "Tafel 56",
+          "caption": "Kunstformen der Natur, Tafel 56 (Adolf Giltsch, 1899–1904)",
+          "publish_png": true,
+          "invert_png": false
+        }
+      ]
+    },
+    "0299": {
+      "folio": "0299",
+      "pdf_page": 299,
+      "bhl_label": "Text",
+      "issue": 6,
+      "kind": "body",
+      "role": "plate_text",
+      "plate_num": null,
+      "graphics": []
+    },
+    "0300": {
+      "folio": "0300",
+      "pdf_page": 300,
+      "bhl_label": "Text",
+      "issue": 6,
+      "kind": "body",
+      "role": "plate_text",
+      "plate_num": null,
+      "graphics": []
+    },
+    "0301": {
+      "folio": "0301",
+      "pdf_page": 301,
+      "bhl_label": "Tafel 57",
+      "issue": 6,
+      "kind": "plate",
+      "role": "tissue_overlay",
+      "plate_num": 57,
+      "graphics": []
+    },
+    "0303": {
+      "folio": "0303",
+      "pdf_page": 303,
+      "bhl_label": "Tafel 57",
+      "issue": 6,
+      "kind": "plate",
+      "role": "main_plate",
+      "plate_num": 57,
+      "graphics": [
+        {
+          "id": "g1",
+          "file": "0303.g1.jpg",
+          "type": "plate",
+          "label": "Tafel 57",
+          "caption": "Kunstformen der Natur, Tafel 57 (Adolf Giltsch, 1899–1904)",
+          "publish_png": true,
+          "invert_png": false
+        }
+      ]
+    },
+    "0305": {
+      "folio": "0305",
+      "pdf_page": 305,
+      "bhl_label": "Text",
+      "issue": 6,
+      "kind": "body",
+      "role": "plate_text",
+      "plate_num": null,
+      "graphics": []
+    },
+    "0306": {
+      "folio": "0306",
+      "pdf_page": 306,
+      "bhl_label": "Text",
+      "issue": 6,
+      "kind": "body",
+      "role": "plate_text",
+      "plate_num": null,
+      "graphics": []
+    },
+    "0307": {
+      "folio": "0307",
+      "pdf_page": 307,
+      "bhl_label": "Tafel 58",
+      "issue": 6,
+      "kind": "plate",
+      "role": "tissue_overlay",
+      "plate_num": 58,
+      "graphics": []
+    },
+    "0309": {
+      "folio": "0309",
+      "pdf_page": 309,
+      "bhl_label": "Tafel 58",
+      "issue": 6,
+      "kind": "plate",
+      "role": "main_plate",
+      "plate_num": 58,
+      "graphics": [
+        {
+          "id": "g1",
+          "file": "0309.g1.jpg",
+          "type": "plate",
+          "label": "Tafel 58",
+          "caption": "Kunstformen der Natur, Tafel 58 (Adolf Giltsch, 1899–1904)",
+          "publish_png": true,
+          "invert_png": false
+        }
+      ]
+    },
+    "0311": {
+      "folio": "0311",
+      "pdf_page": 311,
+      "bhl_label": "Text",
+      "issue": 6,
+      "kind": "body",
+      "role": "plate_text",
+      "plate_num": null,
+      "graphics": []
+    },
+    "0312": {
+      "folio": "0312",
+      "pdf_page": 312,
+      "bhl_label": "Text",
+      "issue": 6,
+      "kind": "body",
+      "role": "plate_text",
+      "plate_num": null,
+      "graphics": []
+    },
+    "0313": {
+      "folio": "0313",
+      "pdf_page": 313,
+      "bhl_label": "Tafel 59",
+      "issue": 6,
+      "kind": "plate",
+      "role": "main_plate",
+      "plate_num": 59,
+      "graphics": [
+        {
+          "id": "g1",
+          "file": "0313.g1.jpg",
+          "type": "plate",
+          "label": "Tafel 59",
+          "caption": "Kunstformen der Natur, Tafel 59 (Adolf Giltsch, 1899–1904)",
+          "publish_png": true,
+          "invert_png": false
+        }
+      ]
+    },
+    "0315": {
+      "folio": "0315",
+      "pdf_page": 315,
+      "bhl_label": "Text",
+      "issue": 6,
+      "kind": "body",
+      "role": "plate_text",
+      "plate_num": null,
+      "graphics": []
+    },
+    "0316": {
+      "folio": "0316",
+      "pdf_page": 316,
+      "bhl_label": "Text",
+      "issue": 6,
+      "kind": "body",
+      "role": "plate_text",
+      "plate_num": null,
+      "graphics": []
+    },
+    "0317": {
+      "folio": "0317",
+      "pdf_page": 317,
+      "bhl_label": "Tafel 60",
+      "issue": 6,
+      "kind": "plate",
+      "role": "tissue_overlay",
+      "plate_num": 60,
+      "graphics": []
+    },
+    "0319": {
+      "folio": "0319",
+      "pdf_page": 319,
+      "bhl_label": "Tafel 60",
+      "issue": 6,
+      "kind": "plate",
+      "role": "main_plate",
+      "plate_num": 60,
+      "graphics": [
+        {
+          "id": "g1",
+          "file": "0319.g1.jpg",
+          "type": "plate",
+          "label": "Tafel 60",
+          "caption": "Kunstformen der Natur, Tafel 60 (Adolf Giltsch, 1899–1904)",
+          "publish_png": true,
+          "invert_png": false
+        }
+      ]
+    },
+    "0322": {
+      "folio": "0322",
+      "pdf_page": 322,
+      "bhl_label": "Illustration, Text",
+      "issue": 6,
+      "kind": "frontmatter",
+      "role": "wrapper",
+      "plate_num": null,
+      "graphics": []
+    },
+    "0323": {
+      "folio": "0323",
+      "pdf_page": 323,
+      "bhl_label": "Issue Start, Title Page",
+      "issue": 7,
+      "kind": "frontmatter",
+      "role": "issue_cover",
+      "plate_num": null,
+      "graphics": []
+    },
+    "0325": {
+      "folio": "0325",
+      "pdf_page": 325,
+      "bhl_label": "Table of Contents",
+      "issue": 7,
+      "kind": "frontmatter",
+      "role": "toc",
+      "plate_num": null,
+      "graphics": []
+    },
+    "0327": {
+      "folio": "0327",
+      "pdf_page": 327,
+      "bhl_label": "Text",
+      "issue": 7,
+      "kind": "body",
+      "role": "plate_text",
+      "plate_num": null,
+      "graphics": []
+    },
+    "0328": {
+      "folio": "0328",
+      "pdf_page": 328,
+      "bhl_label": "Text",
+      "issue": 7,
+      "kind": "body",
+      "role": "plate_text",
+      "plate_num": null,
+      "graphics": []
+    },
+    "0329": {
+      "folio": "0329",
+      "pdf_page": 329,
+      "bhl_label": "Tafel 61",
+      "issue": 7,
+      "kind": "plate",
+      "role": "tissue_overlay",
+      "plate_num": 61,
+      "graphics": []
+    },
+    "0331": {
+      "folio": "0331",
+      "pdf_page": 331,
+      "bhl_label": "Tafel 61",
+      "issue": 7,
+      "kind": "plate",
+      "role": "main_plate",
+      "plate_num": 61,
+      "graphics": [
+        {
+          "id": "g1",
+          "file": "0331.g1.jpg",
+          "type": "plate",
+          "label": "Tafel 61",
+          "caption": "Kunstformen der Natur, Tafel 61 (Adolf Giltsch, 1899–1904)",
+          "publish_png": true,
+          "invert_png": false
+        }
+      ]
+    },
+    "0333": {
+      "folio": "0333",
+      "pdf_page": 333,
+      "bhl_label": "Text",
+      "issue": 7,
+      "kind": "body",
+      "role": "plate_text",
+      "plate_num": null,
+      "graphics": []
+    },
+    "0334": {
+      "folio": "0334",
+      "pdf_page": 334,
+      "bhl_label": "Text",
+      "issue": 7,
+      "kind": "body",
+      "role": "plate_text",
+      "plate_num": null,
+      "graphics": []
+    },
+    "0335": {
+      "folio": "0335",
+      "pdf_page": 335,
+      "bhl_label": "Tafel 62",
+      "issue": 7,
+      "kind": "plate",
+      "role": "main_plate",
+      "plate_num": 62,
+      "graphics": [
+        {
+          "id": "g1",
+          "file": "0335.g1.jpg",
+          "type": "plate",
+          "label": "Tafel 62",
+          "caption": "Kunstformen der Natur, Tafel 62 (Adolf Giltsch, 1899–1904)",
+          "publish_png": true,
+          "invert_png": false
+        }
+      ]
+    },
+    "0337": {
+      "folio": "0337",
+      "pdf_page": 337,
+      "bhl_label": "Text",
+      "issue": 7,
+      "kind": "body",
+      "role": "plate_text",
+      "plate_num": null,
+      "graphics": []
+    },
+    "0338": {
+      "folio": "0338",
+      "pdf_page": 338,
+      "bhl_label": "Text",
+      "issue": 7,
+      "kind": "body",
+      "role": "plate_text",
+      "plate_num": null,
+      "graphics": []
+    },
+    "0339": {
+      "folio": "0339",
+      "pdf_page": 339,
+      "bhl_label": "Tafel 63",
+      "issue": 7,
+      "kind": "plate",
+      "role": "main_plate",
+      "plate_num": 63,
+      "graphics": [
+        {
+          "id": "g1",
+          "file": "0339.g1.jpg",
+          "type": "plate",
+          "label": "Tafel 63",
+          "caption": "Kunstformen der Natur, Tafel 63 (Adolf Giltsch, 1899–1904)",
+          "publish_png": true,
+          "invert_png": false
+        }
+      ]
+    },
+    "0341": {
+      "folio": "0341",
+      "pdf_page": 341,
+      "bhl_label": "Text",
+      "issue": 7,
+      "kind": "body",
+      "role": "plate_text",
+      "plate_num": null,
+      "graphics": []
+    },
+    "0342": {
+      "folio": "0342",
+      "pdf_page": 342,
+      "bhl_label": "Text",
+      "issue": 7,
+      "kind": "body",
+      "role": "plate_text",
+      "plate_num": null,
+      "graphics": []
+    },
+    "0343": {
+      "folio": "0343",
+      "pdf_page": 343,
+      "bhl_label": "Tafel 64",
+      "issue": 7,
+      "kind": "plate",
+      "role": "main_plate",
+      "plate_num": 64,
+      "graphics": [
+        {
+          "id": "g1",
+          "file": "0343.g1.jpg",
+          "type": "plate",
+          "label": "Tafel 64",
+          "caption": "Kunstformen der Natur, Tafel 64 (Adolf Giltsch, 1899–1904)",
+          "publish_png": true,
+          "invert_png": false
+        }
+      ]
+    },
+    "0345": {
+      "folio": "0345",
+      "pdf_page": 345,
+      "bhl_label": "Text",
+      "issue": 7,
+      "kind": "body",
+      "role": "plate_text",
+      "plate_num": null,
+      "graphics": []
+    },
+    "0346": {
+      "folio": "0346",
+      "pdf_page": 346,
+      "bhl_label": "Text",
+      "issue": 7,
+      "kind": "body",
+      "role": "plate_text",
+      "plate_num": null,
+      "graphics": []
+    },
+    "0347": {
+      "folio": "0347",
+      "pdf_page": 347,
+      "bhl_label": "Tafel 65",
+      "issue": 7,
+      "kind": "plate",
+      "role": "main_plate",
+      "plate_num": 65,
+      "graphics": [
+        {
+          "id": "g1",
+          "file": "0347.g1.jpg",
+          "type": "plate",
+          "label": "Tafel 65",
+          "caption": "Kunstformen der Natur, Tafel 65 (Adolf Giltsch, 1899–1904)",
+          "publish_png": true,
+          "invert_png": false
+        }
+      ]
+    },
+    "0349": {
+      "folio": "0349",
+      "pdf_page": 349,
+      "bhl_label": "Text",
+      "issue": 7,
+      "kind": "body",
+      "role": "plate_text",
+      "plate_num": null,
+      "graphics": []
+    },
+    "0350": {
+      "folio": "0350",
+      "pdf_page": 350,
+      "bhl_label": "Text",
+      "issue": 7,
+      "kind": "body",
+      "role": "plate_text",
+      "plate_num": null,
+      "graphics": []
+    },
+    "0351": {
+      "folio": "0351",
+      "pdf_page": 351,
+      "bhl_label": "Tafel 66",
+      "issue": 7,
+      "kind": "plate",
+      "role": "main_plate",
+      "plate_num": 66,
+      "graphics": [
+        {
+          "id": "g1",
+          "file": "0351.g1.jpg",
+          "type": "plate",
+          "label": "Tafel 66",
+          "caption": "Kunstformen der Natur, Tafel 66 (Adolf Giltsch, 1899–1904)",
+          "publish_png": true,
+          "invert_png": false
+        }
+      ]
+    },
+    "0353": {
+      "folio": "0353",
+      "pdf_page": 353,
+      "bhl_label": "Text",
+      "issue": 7,
+      "kind": "body",
+      "role": "plate_text",
+      "plate_num": null,
+      "graphics": []
+    },
+    "0354": {
+      "folio": "0354",
+      "pdf_page": 354,
+      "bhl_label": "Text",
+      "issue": 7,
+      "kind": "body",
+      "role": "plate_text",
+      "plate_num": null,
+      "graphics": []
+    },
+    "0355": {
+      "folio": "0355",
+      "pdf_page": 355,
+      "bhl_label": "Tafel 67",
+      "issue": 7,
+      "kind": "plate",
+      "role": "main_plate",
+      "plate_num": 67,
+      "graphics": [
+        {
+          "id": "g1",
+          "file": "0355.g1.jpg",
+          "type": "plate",
+          "label": "Tafel 67",
+          "caption": "Kunstformen der Natur, Tafel 67 (Adolf Giltsch, 1899–1904)",
+          "publish_png": true,
+          "invert_png": false
+        }
+      ]
+    },
+    "0357": {
+      "folio": "0357",
+      "pdf_page": 357,
+      "bhl_label": "Text",
+      "issue": 7,
+      "kind": "body",
+      "role": "plate_text",
+      "plate_num": null,
+      "graphics": []
+    },
+    "0358": {
+      "folio": "0358",
+      "pdf_page": 358,
+      "bhl_label": "Text",
+      "issue": 7,
+      "kind": "body",
+      "role": "plate_text",
+      "plate_num": null,
+      "graphics": []
+    },
+    "0359": {
+      "folio": "0359",
+      "pdf_page": 359,
+      "bhl_label": "Tafel 68",
+      "issue": 7,
+      "kind": "plate",
+      "role": "main_plate",
+      "plate_num": 68,
+      "graphics": [
+        {
+          "id": "g1",
+          "file": "0359.g1.jpg",
+          "type": "plate",
+          "label": "Tafel 68",
+          "caption": "Kunstformen der Natur, Tafel 68 (Adolf Giltsch, 1899–1904)",
+          "publish_png": true,
+          "invert_png": false
+        }
+      ]
+    },
+    "0361": {
+      "folio": "0361",
+      "pdf_page": 361,
+      "bhl_label": "Text",
+      "issue": 7,
+      "kind": "body",
+      "role": "plate_text",
+      "plate_num": null,
+      "graphics": []
+    },
+    "0362": {
+      "folio": "0362",
+      "pdf_page": 362,
+      "bhl_label": "Text",
+      "issue": 7,
+      "kind": "body",
+      "role": "plate_text",
+      "plate_num": null,
+      "graphics": []
+    },
+    "0363": {
+      "folio": "0363",
+      "pdf_page": 363,
+      "bhl_label": "Tafel 69",
+      "issue": 7,
+      "kind": "plate",
+      "role": "tissue_overlay",
+      "plate_num": 69,
+      "graphics": []
+    },
+    "0365": {
+      "folio": "0365",
+      "pdf_page": 365,
+      "bhl_label": "Tafel 69",
+      "issue": 7,
+      "kind": "plate",
+      "role": "main_plate",
+      "plate_num": 69,
+      "graphics": [
+        {
+          "id": "g1",
+          "file": "0365.g1.jpg",
+          "type": "plate",
+          "label": "Tafel 69",
+          "caption": "Kunstformen der Natur, Tafel 69 (Adolf Giltsch, 1899–1904)",
+          "publish_png": true,
+          "invert_png": false
+        }
+      ]
+    },
+    "0367": {
+      "folio": "0367",
+      "pdf_page": 367,
+      "bhl_label": "Text",
+      "issue": 7,
+      "kind": "body",
+      "role": "plate_text",
+      "plate_num": null,
+      "graphics": []
+    },
+    "0368": {
+      "folio": "0368",
+      "pdf_page": 368,
+      "bhl_label": "Text",
+      "issue": 7,
+      "kind": "body",
+      "role": "plate_text",
+      "plate_num": null,
+      "graphics": []
+    },
+    "0369": {
+      "folio": "0369",
+      "pdf_page": 369,
+      "bhl_label": "Tafel 70",
+      "issue": 7,
+      "kind": "plate",
+      "role": "main_plate",
+      "plate_num": 70,
+      "graphics": [
+        {
+          "id": "g1",
+          "file": "0369.g1.jpg",
+          "type": "plate",
+          "label": "Tafel 70",
+          "caption": "Kunstformen der Natur, Tafel 70 (Adolf Giltsch, 1899–1904)",
+          "publish_png": true,
+          "invert_png": false
+        }
+      ]
+    },
+    "0372": {
+      "folio": "0372",
+      "pdf_page": 372,
+      "bhl_label": "Illustration, Text",
+      "issue": 7,
+      "kind": "frontmatter",
+      "role": "wrapper",
+      "plate_num": null,
+      "graphics": []
+    },
+    "0373": {
+      "folio": "0373",
+      "pdf_page": 373,
+      "bhl_label": "Issue Start, Title Page",
+      "issue": 8,
+      "kind": "frontmatter",
+      "role": "issue_cover",
+      "plate_num": null,
+      "graphics": []
+    },
+    "0375": {
+      "folio": "0375",
+      "pdf_page": 375,
+      "bhl_label": "Table of Contents",
+      "issue": 8,
+      "kind": "frontmatter",
+      "role": "toc",
+      "plate_num": null,
+      "graphics": []
+    },
+    "0377": {
+      "folio": "0377",
+      "pdf_page": 377,
+      "bhl_label": "Text",
+      "issue": 8,
+      "kind": "body",
+      "role": "plate_text",
+      "plate_num": null,
+      "graphics": []
+    },
+    "0378": {
+      "folio": "0378",
+      "pdf_page": 378,
+      "bhl_label": "Text",
+      "issue": 8,
+      "kind": "body",
+      "role": "plate_text",
+      "plate_num": null,
+      "graphics": []
+    },
+    "0379": {
+      "folio": "0379",
+      "pdf_page": 379,
+      "bhl_label": "Tafel 71",
+      "issue": 8,
+      "kind": "plate",
+      "role": "main_plate",
+      "plate_num": 71,
+      "graphics": [
+        {
+          "id": "g1",
+          "file": "0379.g1.jpg",
+          "type": "plate",
+          "label": "Tafel 71",
+          "caption": "Kunstformen der Natur, Tafel 71 (Adolf Giltsch, 1899–1904)",
+          "publish_png": true,
+          "invert_png": false
+        }
+      ]
+    },
+    "0381": {
+      "folio": "0381",
+      "pdf_page": 381,
+      "bhl_label": "Text",
+      "issue": 8,
+      "kind": "body",
+      "role": "plate_text",
+      "plate_num": null,
+      "graphics": []
+    },
+    "0382": {
+      "folio": "0382",
+      "pdf_page": 382,
+      "bhl_label": "Text",
+      "issue": 8,
+      "kind": "body",
+      "role": "plate_text",
+      "plate_num": null,
+      "graphics": []
+    },
+    "0383": {
+      "folio": "0383",
+      "pdf_page": 383,
+      "bhl_label": "Tafel 72",
+      "issue": 8,
+      "kind": "plate",
+      "role": "tissue_overlay",
+      "plate_num": 72,
+      "graphics": []
+    },
+    "0385": {
+      "folio": "0385",
+      "pdf_page": 385,
+      "bhl_label": "Tafel 72",
+      "issue": 8,
+      "kind": "plate",
+      "role": "main_plate",
+      "plate_num": 72,
+      "graphics": [
+        {
+          "id": "g1",
+          "file": "0385.g1.jpg",
+          "type": "plate",
+          "label": "Tafel 72",
+          "caption": "Kunstformen der Natur, Tafel 72 (Adolf Giltsch, 1899–1904)",
+          "publish_png": true,
+          "invert_png": false
+        }
+      ]
+    },
+    "0387": {
+      "folio": "0387",
+      "pdf_page": 387,
+      "bhl_label": "Text",
+      "issue": 8,
+      "kind": "body",
+      "role": "plate_text",
+      "plate_num": null,
+      "graphics": []
+    },
+    "0388": {
+      "folio": "0388",
+      "pdf_page": 388,
+      "bhl_label": "Text",
+      "issue": 8,
+      "kind": "body",
+      "role": "plate_text",
+      "plate_num": null,
+      "graphics": []
+    },
+    "0389": {
+      "folio": "0389",
+      "pdf_page": 389,
+      "bhl_label": "Tafel 73",
+      "issue": 8,
+      "kind": "plate",
+      "role": "main_plate",
+      "plate_num": 73,
+      "graphics": [
+        {
+          "id": "g1",
+          "file": "0389.g1.jpg",
+          "type": "plate",
+          "label": "Tafel 73",
+          "caption": "Kunstformen der Natur, Tafel 73 (Adolf Giltsch, 1899–1904)",
+          "publish_png": true,
+          "invert_png": false
+        }
+      ]
+    },
+    "0391": {
+      "folio": "0391",
+      "pdf_page": 391,
+      "bhl_label": "Text",
+      "issue": 8,
+      "kind": "body",
+      "role": "plate_text",
+      "plate_num": null,
+      "graphics": []
+    },
+    "0392": {
+      "folio": "0392",
+      "pdf_page": 392,
+      "bhl_label": "Text",
+      "issue": 8,
+      "kind": "body",
+      "role": "plate_text",
+      "plate_num": null,
+      "graphics": []
+    },
+    "0393": {
+      "folio": "0393",
+      "pdf_page": 393,
+      "bhl_label": "Tafel 74",
+      "issue": 8,
+      "kind": "plate",
+      "role": "tissue_overlay",
+      "plate_num": 74,
+      "graphics": []
+    },
+    "0395": {
+      "folio": "0395",
+      "pdf_page": 395,
+      "bhl_label": "Tafel 74",
+      "issue": 8,
+      "kind": "plate",
+      "role": "main_plate",
+      "plate_num": 74,
+      "graphics": [
+        {
+          "id": "g1",
+          "file": "0395.g1.jpg",
+          "type": "plate",
+          "label": "Tafel 74",
+          "caption": "Kunstformen der Natur, Tafel 74 (Adolf Giltsch, 1899–1904)",
+          "publish_png": true,
+          "invert_png": false
+        }
+      ]
+    },
+    "0397": {
+      "folio": "0397",
+      "pdf_page": 397,
+      "bhl_label": "Text",
+      "issue": 8,
+      "kind": "body",
+      "role": "plate_text",
+      "plate_num": null,
+      "graphics": []
+    },
+    "0398": {
+      "folio": "0398",
+      "pdf_page": 398,
+      "bhl_label": "Text",
+      "issue": 8,
+      "kind": "body",
+      "role": "plate_text",
+      "plate_num": null,
+      "graphics": []
+    },
+    "0399": {
+      "folio": "0399",
+      "pdf_page": 399,
+      "bhl_label": "Tafel 75",
+      "issue": 8,
+      "kind": "plate",
+      "role": "tissue_overlay",
+      "plate_num": 75,
+      "graphics": []
+    },
+    "0401": {
+      "folio": "0401",
+      "pdf_page": 401,
+      "bhl_label": "Tafel 75",
+      "issue": 8,
+      "kind": "plate",
+      "role": "main_plate",
+      "plate_num": 75,
+      "graphics": [
+        {
+          "id": "g1",
+          "file": "0401.g1.jpg",
+          "type": "plate",
+          "label": "Tafel 75",
+          "caption": "Kunstformen der Natur, Tafel 75 (Adolf Giltsch, 1899–1904)",
+          "publish_png": true,
+          "invert_png": false
+        }
+      ]
+    },
+    "0403": {
+      "folio": "0403",
+      "pdf_page": 403,
+      "bhl_label": "Text",
+      "issue": 8,
+      "kind": "body",
+      "role": "plate_text",
+      "plate_num": null,
+      "graphics": []
+    },
+    "0404": {
+      "folio": "0404",
+      "pdf_page": 404,
+      "bhl_label": "Text",
+      "issue": 8,
+      "kind": "body",
+      "role": "plate_text",
+      "plate_num": null,
+      "graphics": []
+    },
+    "0405": {
+      "folio": "0405",
+      "pdf_page": 405,
+      "bhl_label": "Tafel 76",
+      "issue": 8,
+      "kind": "plate",
+      "role": "main_plate",
+      "plate_num": 76,
+      "graphics": [
+        {
+          "id": "g1",
+          "file": "0405.g1.jpg",
+          "type": "plate",
+          "label": "Tafel 76",
+          "caption": "Kunstformen der Natur, Tafel 76 (Adolf Giltsch, 1899–1904)",
+          "publish_png": true,
+          "invert_png": false
+        }
+      ]
+    },
+    "0407": {
+      "folio": "0407",
+      "pdf_page": 407,
+      "bhl_label": "Text",
+      "issue": 8,
+      "kind": "body",
+      "role": "plate_text",
+      "plate_num": null,
+      "graphics": []
+    },
+    "0408": {
+      "folio": "0408",
+      "pdf_page": 408,
+      "bhl_label": "Text",
+      "issue": 8,
+      "kind": "body",
+      "role": "plate_text",
+      "plate_num": null,
+      "graphics": []
+    },
+    "0409": {
+      "folio": "0409",
+      "pdf_page": 409,
+      "bhl_label": "Tafel 77",
+      "issue": 8,
+      "kind": "plate",
+      "role": "main_plate",
+      "plate_num": 77,
+      "graphics": [
+        {
+          "id": "g1",
+          "file": "0409.g1.jpg",
+          "type": "plate",
+          "label": "Tafel 77",
+          "caption": "Kunstformen der Natur, Tafel 77 (Adolf Giltsch, 1899–1904)",
+          "publish_png": true,
+          "invert_png": false
+        }
+      ]
+    },
+    "0411": {
+      "folio": "0411",
+      "pdf_page": 411,
+      "bhl_label": "Text",
+      "issue": 8,
+      "kind": "body",
+      "role": "plate_text",
+      "plate_num": null,
+      "graphics": []
+    },
+    "0412": {
+      "folio": "0412",
+      "pdf_page": 412,
+      "bhl_label": "Text",
+      "issue": 8,
+      "kind": "body",
+      "role": "plate_text",
+      "plate_num": null,
+      "graphics": []
+    },
+    "0413": {
+      "folio": "0413",
+      "pdf_page": 413,
+      "bhl_label": "Tafel 78",
+      "issue": 8,
+      "kind": "plate",
+      "role": "main_plate",
+      "plate_num": 78,
+      "graphics": [
+        {
+          "id": "g1",
+          "file": "0413.g1.jpg",
+          "type": "plate",
+          "label": "Tafel 78",
+          "caption": "Kunstformen der Natur, Tafel 78 (Adolf Giltsch, 1899–1904)",
+          "publish_png": true,
+          "invert_png": false
+        }
+      ]
+    },
+    "0415": {
+      "folio": "0415",
+      "pdf_page": 415,
+      "bhl_label": "Text",
+      "issue": 8,
+      "kind": "body",
+      "role": "plate_text",
+      "plate_num": null,
+      "graphics": []
+    },
+    "0416": {
+      "folio": "0416",
+      "pdf_page": 416,
+      "bhl_label": "Text",
+      "issue": 8,
+      "kind": "body",
+      "role": "plate_text",
+      "plate_num": null,
+      "graphics": []
+    },
+    "0417": {
+      "folio": "0417",
+      "pdf_page": 417,
+      "bhl_label": "Tafel 79",
+      "issue": 8,
+      "kind": "plate",
+      "role": "main_plate",
+      "plate_num": 79,
+      "graphics": [
+        {
+          "id": "g1",
+          "file": "0417.g1.jpg",
+          "type": "plate",
+          "label": "Tafel 79",
+          "caption": "Kunstformen der Natur, Tafel 79 (Adolf Giltsch, 1899–1904)",
+          "publish_png": true,
+          "invert_png": false
+        }
+      ]
+    },
+    "0419": {
+      "folio": "0419",
+      "pdf_page": 419,
+      "bhl_label": "Text",
+      "issue": 8,
+      "kind": "body",
+      "role": "plate_text",
+      "plate_num": null,
+      "graphics": []
+    },
+    "0420": {
+      "folio": "0420",
+      "pdf_page": 420,
+      "bhl_label": "Text",
+      "issue": 8,
+      "kind": "body",
+      "role": "plate_text",
+      "plate_num": null,
+      "graphics": []
+    },
+    "0421": {
+      "folio": "0421",
+      "pdf_page": 421,
+      "bhl_label": "Tafel 80",
+      "issue": 8,
+      "kind": "plate",
+      "role": "tissue_overlay",
+      "plate_num": 80,
+      "graphics": []
+    },
+    "0423": {
+      "folio": "0423",
+      "pdf_page": 423,
+      "bhl_label": "Tafel 80",
+      "issue": 8,
+      "kind": "plate",
+      "role": "main_plate",
+      "plate_num": 80,
+      "graphics": [
+        {
+          "id": "g1",
+          "file": "0423.g1.jpg",
+          "type": "plate",
+          "label": "Tafel 80",
+          "caption": "Kunstformen der Natur, Tafel 80 (Adolf Giltsch, 1899–1904)",
+          "publish_png": true,
+          "invert_png": false
+        }
+      ]
+    },
+    "0426": {
+      "folio": "0426",
+      "pdf_page": 426,
+      "bhl_label": "Illustration, Text",
+      "issue": 8,
+      "kind": "frontmatter",
+      "role": "wrapper",
+      "plate_num": null,
+      "graphics": []
+    },
+    "0427": {
+      "folio": "0427",
+      "pdf_page": 427,
+      "bhl_label": "Issue Start, Title Page",
+      "issue": 9,
+      "kind": "frontmatter",
+      "role": "issue_cover",
+      "plate_num": null,
+      "graphics": []
+    },
+    "0429": {
+      "folio": "0429",
+      "pdf_page": 429,
+      "bhl_label": "Table of Contents",
+      "issue": 9,
+      "kind": "frontmatter",
+      "role": "toc",
+      "plate_num": null,
+      "graphics": []
+    },
+    "0431": {
+      "folio": "0431",
+      "pdf_page": 431,
+      "bhl_label": "Text",
+      "issue": 9,
+      "kind": "body",
+      "role": "plate_text",
+      "plate_num": null,
+      "graphics": []
+    },
+    "0432": {
+      "folio": "0432",
+      "pdf_page": 432,
+      "bhl_label": "Text",
+      "issue": 9,
+      "kind": "body",
+      "role": "plate_text",
+      "plate_num": null,
+      "graphics": []
+    },
+    "0433": {
+      "folio": "0433",
+      "pdf_page": 433,
+      "bhl_label": "Tafel 81",
+      "issue": 9,
+      "kind": "plate",
+      "role": "tissue_overlay",
+      "plate_num": 81,
+      "graphics": []
+    },
+    "0435": {
+      "folio": "0435",
+      "pdf_page": 435,
+      "bhl_label": "Tafel 81",
+      "issue": 9,
+      "kind": "plate",
+      "role": "main_plate",
+      "plate_num": 81,
+      "graphics": [
+        {
+          "id": "g1",
+          "file": "0435.g1.jpg",
+          "type": "plate",
+          "label": "Tafel 81",
+          "caption": "Kunstformen der Natur, Tafel 81 (Adolf Giltsch, 1899–1904)",
+          "publish_png": true,
+          "invert_png": false
+        }
+      ]
+    },
+    "0437": {
+      "folio": "0437",
+      "pdf_page": 437,
+      "bhl_label": "Text",
+      "issue": 9,
+      "kind": "body",
+      "role": "plate_text",
+      "plate_num": null,
+      "graphics": []
+    },
+    "0438": {
+      "folio": "0438",
+      "pdf_page": 438,
+      "bhl_label": "Text",
+      "issue": 9,
+      "kind": "body",
+      "role": "plate_text",
+      "plate_num": null,
+      "graphics": []
+    },
+    "0439": {
+      "folio": "0439",
+      "pdf_page": 439,
+      "bhl_label": "Tafel 82",
+      "issue": 9,
+      "kind": "plate",
+      "role": "main_plate",
+      "plate_num": 82,
+      "graphics": [
+        {
+          "id": "g1",
+          "file": "0439.g1.jpg",
+          "type": "plate",
+          "label": "Tafel 82",
+          "caption": "Kunstformen der Natur, Tafel 82 (Adolf Giltsch, 1899–1904)",
+          "publish_png": true,
+          "invert_png": false
+        }
+      ]
+    },
+    "0441": {
+      "folio": "0441",
+      "pdf_page": 441,
+      "bhl_label": "Text",
+      "issue": 9,
+      "kind": "body",
+      "role": "plate_text",
+      "plate_num": null,
+      "graphics": []
+    },
+    "0442": {
+      "folio": "0442",
+      "pdf_page": 442,
+      "bhl_label": "Text",
+      "issue": 9,
+      "kind": "body",
+      "role": "plate_text",
+      "plate_num": null,
+      "graphics": []
+    },
+    "0443": {
+      "folio": "0443",
+      "pdf_page": 443,
+      "bhl_label": "Tafel 83",
+      "issue": 9,
+      "kind": "plate",
+      "role": "tissue_overlay",
+      "plate_num": 83,
+      "graphics": []
+    },
+    "0445": {
+      "folio": "0445",
+      "pdf_page": 445,
+      "bhl_label": "Tafel 83",
+      "issue": 9,
+      "kind": "plate",
+      "role": "main_plate",
+      "plate_num": 83,
+      "graphics": [
+        {
+          "id": "g1",
+          "file": "0445.g1.jpg",
+          "type": "plate",
+          "label": "Tafel 83",
+          "caption": "Kunstformen der Natur, Tafel 83 (Adolf Giltsch, 1899–1904)",
+          "publish_png": true,
+          "invert_png": false
+        }
+      ]
+    },
+    "0447": {
+      "folio": "0447",
+      "pdf_page": 447,
+      "bhl_label": "Text",
+      "issue": 9,
+      "kind": "body",
+      "role": "plate_text",
+      "plate_num": null,
+      "graphics": []
+    },
+    "0448": {
+      "folio": "0448",
+      "pdf_page": 448,
+      "bhl_label": "Text",
+      "issue": 9,
+      "kind": "body",
+      "role": "plate_text",
+      "plate_num": null,
+      "graphics": []
+    },
+    "0449": {
+      "folio": "0449",
+      "pdf_page": 449,
+      "bhl_label": "Tafel 84",
+      "issue": 9,
+      "kind": "plate",
+      "role": "tissue_overlay",
+      "plate_num": 84,
+      "graphics": []
+    },
+    "0451": {
+      "folio": "0451",
+      "pdf_page": 451,
+      "bhl_label": "Tafel 84",
+      "issue": 9,
+      "kind": "plate",
+      "role": "main_plate",
+      "plate_num": 84,
+      "graphics": [
+        {
+          "id": "g1",
+          "file": "0451.g1.jpg",
+          "type": "plate",
+          "label": "Tafel 84",
+          "caption": "Kunstformen der Natur, Tafel 84 (Adolf Giltsch, 1899–1904)",
+          "publish_png": true,
+          "invert_png": false
+        }
+      ]
+    },
+    "0453": {
+      "folio": "0453",
+      "pdf_page": 453,
+      "bhl_label": "Text",
+      "issue": 9,
+      "kind": "body",
+      "role": "plate_text",
+      "plate_num": null,
+      "graphics": []
+    },
+    "0454": {
+      "folio": "0454",
+      "pdf_page": 454,
+      "bhl_label": "Text",
+      "issue": 9,
+      "kind": "body",
+      "role": "plate_text",
+      "plate_num": null,
+      "graphics": []
+    },
+    "0455": {
+      "folio": "0455",
+      "pdf_page": 455,
+      "bhl_label": "Tafel 85",
+      "issue": 9,
+      "kind": "plate",
+      "role": "tissue_overlay",
+      "plate_num": 85,
+      "graphics": []
+    },
+    "0457": {
+      "folio": "0457",
+      "pdf_page": 457,
+      "bhl_label": "Tafel 85",
+      "issue": 9,
+      "kind": "plate",
+      "role": "main_plate",
+      "plate_num": 85,
+      "graphics": [
+        {
+          "id": "g1",
+          "file": "0457.g1.jpg",
+          "type": "plate",
+          "label": "Tafel 85",
+          "caption": "Kunstformen der Natur, Tafel 85 (Adolf Giltsch, 1899–1904)",
+          "publish_png": true,
+          "invert_png": false
+        }
+      ]
+    },
+    "0459": {
+      "folio": "0459",
+      "pdf_page": 459,
+      "bhl_label": "Text",
+      "issue": 9,
+      "kind": "body",
+      "role": "plate_text",
+      "plate_num": null,
+      "graphics": []
+    },
+    "0460": {
+      "folio": "0460",
+      "pdf_page": 460,
+      "bhl_label": "Text",
+      "issue": 9,
+      "kind": "body",
+      "role": "plate_text",
+      "plate_num": null,
+      "graphics": []
+    },
+    "0461": {
+      "folio": "0461",
+      "pdf_page": 461,
+      "bhl_label": "Tafel 86",
+      "issue": 9,
+      "kind": "plate",
+      "role": "main_plate",
+      "plate_num": 86,
+      "graphics": [
+        {
+          "id": "g1",
+          "file": "0461.g1.jpg",
+          "type": "plate",
+          "label": "Tafel 86",
+          "caption": "Kunstformen der Natur, Tafel 86 (Adolf Giltsch, 1899–1904)",
+          "publish_png": true,
+          "invert_png": false
+        }
+      ]
+    },
+    "0463": {
+      "folio": "0463",
+      "pdf_page": 463,
+      "bhl_label": "Text",
+      "issue": 9,
+      "kind": "body",
+      "role": "plate_text",
+      "plate_num": null,
+      "graphics": []
+    },
+    "0464": {
+      "folio": "0464",
+      "pdf_page": 464,
+      "bhl_label": "Text",
+      "issue": 9,
+      "kind": "body",
+      "role": "plate_text",
+      "plate_num": null,
+      "graphics": []
+    },
+    "0465": {
+      "folio": "0465",
+      "pdf_page": 465,
+      "bhl_label": "Tafel 87",
+      "issue": 9,
+      "kind": "plate",
+      "role": "tissue_overlay",
+      "plate_num": 87,
+      "graphics": []
+    },
+    "0467": {
+      "folio": "0467",
+      "pdf_page": 467,
+      "bhl_label": "Tafel 87",
+      "issue": 9,
+      "kind": "plate",
+      "role": "main_plate",
+      "plate_num": 87,
+      "graphics": [
+        {
+          "id": "g1",
+          "file": "0467.g1.jpg",
+          "type": "plate",
+          "label": "Tafel 87",
+          "caption": "Kunstformen der Natur, Tafel 87 (Adolf Giltsch, 1899–1904)",
+          "publish_png": true,
+          "invert_png": false
+        }
+      ]
+    },
+    "0469": {
+      "folio": "0469",
+      "pdf_page": 469,
+      "bhl_label": "Text",
+      "issue": 9,
+      "kind": "body",
+      "role": "plate_text",
+      "plate_num": null,
+      "graphics": []
+    },
+    "0470": {
+      "folio": "0470",
+      "pdf_page": 470,
+      "bhl_label": "Text",
+      "issue": 9,
+      "kind": "body",
+      "role": "plate_text",
+      "plate_num": null,
+      "graphics": []
+    },
+    "0471": {
+      "folio": "0471",
+      "pdf_page": 471,
+      "bhl_label": "Tafel 88",
+      "issue": 9,
+      "kind": "plate",
+      "role": "main_plate",
+      "plate_num": 88,
+      "graphics": [
+        {
+          "id": "g1",
+          "file": "0471.g1.jpg",
+          "type": "plate",
+          "label": "Tafel 88",
+          "caption": "Kunstformen der Natur, Tafel 88 (Adolf Giltsch, 1899–1904)",
+          "publish_png": true,
+          "invert_png": false
+        }
+      ]
+    },
+    "0473": {
+      "folio": "0473",
+      "pdf_page": 473,
+      "bhl_label": "Text",
+      "issue": 9,
+      "kind": "body",
+      "role": "plate_text",
+      "plate_num": null,
+      "graphics": []
+    },
+    "0474": {
+      "folio": "0474",
+      "pdf_page": 474,
+      "bhl_label": "Text",
+      "issue": 9,
+      "kind": "body",
+      "role": "plate_text",
+      "plate_num": null,
+      "graphics": []
+    },
+    "0475": {
+      "folio": "0475",
+      "pdf_page": 475,
+      "bhl_label": "Tafel 89",
+      "issue": 9,
+      "kind": "plate",
+      "role": "main_plate",
+      "plate_num": 89,
+      "graphics": [
+        {
+          "id": "g1",
+          "file": "0475.g1.jpg",
+          "type": "plate",
+          "label": "Tafel 89",
+          "caption": "Kunstformen der Natur, Tafel 89 (Adolf Giltsch, 1899–1904)",
+          "publish_png": true,
+          "invert_png": false
+        }
+      ]
+    },
+    "0477": {
+      "folio": "0477",
+      "pdf_page": 477,
+      "bhl_label": "Text",
+      "issue": 9,
+      "kind": "body",
+      "role": "plate_text",
+      "plate_num": null,
+      "graphics": []
+    },
+    "0478": {
+      "folio": "0478",
+      "pdf_page": 478,
+      "bhl_label": "Text",
+      "issue": 9,
+      "kind": "body",
+      "role": "plate_text",
+      "plate_num": null,
+      "graphics": []
+    },
+    "0479": {
+      "folio": "0479",
+      "pdf_page": 479,
+      "bhl_label": "Tafel 90",
+      "issue": 9,
+      "kind": "plate",
+      "role": "tissue_overlay",
+      "plate_num": 90,
+      "graphics": []
+    },
+    "0481": {
+      "folio": "0481",
+      "pdf_page": 481,
+      "bhl_label": "Tafel 90",
+      "issue": 9,
+      "kind": "plate",
+      "role": "main_plate",
+      "plate_num": 90,
+      "graphics": [
+        {
+          "id": "g1",
+          "file": "0481.g1.jpg",
+          "type": "plate",
+          "label": "Tafel 90",
+          "caption": "Kunstformen der Natur, Tafel 90 (Adolf Giltsch, 1899–1904)",
+          "publish_png": true,
+          "invert_png": false
+        }
+      ]
+    },
+    "0484": {
+      "folio": "0484",
+      "pdf_page": 484,
+      "bhl_label": "Illustration, Text",
+      "issue": 9,
+      "kind": "frontmatter",
+      "role": "wrapper",
+      "plate_num": null,
+      "graphics": []
+    },
+    "0485": {
+      "folio": "0485",
+      "pdf_page": 485,
+      "bhl_label": "Issue Start, Title Page",
+      "issue": 10,
+      "kind": "frontmatter",
+      "role": "issue_cover",
+      "plate_num": null,
+      "graphics": []
+    },
+    "0487": {
+      "folio": "0487",
+      "pdf_page": 487,
+      "bhl_label": "Table of Contents",
+      "issue": 10,
+      "kind": "frontmatter",
+      "role": "toc",
+      "plate_num": null,
+      "graphics": []
+    },
+    "0489": {
+      "folio": "0489",
+      "pdf_page": 489,
+      "bhl_label": "Text",
+      "issue": 10,
+      "kind": "body",
+      "role": "plate_text",
+      "plate_num": null,
+      "graphics": []
+    },
+    "0490": {
+      "folio": "0490",
+      "pdf_page": 490,
+      "bhl_label": "Text",
+      "issue": 10,
+      "kind": "body",
+      "role": "plate_text",
+      "plate_num": null,
+      "graphics": []
+    },
+    "0491": {
+      "folio": "0491",
+      "pdf_page": 491,
+      "bhl_label": "Tafel 91",
+      "issue": 10,
+      "kind": "plate",
+      "role": "tissue_overlay",
+      "plate_num": 91,
+      "graphics": []
+    },
+    "0492": {
+      "folio": "0492",
+      "pdf_page": 492,
+      "bhl_label": "Blank, Text",
+      "issue": 10,
+      "kind": "body",
+      "role": "plate_text",
+      "plate_num": null,
+      "graphics": []
+    },
+    "0493": {
+      "folio": "0493",
+      "pdf_page": 493,
+      "bhl_label": "Tafel 91",
+      "issue": 10,
+      "kind": "plate",
+      "role": "main_plate",
+      "plate_num": 91,
+      "graphics": [
+        {
+          "id": "g1",
+          "file": "0493.g1.jpg",
+          "type": "plate",
+          "label": "Tafel 91",
+          "caption": "Kunstformen der Natur, Tafel 91 (Adolf Giltsch, 1899–1904)",
+          "publish_png": true,
+          "invert_png": false
+        }
+      ]
+    },
+    "0495": {
+      "folio": "0495",
+      "pdf_page": 495,
+      "bhl_label": "Text",
+      "issue": 10,
+      "kind": "body",
+      "role": "plate_text",
+      "plate_num": null,
+      "graphics": []
+    },
+    "0496": {
+      "folio": "0496",
+      "pdf_page": 496,
+      "bhl_label": "Text",
+      "issue": 10,
+      "kind": "body",
+      "role": "plate_text",
+      "plate_num": null,
+      "graphics": []
+    },
+    "0497": {
+      "folio": "0497",
+      "pdf_page": 497,
+      "bhl_label": "Tafel 92",
+      "issue": 10,
+      "kind": "plate",
+      "role": "main_plate",
+      "plate_num": 92,
+      "graphics": [
+        {
+          "id": "g1",
+          "file": "0497.g1.jpg",
+          "type": "plate",
+          "label": "Tafel 92",
+          "caption": "Kunstformen der Natur, Tafel 92 (Adolf Giltsch, 1899–1904)",
+          "publish_png": true,
+          "invert_png": false
+        }
+      ]
+    },
+    "0499": {
+      "folio": "0499",
+      "pdf_page": 499,
+      "bhl_label": "Text",
+      "issue": 10,
+      "kind": "body",
+      "role": "plate_text",
+      "plate_num": null,
+      "graphics": []
+    },
+    "0500": {
+      "folio": "0500",
+      "pdf_page": 500,
+      "bhl_label": "Text",
+      "issue": 10,
+      "kind": "body",
+      "role": "plate_text",
+      "plate_num": null,
+      "graphics": []
+    },
+    "0501": {
+      "folio": "0501",
+      "pdf_page": 501,
+      "bhl_label": "Tafel 93",
+      "issue": 10,
+      "kind": "plate",
+      "role": "tissue_overlay",
+      "plate_num": 93,
+      "graphics": []
+    },
+    "0503": {
+      "folio": "0503",
+      "pdf_page": 503,
+      "bhl_label": "Tafel 93",
+      "issue": 10,
+      "kind": "plate",
+      "role": "main_plate",
+      "plate_num": 93,
+      "graphics": [
+        {
+          "id": "g1",
+          "file": "0503.g1.jpg",
+          "type": "plate",
+          "label": "Tafel 93",
+          "caption": "Kunstformen der Natur, Tafel 93 (Adolf Giltsch, 1899–1904)",
+          "publish_png": true,
+          "invert_png": false
+        }
+      ]
+    },
+    "0505": {
+      "folio": "0505",
+      "pdf_page": 505,
+      "bhl_label": "Text",
+      "issue": 10,
+      "kind": "body",
+      "role": "plate_text",
+      "plate_num": null,
+      "graphics": []
+    },
+    "0506": {
+      "folio": "0506",
+      "pdf_page": 506,
+      "bhl_label": "Text",
+      "issue": 10,
+      "kind": "body",
+      "role": "plate_text",
+      "plate_num": null,
+      "graphics": []
+    },
+    "0507": {
+      "folio": "0507",
+      "pdf_page": 507,
+      "bhl_label": "Tafel 94",
+      "issue": 10,
+      "kind": "plate",
+      "role": "main_plate",
+      "plate_num": 94,
+      "graphics": [
+        {
+          "id": "g1",
+          "file": "0507.g1.jpg",
+          "type": "plate",
+          "label": "Tafel 94",
+          "caption": "Kunstformen der Natur, Tafel 94 (Adolf Giltsch, 1899–1904)",
+          "publish_png": true,
+          "invert_png": false
+        }
+      ]
+    },
+    "0509": {
+      "folio": "0509",
+      "pdf_page": 509,
+      "bhl_label": "Text",
+      "issue": 10,
+      "kind": "body",
+      "role": "plate_text",
+      "plate_num": null,
+      "graphics": []
+    },
+    "0510": {
+      "folio": "0510",
+      "pdf_page": 510,
+      "bhl_label": "Text",
+      "issue": 10,
+      "kind": "body",
+      "role": "plate_text",
+      "plate_num": null,
+      "graphics": []
+    },
+    "0511": {
+      "folio": "0511",
+      "pdf_page": 511,
+      "bhl_label": "Tafel 95",
+      "issue": 10,
+      "kind": "plate",
+      "role": "tissue_overlay",
+      "plate_num": 95,
+      "graphics": []
+    },
+    "0513": {
+      "folio": "0513",
+      "pdf_page": 513,
+      "bhl_label": "Tafel 95",
+      "issue": 10,
+      "kind": "plate",
+      "role": "main_plate",
+      "plate_num": 95,
+      "graphics": [
+        {
+          "id": "g1",
+          "file": "0513.g1.jpg",
+          "type": "plate",
+          "label": "Tafel 95",
+          "caption": "Kunstformen der Natur, Tafel 95 (Adolf Giltsch, 1899–1904)",
+          "publish_png": true,
+          "invert_png": false
+        }
+      ]
+    },
+    "0515": {
+      "folio": "0515",
+      "pdf_page": 515,
+      "bhl_label": "Text",
+      "issue": 10,
+      "kind": "body",
+      "role": "plate_text",
+      "plate_num": null,
+      "graphics": []
+    },
+    "0516": {
+      "folio": "0516",
+      "pdf_page": 516,
+      "bhl_label": "Text",
+      "issue": 10,
+      "kind": "body",
+      "role": "plate_text",
+      "plate_num": null,
+      "graphics": []
+    },
+    "0517": {
+      "folio": "0517",
+      "pdf_page": 517,
+      "bhl_label": "Tafel 96",
+      "issue": 10,
+      "kind": "plate",
+      "role": "main_plate",
+      "plate_num": 96,
+      "graphics": [
+        {
+          "id": "g1",
+          "file": "0517.g1.jpg",
+          "type": "plate",
+          "label": "Tafel 96",
+          "caption": "Kunstformen der Natur, Tafel 96 (Adolf Giltsch, 1899–1904)",
+          "publish_png": true,
+          "invert_png": false
+        }
+      ]
+    },
+    "0519": {
+      "folio": "0519",
+      "pdf_page": 519,
+      "bhl_label": "Text",
+      "issue": 10,
+      "kind": "body",
+      "role": "plate_text",
+      "plate_num": null,
+      "graphics": []
+    },
+    "0520": {
+      "folio": "0520",
+      "pdf_page": 520,
+      "bhl_label": "Text",
+      "issue": 10,
+      "kind": "body",
+      "role": "plate_text",
+      "plate_num": null,
+      "graphics": []
+    },
+    "0521": {
+      "folio": "0521",
+      "pdf_page": 521,
+      "bhl_label": "Tafel 97",
+      "issue": 10,
+      "kind": "plate",
+      "role": "tissue_overlay",
+      "plate_num": 97,
+      "graphics": []
+    },
+    "0523": {
+      "folio": "0523",
+      "pdf_page": 523,
+      "bhl_label": "Tafel 97",
+      "issue": 10,
+      "kind": "plate",
+      "role": "main_plate",
+      "plate_num": 97,
+      "graphics": [
+        {
+          "id": "g1",
+          "file": "0523.g1.jpg",
+          "type": "plate",
+          "label": "Tafel 97",
+          "caption": "Kunstformen der Natur, Tafel 97 (Adolf Giltsch, 1899–1904)",
+          "publish_png": true,
+          "invert_png": false
+        }
+      ]
+    },
+    "0525": {
+      "folio": "0525",
+      "pdf_page": 525,
+      "bhl_label": "Text",
+      "issue": 10,
+      "kind": "body",
+      "role": "plate_text",
+      "plate_num": null,
+      "graphics": []
+    },
+    "0526": {
+      "folio": "0526",
+      "pdf_page": 526,
+      "bhl_label": "Text",
+      "issue": 10,
+      "kind": "body",
+      "role": "plate_text",
+      "plate_num": null,
+      "graphics": []
+    },
+    "0527": {
+      "folio": "0527",
+      "pdf_page": 527,
+      "bhl_label": "Tafel 98",
+      "issue": 10,
+      "kind": "plate",
+      "role": "main_plate",
+      "plate_num": 98,
+      "graphics": [
+        {
+          "id": "g1",
+          "file": "0527.g1.jpg",
+          "type": "plate",
+          "label": "Tafel 98",
+          "caption": "Kunstformen der Natur, Tafel 98 (Adolf Giltsch, 1899–1904)",
+          "publish_png": true,
+          "invert_png": false
+        }
+      ]
+    },
+    "0529": {
+      "folio": "0529",
+      "pdf_page": 529,
+      "bhl_label": "Text",
+      "issue": 10,
+      "kind": "body",
+      "role": "plate_text",
+      "plate_num": null,
+      "graphics": []
+    },
+    "0530": {
+      "folio": "0530",
+      "pdf_page": 530,
+      "bhl_label": "Text",
+      "issue": 10,
+      "kind": "body",
+      "role": "plate_text",
+      "plate_num": null,
+      "graphics": []
+    },
+    "0531": {
+      "folio": "0531",
+      "pdf_page": 531,
+      "bhl_label": "Tafel 99",
+      "issue": 10,
+      "kind": "plate",
+      "role": "main_plate",
+      "plate_num": 99,
+      "graphics": [
+        {
+          "id": "g1",
+          "file": "0531.g1.jpg",
+          "type": "plate",
+          "label": "Tafel 99",
+          "caption": "Kunstformen der Natur, Tafel 99 (Adolf Giltsch, 1899–1904)",
+          "publish_png": true,
+          "invert_png": false
+        }
+      ]
+    },
+    "0533": {
+      "folio": "0533",
+      "pdf_page": 533,
+      "bhl_label": "Text",
+      "issue": 10,
+      "kind": "body",
+      "role": "plate_text",
+      "plate_num": null,
+      "graphics": []
+    },
+    "0534": {
+      "folio": "0534",
+      "pdf_page": 534,
+      "bhl_label": "Text",
+      "issue": 10,
+      "kind": "body",
+      "role": "plate_text",
+      "plate_num": null,
+      "graphics": []
+    },
+    "0535": {
+      "folio": "0535",
+      "pdf_page": 535,
+      "bhl_label": "Tafel 100",
+      "issue": 10,
+      "kind": "plate",
+      "role": "main_plate",
+      "plate_num": 100,
+      "graphics": [
+        {
+          "id": "g1",
+          "file": "0535.g1.jpg",
+          "type": "plate",
+          "label": "Tafel 100",
+          "caption": "Kunstformen der Natur, Tafel 100 (Adolf Giltsch, 1899–1904)",
+          "publish_png": true,
+          "invert_png": false
+        }
+      ]
+    },
+    "0538": {
+      "folio": "0538",
+      "pdf_page": 538,
+      "bhl_label": "Illustration, Text",
+      "issue": 10,
+      "kind": "frontmatter",
+      "role": "wrapper",
+      "plate_num": null,
+      "graphics": []
+    },
+    "0539": {
+      "folio": "0539",
+      "pdf_page": 539,
+      "bhl_label": "Issue Start, Title Page",
+      "issue": 11,
+      "kind": "cover",
+      "role": "issue_cover",
+      "plate_num": null,
+      "graphics": [
+        {
+          "id": "g1",
+          "file": "0539.g1.jpg",
+          "type": "plate",
+          "label": "Elfte Lieferung — Supplement Cover (1904)",
+          "caption": "Kunstformen der Natur, Elfte Lieferung (Supplement-Heft, 1904)",
+          "publish_png": true,
+          "invert_png": false
+        }
+      ]
+    },
+    "0541": {
+      "folio": "0541",
+      "pdf_page": 541,
+      "bhl_label": "Page [1]",
+      "issue": 11,
+      "kind": "body",
+      "role": "supplement",
+      "plate_num": null,
+      "graphics": []
+    },
+    "0542": {
+      "folio": "0542",
+      "pdf_page": 542,
+      "bhl_label": "Page [2]",
+      "issue": 11,
+      "kind": "body",
+      "role": "supplement",
+      "plate_num": null,
+      "graphics": []
+    },
+    "0543": {
+      "folio": "0543",
+      "pdf_page": 543,
+      "bhl_label": "Page 3",
+      "issue": 11,
+      "kind": "body",
+      "role": "supplement",
+      "plate_num": null,
+      "graphics": []
+    },
+    "0544": {
+      "folio": "0544",
+      "pdf_page": 544,
+      "bhl_label": "Page 4",
+      "issue": 11,
+      "kind": "body",
+      "role": "supplement",
+      "plate_num": null,
+      "graphics": []
+    },
+    "0545": {
+      "folio": "0545",
+      "pdf_page": 545,
+      "bhl_label": "Page 5",
+      "issue": 11,
+      "kind": "body",
+      "role": "supplement",
+      "plate_num": null,
+      "graphics": []
+    },
+    "0546": {
+      "folio": "0546",
+      "pdf_page": 546,
+      "bhl_label": "Page 6",
+      "issue": 11,
+      "kind": "body",
+      "role": "supplement",
+      "plate_num": null,
+      "graphics": []
+    },
+    "0547": {
+      "folio": "0547",
+      "pdf_page": 547,
+      "bhl_label": "Page 7",
+      "issue": 11,
+      "kind": "body",
+      "role": "supplement",
+      "plate_num": null,
+      "graphics": []
+    },
+    "0548": {
+      "folio": "0548",
+      "pdf_page": 548,
+      "bhl_label": "Page 8",
+      "issue": 11,
+      "kind": "body",
+      "role": "supplement",
+      "plate_num": null,
+      "graphics": []
+    },
+    "0549": {
+      "folio": "0549",
+      "pdf_page": 549,
+      "bhl_label": "Page 9",
+      "issue": 11,
+      "kind": "body",
+      "role": "supplement",
+      "plate_num": null,
+      "graphics": []
+    },
+    "0550": {
+      "folio": "0550",
+      "pdf_page": 550,
+      "bhl_label": "Page 10",
+      "issue": 11,
+      "kind": "body",
+      "role": "supplement",
+      "plate_num": null,
+      "graphics": []
+    },
+    "0551": {
+      "folio": "0551",
+      "pdf_page": 551,
+      "bhl_label": "Page 11",
+      "issue": 11,
+      "kind": "body",
+      "role": "supplement",
+      "plate_num": null,
+      "graphics": []
+    },
+    "0552": {
+      "folio": "0552",
+      "pdf_page": 552,
+      "bhl_label": "Page 12",
+      "issue": 11,
+      "kind": "body",
+      "role": "supplement",
+      "plate_num": null,
+      "graphics": []
+    },
+    "0553": {
+      "folio": "0553",
+      "pdf_page": 553,
+      "bhl_label": "Page 13",
+      "issue": 11,
+      "kind": "body",
+      "role": "supplement",
+      "plate_num": null,
+      "graphics": []
+    },
+    "0554": {
+      "folio": "0554",
+      "pdf_page": 554,
+      "bhl_label": "Page 14",
+      "issue": 11,
+      "kind": "body",
+      "role": "supplement",
+      "plate_num": null,
+      "graphics": []
+    },
+    "0555": {
+      "folio": "0555",
+      "pdf_page": 555,
+      "bhl_label": "Page 15",
+      "issue": 11,
+      "kind": "body",
+      "role": "supplement",
+      "plate_num": null,
+      "graphics": []
+    },
+    "0556": {
+      "folio": "0556",
+      "pdf_page": 556,
+      "bhl_label": "Page 16",
+      "issue": 11,
+      "kind": "body",
+      "role": "supplement",
+      "plate_num": null,
+      "graphics": []
+    },
+    "0557": {
+      "folio": "0557",
+      "pdf_page": 557,
+      "bhl_label": "Page 17",
+      "issue": 11,
+      "kind": "body",
+      "role": "supplement",
+      "plate_num": null,
+      "graphics": []
+    },
+    "0558": {
+      "folio": "0558",
+      "pdf_page": 558,
+      "bhl_label": "Page 18",
+      "issue": 11,
+      "kind": "body",
+      "role": "supplement",
+      "plate_num": null,
+      "graphics": []
+    },
+    "0559": {
+      "folio": "0559",
+      "pdf_page": 559,
+      "bhl_label": "Page 19",
+      "issue": 11,
+      "kind": "body",
+      "role": "supplement",
+      "plate_num": null,
+      "graphics": []
+    },
+    "0560": {
+      "folio": "0560",
+      "pdf_page": 560,
+      "bhl_label": "Page 20",
+      "issue": 11,
+      "kind": "body",
+      "role": "supplement",
+      "plate_num": null,
+      "graphics": []
+    },
+    "0561": {
+      "folio": "0561",
+      "pdf_page": 561,
+      "bhl_label": "Page 21",
+      "issue": 11,
+      "kind": "body",
+      "role": "supplement",
+      "plate_num": null,
+      "graphics": []
+    },
+    "0562": {
+      "folio": "0562",
+      "pdf_page": 562,
+      "bhl_label": "Page 22",
+      "issue": 11,
+      "kind": "body",
+      "role": "supplement",
+      "plate_num": null,
+      "graphics": []
+    },
+    "0563": {
+      "folio": "0563",
+      "pdf_page": 563,
+      "bhl_label": "Page 23",
+      "issue": 11,
+      "kind": "body",
+      "role": "supplement",
+      "plate_num": null,
+      "graphics": []
+    },
+    "0564": {
+      "folio": "0564",
+      "pdf_page": 564,
+      "bhl_label": "Page 24",
+      "issue": 11,
+      "kind": "body",
+      "role": "supplement",
+      "plate_num": null,
+      "graphics": []
+    },
+    "0565": {
+      "folio": "0565",
+      "pdf_page": 565,
+      "bhl_label": "Page 25",
+      "issue": 11,
+      "kind": "body",
+      "role": "supplement",
+      "plate_num": null,
+      "graphics": []
+    },
+    "0566": {
+      "folio": "0566",
+      "pdf_page": 566,
+      "bhl_label": "Page 26",
+      "issue": 11,
+      "kind": "body",
+      "role": "supplement",
+      "plate_num": null,
+      "graphics": []
+    },
+    "0567": {
+      "folio": "0567",
+      "pdf_page": 567,
+      "bhl_label": "Page 27",
+      "issue": 11,
+      "kind": "body",
+      "role": "supplement",
+      "plate_num": null,
+      "graphics": []
+    },
+    "0568": {
+      "folio": "0568",
+      "pdf_page": 568,
+      "bhl_label": "Page 28",
+      "issue": 11,
+      "kind": "body",
+      "role": "supplement",
+      "plate_num": null,
+      "graphics": []
+    },
+    "0569": {
+      "folio": "0569",
+      "pdf_page": 569,
+      "bhl_label": "Page 29",
+      "issue": 11,
+      "kind": "body",
+      "role": "supplement",
+      "plate_num": null,
+      "graphics": []
+    },
+    "0570": {
+      "folio": "0570",
+      "pdf_page": 570,
+      "bhl_label": "Page 30",
+      "issue": 11,
+      "kind": "body",
+      "role": "supplement",
+      "plate_num": null,
+      "graphics": []
+    },
+    "0571": {
+      "folio": "0571",
+      "pdf_page": 571,
+      "bhl_label": "Page 31",
+      "issue": 11,
+      "kind": "body",
+      "role": "supplement",
+      "plate_num": null,
+      "graphics": []
+    },
+    "0572": {
+      "folio": "0572",
+      "pdf_page": 572,
+      "bhl_label": "Page 32",
+      "issue": 11,
+      "kind": "body",
+      "role": "supplement",
+      "plate_num": null,
+      "graphics": []
+    },
+    "0573": {
+      "folio": "0573",
+      "pdf_page": 573,
+      "bhl_label": "Page 33",
+      "issue": 11,
+      "kind": "body",
+      "role": "supplement",
+      "plate_num": null,
+      "graphics": []
+    },
+    "0574": {
+      "folio": "0574",
+      "pdf_page": 574,
+      "bhl_label": "Page 34",
+      "issue": 11,
+      "kind": "body",
+      "role": "supplement",
+      "plate_num": null,
+      "graphics": []
+    },
+    "0575": {
+      "folio": "0575",
+      "pdf_page": 575,
+      "bhl_label": "Page 35",
+      "issue": 11,
+      "kind": "body",
+      "role": "supplement",
+      "plate_num": null,
+      "graphics": []
+    },
+    "0576": {
+      "folio": "0576",
+      "pdf_page": 576,
+      "bhl_label": "Page 36",
+      "issue": 11,
+      "kind": "body",
+      "role": "supplement",
+      "plate_num": null,
+      "graphics": []
+    },
+    "0577": {
+      "folio": "0577",
+      "pdf_page": 577,
+      "bhl_label": "Page 37",
+      "issue": 11,
+      "kind": "body",
+      "role": "supplement",
+      "plate_num": null,
+      "graphics": []
+    },
+    "0578": {
+      "folio": "0578",
+      "pdf_page": 578,
+      "bhl_label": "Page 38",
+      "issue": 11,
+      "kind": "body",
+      "role": "supplement",
+      "plate_num": null,
+      "graphics": []
+    },
+    "0579": {
+      "folio": "0579",
+      "pdf_page": 579,
+      "bhl_label": "Page 39",
+      "issue": 11,
+      "kind": "body",
+      "role": "supplement",
+      "plate_num": null,
+      "graphics": []
+    },
+    "0580": {
+      "folio": "0580",
+      "pdf_page": 580,
+      "bhl_label": "Page 40",
+      "issue": 11,
+      "kind": "body",
+      "role": "supplement",
+      "plate_num": null,
+      "graphics": []
+    },
+    "0581": {
+      "folio": "0581",
+      "pdf_page": 581,
+      "bhl_label": "Page 41",
+      "issue": 11,
+      "kind": "body",
+      "role": "supplement",
+      "plate_num": null,
+      "graphics": []
+    },
+    "0582": {
+      "folio": "0582",
+      "pdf_page": 582,
+      "bhl_label": "Page 42",
+      "issue": 11,
+      "kind": "body",
+      "role": "supplement",
+      "plate_num": null,
+      "graphics": []
+    },
+    "0583": {
+      "folio": "0583",
+      "pdf_page": 583,
+      "bhl_label": "Page 43",
+      "issue": 11,
+      "kind": "body",
+      "role": "supplement",
+      "plate_num": null,
+      "graphics": []
+    },
+    "0584": {
+      "folio": "0584",
+      "pdf_page": 584,
+      "bhl_label": "Page 44",
+      "issue": 11,
+      "kind": "body",
+      "role": "supplement",
+      "plate_num": null,
+      "graphics": []
+    },
+    "0585": {
+      "folio": "0585",
+      "pdf_page": 585,
+      "bhl_label": "Page 45",
+      "issue": 11,
+      "kind": "body",
+      "role": "supplement",
+      "plate_num": null,
+      "graphics": []
+    },
+    "0586": {
+      "folio": "0586",
+      "pdf_page": 586,
+      "bhl_label": "Page 46",
+      "issue": 11,
+      "kind": "body",
+      "role": "supplement",
+      "plate_num": null,
+      "graphics": []
+    },
+    "0587": {
+      "folio": "0587",
+      "pdf_page": 587,
+      "bhl_label": "Page 47",
+      "issue": 11,
+      "kind": "body",
+      "role": "supplement",
+      "plate_num": null,
+      "graphics": []
+    },
+    "0588": {
+      "folio": "0588",
+      "pdf_page": 588,
+      "bhl_label": "Page 48",
+      "issue": 11,
+      "kind": "body",
+      "role": "supplement",
+      "plate_num": null,
+      "graphics": []
+    },
+    "0589": {
+      "folio": "0589",
+      "pdf_page": 589,
+      "bhl_label": "Page 49",
+      "issue": 11,
+      "kind": "body",
+      "role": "supplement",
+      "plate_num": null,
+      "graphics": []
+    },
+    "0590": {
+      "folio": "0590",
+      "pdf_page": 590,
+      "bhl_label": "Page 50",
+      "issue": 11,
+      "kind": "body",
+      "role": "supplement",
+      "plate_num": null,
+      "graphics": []
+    },
+    "0591": {
+      "folio": "0591",
+      "pdf_page": 591,
+      "bhl_label": "Page 51",
+      "issue": 11,
+      "kind": "body",
+      "role": "supplement",
+      "plate_num": null,
+      "graphics": []
+    },
+    "0592": {
+      "folio": "0592",
+      "pdf_page": 592,
+      "bhl_label": "Text",
+      "issue": 11,
+      "kind": "body",
+      "role": "supplement",
+      "plate_num": null,
+      "graphics": []
+    },
+    "0594": {
+      "folio": "0594",
+      "pdf_page": 594,
+      "bhl_label": "Text",
+      "issue": 11,
+      "kind": "body",
+      "role": "supplement",
+      "plate_num": null,
+      "graphics": []
+    },
+    "0600": {
+      "folio": "0600",
+      "pdf_page": 600,
+      "bhl_label": "Cover",
+      "issue": 11,
+      "kind": "cover",
+      "role": "back_cover",
+      "plate_num": null,
+      "graphics": []
+    }
+  }
+}

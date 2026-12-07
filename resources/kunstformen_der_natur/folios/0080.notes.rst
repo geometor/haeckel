@@ -1,0 +1,5 @@
+Archival paleographic note for BHL folio ``0080`` (*Kunstformen der Natur*, Zweite Lieferung, 1899, *Tafel 14 — Peridinium*, text page 2).
+
+Verso continuation of the Plate 14 species catalog within the double-ruled typographic border, divided into two columns by a vertical hair rule and closed below by a centered floral printer's fleuron. Completes **Fig. 4** (*Goniodoma acuminatum*) and covers **Figs. 5–11** (*Dinophysis*, *Ceratium*, *Pyrgidium*, *Peridinium*, *Histioneis*).
+
+Note: Verbatim transcription of this leaf is deferred (``transcription_blocked: true``); consult the preserved BHL archival scan (``0080.png``) directly.

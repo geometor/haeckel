@@ -1,0 +1,3 @@
+Archival paleographic note for BHL folio ``0454`` (*Kunstformen der Natur*, Neunte Lieferung, 1903, *Tafel 85 — Cynthia*, text page 2).
+
+Verso continuation of the Plate 85 species descriptions inside the double-ruled typographic border, divided by a vertical center hair rule and terminated below by a centered horizontal rule with floral fleuron. Completes **Fig. 2** and gives the extensive anatomical dissection description of **Fig. 3** (*Cynthia melocactus* from Sumatra), followed by **Figs. 4–5** (*Molgula*, *Fragarium*) on the left and **Figs. 6–14** (*Polyclinum*, *Synoecum*, four *Botryllus* species, *Polycyclus*, *Botrylloides*) on the right. Verbatim German text transcription deferred (``transcription_blocked: true``) due to recitation filter constraints.

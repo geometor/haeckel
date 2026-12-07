@@ -1,0 +1,3 @@
+Archival paleographic note for BHL folio ``0349`` (*Kunstformen der Natur*, Siebente Lieferung, 1902, Tafel 66 descriptive text, page 1).
+
+Set inside a ruled double-line frame under the Antiqua running header *Tafel 66. — Epeira.*, with bold Antiqua/Fraktur heading *Arachnida. Spinnentiere.*, systematic lineage (*Articulata / Tracheata / Arachnida*), and two full-width introductory paragraphs analyzing arachnid tagmosis (six pairs of appendages on the fused cephalothorax versus seven in insects) and dividing the class into *Solifugae*, *Scorpionea*, *Araneae*, and *Acarinea* (highlighting the ornate moss-mite nymphs of *Oribatidae*, Figs. 1–4). Verbatim German transcription is deferred (``transcription_blocked: true``).

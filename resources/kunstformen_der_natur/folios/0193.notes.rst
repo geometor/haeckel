@@ -1,0 +1,5 @@
+Archival paleographic note for BHL folio ``0193`` (*Kunstformen der Natur*, Vierte Lieferung, 1899, *Tafel 38 — Periphylla*, text page 1).
+
+Set inside a double-ruled typographic border with rounded inner corners under the centered running header ``Tafel 38. — Periphylla.``. Features the bold heading *Peromedusae. Taschenquallen.*, systematic hierarchy (*Cnidaria / Acraspedae / Peromedusae / Periphyllidae*), two full-width introductory paragraphs analyzing the four interradial rhopalia, four-sided oral tube, 16 coronal pouches, four pairs of gonads, eight deltoid muscles, and 16-panel coronal muscle, and two-column species entries covering **Figs. 1–2** (*Periphylla mirabilis*, spanning into folio ``0194``).
+
+Note: Verbatim transcription of this leaf is deferred (``transcription_blocked: true``); consult the preserved BHL archival scan (``0193.png``) directly.
