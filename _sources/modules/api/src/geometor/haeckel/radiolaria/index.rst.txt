@@ -1,0 +1,322 @@
+src.geometor.haeckel.radiolaria
+===============================
+
+.. py:module:: src.geometor.haeckel.radiolaria
+
+.. autoapi-nested-parse::
+
+   Exact symbolic polyhedral Radiolaria and stereometric theorems for Ernst Haeckel.
+
+   Constructs 100% exact symbolic ``Solid3D`` models (over :math:`\\mathbb{Q}` and
+   :math:`\\mathbb{Q}(\\phi)`) of Ernst Haeckel's iconic polyhedral Radiolaria from
+   *Report on the Radiolaria Collected by H.M.S. Challenger* (1887, Plate 117) and
+   *Kunstformen der Natur* (1899–1904, Plates 1, 11, 21, 31, 41, 51, 61, 71, 81, 91),
+   together with exact symbolic proofs of:
+
+   - **Euler–Goldberg spherical obstruction** (*Aulonia hexagona*, Taf. 1 / Ch. IX
+     of D'Arcy Thompson's *On Growth and Form*): proving :math:`\\sum_k (6-k)F_k = 12`
+     so a purely hexagonal closed spherical mesh is topologically impossible.
+   - **Crystallographic restriction theorem**: proving why 5-fold and icosahedral
+     (:math:`I_h`) symmetries cannot tile a periodic 3D Bravais crystal lattice yet
+     appear freely in floating siliceous radiolarian skeletons (*Circogonia icosahedra*,
+     *Circorrhegma dodecahedra*).
+   - **Plateau–Maraldi tetrahedral angle** (*Callimitra carolotae*, Taf. 31): exact
+     central-vertex cosine :math:`-1/3` and Rational Trigonometry spread :math:`8/9`.
+
+
+
+Classes
+-------
+
+.. autoapisummary::
+
+   src.geometor.haeckel.radiolaria.RadiolarianSpecimen
+   src.geometor.haeckel.radiolaria.EulerGoldbergProof
+   src.geometor.haeckel.radiolaria.CrystallographicRestrictionProof
+   src.geometor.haeckel.radiolaria.PlateauTetrahedralProof
+
+
+Functions
+---------
+
+.. autoapisummary::
+
+   src.geometor.haeckel.radiolaria.get_radiolarian_catalog
+   src.geometor.haeckel.radiolaria.get_radiolarian_specimen
+   src.geometor.haeckel.radiolaria.build_radiolarian_solid
+   src.geometor.haeckel.radiolaria.build_callimitra_model
+   src.geometor.haeckel.radiolaria.prove_plateau_tetrahedral_angle
+   src.geometor.haeckel.radiolaria.prove_euler_goldberg_obstruction
+   src.geometor.haeckel.radiolaria.prove_crystallographic_restriction
+   src.geometor.haeckel.radiolaria.render_radiolarian_svg
+
+
+Module Contents
+---------------
+
+.. py:class:: RadiolarianSpecimen
+
+   Exact symbolic specification of a polyhedral radiolarian skeleton.
+
+
+   .. py:attribute:: key
+      :type:  str
+
+
+   .. py:attribute:: species
+      :type:  str
+
+
+   .. py:attribute:: order_taxon
+      :type:  str
+
+
+   .. py:attribute:: polyhedron_key
+      :type:  str
+
+
+   .. py:attribute:: schoenflies
+      :type:  str
+
+
+   .. py:attribute:: group_order
+      :type:  int
+
+
+   .. py:attribute:: kunstformen_plate
+      :type:  int
+
+
+   .. py:attribute:: challenger_plate
+      :type:  str
+
+
+   .. py:attribute:: field_name
+      :type:  str
+
+
+   .. py:attribute:: vertices
+      :type:  int
+
+
+   .. py:attribute:: edges
+      :type:  int
+
+
+   .. py:attribute:: faces
+      :type:  int
+
+
+   .. py:attribute:: euler_characteristic
+      :type:  int
+
+
+   .. py:attribute:: dihedral_spread
+      :type:  sympy.Expr
+
+
+   .. py:attribute:: edge_quadrance
+      :type:  sympy.Expr
+
+
+   .. py:attribute:: circumradius_quadrance
+      :type:  sympy.Expr
+
+
+   .. py:attribute:: inradius_quadrance
+      :type:  sympy.Expr
+
+
+   .. py:attribute:: notes
+      :type:  str
+
+
+.. py:class:: EulerGoldbergProof
+
+   Exact symbolic verification of the Euler–Goldberg spherical obstruction.
+
+
+   .. py:attribute:: euler_formula
+      :type:  sympy.Expr
+
+
+   .. py:attribute:: face_defect_sum
+      :type:  sympy.Expr
+
+
+   .. py:attribute:: pure_hexagonal_rhs
+      :type:  sympy.Expr
+
+
+   .. py:attribute:: minimum_pentagons_for_hex_pent_cage
+      :type:  int
+
+
+   .. py:attribute:: goldberg_examples
+      :type:  tuple[tuple[int, int, int, int, int], ...]
+
+
+   .. py:attribute:: proved
+      :type:  bool
+
+
+.. py:class:: CrystallographicRestrictionProof
+
+   Exact symbolic proof of the 3D crystallographic restriction theorem.
+
+
+   .. py:attribute:: allowed_orders
+      :type:  tuple[int, ...]
+
+
+   .. py:attribute:: forbidden_sample_orders
+      :type:  tuple[int, ...]
+
+
+   .. py:attribute:: traces_by_order
+      :type:  dict[int, sympy.Expr]
+
+
+   .. py:attribute:: fivefold_trace
+      :type:  sympy.Expr
+
+
+   .. py:attribute:: fivefold_is_integer
+      :type:  bool
+
+
+   .. py:attribute:: proved
+      :type:  bool
+
+
+.. py:class:: PlateauTetrahedralProof
+
+   Exact symbolic verification of *Callimitra carolotae* Plateau-frame geometry.
+
+
+   .. py:attribute:: center_to_vertex_dot
+      :type:  sympy.Expr
+
+
+   .. py:attribute:: vertex_quadrance
+      :type:  sympy.Expr
+
+
+   .. py:attribute:: cos_maraldi
+      :type:  sympy.Expr
+
+
+   .. py:attribute:: maraldi_spread
+      :type:  sympy.Expr
+
+
+   .. py:attribute:: dihedral_spread
+      :type:  sympy.Expr
+
+
+   .. py:attribute:: proved
+      :type:  bool
+
+
+.. py:function:: get_radiolarian_catalog() -> tuple[RadiolarianSpecimen, ...]
+
+   Return all canonical exact polyhedral radiolarian specimens.
+
+
+.. py:function:: get_radiolarian_specimen(key: str) -> RadiolarianSpecimen
+
+   Return a single ``RadiolarianSpecimen`` by catalog key.
+
+   :param key: Specimen key (e.g. ``"circogonia_icosahedra"``).
+
+   :returns: Exact ``RadiolarianSpecimen`` record.
+
+   :raises KeyError: If ``key`` is not in the catalog.
+
+
+.. py:function:: build_radiolarian_solid(key: str, *, hollow: bool = True, aperture: sympy.Expr = sp.Rational(3, 5), shell: sympy.Expr = sp.Rational(4, 5)) -> geometor.polyhedra.Solid3D
+
+   Construct the exact symbolic ``Solid3D`` skeleton for a radiolarian specimen.
+
+   When ``hollow=True`` (default), applies ``geometor.polyhedra.vacuate`` to
+   produce the exact hollow siliceous fenestrated shell (*Corpus Vacuum*).
+
+   :param key: Specimen key in ``get_radiolarian_catalog()``.
+   :param hollow: Whether to vacuate the solid into a fenestrated hollow shell.
+   :param aperture: Exact rational aperture factor in ``(0, 1)``.
+   :param shell: Exact rational concentric inner-shell factor in ``(0, 1)``.
+
+   :returns: Exact symbolic ``Solid3D`` model.
+
+
+.. py:function:: build_callimitra_model() -> geometor.polyhedra.Solid3D
+
+   Construct the exact tetrahedral ``Solid3D`` skeleton of *Callimitra carolotae*.
+
+
+.. py:function:: prove_plateau_tetrahedral_angle() -> PlateauTetrahedralProof
+
+   Prove the exact Maraldi–Plateau central angle for *Callimitra carolotae*.
+
+   Uses exact rational tetrahedral vertices ``(1, 1, 1)``, ``(1, -1, -1)``,
+   ``(-1, 1, -1)``, ``(-1, -1, 1)`` centered at the origin ``(0, 0, 0)``.
+
+   :returns: Verified ``PlateauTetrahedralProof`` containing ``cos_maraldi = -1/3``
+             and ``maraldi_spread = 8/9``.
+
+
+.. py:function:: prove_euler_goldberg_obstruction() -> EulerGoldbergProof
+
+   Prove symbolically that a closed sphere cannot consist purely of hexagons.
+
+   For any convex/spherical trivalent polyhedral mesh (degree 3 at every vertex,
+   as in Plateau foam junctions and *Aulonia hexagona*, Taf. 1):
+
+   .. math::
+
+      V - E + F = 2, \\qquad 3V = 2E, \\qquad 2E = \\sum_{k \\ge 3} k F_k
+
+   Multiplying Euler's formula by 6 yields:
+
+   .. math::
+
+      \\sum_{k \\ge 3} (6 - k) F_k = 12.
+
+   If only hexagons (:math:`k = 6`) are present, the left-hand side collapses
+   identically to ``0 != 12``. For a cage composed purely of pentagons and
+   hexagons, exactly :math:`F_5 = 12` pentagons are forced regardless of the
+   number of hexagons :math:`F_6`.
+
+   :returns: Verified ``EulerGoldbergProof`` with exact Goldberg polyhedron examples
+             ``(F_5, F_6, V, E, F)``.
+
+
+.. py:function:: prove_crystallographic_restriction() -> CrystallographicRestrictionProof
+
+   Prove the 3D crystallographic restriction theorem symbolically.
+
+   A proper rotation :math:`R` of order :math:`n` fixing a 3D Bravais lattice
+   must be conjugate to an integer matrix in :math:`GL(3, \\mathbb{Z})`, hence
+   its trace :math:`\\operatorname{tr}(R) = 1 + 2\\cos(2\\pi/n)` must be an
+   integer. Evaluating :math:`1 + 2\\cos(2\\pi/n)` exactly over algebraic number
+   fields proves that only :math:`n \in \{1, 2, 3, 4, 6\}` yield integer traces,
+   whereas :math:`n = 5` yields :math:`1 + 2\cos(2\pi/5) = \phi \notin \mathbb{Z}`
+   (since :math:`2\cos(2\pi/5) = \phi^{-1} = (\sqrt{5}-1)/2`).
+
+   :returns: Verified ``CrystallographicRestrictionProof``.
+
+
+.. py:function:: render_radiolarian_svg(key: str, *, hollow: bool = True, yaw_deg: float = 34.0, pitch_deg: float = 24.0, style: str = 'elemental', graphic_id: str | None = None) -> str
+
+   Render an exact ``.euclid-graphic`` 3D SVG for a radiolarian specimen.
+
+   :param key: Specimen key in ``get_radiolarian_catalog()``.
+   :param hollow: Whether to render the vacuated fenestrated skeleton.
+   :param yaw_deg: Camera yaw in degrees.
+   :param pitch_deg: Camera pitch in degrees.
+   :param style: ``geometor.polyhedra`` SVG style (default ``"elemental"``).
+   :param graphic_id: Optional SVG ``data-graphic-id`` attribute.
+
+   :returns: Valid XML SVG string with ``class="euclid-graphic"``.
+
+

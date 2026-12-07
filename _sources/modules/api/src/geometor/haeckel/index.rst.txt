@@ -1,0 +1,66 @@
+src.geometor.haeckel
+====================
+
+.. py:module:: src.geometor.haeckel
+
+.. autoapi-nested-parse::
+
+   Public package interface for ``geometor.haeckel``.
+
+   Uses PEP 562 lazy attribute loading for ``assemble`` so Sphinx CI builds never
+   import ``photon_platform.publish.folio_assemble`` eagerly at package import time.
+
+
+
+Submodules
+----------
+
+.. toctree::
+   :maxdepth: 1
+
+   /modules/api/src/geometor/haeckel/__main__/index
+   /modules/api/src/geometor/haeckel/app/index
+   /modules/api/src/geometor/haeckel/assemble/index
+   /modules/api/src/geometor/haeckel/figures/index
+   /modules/api/src/geometor/haeckel/promorphology/index
+   /modules/api/src/geometor/haeckel/radiolaria/index
+
+
+Attributes
+----------
+
+.. autoapisummary::
+
+   src.geometor.haeckel.__version__
+
+
+Functions
+---------
+
+.. autoapisummary::
+
+   src.geometor.haeckel.main
+   src.geometor.haeckel.run
+
+
+Package Contents
+----------------
+
+.. py:function:: main() -> None
+
+   Console-script entry point.
+
+
+.. py:function:: run(argv: collections.abc.Sequence[str] | None = None) -> int
+
+   Execute the command-line workflow.
+
+   :param argv: Optional sequence of CLI arguments (defaults to empty list when ``None``).
+
+   :returns: Exit code (``0`` on success).
+
+
+.. py:data:: __version__
+   :value: '0.1.0'
+
+

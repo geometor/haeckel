@@ -1,0 +1,47 @@
+src.geometor.haeckel.figures
+============================
+
+.. py:module:: src.geometor.haeckel.figures
+
+.. autoapi-nested-parse::
+
+   Exact symbolic SVG companion figure generator for ``geometor.haeckel``.
+
+   Generates calibrated theme-adaptive ``.euclid-graphic`` SVGs (using
+   ``geometor.polyhedra.render_solid_svg``) paired analytically with Ernst
+   Haeckel's core geometric plates in *Kunstformen der Natur* (1899–1904) and
+   *Supplement-Heft* (1904).
+
+
+
+Attributes
+----------
+
+.. autoapisummary::
+
+   src.geometor.haeckel.figures.PLATE_SVG_SPECS
+
+
+Functions
+---------
+
+.. autoapisummary::
+
+   src.geometor.haeckel.figures.generate_companion_svgs
+
+
+Module Contents
+---------------
+
+.. py:data:: PLATE_SVG_SPECS
+   :type:  dict[str, tuple[str, float, float, str]]
+
+.. py:function:: generate_companion_svgs(output_dir: pathlib.Path) -> list[pathlib.Path]
+
+   Write all calibrated companion ``.euclid-graphic`` SVGs into ``output_dir``.
+
+   :param output_dir: Destination directory for generated ``.svg`` files.
+
+   :returns: Sorted list of written SVG paths.
+
+

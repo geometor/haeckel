@@ -1,0 +1,139 @@
+src.geometor.haeckel.assemble
+=============================
+
+.. py:module:: src.geometor.haeckel.assemble
+
+.. autoapi-nested-parse::
+
+   Deterministic source-first Book Codex assembler for Ernst Haeckel's *Kunstformen der Natur*.
+
+   Compiles 100% of ``docsrc/kunstformen_der_natur/`` strictly from
+   ``resources/kunstformen_der_natur/`` on every ``publish assemble`` invocation:
+
+   - Book Root (``docsrc/kunstformen_der_natur/index.rst``, ``title-de.rst``, ``summary.rst``)
+     plus all 11 container pages (10 Decades / *Lieferungen* + 1904 *Supplement-Heft*)
+     declaratively synchronized from ``structure_map.json["collections"]`` via
+     ``photon_platform.publish.folio_assemble.sync_collection_containers``.
+   - All canonical units (*Vorwort* / Preface, Plates 1–100 across Decades 1–10,
+     and all 1904 *Supplement-Heft* sections) compiled across 4 synchronized tracks:
+
+     - ``index.rst``: Direct-voice English translation wrapped from
+       ``resources/kunstformen_der_natur/en/``, leading with the un-inverted true-color
+       Adolf Giltsch plate (``.. picture:: <NNNN>.g1.jpg``) for every plate unit.
+     - ``de.rst``: Verbatim German primary-source text compiled directly from
+       visually vetted ``resources/kunstformen_der_natur/folios/<NNNN>.rst``
+       transcriptions (or dignified archival BHL notices for any honestly flagged
+       ``transcription_blocked: true`` folios), leading with the identical true-color
+       plate image.
+     - ``summary.rst``: Concise morphological and Promorphological symmetry synopsis
+       wrapped from ``resources/kunstformen_der_natur/summaries/``.
+     - ``notes.rst``: Scholarly taxonomic, geometric, and lithographic notes wrapped
+       from ``resources/kunstformen_der_natur/notes/``, embedding exact companion
+       3D ``.euclid-graphic`` SVGs on core Platonic Radiolaria plates plus a compact
+       ``.. container:: provenance-colophon`` rendered via
+       ``photon_platform.publish.folio_assemble.render_provenance_colophon``.
+
+   - Zero ``_stats.rst.inc`` files and zero dark-inversion of color plates
+     (``publish_png: true``, ``invert_png: false`` on all 100 Adolf Giltsch plates).
+
+
+
+Attributes
+----------
+
+.. autoapisummary::
+
+   src.geometor.haeckel.assemble.EDITION_SLUG
+   src.geometor.haeckel.assemble.BOOK_DOCSRC
+   src.geometor.haeckel.assemble.GITHUB_BLOB_BASE
+   src.geometor.haeckel.assemble.IA_WITNESS_BASE
+   src.geometor.haeckel.assemble.UNIT_TRACKS
+   src.geometor.haeckel.assemble.ROOT_TRACKS
+   src.geometor.haeckel.assemble.PART_TRACKS
+   src.geometor.haeckel.assemble.PROVENANCE_MARKER
+
+
+Functions
+---------
+
+.. autoapisummary::
+
+   src.geometor.haeckel.assemble.default_repo_root
+   src.geometor.haeckel.assemble.compile_unit_de_rst
+   src.geometor.haeckel.assemble.audit_kunstformen_structure
+   src.geometor.haeckel.assemble.assemble_edition
+   src.geometor.haeckel.assemble.assemble_all
+   src.geometor.haeckel.assemble.main
+
+
+Module Contents
+---------------
+
+.. py:data:: EDITION_SLUG
+   :value: 'kunstformen_der_natur'
+
+
+.. py:data:: BOOK_DOCSRC
+   :value: 'kunstformen_der_natur'
+
+
+.. py:data:: GITHUB_BLOB_BASE
+   :value: 'https://github.com/geometor/haeckel/blob/main/resources/kunstformen_der_natur/folios'
+
+
+.. py:data:: IA_WITNESS_BASE
+   :value: 'https://archive.org/details/KunstformenderN00Haec'
+
+
+.. py:data:: UNIT_TRACKS
+   :value: 'English: index | German: de | Summary: summary | Notes: notes'
+
+
+.. py:data:: ROOT_TRACKS
+   :value: 'English: index | German: title-de | Summary: summary'
+
+
+.. py:data:: PART_TRACKS
+   :value: 'English: index | Summary: summary'
+
+
+.. py:data:: PROVENANCE_MARKER
+   :value: '.. container:: provenance-colophon'
+
+
+.. py:function:: default_repo_root() -> pathlib.Path
+
+   Return the root directory of the ``geometor/haeckel`` repository.
+
+
+.. py:function:: compile_unit_de_rst(unit: dict[str, Any], folios_dir: pathlib.Path, smap_folios: dict[str, Any] | None = None) -> tuple[str, list[str]]
+
+   Deterministically compile ``de.rst`` for one unit from ``folios/<NNNN>.rst``.
+
+   :param unit: Unit metadata dictionary from ``structure_map.json["units"]``.
+   :param folios_dir: Path to ``resources/kunstformen_der_natur/folios/``.
+   :param smap_folios: Optional ``structure_map.json["folios"]`` mapping.
+
+   :returns: Tuple of ``(rendered_rst, referenced_asset_filenames)``.
+
+
+.. py:function:: audit_kunstformen_structure(ed_dir: pathlib.Path, smap: dict[str, Any] | None = None) -> dict[str, Any]
+
+   Audit all rendered BHL scans, transcriptions, true-color plates, and blocked folios.
+
+
+.. py:function:: assemble_edition(repo_root: pathlib.Path | None = None, *, write: bool = True) -> dict[str, Any]
+
+   Deterministically compile ``docsrc/kunstformen_der_natur/`` from ``resources/``.
+
+
+.. py:function:: assemble_all(repo_root: pathlib.Path | None = None, *, write: bool = True) -> dict[str, Any]
+
+   Assemble all editions in ``geometor/haeckel`` (entrypoint for ``publish assemble``).
+
+
+.. py:function:: main(argv: list[str] | None = None) -> int
+
+   CLI entrypoint supporting ``--check``, ``--json``, and ``--repo``.
+
+
