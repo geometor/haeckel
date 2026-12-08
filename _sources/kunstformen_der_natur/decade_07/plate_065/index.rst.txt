@@ -12,6 +12,7 @@
 :tracks: English: index | German: de | Summary: summary | Notes: notes
 :card_image: 0347.g1.jpg
 :media_style: color-plate
+
 .. _kunstformen_der_natur-decade_07-plate_065:
 
 ===============================

@@ -12,6 +12,7 @@
 :tracks: English: index | German: de | Summary: summary | Notes: notes
 :card_image: 0493.g1.jpg
 :media_style: color-plate
+
 .. _kunstformen_der_natur-decade_10-plate_091:
 
 =========================================
