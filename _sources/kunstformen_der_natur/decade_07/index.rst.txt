@@ -8,7 +8,7 @@
 :folio: 0323
 :excerpt: Siebente Lieferung (1902): Tafeln 61–70, opening with Phaeodaria, Nepenthaceae, Basimycetes, Siphoneae, Florideae, and five further plates.
 :card_image: plate_061/0331.g1.jpg
-:media_style: plate
+:media_style: color-plate
 :canonical_id: Siebente Lieferung (Tafeln 61–70)
 
 .. _kunstformen_der_natur-decade_07:

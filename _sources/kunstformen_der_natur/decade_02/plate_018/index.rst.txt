@@ -6,13 +6,12 @@
 :breadcrumb_title: Plate 18
 :canonical_id: Tafel 18
 :original_id: Tafel 18
-:excerpt: Plate 18 illustrates six coronate disc-medusae (Discomedusae, suborder Cannostomae / Scheibenquallen) in crystalline glacier-blue and pearl-grey lithography by Adolf Giltsch, anchored by the subumbrellar rosette of Li...
+:excerpt: Plate 18 illustrates six coronate disc-medusae (Discomedusae, suborder Cannostomae / Scheibenquallen) in crystalline glacier-blue and pearl-grey lithography by Adolf Giltsch.
 :folio: 0095
 :folios: 0095, 0096, 0097
 :tracks: English: index | German: de | Summary: summary | Notes: notes
 :card_image: 0097.g1.jpg
-:media_style: plate
-
+:media_style: color-plate
 .. _kunstformen_der_natur-decade_02-plate_018:
 
 ===================================================

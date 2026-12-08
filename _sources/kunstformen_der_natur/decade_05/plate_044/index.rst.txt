@@ -6,13 +6,12 @@
 :breadcrumb_title: Plate 44
 :canonical_id: Tafel 44
 :original_id: Tafel 44
-:excerpt: Plate 44 presents seven fossilized Mesozoic ammonite species (Ammonitida / Ammonshörner) in ten lateral, ventral, and frontal-section figures modeled by Adolf Giltsch in dramatic silver-grey relief against matte black...
+:excerpt: Plate 44 presents seven fossilized Mesozoic ammonite species (Ammonitida / Ammonshörner) in ten lateral, ventral, and frontal-section figures modeled by Adolf Giltsch.
 :folio: 0227
 :folios: 0227, 0228, 0229, 0231
 :tracks: English: index | German: de | Summary: summary | Notes: notes
 :card_image: 0231.g1.jpg
-:media_style: plate
-
+:media_style: color-plate
 .. _kunstformen_der_natur-decade_05-plate_044:
 
 ================================

@@ -11,8 +11,7 @@
 :folios: 0167, 0168, 0169
 :tracks: English: index | German: de | Summary: summary | Notes: notes
 :card_image: 0169.g1.jpg
-:media_style: plate
-
+:media_style: color-plate
 .. _kunstformen_der_natur-decade_04-plate_032:
 
 =======================================

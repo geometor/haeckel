@@ -6,13 +6,12 @@
 :breadcrumb_title: Plate 85
 :canonical_id: Tafel 85
 :original_id: Tafel 85
-:excerpt: Plate 85 pairs solitary sea-squirts (Monascidiae, Figs.
+:excerpt: Plate 85 pairs solitary sea-squirts (Monascidiae) with colonial rosettes (Synascidiae) of the Ascidiae rendered by Adolf Giltsch in vibrant chromolithography.
 :folio: 0453
 :folios: 0453, 0454, 0455, 0457
 :tracks: English: index | German: de | Summary: summary | Notes: notes
 :card_image: 0457.g1.jpg
-:media_style: plate
-
+:media_style: color-plate
 .. _kunstformen_der_natur-decade_09-plate_085:
 
 ================================

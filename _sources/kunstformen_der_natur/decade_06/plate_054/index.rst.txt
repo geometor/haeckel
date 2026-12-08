@@ -6,13 +6,12 @@
 :breadcrumb_title: Plate 54
 :canonical_id: Tafel 54
 :original_id: Tafel 54
-:excerpt: Plate 54 presents five dibranchiate cephalopods of Haeckel's legion Gamochonia (Trichterkraken — tubular-funnel squids and octopuses), lithographed by Adolf Giltsch in warm terracotta-ochre, buff, and olive-sepia tone...
+:excerpt: Plate 54 presents five dibranchiate cephalopods of Haeckel's legion Gamochonia (Trichterkraken — tubular-funnel squids and octopuses).
 :folio: 0285
 :folios: 0285, 0286, 0287
 :tracks: English: index | German: de | Summary: summary | Notes: notes
 :card_image: 0287.g1.jpg
-:media_style: plate
-
+:media_style: color-plate
 .. _kunstformen_der_natur-decade_06-plate_054:
 
 =================================================

@@ -6,13 +6,12 @@
 :breadcrumb_title: Plate 9
 :canonical_id: Tafel 9
 :original_id: Tafel 9
-:excerpt: Plate 9 presents fifteen bleached aragonite skeletons of fossil and deep-sea Hexacoralla (Sechsstrahlige Sternkorallen) lithographed by Adolf Giltsch in alabaster relief on a velvet-black ground with a translucent Dec...
+:excerpt: Plate 9 presents fifteen bleached aragonite skeletons of fossil and deep-sea Hexacoralla (Sechsstrahlige Sternkorallen).
 :folio: 0051
 :folios: 0051, 0052, 0053, 0055
 :tracks: English: index | German: de | Summary: summary | Notes: notes
 :card_image: 0055.g1.jpg
-:media_style: plate
-
+:media_style: color-plate
 .. _kunstformen_der_natur-decade_01-plate_009:
 
 ============================================

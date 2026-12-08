@@ -6,13 +6,12 @@
 :breadcrumb_title: Plate 27
 :canonical_id: Tafel 27
 :original_id: Tafel 27
-:excerpt: Tafel 27 illustrates five pelagic comb jellies (Ctenophorae, order Cydippeae)—Haeckelia rubra, Hormiphora foliosa, Callianira bialata, Tinerfe cyanea, and Lampetia pancerina—renowned for their 96–99% watery transparen...
+:excerpt: Tafel 27 illustrates five pelagic comb jellies (Ctenophorae, order Cydippeae)—Haeckelia rubra, Hormiphora foliosa, Callianira bialata, Tinerfe cyanea.
 :folio: 0137
 :folios: 0137, 0138, 0139
 :tracks: English: index | German: de | Summary: summary | Notes: notes
 :card_image: 0139.g1.jpg
-:media_style: plate
-
+:media_style: color-plate
 .. _kunstformen_der_natur-decade_03-plate_027:
 
 ====================================

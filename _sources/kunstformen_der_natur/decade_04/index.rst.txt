@@ -8,7 +8,7 @@
 :folio: 0159
 :excerpt: Vierte Lieferung (1899): Tafeln 31–40, opening with Cyrtoidea, Rotatoria, Bryozoa, Melethallia, Hexactinellae, and five further plates.
 :card_image: plate_031/0165.g1.jpg
-:media_style: plate
+:media_style: color-plate
 :canonical_id: Vierte Lieferung (Tafeln 31–40)
 
 .. _kunstformen_der_natur-decade_04:

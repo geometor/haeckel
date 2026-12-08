@@ -6,13 +6,12 @@
 :breadcrumb_title: Plate 39
 :canonical_id: Tafel 39
 :original_id: Tafel 39
-:excerpt: Plate 39 (Gorgonida — Rindenkorallen) assembles sixteen sculptural monochrome studies of eight-rayed bark-corals (Octocoralla) rendered by Adolf Giltsch in luminous ivory-silver relief against a solid black ground, ac...
+:excerpt: Plate 39 (Gorgonida — Rindenkorallen) assembles sixteen sculptural monochrome studies of eight-rayed bark-corals (Octocoralla).
 :folio: 0197
 :folios: 0197, 0198, 0199, 0201
 :tracks: English: index | German: de | Summary: summary | Notes: notes
 :card_image: 0201.g1.jpg
-:media_style: plate
-
+:media_style: color-plate
 .. _kunstformen_der_natur-decade_04-plate_039:
 
 =================================

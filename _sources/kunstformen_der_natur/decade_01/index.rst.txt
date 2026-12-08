@@ -8,7 +8,7 @@
 :folio: 0009
 :excerpt: Erste Lieferung (1899): Tafeln 1–10, opening with Phaeodaria, Thalamophora, Ciliata, Diatomea, Calcispongiae, and five further plates.
 :card_image: plate_001/0017.g1.jpg
-:media_style: plate
+:media_style: color-plate
 :canonical_id: Erste Lieferung (Tafeln 1–10)
 
 .. _kunstformen_der_natur-decade_01:

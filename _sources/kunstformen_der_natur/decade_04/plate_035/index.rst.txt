@@ -6,13 +6,12 @@
 :breadcrumb_title: Plate 35
 :canonical_id: Tafel 35
 :original_id: Tafel 35
-:excerpt: Plate 35 (Hexactinellae — Glasschwämme) unites deep-sea siliceous glass sponges (Farrea Haeckelii, Euplectella aspergillum, Holtenia crateromorpha, Sclerothamnus spiralis) with high-magnification studies of their orth...
+:excerpt: Plate 35 (Hexactinellae) unites deep-sea siliceous glass sponges with high-magnification studies of their orthogonal lattice spicules.
 :folio: 0181
 :folios: 0181, 0182, 0183
 :tracks: English: index | German: de | Summary: summary | Notes: notes
 :card_image: 0183.g1.jpg
-:media_style: plate
-
+:media_style: color-plate
 .. _kunstformen_der_natur-decade_04-plate_035:
 
 =======================================

@@ -6,13 +6,12 @@
 :breadcrumb_title: Plate 88
 :canonical_id: Tafel 88
 :original_id: Tafel 88
-:excerpt: Plate 88 presents four root-mouthed scyphomedusae (Discomedusae / Scheibenquallen, suborder Rhizostomae) rendered by Adolf Giltsch in luminous emerald-teal monochrome lithography without an overlay, crowned by two dee...
+:excerpt: Plate 88 presents four root-mouthed scyphomedusae (Discomedusae / Scheibenquallen, suborder Rhizostomae) rendered by Adolf Giltsch in luminous emerald-teal monochrome lithography without an overlay.
 :folio: 0469
 :folios: 0469, 0470, 0471
 :tracks: English: index | German: de | Summary: summary | Notes: notes
 :card_image: 0471.g1.jpg
-:media_style: plate
-
+:media_style: color-plate
 .. _kunstformen_der_natur-decade_09-plate_088:
 
 =====================================

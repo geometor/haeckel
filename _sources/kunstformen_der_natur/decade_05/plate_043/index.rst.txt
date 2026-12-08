@@ -6,13 +6,12 @@
 :breadcrumb_title: Plate 43
 :canonical_id: Tafel 43
 :original_id: Tafel 43
-:excerpt: Plate 43 illustrates seven soft-bodied marine sea slugs (Nudibranchia / Nacktkiemen-Schnecken, plus the sacoglossan Hermaea bifida) rendered by Adolf Giltsch in luminous rose-coral, golden ochre, and pearl-white chrom...
+:excerpt: Plate 43 illustrates seven soft-bodied marine sea slugs (Nudibranchia / Nacktkiemen-Schnecken, plus the sacoglossan Hermaea bifida).
 :folio: 0223
 :folios: 0223, 0224, 0225
 :tracks: English: index | German: de | Summary: summary | Notes: notes
 :card_image: 0225.g1.jpg
-:media_style: plate
-
+:media_style: color-plate
 .. _kunstformen_der_natur-decade_05-plate_043:
 
 =============================================

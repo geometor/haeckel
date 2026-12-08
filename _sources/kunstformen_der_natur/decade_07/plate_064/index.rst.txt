@@ -6,13 +6,12 @@
 :breadcrumb_title: Plate 64
 :canonical_id: Tafel 64
 :original_id: Tafel 64
-:excerpt: Plate 64 illustrates eleven siphonous giant green algae (Siphoneae, Riesen-Algetten) — multinucleate single-celled Caulerpa, Struvea, and calcified dasycladaceans (Neomeris, Acetabularia, Bornetella) — lithographed in...
+:excerpt: Plate 64 illustrates eleven siphonous giant green algae (Siphoneae, Riesen-Algetten) — multinucleate single-celled Caulerpa, Struvea, and calcified dasycladaceans (Neomeris, Acetabularia, Bornetella).
 :folio: 0341
 :folios: 0341, 0342, 0343
 :tracks: English: index | German: de | Summary: summary | Notes: notes
 :card_image: 0343.g1.jpg
-:media_style: plate
-
+:media_style: color-plate
 .. _kunstformen_der_natur-decade_07-plate_064:
 
 ========================================

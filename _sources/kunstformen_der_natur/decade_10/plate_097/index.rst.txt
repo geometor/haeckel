@@ -6,13 +6,12 @@
 :breadcrumb_title: Plate 97
 :canonical_id: Tafel 97
 :original_id: Tafel 97
-:excerpt: Plate 97 presents twenty-six fossil and living brachiopod views (Spirobranchia / Spiralkiemer) across eighteen species—spanning Paleozoic Dayia, Strophomena, Cyrtina, Spirifer, Rhynchonella, Atrypa, Spirigerina, and N...
+:excerpt: Plate 97 presents twenty-six fossil and living brachiopod views (Spirobranchia / Spiralkiemer) across eighteen species—spanning Paleozoic Dayia, Strophomena, Cyrtina, Spirifer, Rhynchonella, Atrypa, Spirigerina.
 :folio: 0519
 :folios: 0519, 0520, 0521, 0523
 :tracks: English: index | German: de | Summary: summary | Notes: notes
 :card_image: 0523.g1.jpg
-:media_style: plate
-
+:media_style: color-plate
 .. _kunstformen_der_natur-decade_10-plate_097:
 
 =====================================

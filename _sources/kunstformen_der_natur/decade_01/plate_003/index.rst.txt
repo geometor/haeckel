@@ -6,13 +6,12 @@
 :breadcrumb_title: Plate 3
 :canonical_id: Tafel 3
 :original_id: Tafel 3
-:excerpt: Plate 3 presents fifteen planktonic and sessile ciliate protists (Ciliata / Wimperlinge) lithographed by Adolf Giltsch in soft sea-green and silvery-grey tones, pairing architectural tintinnid loricae (Codonella, Dict...
+:excerpt: Plate 3 presents fifteen planktonic and sessile ciliate protists (Ciliata / Wimperlinge).
 :folio: 0025
 :folios: 0025, 0026, 0027
 :tracks: English: index | German: de | Summary: summary | Notes: notes
 :card_image: 0027.g1.jpg
-:media_style: plate
-
+:media_style: color-plate
 .. _kunstformen_der_natur-decade_01-plate_003:
 
 ===========================

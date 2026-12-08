@@ -6,13 +6,12 @@
 :breadcrumb_title: Plate 68
 :canonical_id: Tafel 68
 :original_id: Tafel 68
-:excerpt: Plate 68 depicts ten ground and tree frogs (Batrachia / Anura, Frösche) in a richly modeled olive-umber pictorial lithograph by Adolf Giltsch, showcasing dramatic adaptive variations of the pentadactyl tetrapod body p...
+:excerpt: Plate 68 depicts ten ground and tree frogs (Batrachia / Anura, Frösche) in a richly modeled olive-umber pictorial lithograph by Adolf Giltsch.
 :folio: 0357
 :folios: 0357, 0358, 0359
 :tracks: English: index | German: de | Summary: summary | Notes: notes
 :card_image: 0359.g1.jpg
-:media_style: plate
-
+:media_style: color-plate
 .. _kunstformen_der_natur-decade_07-plate_068:
 
 ===========================

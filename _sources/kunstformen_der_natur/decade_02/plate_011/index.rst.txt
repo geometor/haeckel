@@ -6,13 +6,12 @@
 :breadcrumb_title: Plate 11
 :canonical_id: Tafel 11
 :original_id: Tafel 11
-:excerpt: Plate 11 opens the Second Delivery (Zweite Lieferung, 1899) with twelve equatorial discoid radiolarians (Discoidea / Scheiben-Strahlinge, legion Spumellaria) lithographed by Adolf Giltsch in warm carmine, ochre-gold,...
+:excerpt: Plate 11 opens the Second Delivery (Zweite Lieferung, 1899) with twelve equatorial discoid radiolarians (Discoidea / Scheiben-Strahlinge, legion Spumellaria).
 :folio: 0067
 :folios: 0067, 0068, 0069
 :tracks: English: index | German: de | Summary: summary | Notes: notes
 :card_image: 0069.g1.jpg
-:media_style: plate
-
+:media_style: color-plate
 .. _kunstformen_der_natur-decade_02-plate_011:
 
 =======================================

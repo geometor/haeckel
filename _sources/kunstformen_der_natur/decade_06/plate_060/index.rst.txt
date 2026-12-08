@@ -6,13 +6,12 @@
 :breadcrumb_title: Plate 60
 :canonical_id: Tafel 60
 :original_id: Tafel 60
-:excerpt: Plate 60 closes the Sixth Delivery with eleven anatomical and microstructural views of regular sea urchins (Echinidea, order Cidaronia), lithographed by Adolf Giltsch in crisp white chiaroscuro against a solid black g...
+:excerpt: Plate 60 closes the Sixth Delivery with eleven anatomical and microstructural views of regular sea urchins (Echinidea, order Cidaronia).
 :folio: 0315
 :folios: 0315, 0316, 0317, 0319
 :tracks: English: index | German: de | Summary: summary | Notes: notes
 :card_image: 0319.g1.jpg
-:media_style: plate
-
+:media_style: color-plate
 .. _kunstformen_der_natur-decade_06-plate_060:
 
 =================================

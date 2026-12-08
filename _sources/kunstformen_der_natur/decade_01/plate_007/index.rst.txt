@@ -6,13 +6,12 @@
 :breadcrumb_title: Plate 7
 :canonical_id: Tafel 7
 :original_id: Tafel 7
-:excerpt: Plate 7 renders three pelagic cystonect Siphonophorae (Staatsquallen) — Epibulia Ritteriana, Cystalia monogastrica, and Salacia polygastrica — in glowing amber, rose, and coral chromolithography by Adolf Giltsch to ex...
+:excerpt: Plate 7 renders three pelagic cystonect Siphonophorae (Staatsquallen) — Epibulia Ritteriana, Cystalia monogastrica, and Salacia polygastrica.
 :folio: 0043
 :folios: 0043, 0044, 0045
 :tracks: English: index | German: de | Summary: summary | Notes: notes
 :card_image: 0045.g1.jpg
-:media_style: plate
-
+:media_style: color-plate
 .. _kunstformen_der_natur-decade_01-plate_007:
 
 =============================================

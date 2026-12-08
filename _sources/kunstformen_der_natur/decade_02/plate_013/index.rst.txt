@@ -6,13 +6,12 @@
 :breadcrumb_title: Plate 13
 :canonical_id: Tafel 13
 :original_id: Tafel 13
-:excerpt: Plate 13 surveys solitary and colonial Flagellata (Geißlinge) in monochrome sepia-grey stipple lithography by Adolf Giltsch, anchored by the organ-pipe fan colony Rhipidodendron splendidum (Fig.
+:excerpt: Plate 13 surveys solitary and colonial Flagellata in monochrome sepia-grey stipple lithography by Adolf Giltsch, anchored by the organ-pipe fan colony Rhipidodendron splendidum.
 :folio: 0075
 :folios: 0075, 0076, 0077
 :tracks: English: index | German: de | Summary: summary | Notes: notes
 :card_image: 0077.g1.jpg
-:media_style: plate
-
+:media_style: color-plate
 .. _kunstformen_der_natur-decade_02-plate_013:
 
 ==================================

@@ -6,13 +6,12 @@
 :breadcrumb_title: Plate 46
 :canonical_id: Tafel 46
 :original_id: Tafel 46
-:excerpt: Plate 46 showcases five jewel-like flower-medusae (Anthomedusae / Blumenquallen, order Anthoathecata) rendered by Adolf Giltsch in luminous carmine-crimson and pearlescent silver-grey chromolithography without a tissu...
+:excerpt: Plate 46 showcases five jewel-like flower-medusae (Anthomedusae / Blumenquallen, order Anthoathecata).
 :folio: 0237
 :folios: 0237, 0238, 0239
 :tracks: English: index | German: de | Summary: summary | Notes: notes
 :card_image: 0239.g1.jpg
-:media_style: plate
-
+:media_style: color-plate
 .. _kunstformen_der_natur-decade_05-plate_046:
 
 =======================================

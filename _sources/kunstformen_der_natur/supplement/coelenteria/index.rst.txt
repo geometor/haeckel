@@ -6,7 +6,7 @@
 :breadcrumb_title: III.C. Coelenteria
 :canonical_id: supplement-coelenteria
 :original_id: supplement-coelenteria
-:excerpt: Section III.C introduces multicellular tissue-forming animals (Metazoa) from the ancestral monaxial Gastraea archetype and divides them into acoelomate lower animals (Coelenteria) and coelomate higher animals (Coeloma...
+:excerpt: Section III.C introduces multicellular tissue-forming animals (Metazoa) from the ancestral monaxial Gastraea archetype and divides them into Coelenteria and Coelomaria.
 :folio: 0561
 :folios: 0561, 0562, 0563, 0564, 0565, 0566, 0567
 :tracks: English: index | German: de | Summary: summary | Notes: notes

@@ -6,13 +6,12 @@
 :breadcrumb_title: Plate 59
 :canonical_id: Tafel 59
 :original_id: Tafel 59
-:excerpt: Plate 59 devotes all nine figures to Strobalia cupola (Siphonophorae, order Physonectae), a translucent pelagic colony drawn by Haeckel from life at Matara, Ceylon in 1881 and lithographed by Adolf Giltsch in celadon-...
+:excerpt: Plate 59 devotes all nine figures to Strobalia cupola (Siphonophorae, order Physonectae), a translucent pelagic colony drawn by Haeckel from life at Matara, Ceylon in 1881.
 :folio: 0311
 :folios: 0311, 0312, 0313
 :tracks: English: index | German: de | Summary: summary | Notes: notes
 :card_image: 0313.g1.jpg
-:media_style: plate
-
+:media_style: color-plate
 .. _kunstformen_der_natur-decade_06-plate_059:
 
 ==============================================

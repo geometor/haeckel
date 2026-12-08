@@ -6,13 +6,12 @@
 :breadcrumb_title: Plate 61
 :canonical_id: Tafel 61
 :original_id: Tafel 61
-:excerpt: Plate 61 returns to the deep-sea Phaeodaria (Rohrstrahlinge) in a striking black-ground monochrome lithograph by Adolf Giltsch, showcasing sixteen opaline siliceous architectures across Aulacanthida, Phaeosphaeria, an...
+:excerpt: Plate 61 returns to the deep-sea Phaeodaria (Rohrstrahlinge) in a striking black-ground monochrome lithograph by Adolf Giltsch, showcasing sixteen opaline siliceous architectures across Aulacanthida, Phaeosphaeria.
 :folio: 0327
 :folios: 0327, 0328, 0329, 0331
 :tracks: English: index | German: de | Summary: summary | Notes: notes
 :card_image: 0331.g1.jpg
-:media_style: plate
-
+:media_style: color-plate
 .. _kunstformen_der_natur-decade_07-plate_061:
 
 ========================================

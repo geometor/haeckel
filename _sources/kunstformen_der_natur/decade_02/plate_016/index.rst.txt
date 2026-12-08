@@ -6,13 +6,12 @@
 :breadcrumb_title: Plate 16
 :canonical_id: Tafel 16
 :original_id: Tafel 16
-:excerpt: Plate 16 depicts six delicate oceanic clasp-medusae (Narcomedusae / Spangenquallen)—all described by Haeckel—lithographed by Adolf Giltsch in translucent rose-blush, celadon green, and soft sepia around the sixteen-ra...
+:excerpt: Plate 16 depicts six delicate oceanic clasp-medusae (Narcomedusae / Spangenquallen)—all described by Haeckel—lithographed by Adolf Giltsch.
 :folio: 0087
 :folios: 0087, 0088, 0089
 :tracks: English: index | German: de | Summary: summary | Notes: notes
 :card_image: 0089.g1.jpg
-:media_style: plate
-
+:media_style: color-plate
 .. _kunstformen_der_natur-decade_02-plate_016:
 
 ======================================

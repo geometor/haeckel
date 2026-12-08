@@ -6,13 +6,12 @@
 :breadcrumb_title: Plate 69
 :canonical_id: Tafel 69
 :original_id: Tafel 69
-:excerpt: Plate 69 assembles twelve bleached calcareous skeletons of tropical Indo-Malayan stony corals (Hexacoralla, Sechsstrahlige Sternkorallen) in a densely sculptural monochrome dark-ground lithograph by Adolf Giltsch acco...
+:excerpt: Plate 69 assembles twelve bleached calcareous skeletons of tropical Indo-Malayan stony corals (Hexacoralla) in sculptural dark-ground monochrome lithography by Adolf Giltsch.
 :folio: 0361
 :folios: 0361, 0362, 0363, 0365
 :tracks: English: index | German: de | Summary: summary | Notes: notes
 :card_image: 0365.g1.jpg
-:media_style: plate
-
+:media_style: color-plate
 .. _kunstformen_der_natur-decade_07-plate_069:
 
 =============================================
