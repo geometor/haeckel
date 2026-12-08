@@ -6,13 +6,12 @@
 :breadcrumb_title: Plate 38
 :canonical_id: Tafel 38
 :original_id: Tafel 38
-:excerpt: Plate 38 (Peromedusae — Taschenquallen) celebrates deep-sea crown-jellies of the genus Periphylla (P.
+:excerpt: Plate 38 (Peromedusae) celebrates deep-sea crown-jellies of the genus Periphylla in luminous rose-pink, amber-gold, and slate-blue chromolithography by Adolf Giltsch.
 :folio: 0193
 :folios: 0193, 0194, 0195
 :tracks: English: index | German: de | Summary: summary | Notes: notes
 :card_image: 0195.g1.jpg
-:media_style: plate
-
+:media_style: color-plate
 .. _kunstformen_der_natur-decade_04-plate_038:
 
 =====================================

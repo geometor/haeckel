@@ -6,13 +6,12 @@
 :breadcrumb_title: Plate 30
 :canonical_id: Tafel 30
 :original_id: Tafel 30
-:excerpt: Tafel 30 concludes the Third Decade with three irregular clypeasteroid sea urchins (Echinidea / Echinoidea)—Clypeaster rosaceus, Encope emarginata, and the complete larval-to-juvenile metamorphosis of Echinocyamus pus...
+:excerpt: Tafel 30 concludes the Third Decade with three irregular clypeasteroid sea urchins (Echinidea / Echinoidea)—Clypeaster rosaceus, Encope emarginata.
 :folio: 0151
 :folios: 0151, 0152, 0153, 0155
 :tracks: English: index | German: de | Summary: summary | Notes: notes
 :card_image: 0155.g1.jpg
-:media_style: plate
-
+:media_style: color-plate
 .. _kunstformen_der_natur-decade_03-plate_030:
 
 =================================

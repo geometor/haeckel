@@ -6,13 +6,12 @@
 :breadcrumb_title: Plate 41
 :canonical_id: Tafel 41
 :original_id: Tafel 41
-:excerpt: Plate 41 opens the Fifth Delivery (Fünfte Lieferung, 1900) with ten luminous acanthophract radiolarian (Wunderstrahlinge) skeletons rendered by Adolf Giltsch in crisp monochrome silver-white against solid velvet black...
+:excerpt: Plate 41 opens the Fifth Delivery (Fünfte Lieferung, 1900) with ten luminous acanthophract radiolarian (Wunderstrahlinge) skeletons.
 :folio: 0213
 :folios: 0213, 0214, 0215, 0217
 :tracks: English: index | German: de | Summary: summary | Notes: notes
 :card_image: 0217.g1.jpg
-:media_style: plate
-
+:media_style: color-plate
 .. _kunstformen_der_natur-decade_05-plate_041:
 
 ==============================================

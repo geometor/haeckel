@@ -6,13 +6,12 @@
 :breadcrumb_title: Plate 56
 :canonical_id: Tafel 56
 :original_id: Tafel 56
-:excerpt: Plate 56 celebrates eight microscopic pelagic Copepoda (Ruderkrebse) drawn at high magnification by Adolf Giltsch in vermilion-orange, translucent grey, and iridescent blue-green washes on cream paper without a tissue...
+:excerpt: Plate 56 celebrates eight microscopic pelagic Copepoda (Ruderkrebse) drawn at high magnification by Adolf Giltsch in vermilion-orange, translucent grey.
 :folio: 0295
 :folios: 0295, 0296, 0297
 :tracks: English: index | German: de | Summary: summary | Notes: notes
 :card_image: 0297.g1.jpg
-:media_style: plate
-
+:media_style: color-plate
 .. _kunstformen_der_natur-decade_06-plate_056:
 
 =============================

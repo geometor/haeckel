@@ -6,13 +6,12 @@
 :breadcrumb_title: Plate 67
 :canonical_id: Tafel 67
 :original_id: Tafel 67
-:excerpt: Plate 67 presents fifteen monochrome lithographic portraits of insectivorous bats (Chiroptera, Fledertiere) — spanning smooth-nosed Gymnorhina and leaf-nosed Phyllorhina — drawn in crisp graphite-grey stippling by Ado...
+:excerpt: Plate 67 presents fifteen monochrome lithographic portraits of insectivorous bats (Chiroptera, Fledertiere) — spanning smooth-nosed Gymnorhina and leaf-nosed Phyllorhina — drawn.
 :folio: 0353
 :folios: 0353, 0354, 0355
 :tracks: English: index | German: de | Summary: summary | Notes: notes
 :card_image: 0355.g1.jpg
-:media_style: plate
-
+:media_style: color-plate
 .. _kunstformen_der_natur-decade_07-plate_067:
 
 ===========================

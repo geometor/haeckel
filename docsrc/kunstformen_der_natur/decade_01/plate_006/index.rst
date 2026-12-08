@@ -6,13 +6,12 @@
 :breadcrumb_title: Plate 6
 :canonical_id: Tafel 6
 :original_id: Tafel 6
-:excerpt: Plate 6 pairs four free-swimming tetramerous Anthomedusae (Codonium, Dipurena, Sarsia) with eight sessile Tubulariae hydropolyps (Thamnocnidia, Monocaulus, Corymorpha, Tubuletta, Syncoryne, Myriothela) in warm rose-se...
+:excerpt: Plate 6 pairs four free-swimming tetramerous Anthomedusae (Codonium, Dipurena, Sarsia) with eight sessile Tubulariae hydropolyps (Thamnocnidia, Monocaulus, Corymorpha, Tubuletta, Syncoryne, Myriothela).
 :folio: 0039
 :folios: 0039, 0040, 0041
 :tracks: English: index | German: de | Summary: summary | Notes: notes
 :card_image: 0041.g1.jpg
-:media_style: plate
-
+:media_style: color-plate
 .. _kunstformen_der_natur-decade_01-plate_006:
 
 ====================================

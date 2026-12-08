@@ -6,7 +6,7 @@
 :breadcrumb_title: III.A. Protista
 :canonical_id: supplement-protista
 :original_id: supplement-protista
-:excerpt: Section III.A (Protista) surveys the fifteen unicellular classes—seven plasmodomic Protophyta (Chromacea through Siphoneae) and eight plasmophagic Protozoa (Bacteria through Ciliata)—accounting for 22 of the atlas's 1...
+:excerpt: Section III.A (Protista) surveys the fifteen unicellular classes—seven plasmodomic Protophyta (Chromacea through Siphoneae) and eight plasmophagic Protozoa (Bacteria through Ciliata)—accounting for 22 of the atlas's 1.
 :folio: 0552
 :folios: 0552, 0553, 0554, 0555, 0556, 0557
 :tracks: English: index | German: de | Summary: summary | Notes: notes

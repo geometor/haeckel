@@ -6,13 +6,12 @@
 :breadcrumb_title: Plate 84
 :canonical_id: Tafel 84
 :original_id: Tafel 84
-:excerpt: Plate 84 showcases seventeen siliceous Diatomea (Schachtellinge)—both solitary frustules and colonial catenal/arboral coenobia—rendered by Adolf Giltsch in crisp silver-and-charcoal lithography on a matte black ground...
+:excerpt: Plate 84 showcases seventeen siliceous Diatomea (Schachtellinge)—both solitary frustules and colonial catenal/arboral coenobia—rendered by Adolf Giltsch.
 :folio: 0447
 :folios: 0447, 0448, 0449, 0451
 :tracks: English: index | German: de | Summary: summary | Notes: notes
 :card_image: 0451.g1.jpg
-:media_style: plate
-
+:media_style: color-plate
 .. _kunstformen_der_natur-decade_09-plate_084:
 
 ============================

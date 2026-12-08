@@ -11,8 +11,7 @@
 :folios: 0247, 0248, 0249
 :tracks: English: index | German: de | Summary: summary | Notes: notes
 :card_image: 0249.g1.jpg
-:media_style: plate
-
+:media_style: color-plate
 .. _kunstformen_der_natur-decade_05-plate_048:
 
 ========================================

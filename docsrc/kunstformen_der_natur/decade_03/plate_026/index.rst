@@ -6,13 +6,12 @@
 :breadcrumb_title: Plate 26
 :canonical_id: Tafel 26
 :original_id: Tafel 26
-:excerpt: Tafel 26 showcases three hexamerous proboscis-medusae of the trachomedusan family Geryonidae (Carmaris Giltschi, Carmarina hastata, and Geryones elephas), including developmental larvae and the signature species dedic...
+:excerpt: Tafel 26 showcases three hexamerous proboscis-medusae of the trachomedusan family Geryonidae (Carmaris Giltschi, Carmarina hastata, and Geryones elephas).
 :folio: 0133
 :folios: 0133, 0134, 0135
 :tracks: English: index | German: de | Summary: summary | Notes: notes
 :card_image: 0135.g1.jpg
-:media_style: plate
-
+:media_style: color-plate
 .. _kunstformen_der_natur-decade_03-plate_026:
 
 ======================================

@@ -8,7 +8,7 @@
 :folio: 0427
 :excerpt: Neunte Lieferung (1903): Tafeln 81–90, opening with Thalamophora, Hepaticae, Lichenes, Diatomea, Ascidiae, and five further plates.
 :card_image: plate_081/0435.g1.jpg
-:media_style: plate
+:media_style: color-plate
 :canonical_id: Neunte Lieferung (Tafeln 81–90)
 
 .. _kunstformen_der_natur-decade_09:

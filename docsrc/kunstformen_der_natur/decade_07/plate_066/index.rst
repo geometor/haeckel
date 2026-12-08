@@ -6,13 +6,12 @@
 :breadcrumb_title: Plate 66
 :canonical_id: Tafel 66
 :original_id: Tafel 66
-:excerpt: Plate 66 surveys fifteen Arachnida (Spinnentiere) — four microscopic moss-mite nymphs (Oribatidae), an amblypygid whip-spider (Phrynus), nine spiny and geometric orb-weavers (Arkys, Gasteracantha, Acrosoma, Epeira), a...
+:excerpt: Plate 66 surveys fifteen Arachnida (Spinnentiere) — four microscopic moss-mite nymphs (Oribatidae), an amblypygid whip-spider (Phrynus), nine spiny and geometric orb-weavers (Arkys, Gasteracantha, Acrosoma, Epeira).
 :folio: 0349
 :folios: 0349, 0350, 0351
 :tracks: English: index | German: de | Summary: summary | Notes: notes
 :card_image: 0351.g1.jpg
-:media_style: plate
-
+:media_style: color-plate
 .. _kunstformen_der_natur-decade_07-plate_066:
 
 ===============================

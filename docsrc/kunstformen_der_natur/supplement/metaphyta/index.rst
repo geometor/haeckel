@@ -6,7 +6,7 @@
 :breadcrumb_title: III.B. Metaphyta
 :canonical_id: supplement-metaphyta
 :original_id: supplement-metaphyta
-:excerpt: Section III.B (Metaphyta) traces the twelve botanical plates across the evolution of multicellular tissue-forming plants, organized by three principles of cellular centralization from aquatic Thallophyta (Algae and Fu...
+:excerpt: Section III.B (Metaphyta) traces the twelve botanical plates across the evolution of multicellular tissue-forming plants.
 :folio: 0558
 :folios: 0558, 0559, 0560
 :tracks: English: index | German: de | Summary: summary | Notes: notes

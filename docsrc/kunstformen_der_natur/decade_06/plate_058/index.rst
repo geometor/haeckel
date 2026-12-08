@@ -6,13 +6,12 @@
 :breadcrumb_title: Plate 58
 :canonical_id: Tafel 58
 :original_id: Tafel 58
-:excerpt: Plate 58 magnifies six delicate microlepidopteran moths (Tineida and Pterophorida) together with four microscopic wing-scale insets (Figs.
+:excerpt: Plate 58 magnifies six delicate microlepidopteran moths (Tineida and Pterophorida) together with four microscopic wing-scale insets rendered by Adolf Giltsch.
 :folio: 0305
 :folios: 0305, 0306, 0307, 0309
 :tracks: English: index | German: de | Summary: summary | Notes: notes
 :card_image: 0309.g1.jpg
-:media_style: plate
-
+:media_style: color-plate
 .. _kunstformen_der_natur-decade_06-plate_058:
 
 =========================

@@ -6,13 +6,12 @@
 :breadcrumb_title: Plate 74
 :canonical_id: Tafel 74
 :original_id: Tafel 74
-:excerpt: Plate 74 presents sixteen life-size tropical orchids (Orchideae, Venusblumen) in sumptuous polychrome lithography by Adolf Giltsch—accompanied by a numbered tissue Deckblatt (Zur Tafel N)—as the botanical exemplar of...
+:excerpt: Plate 74 presents sixteen life-size tropical orchids (Orchideae, Venusblumen) in sumptuous polychrome lithography by Adolf Giltsch—accompanied by a numbered tissue Deckblatt (Zur Tafel N)—as the botanical exemplar.
 :folio: 0391
 :folios: 0391, 0392, 0393, 0395
 :tracks: English: index | German: de | Summary: summary | Notes: notes
 :card_image: 0395.g1.jpg
-:media_style: plate
-
+:media_style: color-plate
 .. _kunstformen_der_natur-decade_08-plate_074:
 
 =============================

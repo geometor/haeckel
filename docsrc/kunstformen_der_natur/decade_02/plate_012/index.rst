@@ -6,13 +6,12 @@
 :breadcrumb_title: Plate 12
 :canonical_id: Tafel 12
 :original_id: Tafel 12
-:excerpt: Plate 12 forms the imperforate counterpart to Plate 2, showcasing seventeen porcelaneous marine Thalamophora (Miliolida / Kammerlinge) lithographed by Adolf Giltsch in warm sepia and opaque white highlights over a fla...
+:excerpt: Plate 12 forms the imperforate counterpart to Plate 2, showcasing seventeen porcelaneous marine Thalamophora (Miliolida / Kammerlinge).
 :folio: 0071
 :folios: 0071, 0072, 0073
 :tracks: English: index | German: de | Summary: summary | Notes: notes
 :card_image: 0073.g1.jpg
-:media_style: plate
-
+:media_style: color-plate
 .. _kunstformen_der_natur-decade_02-plate_012:
 
 ===========================================================

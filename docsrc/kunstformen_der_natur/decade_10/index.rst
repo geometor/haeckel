@@ -8,7 +8,7 @@
 :folio: 0485
 :excerpt: Zehnte Lieferung (1903): Tafeln 91–100, opening with Spumellaria, Filicinae, Mycetozoa, Coniferae, Amphoridea, and five further plates.
 :card_image: plate_091/0493.g1.jpg
-:media_style: plate
+:media_style: color-plate
 :canonical_id: Zehnte Lieferung (Tafeln 91–100)
 
 .. _kunstformen_der_natur-decade_10:

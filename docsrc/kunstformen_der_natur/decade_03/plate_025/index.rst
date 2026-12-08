@@ -6,13 +6,12 @@
 :breadcrumb_title: Plate 25
 :canonical_id: Tafel 25
 :original_id: Tafel 25
-:excerpt: Tafel 25 surveys eleven figures of thecate marine hydroids of the order Sertulariae (Reihenpolypen), demonstrating colonial division of labor between tentacled feeding hydranths in biseriate hydrothecae and mouthless...
+:excerpt: Tafel 25 surveys eleven figures of thecate marine hydroids of the order Sertulariae (Reihenpolypen).
 :folio: 0129
 :folios: 0129, 0130, 0131
 :tracks: English: index | German: de | Summary: summary | Notes: notes
 :card_image: 0131.g1.jpg
-:media_style: plate
-
+:media_style: color-plate
 .. _kunstformen_der_natur-decade_03-plate_025:
 
 ==================================

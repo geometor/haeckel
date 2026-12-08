@@ -6,13 +6,12 @@
 :breadcrumb_title: Plate 92
 :canonical_id: Tafel 92
 :original_id: Tafel 92
-:excerpt: Plate 92 portrays a Javanese montane fern grove drawn from nature by Ernst Haeckel on 4 January 1901 at the Tjiburrum waterfalls beneath Mount Pangerango, translated by Adolf Giltsch into a painterly chromolithograph...
+:excerpt: Plate 92 portrays a Javanese montane fern grove drawn from nature by Ernst Haeckel on 4 January 1901 at the Tjiburrum waterfalls beneath Mount Pangerango.
 :folio: 0495
 :folios: 0495, 0496, 0497
 :tracks: English: index | German: de | Summary: summary | Notes: notes
 :card_image: 0497.g1.jpg
-:media_style: plate
-
+:media_style: color-plate
 .. _kunstformen_der_natur-decade_10-plate_092:
 
 ================================

@@ -11,8 +11,7 @@
 :folios: 0103, 0105
 :tracks: English: index | German: de | Summary: summary | Notes: notes
 :card_image: 0105.g1.jpg
-:media_style: plate
-
+:media_style: color-plate
 .. _kunstformen_der_natur-decade_02-plate_020:
 
 ================================

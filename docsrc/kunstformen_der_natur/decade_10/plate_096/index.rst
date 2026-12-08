@@ -6,13 +6,12 @@
 :breadcrumb_title: Plate 96
 :canonical_id: Tafel 96
 :original_id: Tafel 96
-:excerpt: Plate 96 gathers seven marine polychaete bristle-worms (Chaetopoda / Borstenwürmer)—four sessile tube-worms (Sabella, Serpula, Spirographis, Terebella) and three free-roving predators (Eunice, Hermione, Chloëia)—in a...
+:excerpt: Plate 96 gathers seven marine polychaete bristle-worms—four sessile tube-worms and three free-roving predators—in a rich dark-ground chromolithograph by Adolf Giltsch.
 :folio: 0515
 :folios: 0515, 0516, 0517
 :tracks: English: index | German: de | Summary: summary | Notes: notes
 :card_image: 0517.g1.jpg
-:media_style: plate
-
+:media_style: color-plate
 .. _kunstformen_der_natur-decade_10-plate_096:
 
 ====================================

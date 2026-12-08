@@ -6,13 +6,12 @@
 :breadcrumb_title: Plate 80
 :canonical_id: Tafel 80
 :original_id: Tafel 80
-:excerpt: Plate 80 closes the Eighth Delivery with seventeen jewel-like projections of twelve extinct Paleozoic bud-stars (Blastoidea, Knospensterne) rendered in metallic silver-pewter and golden-ochre on velvet black by Adolf...
+:excerpt: Plate 80 closes the Eighth Delivery with seventeen jewel-like projections of twelve extinct Paleozoic blastoids (Blastoidea) rendered in silver and gold on velvet black by Adolf Giltsch.
 :folio: 0419
 :folios: 0419, 0420, 0421, 0423
 :tracks: English: index | German: de | Summary: summary | Notes: notes
 :card_image: 0423.g1.jpg
-:media_style: plate
-
+:media_style: color-plate
 .. _kunstformen_der_natur-decade_08-plate_080:
 
 ================================

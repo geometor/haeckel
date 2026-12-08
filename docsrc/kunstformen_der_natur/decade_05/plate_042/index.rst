@@ -6,13 +6,12 @@
 :breadcrumb_title: Plate 42
 :canonical_id: Tafel 42
 :original_id: Tafel 42
-:excerpt: Plate 42 showcases four armored tropical trunkfishes or boxfishes (Ostraciontes / Kofferfische, modern Ostraciidae and Aracanidae) executed by Adolf Giltsch in warm ochre, burnt sienna, and terracotta chromolithograph...
+:excerpt: Plate 42 showcases four armored tropical trunkfishes or boxfishes (Ostraciontes / Kofferfische, modern Ostraciidae and Aracanidae) executed by Adolf Giltsch.
 :folio: 0219
 :folios: 0219, 0220, 0221
 :tracks: English: index | German: de | Summary: summary | Notes: notes
 :card_image: 0221.g1.jpg
-:media_style: plate
-
+:media_style: color-plate
 .. _kunstformen_der_natur-decade_05-plate_042:
 
 ====================================

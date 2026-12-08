@@ -6,13 +6,12 @@
 :breadcrumb_title: Plate 98
 :canonical_id: Tafel 98
 :original_id: Tafel 98
-:excerpt: Plate 98 showcases nine views of flag-mouthed scyphozoan disc-medusae (Discomedusae / Scheibenquallen)—including Aurelia insulinda, Aurelia aurita (strobila), Undosa undulata, Floresca parthenia, Pelagia perla, Drymon...
+:excerpt: Plate 98 showcases nine views of flag-mouthed scyphozoan disc-medusae (Discomedusae / Scheibenquallen)—including Aurelia insulinda, Aurelia aurita (strobila), Undosa undulata, Floresca parthenia, Pelagia perla.
 :folio: 0525
 :folios: 0525, 0526, 0527
 :tracks: English: index | German: de | Summary: summary | Notes: notes
 :card_image: 0527.g1.jpg
-:media_style: plate
-
+:media_style: color-plate
 .. _kunstformen_der_natur-decade_10-plate_098:
 
 =====================================

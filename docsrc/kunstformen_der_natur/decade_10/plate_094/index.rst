@@ -6,13 +6,12 @@
 :breadcrumb_title: Plate 94
 :canonical_id: Tafel 94
 :original_id: Tafel 94
-:excerpt: Plate 94 brings together thirteen gymnosperm cones and foliage branches—headed by Araucaria brasiliana (Fig.
+:excerpt: Plate 94 brings together thirteen gymnosperm cones and foliage branches—spanning Araucaria, Abies, Ginkgo biloba, Sequoya, and Pinus—rendered by Adolf Giltsch.
 :folio: 0505
 :folios: 0505, 0506, 0507
 :tracks: English: index | German: de | Summary: summary | Notes: notes
 :card_image: 0507.g1.jpg
-:media_style: plate
-
+:media_style: color-plate
 .. _kunstformen_der_natur-decade_10-plate_094:
 
 ==============================

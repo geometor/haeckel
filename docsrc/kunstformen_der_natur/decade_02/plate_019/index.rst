@@ -6,13 +6,12 @@
 :breadcrumb_title: Plate 19
 :canonical_id: Tafel 19
 :original_id: Tafel 19
-:excerpt: Plate 19 depicts ten deep- and shallow-water sea pens (Pennatulida / Federkorallen, order Octocoralla) in warm sepia monochrome lithography by Adolf Giltsch, framed by the sweeping whiplash curve of Stylatula Finmarch...
+:excerpt: Plate 19 depicts ten deep- and shallow-water sea pens (Pennatulida / Federkorallen, order Octocoralla).
 :folio: 0099
 :folios: 0099, 0100, 0101
 :tracks: English: index | German: de | Summary: summary | Notes: notes
 :card_image: 0101.g1.jpg
-:media_style: plate
-
+:media_style: color-plate
 .. _kunstformen_der_natur-decade_02-plate_019:
 
 ================================

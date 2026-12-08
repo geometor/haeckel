@@ -6,13 +6,12 @@
 :breadcrumb_title: Plate 91
 :canonical_id: Tafel 91
 :original_id: Tafel 91
-:excerpt: Plate 91 opens the Tenth Decade with a dramatic dark-ground monochrome lithograph by Adolf Giltsch depicting fifteen opaline-silica Spumellaria (Schaumstrahlinge) spanning all four orders of Haeckel's radiolarian legi...
+:excerpt: Plate 91 opens the Tenth Decade with a dramatic dark-ground monochrome lithograph by Adolf Giltsch depicting fifteen opaline-silica Spumellaria (Schaumstrahlinge) spanning all four orders of Haeckel's radiolarian legi.
 :folio: 0489
 :folios: 0489, 0490, 0491, 0493
 :tracks: English: index | German: de | Summary: summary | Notes: notes
 :card_image: 0493.g1.jpg
-:media_style: plate
-
+:media_style: color-plate
 .. _kunstformen_der_natur-decade_10-plate_091:
 
 =========================================

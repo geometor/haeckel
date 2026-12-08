@@ -6,13 +6,12 @@
 :breadcrumb_title: Plate 100
 :canonical_id: Tafel 100
 :original_id: Tafel 100
-:excerpt: Plate 100 closes Ernst Haeckel's 100-plate atlas Kunstformen der Natur with nine hollow-horned antelopes (Antilopina / Antilopen) rendered by Adolf Giltsch in finely stippled monochrome charcoal-grey lithography on cr...
+:excerpt: Plate 100 closes Ernst Haeckel's 100-plate atlas Kunstformen der Natur with nine hollow-horned antelopes (Antilopina / Antilopen).
 :folio: 0533
 :folios: 0533, 0534, 0535
 :tracks: English: index | German: de | Summary: summary | Notes: notes
 :card_image: 0535.g1.jpg
-:media_style: plate
-
+:media_style: color-plate
 .. _kunstformen_der_natur-decade_10-plate_100:
 
 =================================

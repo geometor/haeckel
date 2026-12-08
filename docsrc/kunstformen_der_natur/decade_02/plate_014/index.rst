@@ -6,13 +6,12 @@
 :breadcrumb_title: Plate 14
 :canonical_id: Tafel 14
 :original_id: Tafel 14
-:excerpt: Plate 14 presents eleven armored marine and freshwater dinoflagellates (Peridinea / Geißelhütchen) in precision monochrome stipple lithography by Adolf Giltsch, crowned by the sweeping arched horns of Ceratium tripos...
+:excerpt: Plate 14 presents eleven armored marine and freshwater dinoflagellates (Peridinea / Geißelhütchen) in precision monochrome stipple lithography by Adolf Giltsch.
 :folio: 0079
 :folios: 0079, 0080, 0081
 :tracks: English: index | German: de | Summary: summary | Notes: notes
 :card_image: 0081.g1.jpg
-:media_style: plate
-
+:media_style: color-plate
 .. _kunstformen_der_natur-decade_02-plate_014:
 
 =============================================

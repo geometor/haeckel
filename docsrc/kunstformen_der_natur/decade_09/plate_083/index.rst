@@ -11,8 +11,7 @@
 :folios: 0441, 0442, 0443, 0445
 :tracks: English: index | German: de | Summary: summary | Notes: notes
 :card_image: 0445.g1.jpg
-:media_style: plate
-
+:media_style: color-plate
 .. _kunstformen_der_natur-decade_09-plate_083:
 
 ============================
