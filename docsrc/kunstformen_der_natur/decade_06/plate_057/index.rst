@@ -11,7 +11,7 @@
 :folios: 0299, 0300, 0301, 0303
 :tracks: English: index | German: de | Summary: summary | Notes: notes
 :card_image: 0303.g1.jpg
-:media_style: color-plate
+:media_style: plate
 
 .. _kunstformen_der_natur-decade_06-plate_057:
 

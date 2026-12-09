@@ -6,7 +6,7 @@
 :breadcrumb_title: Preface
 :canonical_id: Vorwort
 :original_id: Vorwort
-:excerpt: Dated at Jena on 16 February 1899, Haeckel's opening Vorwort frames Kunstformen der Natur as an aesthetic-morphological atlas unlocking microscopic marine protists and lower invertebrates for artists, architects.
+:excerpt: Dated at Jena on 16 February 1899, Haeckel's opening Vorwort frames Kunstformen der Natur as an aesthetic-morphological atlas unlocking microscopic marine protists and lower invertebrates for artists, architects, and...
 :folio: 0011
 :folios: 0011, 0012
 :tracks: English: index | German: de | Summary: summary | Notes: notes

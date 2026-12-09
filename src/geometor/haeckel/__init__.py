@@ -10,7 +10,7 @@ import importlib
 
 from .app import main, run
 
-__version__ = "0.1.0"
+__version__ = "0.1.1"
 
 _LAZY_SUBMODULES: frozenset[str] = frozenset(
     {"assemble", "figures", "promorphology", "radiolaria"}

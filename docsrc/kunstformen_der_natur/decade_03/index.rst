@@ -8,7 +8,7 @@
 :folio: 0109
 :excerpt: Dritte Lieferung (1899): Tafeln 21–30, opening with Acanthometra, Spyroidea, Bryozoa, Desmidiea, Sertulariae, and five further plates.
 :card_image: plate_021/0115.g1.jpg
-:media_style: color-plate
+:media_style: plate
 :canonical_id: Dritte Lieferung (Tafeln 21–30)
 
 .. _kunstformen_der_natur-decade_03:

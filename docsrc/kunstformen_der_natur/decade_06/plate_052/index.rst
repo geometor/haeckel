@@ -6,12 +6,12 @@
 :breadcrumb_title: Plate 52
 :canonical_id: Tafel 52
 :original_id: Tafel 52
-:excerpt: Plate 52 showcases three species of epiphytic staghorn ferns (Platycerium grande, P. stemmaria, and P. hilli) rendered by Adolf Giltsch in serene sage-green lithography.
+:excerpt: Plate 52 showcases three species of epiphytic staghorn ferns (Platycerium grande, P.
 :folio: 0273
 :folios: 0273, 0274, 0275, 0277
 :tracks: English: index | German: de | Summary: summary | Notes: notes
 :card_image: 0277.g1.jpg
-:media_style: color-plate
+:media_style: plate
 
 .. _kunstformen_der_natur-decade_06-plate_052:
 

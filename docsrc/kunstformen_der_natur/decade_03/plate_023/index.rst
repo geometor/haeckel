@@ -6,12 +6,12 @@
 :breadcrumb_title: Plate 23
 :canonical_id: Tafel 23
 :original_id: Tafel 23
-:excerpt: Tafel 23 illustrates four genera of freshwater moss animals (Bryozoa, order Lophopoda / Phylactolaemata)—Cristatella, Plumatella, Alcyonella, and Lophopus—spanning discoid floating statoblasts, emerging zooids.
+:excerpt: Tafel 23 illustrates four genera of freshwater moss animals (Bryozoa, order Lophopoda / Phylactolaemata)—Cristatella, Plumatella, Alcyonella, and Lophopus—spanning discoid floating statoblasts, emerging zooids, and mo...
 :folio: 0121
 :folios: 0121, 0122, 0123
 :tracks: English: index | German: de | Summary: summary | Notes: notes
 :card_image: 0123.g1.jpg
-:media_style: color-plate
+:media_style: plate
 
 .. _kunstformen_der_natur-decade_03-plate_023:
 

@@ -6,12 +6,12 @@
 :breadcrumb_title: Plate 95
 :canonical_id: Tafel 95
 :original_id: Tafel 95
-:excerpt: Plate 95 pairs Paleozoic fossil cystoids (Amphoridea) with free-swimming bilateral echinoderm larvae and newly metamorphosed pentaradial juveniles.
+:excerpt: Plate 95 pairs Paleozoic fossil urn-stars (Amphoridea / Urnensterne, Figs.
 :folio: 0509
 :folios: 0509, 0510, 0511, 0513
 :tracks: English: index | German: de | Summary: summary | Notes: notes
 :card_image: 0513.g1.jpg
-:media_style: color-plate
+:media_style: plate
 
 .. _kunstformen_der_natur-decade_10-plate_095:
 

@@ -6,12 +6,12 @@
 :breadcrumb_title: Plate 70
 :canonical_id: Tafel 70
 :original_id: Tafel 70
-:excerpt: Plate 70 crowns Decade 7 with a celebrated white-on-black lithograph of seven brittle- and basket-stars (Ophiodea, Schlangensterne) by Adolf Giltsch.
+:excerpt: Plate 70 crowns Decade 7 with a celebrated white-on-black lithograph of seven brittle- and basket-stars (Ophiodea, Schlangensterne) by Adolf Giltsch, centered on the thousandfold dichotomously branching fractal rosett...
 :folio: 0367
 :folios: 0367, 0368, 0369
 :tracks: English: index | German: de | Summary: summary | Notes: notes
 :card_image: 0369.g1.jpg
-:media_style: color-plate
+:media_style: plate
 
 .. _kunstformen_der_natur-decade_07-plate_070:
 

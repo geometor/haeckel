@@ -6,12 +6,12 @@
 :breadcrumb_title: Plate 29
 :canonical_id: Tafel 29
 :original_id: Tafel 29
-:excerpt: Tafel 29 depicts fifteen extinct Paleozoic four-rayed star corals (Tetracoralla / Rugosa, plus the tabulate Alveolites) from Silurian, Devonian, and Carboniferous strata.
+:excerpt: Tafel 29 depicts fifteen extinct Paleozoic four-rayed star corals (Tetracoralla / Rugosa, plus the tabulate Alveolites) from Silurian, Devonian, and Carboniferous strata, spanning solitary horn corals (Omphyma, Zaphre...
 :folio: 0145
 :folios: 0145, 0146, 0147, 0149
 :tracks: English: index | German: de | Summary: summary | Notes: notes
 :card_image: 0149.g1.jpg
-:media_style: color-plate
+:media_style: plate
 
 .. _kunstformen_der_natur-decade_03-plate_029:
 

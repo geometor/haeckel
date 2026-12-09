@@ -6,12 +6,12 @@
 :breadcrumb_title: Plate 82
 :canonical_id: Tafel 82
 :original_id: Tafel 82
-:excerpt: Plate 82 presents seventeen liverworts (Hepaticae) spanning both thallose and leafy bryophytes rendered by Adolf Giltsch in naturalistic olive and ochre tones.
+:excerpt: Plate 82 presents seventeen liverworts (Hepaticae / Lebermoose) spanning both thallose (Thallobryia, Figs.
 :folio: 0437
 :folios: 0437, 0438, 0439
 :tracks: English: index | German: de | Summary: summary | Notes: notes
 :card_image: 0439.g1.jpg
-:media_style: color-plate
+:media_style: plate
 
 .. _kunstformen_der_natur-decade_09-plate_082:
 

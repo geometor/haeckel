@@ -6,12 +6,12 @@
 :breadcrumb_title: Plate 28
 :canonical_id: Tafel 28
 :original_id: Tafel 28
-:excerpt: Tafel 28 presents three root-mouthed scyphozoan jellyfish of the suborder Rhizostomae (Discomedusae)—Toreuma bellagemma (drawn from life by Haeckel in Ceylon, December 1881), Toreuma thamnostoma.
+:excerpt: Tafel 28 presents three root-mouthed scyphozoan jellyfish of the suborder Rhizostomae (Discomedusae)—Toreuma bellagemma (drawn from life by Haeckel in Ceylon, December 1881), Toreuma thamnostoma, and Cassiopeja cyclob...
 :folio: 0141
 :folios: 0141, 0142, 0143
 :tracks: English: index | German: de | Summary: summary | Notes: notes
 :card_image: 0143.g1.jpg
-:media_style: color-plate
+:media_style: plate
 
 .. _kunstformen_der_natur-decade_03-plate_028:
 

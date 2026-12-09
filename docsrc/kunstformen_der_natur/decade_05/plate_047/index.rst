@@ -6,12 +6,12 @@
 :breadcrumb_title: Plate 47
 :canonical_id: Tafel 47
 :original_id: Tafel 47
-:excerpt: Plate 47 assembles twenty-three fossil and extant views of armored chelicerates and trilobites (Limulus, Eurypterus, Pterygotus, and fifteen trilobite genera) on velvet black.
+:excerpt: Plate 47 assembles twenty-three fossil and extant views of armored chelicerates and trilobites (Aspidonia / Schildtiere—Limulus, Paleozoic sea scorpions Eurypterus and Pterygotus, and fifteen trilobite genera) in a st...
 :folio: 0241
 :folios: 0241, 0242, 0243, 0245
 :tracks: English: index | German: de | Summary: summary | Notes: notes
 :card_image: 0245.g1.jpg
-:media_style: color-plate
+:media_style: plate
 
 .. _kunstformen_der_natur-decade_05-plate_047:
 

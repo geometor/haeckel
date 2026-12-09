@@ -6,12 +6,12 @@
 :breadcrumb_title: Plate 87
 :canonical_id: Tafel 87
 :original_id: Tafel 87
-:excerpt: Plate 87 sets four bizarre bony fishes inside an ornamental wreath of twelve magnified teleost scales, uniting geometric dermal armor with baroque osteology.
+:excerpt: Plate 87 sets four bizarre bony fishes (Pegasus chiropterus, Hippocampus antiquorum, Phyllopteryx eques, and Antennarius tridens) swimming inside an ornamental wreath of twelve magnified teleost scales (Teleostei / Kn...
 :folio: 0463
 :folios: 0463, 0464, 0465, 0467
 :tracks: English: index | German: de | Summary: summary | Notes: notes
 :card_image: 0467.g1.jpg
-:media_style: color-plate
+:media_style: plate
 
 .. _kunstformen_der_natur-decade_09-plate_087:
 

@@ -6,12 +6,12 @@
 :breadcrumb_title: Plate 40
 :canonical_id: Tafel 40
 :original_id: Tafel 40
-:excerpt: Plate 40 (Asteridea) brings Decade 4 to a vivid climax in Adolf Giltsch's chromolithograph documenting the fivefold radial splendor of adult sea-stars and pentacerotid embryos.
+:excerpt: Plate 40 (Asteridea — Seesterne) brings Decade 4 to a vivid coral-red and golden-ochre climax in Adolf Giltsch's chromolithograph documenting both the radial splendor of adult sea-stars (Asterias rubens, Hymenaster ec...
 :folio: 0203
 :folios: 0203, 0204, 0205
 :tracks: English: index | German: de | Summary: summary | Notes: notes
 :card_image: 0205.g1.jpg
-:media_style: color-plate
+:media_style: plate
 
 .. _kunstformen_der_natur-decade_04-plate_040:
 

@@ -11,7 +11,7 @@
 :folios: 0381, 0382, 0383, 0385
 :tracks: English: index | German: de | Summary: summary | Notes: notes
 :card_image: 0385.g1.jpg
-:media_style: color-plate
+:media_style: plate
 
 .. _kunstformen_der_natur-decade_08-plate_072:
 

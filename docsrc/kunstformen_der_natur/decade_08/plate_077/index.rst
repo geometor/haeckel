@@ -6,12 +6,12 @@
 :breadcrumb_title: Plate 77
 :canonical_id: Tafel 77
 :original_id: Tafel 77
-:excerpt: Plate 77 depicts two Canary Islands calycophoran siphonophores—the smoothly rounded Praya galea and the crystalline twin bells of Diphyes dispar.
+:excerpt: Plate 77 depicts two Canary Islands calycophoran siphonophores—the smoothly rounded Praya galea (Figs.
 :folio: 0407
 :folios: 0407, 0408, 0409
 :tracks: English: index | German: de | Summary: summary | Notes: notes
 :card_image: 0409.g1.jpg
-:media_style: color-plate
+:media_style: plate
 
 .. _kunstformen_der_natur-decade_08-plate_077:
 

@@ -6,12 +6,12 @@
 :breadcrumb_title: Plate 10
 :canonical_id: Tafel 10
 :original_id: Tafel 10
-:excerpt: Plate 10 closes the First Delivery with nine sepia-tinted lithographs of brittle stars (Ophiodea) by Adolf Giltsch, crowned by the spiny pentagram of Ophiothrix capillaris.
+:excerpt: Plate 10 closes the First Delivery (Erste Lieferung) with nine sepia-tinted lithographs of brittle stars (Ophiodea / Schlangensterne) by Adolf Giltsch, crowned by the spiny pentagram of Ophiothrix capillaris (Fig.
 :folio: 0057
 :folios: 0057, 0058, 0059
 :tracks: English: index | German: de | Summary: summary | Notes: notes
 :card_image: 0059.g1.jpg
-:media_style: color-plate
+:media_style: plate
 
 .. _kunstformen_der_natur-decade_01-plate_010:
 

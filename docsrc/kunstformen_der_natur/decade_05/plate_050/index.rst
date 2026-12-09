@@ -6,12 +6,12 @@
 :breadcrumb_title: Plate 50
 :canonical_id: Tafel 50
 :original_id: Tafel 50
-:excerpt: Plate 50 closes the Fifth Delivery with an encyclopedic dark-ground lithograph of sea cucumbers (Thuroidea / Holothuroidea) spanning pelagic forms and microscopic calcareous ossicles.
+:excerpt: Plate 50 closes the Fifth Delivery (Fünfte Lieferung, 1900) and the original fifty-plate half-century of Kunstformen der Natur with an encyclopedic dark-ground lithograph of sea cucumbers (Thuroidea / Gurkensterne, cl...
 :folio: 0257
 :folios: 0257, 0258, 0259, 0261
 :tracks: English: index | German: de | Summary: summary | Notes: notes
 :card_image: 0261.g1.jpg
-:media_style: color-plate
+:media_style: plate
 
 .. _kunstformen_der_natur-decade_05-plate_050:
 

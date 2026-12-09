@@ -6,12 +6,12 @@
 :breadcrumb_title: Plate 45
 :canonical_id: Tafel 45
 :original_id: Tafel 45
-:excerpt: Plate 45 portrays seven colonial thecate hydroids (Campanariae / Leptothecata) and the free-swimming medusa Obelia lucifera rendered by Adolf Giltsch.
+:excerpt: Plate 45 portrays seven colonial thecate hydroids (Campanariae / Glockenpolypen, modern Leptothecata) and the free-swimming medusa Obelia lucifera (Fig.
 :folio: 0233
 :folios: 0233, 0234, 0235
 :tracks: English: index | German: de | Summary: summary | Notes: notes
 :card_image: 0235.g1.jpg
-:media_style: color-plate
+:media_style: plate
 
 .. _kunstformen_der_natur-decade_05-plate_045:
 

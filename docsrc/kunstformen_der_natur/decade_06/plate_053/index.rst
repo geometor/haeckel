@@ -6,12 +6,12 @@
 :breadcrumb_title: Plate 53
 :canonical_id: Tafel 53
 :original_id: Tafel 53
-:excerpt: Plate 53 presents seven sculptured marine gastropod shells of the prosobranch order Ctenobranchia (Kammkiemen-Schnecken), engraved by Adolf Giltsch.
+:excerpt: Plate 53 presents seven sculptured marine gastropod shells of the prosobranch order Ctenobranchia (Kammkiemen-Schnecken), engraved by Adolf Giltsch in crisp chalk-white chiaroscuro against a solid matte-black lithogra...
 :folio: 0279
 :folios: 0279, 0280, 0281, 0283
 :tracks: English: index | German: de | Summary: summary | Notes: notes
 :card_image: 0283.g1.jpg
-:media_style: color-plate
+:media_style: plate
 
 .. _kunstformen_der_natur-decade_06-plate_053:
 

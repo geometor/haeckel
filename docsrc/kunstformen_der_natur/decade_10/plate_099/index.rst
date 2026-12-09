@@ -6,12 +6,12 @@
 :breadcrumb_title: Plate 99
 :canonical_id: Tafel 99
 :original_id: Tafel 99
-:excerpt: Plate 99 assembles twelve Neotropical hummingbird species (Trochilidae), contrasting emerald, sapphire, and crimson plumage across varied bill curvatures.
+:excerpt: Plate 99 assembles twelve Neotropical hummingbird species (Trochilidae / Kolibris)—from the ruby-throated Trochilus colubris (Fig.
 :folio: 0529
 :folios: 0529, 0530, 0531
 :tracks: English: index | German: de | Summary: summary | Notes: notes
 :card_image: 0531.g1.jpg
-:media_style: color-plate
+:media_style: plate
 
 .. _kunstformen_der_natur-decade_10-plate_099:
 

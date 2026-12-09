@@ -6,12 +6,12 @@
 :breadcrumb_title: Plate 73
 :canonical_id: Tafel 73
 :original_id: Tafel 73
-:excerpt: Plate 73 renders nine microscopic sac fungi (Ascomycetes, Carpascodii) in luminous silver-white chalk lithography.
+:excerpt: Plate 73 renders nine microscopic sac fungi (Ascomycetes, Carpascodii) in luminous silver-white chalk lithography on a pure velvet-black ground by Adolf Giltsch, pairing four radially crowned powdery mildews (Erysiphe...
 :folio: 0387
 :folios: 0387, 0388, 0389
 :tracks: English: index | German: de | Summary: summary | Notes: notes
 :card_image: 0389.g1.jpg
-:media_style: color-plate
+:media_style: plate
 
 .. _kunstformen_der_natur-decade_08-plate_073:
 

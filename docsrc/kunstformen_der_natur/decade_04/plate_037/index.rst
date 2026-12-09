@@ -6,12 +6,12 @@
 :breadcrumb_title: Plate 37
 :canonical_id: Tafel 37
 :original_id: Tafel 37
-:excerpt: Plate 37 (Siphonophorae — Staatsquallen) devotes five finely shaded monochrome lithographic studies by Adolf Giltsch entirely to the colonial Indian Ocean physonect Discolabe quadrigata.
+:excerpt: Plate 37 (Siphonophorae — Staatsquallen) devotes five finely shaded monochrome lithographic studies by Adolf Giltsch entirely to the colonial Indian Ocean physonect Discolabe quadrigata, drawn from life by Haeckel at...
 :folio: 0189
 :folios: 0189, 0190, 0191
 :tracks: English: index | German: de | Summary: summary | Notes: notes
 :card_image: 0191.g1.jpg
-:media_style: color-plate
+:media_style: plate
 
 .. _kunstformen_der_natur-decade_04-plate_037:
 

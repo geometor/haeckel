@@ -6,12 +6,12 @@
 :breadcrumb_title: Plate 24
 :canonical_id: Tafel 24
 :original_id: Tafel 24
-:excerpt: Tafel 24 presents thirteen unicellular freshwater desmid algae (Desmidiea / Zierdinge) spanning Staurastrum, Micrasterias, Spirotaenia, Closterium, and Euastrum.
+:excerpt: Tafel 24 presents thirteen unicellular freshwater desmid algae (Desmidiea / Zierdinge) spanning Staurastrum, Micrasterias, Spirotaenia, Closterium, and Euastrum, illustrating both semicell mitosis and spiny zygospore...
 :folio: 0125
 :folios: 0125, 0126, 0127
 :tracks: English: index | German: de | Summary: summary | Notes: notes
 :card_image: 0127.g1.jpg
-:media_style: color-plate
+:media_style: plate
 
 .. _kunstformen_der_natur-decade_03-plate_024:
 

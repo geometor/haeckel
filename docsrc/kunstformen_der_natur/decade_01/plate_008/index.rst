@@ -6,12 +6,12 @@
 :breadcrumb_title: Plate 8
 :canonical_id: Tafel 8
 :original_id: Tafel 8
-:excerpt: Plate 8 is among the most celebrated chromolithographs of Kunstformen der Natur, pairing the cascading slate-blue and crimson filaments of Desmonema Annasethe with Floscula Promethea and Chrysaora mediterranea.
+:excerpt: Plate 8 is among the most celebrated chromolithographs of Kunstformen der Natur, pairing the cascading slate-blue and crimson filaments of Desmonema Annasethe (Figs.
 :folio: 0047
 :folios: 0047, 0048, 0049
 :tracks: English: index | German: de | Summary: summary | Notes: notes
 :card_image: 0049.g1.jpg
-:media_style: color-plate
+:media_style: plate
 
 .. _kunstformen_der_natur-decade_01-plate_008:
 

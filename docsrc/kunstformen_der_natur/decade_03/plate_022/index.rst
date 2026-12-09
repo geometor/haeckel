@@ -6,12 +6,12 @@
 :breadcrumb_title: Plate 22
 :canonical_id: Tafel 22
 :original_id: Tafel 22
-:excerpt: Tafel 22 presents thirteen siliceous lattice skeletons of the nassellarian radiolarian order Spyroidea (bilobed "nutlet radiolarians").
+:excerpt: Tafel 22 presents thirteen siliceous lattice skeletons of the nassellarian radiolarian order Spyroidea (bilobed "nutlet radiolarians"), characterized by a median sagittal ring or vertical constriction dividing the tes...
 :folio: 0117
 :folios: 0117, 0118, 0119
 :tracks: English: index | German: de | Summary: summary | Notes: notes
 :card_image: 0119.g1.jpg
-:media_style: color-plate
+:media_style: plate
 
 .. _kunstformen_der_natur-decade_03-plate_022:
 

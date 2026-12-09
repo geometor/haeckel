@@ -6,12 +6,12 @@
 :breadcrumb_title: Plate 33
 :canonical_id: Tafel 33
 :original_id: Tafel 33
-:excerpt: Plate 33 (Bryozoa — Moostiere) assembles twenty-one magnified calcified skeletal dwellings (zooecia) and colonial fragments of marine cheilostome moss-animals.
+:excerpt: Plate 33 (Bryozoa — Moostiere) assembles twenty-one magnified calcified skeletal dwellings (zooecia) and colonial fragments of marine cheilostome moss-animals rendered by Adolf Giltsch in high-contrast monochrome silv...
 :folio: 0171
 :folios: 0171, 0172, 0173, 0175
 :tracks: English: index | German: de | Summary: summary | Notes: notes
 :card_image: 0175.g1.jpg
-:media_style: color-plate
+:media_style: plate
 
 .. _kunstformen_der_natur-decade_04-plate_033:
 
