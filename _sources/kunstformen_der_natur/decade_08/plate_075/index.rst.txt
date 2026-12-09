@@ -6,12 +6,12 @@
 :breadcrumb_title: Plate 75
 :canonical_id: Tafel 75
 :original_id: Tafel 75
-:excerpt: Plate 75 renders fourteen parasitic flatworms (Platodes: flukes and tapeworms) in luminous ivory and golden-ochre lithography against a deep olive-charcoal ground by Adolf Giltsch.
+:excerpt: Plate 75 renders fourteen parasitic flatworms (Platodes: flukes and tapeworms) in luminous ivory and golden-ochre lithography against a deep olive-charcoal ground by Adolf Giltsch, keyed via a translucent tissue Deckb...
 :folio: 0397
 :folios: 0397, 0398, 0399, 0401
 :tracks: English: index | German: de | Summary: summary | Notes: notes
 :card_image: 0401.g1.jpg
-:media_style: color-plate
+:media_style: plate
 
 .. _kunstformen_der_natur-decade_08-plate_075:
 

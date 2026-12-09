@@ -6,7 +6,7 @@
 :breadcrumb_title: I. Natural Forms
 :canonical_id: supplement-naturformen
 :original_id: supplement-naturformen
-:excerpt: Part I (Die Naturformen) lays the biophysical and philosophical foundation of Kunstformen der Natur by synthesizing four nineteenth-century revolutions—the cell theory (1838), plasma theory (1858).
+:excerpt: Part I (Die Naturformen) lays the biophysical and philosophical foundation of Kunstformen der Natur by synthesizing four nineteenth-century revolutions—the cell theory (1838), plasma theory (1858), theory of descent (...
 :folio: 0547
 :folios: 0547, 0548
 :tracks: English: index | German: de | Summary: summary | Notes: notes

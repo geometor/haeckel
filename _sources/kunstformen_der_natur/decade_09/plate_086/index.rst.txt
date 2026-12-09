@@ -6,12 +6,12 @@
 :breadcrumb_title: Plate 86
 :canonical_id: Tafel 86
 :original_id: Tafel 86
-:excerpt: Plate 86 surveys ten stalk-eyed decapod crustaceans (Decapoda / Zehnfußkrebse) spanning Brachyura, Macrura, and Anomura.
+:excerpt: Plate 86 surveys ten stalk-eyed decapod crustaceans (Decapoda / Zehnfußkrebse) spanning Brachyura, Macrura, and Anomura, rendered by Adolf Giltsch in bold monochrome silver-and-charcoal lithography on a matte black gr...
 :folio: 0459
 :folios: 0459, 0460, 0461
 :tracks: English: index | German: de | Summary: summary | Notes: notes
 :card_image: 0461.g1.jpg
-:media_style: color-plate
+:media_style: plate
 
 .. _kunstformen_der_natur-decade_09-plate_086:
 

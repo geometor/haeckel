@@ -6,12 +6,12 @@
 :breadcrumb_title: Plate 90
 :canonical_id: Tafel 90
 :original_id: Tafel 90
-:excerpt: Plate 90 concludes the Ninth Decade with fifteen Paleozoic Silurian fossil cystoids (Cystoidea / Beutelsterne).
+:excerpt: Plate 90 concludes the Ninth Decade with fifteen Paleozoic Silurian fossil cystoids (Cystoidea / Beutelsterne), rendered by Adolf Giltsch as sharply faceted silver-and-charcoal mineral polyhedra on a matte black groun...
 :folio: 0477
 :folios: 0477, 0478, 0479, 0481
 :tracks: English: index | German: de | Summary: summary | Notes: notes
 :card_image: 0481.g1.jpg
-:media_style: color-plate
+:media_style: plate
 
 .. _kunstformen_der_natur-decade_09-plate_090:
 

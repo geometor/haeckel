@@ -6,12 +6,12 @@
 :breadcrumb_title: Plate 2
 :canonical_id: Tafel 2
 :original_id: Tafel 2
-:excerpt: Plate 2 showcases twenty perforate calcareous Thalamophora (Foraminifera / Kammerlinge) arranged by Adolf Giltsch in pearl-white relief against a deep velvet-black ground.
+:excerpt: Plate 2 showcases twenty perforate calcareous Thalamophora (Foraminifera / Kammerlinge) arranged by Adolf Giltsch in pearl-white relief against a deep velvet-black ground, accompanied by the first translucent Deckblat...
 :folio: 0019
 :folios: 0019, 0020, 0021, 0023
 :tracks: English: index | German: de | Summary: summary | Notes: notes
 :card_image: 0023.g1.jpg
-:media_style: color-plate
+:media_style: plate
 
 .. _kunstformen_der_natur-decade_01-plate_002:
 

@@ -8,7 +8,7 @@
 :folio: 0373
 :excerpt: Achte Lieferung (1902): Tafeln 71–80, opening with Stephoidea, Muscinae, Ascomycetes, Orchideae, Platodes, and five further plates.
 :card_image: plate_071/0379.g1.jpg
-:media_style: color-plate
+:media_style: plate
 :canonical_id: Achte Lieferung (Tafeln 71–80)
 
 .. _kunstformen_der_natur-decade_08:

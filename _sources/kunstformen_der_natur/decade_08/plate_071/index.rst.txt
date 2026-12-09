@@ -6,12 +6,12 @@
 :breadcrumb_title: Plate 71
 :canonical_id: Tafel 71
 :original_id: Tafel 71
-:excerpt: Plate 71 opens the Eighth Delivery (Achte Lieferung, 1902) with thirteen siliceous ring-radiolarians (Stephoidea, Nassellaria).
+:excerpt: Plate 71 opens the Eighth Delivery (Achte Lieferung, 1902) with thirteen siliceous ring-radiolarians (Stephoidea, Nassellaria) rendered by Adolf Giltsch in luminous silver-white opaline filigree upon a velvet-black da...
 :folio: 0377
 :folios: 0377, 0378, 0379
 :tracks: English: index | German: de | Summary: summary | Notes: notes
 :card_image: 0379.g1.jpg
-:media_style: color-plate
+:media_style: plate
 
 .. _kunstformen_der_natur-decade_08-plate_071:
 

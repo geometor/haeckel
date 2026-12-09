@@ -8,7 +8,7 @@
 :folio: 0209
 :excerpt: Fünfte Lieferung (1900): Tafeln 41–50, opening with Acanthophracta, Ostraciontes, Nudibranchia, Ammonitida, Campanariae, and five further plates.
 :card_image: plate_041/0217.g1.jpg
-:media_style: color-plate
+:media_style: plate
 :canonical_id: Fünfte Lieferung (Tafeln 41–50)
 
 .. _kunstformen_der_natur-decade_05:

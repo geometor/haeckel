@@ -6,12 +6,12 @@
 :breadcrumb_title: Plate 65
 :canonical_id: Tafel 65
 :original_id: Tafel 65
-:excerpt: Plate 65 displays eleven marine red algae (Florideae / Rhodophyceae, Rotalgen) lithographed in luminous carmine-rose monochrome by Adolf Giltsch.
+:excerpt: Plate 65 displays eleven marine red algae (Florideae / Rhodophyceae, Rotalgen) lithographed in luminous carmine-rose monochrome by Adolf Giltsch, spanning dichotomous rosettes (Chondrus crispus), helical ribbons (Riss...
 :folio: 0345
 :folios: 0345, 0346, 0347
 :tracks: English: index | German: de | Summary: summary | Notes: notes
 :card_image: 0347.g1.jpg
-:media_style: color-plate
+:media_style: plate
 
 .. _kunstformen_der_natur-decade_07-plate_065:
 

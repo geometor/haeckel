@@ -8,7 +8,7 @@
 :folio: 0063
 :excerpt: Zweite Lieferung (1899): Tafeln 11–20, opening with Discoidea, Thalamophora, Flagellata, Peridinea, Fucoideae, and five further plates.
 :card_image: plate_011/0069.g1.jpg
-:media_style: color-plate
+:media_style: plate
 :canonical_id: Zweite Lieferung (Tafeln 11–20)
 
 .. _kunstformen_der_natur-decade_02:

@@ -6,12 +6,12 @@
 :breadcrumb_title: Plate 5
 :canonical_id: Tafel 5
 :original_id: Tafel 5
-:excerpt: Plate 5 displays thirteen calcareous sponges (Calcispongiae / Kalkschwämme) drawn from Haeckel's landmark 1872 monograph.
+:excerpt: Plate 5 displays thirteen calcareous sponges (Calcispongiae / Kalkschwämme) drawn from Haeckel's landmark 1872 monograph and rendered by Adolf Giltsch in ivory and rose-tinted highlights on a black ground with a trans...
 :folio: 0033
 :folios: 0033, 0034, 0035, 0037
 :tracks: English: index | German: de | Summary: summary | Notes: notes
 :card_image: 0037.g1.jpg
-:media_style: color-plate
+:media_style: plate
 
 .. _kunstformen_der_natur-decade_01-plate_005:
 

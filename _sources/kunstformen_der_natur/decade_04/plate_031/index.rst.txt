@@ -6,12 +6,12 @@
 :breadcrumb_title: Plate 31
 :canonical_id: Tafel 31
 :original_id: Tafel 31
-:excerpt: Plate 31 (Cyrtoidea — Flaschenstrahlinge) presents eleven microscopic siliceous lattice skeletons of flask-radiolarians (Nassellaria) engraved.
+:excerpt: Plate 31 (Cyrtoidea — Flaschenstrahlinge) presents eleven microscopic siliceous lattice skeletons of flask-radiolarians (Nassellaria) engraved in luminous white-on-black monochrome lithography by Adolf Giltsch around...
 :folio: 0161
 :folios: 0161, 0162, 0163, 0165
 :tracks: English: index | German: de | Summary: summary | Notes: notes
 :card_image: 0165.g1.jpg
-:media_style: color-plate
+:media_style: plate
 
 .. _kunstformen_der_natur-decade_04-plate_031:
 

@@ -6,7 +6,7 @@
 :breadcrumb_title: III.D. Coelomaria
 :canonical_id: supplement-coelomaria
 :original_id: supplement-coelomaria
-:excerpt: Section III.D characterizes the higher animals (Coelomaria or Bilateria) by their distinct body cavity (Coeloma), vascular system, two-opening digestive tract.
+:excerpt: Section III.D characterizes the higher animals (Coelomaria or Bilateria) by their distinct body cavity (Coeloma), vascular system, two-opening digestive tract, and primary bilateral (Centroplana / zygopleure) symmetry...
 :folio: 0568
 :folios: 0568, 0569, 0570, 0571, 0572, 0573, 0574, 0575, 0576, 0577, 0578, 0579, 0580, 0581, 0582, 0583, 0584, 0585, 0586, 0587
 :tracks: English: index | German: de | Summary: summary | Notes: notes

@@ -55,7 +55,7 @@
       "title": "changelog",
       "url": "https://geometor.github.io/haeckel/changelog.html",
       "kicker": "GEOMETOR • haeckel",
-      "description": "Complete Digital Scriptorium Book Codex of Ernst Haeckel’s Kunstformen der Natur (1899–1904) and 1904 Supplement-Heft (109 canonical units: 1899 Vorwort, 100 true-color Adolf Giltsch plates across 10 Decades, and 8 Supplement-Heft…",
+      "description": "fixed: Added cover 0009.g1.jpg (preserving natural chromatic tones) and scrubbed Deckblatt (folio 0xxx) leaks across resource folios; verified zero-diff publish assemble --check and clean HTML + EPUB 3.",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/haeckel/_static/medallion.svg",
       "image_alt": "changelog"
@@ -138,7 +138,7 @@
       "image_hero_width": 960,
       "image_hero_height": 1386,
       "image_alt": "First Decade (Tafeln 1–10)",
-      "media_style": "color-plate",
+      "media_style": "plate",
       "facets": {
         "languages": [
           "English"
@@ -193,7 +193,7 @@
       "image_hero_width": 960,
       "image_hero_height": 1386,
       "image_alt": "Plate 1. Phaeodaria — Tube Radiolarians",
-      "media_style": "color-plate",
+      "media_style": "plate",
       "facets": {
         "languages": [
           "English",
@@ -288,7 +288,7 @@
       "title": "Plate 2. Thalamophora — Chambered Foraminifera",
       "url": "https://geometor.github.io/haeckel/kunstformen_der_natur/decade_01/plate_002/",
       "kicker": "GEOMETOR • haeckel",
-      "description": "Plate 2 showcases twenty perforate calcareous Thalamophora (Foraminifera / Kammerlinge) arranged by Adolf Giltsch in pearl-white relief against a deep velvet-black ground.",
+      "description": "Plate 2 showcases twenty perforate calcareous Thalamophora (Foraminifera / Kammerlinge) arranged by Adolf Giltsch in pearl-white relief against a deep velvet-black ground, accompanied by the first translucent Deckblat…",
       "description_source": "meta",
       "emblem": "https://geometor.github.io/haeckel/_static/medallion.svg",
       "image": "https://geometor.github.io/haeckel/kunstformen_der_natur/decade_01/plate_002/0023.g1.jpg",
@@ -299,7 +299,7 @@
       "image_hero_width": 960,
       "image_hero_height": 1386,
       "image_alt": "Plate 2. Thalamophora — Chambered Foraminifera",
-      "media_style": "color-plate",
+      "media_style": "plate",
       "facets": {
         "languages": [
           "English",
@@ -400,7 +400,7 @@
       "title": "Plate 3. Ciliata — Ciliates",
       "url": "https://geometor.github.io/haeckel/kunstformen_der_natur/decade_01/plate_003/",
       "kicker": "GEOMETOR • haeckel",
-      "description": "Plate 3 presents fifteen planktonic and sessile ciliate protists (Ciliata / Wimperlinge).",
+      "description": "Plate 3 presents fifteen planktonic and sessile ciliate protists (Ciliata / Wimperlinge) lithographed by Adolf Giltsch in soft sea-green and silvery-grey tones, pairing architectural tintinnid loricae (Codonella, Dict…",
       "description_source": "meta",
       "emblem": "https://geometor.github.io/haeckel/_static/medallion.svg",
       "image": "https://geometor.github.io/haeckel/kunstformen_der_natur/decade_01/plate_003/0027.g1.jpg",
@@ -411,7 +411,7 @@
       "image_hero_width": 960,
       "image_hero_height": 1386,
       "image_alt": "Plate 3. Ciliata — Ciliates",
-      "media_style": "color-plate",
+      "media_style": "plate",
       "facets": {
         "languages": [
           "English",
@@ -523,7 +523,7 @@
       "image_hero_width": 960,
       "image_hero_height": 1386,
       "image_alt": "Plate 4. Diatomea — Diatoms",
-      "media_style": "color-plate",
+      "media_style": "plate",
       "facets": {
         "languages": [
           "English",
@@ -624,7 +624,7 @@
       "title": "Plate 5. Calcispongiae — Calcareous Sponges",
       "url": "https://geometor.github.io/haeckel/kunstformen_der_natur/decade_01/plate_005/",
       "kicker": "GEOMETOR • haeckel",
-      "description": "Plate 5 displays thirteen calcareous sponges (Calcispongiae / Kalkschwämme) drawn from Haeckel’s landmark 1872 monograph.",
+      "description": "Plate 5 displays thirteen calcareous sponges (Calcispongiae / Kalkschwämme) drawn from Haeckel’s landmark 1872 monograph and rendered by Adolf Giltsch in ivory and rose-tinted highlights on a black ground with a trans…",
       "description_source": "meta",
       "emblem": "https://geometor.github.io/haeckel/_static/medallion.svg",
       "image": "https://geometor.github.io/haeckel/kunstformen_der_natur/decade_01/plate_005/0037.g1.jpg",
@@ -635,7 +635,7 @@
       "image_hero_width": 960,
       "image_hero_height": 1386,
       "image_alt": "Plate 5. Calcispongiae — Calcareous Sponges",
-      "media_style": "color-plate",
+      "media_style": "plate",
       "facets": {
         "languages": [
           "English",
@@ -736,7 +736,7 @@
       "title": "Plate 6. Tubulariae — Tubular Polyps",
       "url": "https://geometor.github.io/haeckel/kunstformen_der_natur/decade_01/plate_006/",
       "kicker": "GEOMETOR • haeckel",
-      "description": "Plate 6 pairs four free-swimming tetramerous Anthomedusae (Codonium, Dipurena, Sarsia) with eight sessile Tubulariae hydropolyps (Thamnocnidia, Monocaulus, Corymorpha, Tubuletta, Syncoryne, Myriothela).",
+      "description": "Plate 6 pairs four free-swimming tetramerous Anthomedusae (Codonium, Dipurena, Sarsia) with eight sessile Tubulariae hydropolyps (Thamnocnidia, Monocaulus, Corymorpha, Tubuletta, Syncoryne, Myriothela) in warm rose-se…",
       "description_source": "meta",
       "emblem": "https://geometor.github.io/haeckel/_static/medallion.svg",
       "image": "https://geometor.github.io/haeckel/kunstformen_der_natur/decade_01/plate_006/0041.g1.jpg",
@@ -747,7 +747,7 @@
       "image_hero_width": 960,
       "image_hero_height": 1386,
       "image_alt": "Plate 6. Tubulariae — Tubular Polyps",
-      "media_style": "color-plate",
+      "media_style": "plate",
       "facets": {
         "languages": [
           "English",
@@ -848,7 +848,7 @@
       "title": "Plate 7. Siphonophorae — Colonial Jellyfishes",
       "url": "https://geometor.github.io/haeckel/kunstformen_der_natur/decade_01/plate_007/",
       "kicker": "GEOMETOR • haeckel",
-      "description": "Plate 7 renders three pelagic cystonect Siphonophorae (Staatsquallen) — Epibulia Ritteriana, Cystalia monogastrica, and Salacia polygastrica.",
+      "description": "Plate 7 renders three pelagic cystonect Siphonophorae (Staatsquallen) — Epibulia Ritteriana, Cystalia monogastrica, and Salacia polygastrica — in glowing amber, rose, and coral chromolithography by Adolf Giltsch to ex…",
       "description_source": "meta",
       "emblem": "https://geometor.github.io/haeckel/_static/medallion.svg",
       "image": "https://geometor.github.io/haeckel/kunstformen_der_natur/decade_01/plate_007/0045.g1.jpg",
@@ -859,7 +859,7 @@
       "image_hero_width": 960,
       "image_hero_height": 1386,
       "image_alt": "Plate 7. Siphonophorae — Colonial Jellyfishes",
-      "media_style": "color-plate",
+      "media_style": "plate",
       "facets": {
         "languages": [
           "English",
@@ -960,7 +960,7 @@
       "title": "Plate 8. Discomedusae — Disc Medusae",
       "url": "https://geometor.github.io/haeckel/kunstformen_der_natur/decade_01/plate_008/",
       "kicker": "GEOMETOR • haeckel",
-      "description": "Plate 8 is among the most celebrated chromolithographs of Kunstformen der Natur, pairing the cascading slate-blue and crimson filaments of Desmonema Annasethe with Floscula Promethea and Chrysaora mediterranea.",
+      "description": "Plate 8 is among the most celebrated chromolithographs of Kunstformen der Natur, pairing the cascading slate-blue and crimson filaments of Desmonema Annasethe (Figs.",
       "description_source": "meta",
       "emblem": "https://geometor.github.io/haeckel/_static/medallion.svg",
       "image": "https://geometor.github.io/haeckel/kunstformen_der_natur/decade_01/plate_008/0049.g1.jpg",
@@ -971,7 +971,7 @@
       "image_hero_width": 960,
       "image_hero_height": 1386,
       "image_alt": "Plate 8. Discomedusae — Disc Medusae",
-      "media_style": "color-plate",
+      "media_style": "plate",
       "facets": {
         "languages": [
           "English",
@@ -1072,7 +1072,7 @@
       "title": "Plate 9. Hexacoralla — Six-Rayed Star Corals",
       "url": "https://geometor.github.io/haeckel/kunstformen_der_natur/decade_01/plate_009/",
       "kicker": "GEOMETOR • haeckel",
-      "description": "Plate 9 presents fifteen bleached aragonite skeletons of fossil and deep-sea Hexacoralla (Sechsstrahlige Sternkorallen).",
+      "description": "Plate 9 presents fifteen bleached aragonite skeletons of fossil and deep-sea Hexacoralla (Sechsstrahlige Sternkorallen) lithographed by Adolf Giltsch in alabaster relief on a velvet-black ground with a translucent Dec…",
       "description_source": "meta",
       "emblem": "https://geometor.github.io/haeckel/_static/medallion.svg",
       "image": "https://geometor.github.io/haeckel/kunstformen_der_natur/decade_01/plate_009/0055.g1.jpg",
@@ -1083,7 +1083,7 @@
       "image_hero_width": 960,
       "image_hero_height": 1386,
       "image_alt": "Plate 9. Hexacoralla — Six-Rayed Star Corals",
-      "media_style": "color-plate",
+      "media_style": "plate",
       "facets": {
         "languages": [
           "English",
@@ -1184,7 +1184,7 @@
       "title": "Plate 10. Ophiodea — Brittle Stars",
       "url": "https://geometor.github.io/haeckel/kunstformen_der_natur/decade_01/plate_010/",
       "kicker": "GEOMETOR • haeckel",
-      "description": "Plate 10 closes the First Delivery with nine sepia-tinted lithographs of brittle stars (Ophiodea) by Adolf Giltsch, crowned by the spiny pentagram of Ophiothrix capillaris.",
+      "description": "Plate 10 closes the First Delivery (Erste Lieferung) with nine sepia-tinted lithographs of brittle stars (Ophiodea / Schlangensterne) by Adolf Giltsch, crowned by the spiny pentagram of Ophiothrix capillaris (Fig.",
       "description_source": "meta",
       "emblem": "https://geometor.github.io/haeckel/_static/medallion.svg",
       "image": "https://geometor.github.io/haeckel/kunstformen_der_natur/decade_01/plate_010/0059.g1.jpg",
@@ -1195,7 +1195,7 @@
       "image_hero_width": 960,
       "image_hero_height": 1386,
       "image_alt": "Plate 10. Ophiodea — Brittle Stars",
-      "media_style": "color-plate",
+      "media_style": "plate",
       "facets": {
         "languages": [
           "English",
@@ -1300,7 +1300,7 @@
       "image_hero_width": 960,
       "image_hero_height": 1386,
       "image_alt": "Second Decade (Tafeln 11–20)",
-      "media_style": "color-plate",
+      "media_style": "plate",
       "facets": {
         "languages": [
           "English"
@@ -1345,7 +1345,7 @@
       "title": "Plate 11. Discoidea — Disc Radiolarians",
       "url": "https://geometor.github.io/haeckel/kunstformen_der_natur/decade_02/plate_011/",
       "kicker": "GEOMETOR • haeckel",
-      "description": "Plate 11 opens the Second Delivery (Zweite Lieferung, 1899) with twelve equatorial discoid radiolarians (Discoidea / Scheiben-Strahlinge, legion Spumellaria).",
+      "description": "Plate 11 opens the Second Delivery (Zweite Lieferung, 1899) with twelve equatorial discoid radiolarians (Discoidea / Scheiben-Strahlinge, legion Spumellaria) lithographed by Adolf Giltsch in warm carmine, ochre-gold,…",
       "description_source": "meta",
       "emblem": "https://geometor.github.io/haeckel/_static/medallion.svg",
       "image": "https://geometor.github.io/haeckel/kunstformen_der_natur/decade_02/plate_011/0069.g1.jpg",
@@ -1356,7 +1356,7 @@
       "image_hero_width": 960,
       "image_hero_height": 1386,
       "image_alt": "Plate 11. Discoidea — Disc Radiolarians",
-      "media_style": "color-plate",
+      "media_style": "plate",
       "facets": {
         "languages": [
           "English",
@@ -1457,7 +1457,7 @@
       "title": "Plate 12. Thalamophora — Chambered Foraminifera (Miliolida)",
       "url": "https://geometor.github.io/haeckel/kunstformen_der_natur/decade_02/plate_012/",
       "kicker": "GEOMETOR • haeckel",
-      "description": "Plate 12 forms the imperforate counterpart to Plate 2, showcasing seventeen porcelaneous marine Thalamophora (Miliolida / Kammerlinge).",
+      "description": "Plate 12 forms the imperforate counterpart to Plate 2, showcasing seventeen porcelaneous marine Thalamophora (Miliolida / Kammerlinge) lithographed by Adolf Giltsch in warm sepia and opaque white highlights over a fla…",
       "description_source": "meta",
       "emblem": "https://geometor.github.io/haeckel/_static/medallion.svg",
       "image": "https://geometor.github.io/haeckel/kunstformen_der_natur/decade_02/plate_012/0073.g1.jpg",
@@ -1468,7 +1468,7 @@
       "image_hero_width": 960,
       "image_hero_height": 1386,
       "image_alt": "Plate 12. Thalamophora — Chambered Foraminifera (Miliolida)",
-      "media_style": "color-plate",
+      "media_style": "plate",
       "facets": {
         "languages": [
           "English",
@@ -1569,7 +1569,7 @@
       "title": "Plate 13. Flagellata — Flagellates",
       "url": "https://geometor.github.io/haeckel/kunstformen_der_natur/decade_02/plate_013/",
       "kicker": "GEOMETOR • haeckel",
-      "description": "Plate 13 surveys solitary and colonial Flagellata in monochrome sepia-grey stipple lithography by Adolf Giltsch, anchored by the organ-pipe fan colony Rhipidodendron splendidum.",
+      "description": "Plate 13 surveys solitary and colonial Flagellata (Geißlinge) in monochrome sepia-grey stipple lithography by Adolf Giltsch, anchored by the organ-pipe fan colony Rhipidodendron splendidum (Fig.",
       "description_source": "meta",
       "emblem": "https://geometor.github.io/haeckel/_static/medallion.svg",
       "image": "https://geometor.github.io/haeckel/kunstformen_der_natur/decade_02/plate_013/0077.g1.jpg",
@@ -1580,7 +1580,7 @@
       "image_hero_width": 960,
       "image_hero_height": 1371,
       "image_alt": "Plate 13. Flagellata — Flagellates",
-      "media_style": "color-plate",
+      "media_style": "plate",
       "facets": {
         "languages": [
           "English",
@@ -1681,7 +1681,7 @@
       "title": "Plate 14. Peridinea — Armored Dinoflagellates",
       "url": "https://geometor.github.io/haeckel/kunstformen_der_natur/decade_02/plate_014/",
       "kicker": "GEOMETOR • haeckel",
-      "description": "Plate 14 presents eleven armored marine and freshwater dinoflagellates (Peridinea / Geißelhütchen) in precision monochrome stipple lithography by Adolf Giltsch.",
+      "description": "Plate 14 presents eleven armored marine and freshwater dinoflagellates (Peridinea / Geißelhütchen) in precision monochrome stipple lithography by Adolf Giltsch, crowned by the sweeping arched horns of Ceratium tripos…",
       "description_source": "meta",
       "emblem": "https://geometor.github.io/haeckel/_static/medallion.svg",
       "image": "https://geometor.github.io/haeckel/kunstformen_der_natur/decade_02/plate_014/0081.g1.jpg",
@@ -1692,7 +1692,7 @@
       "image_hero_width": 960,
       "image_hero_height": 1371,
       "image_alt": "Plate 14. Peridinea — Armored Dinoflagellates",
-      "media_style": "color-plate",
+      "media_style": "plate",
       "facets": {
         "languages": [
           "English",
@@ -1804,7 +1804,7 @@
       "image_hero_width": 960,
       "image_hero_height": 1371,
       "image_alt": "Plate 15. Fucoideae — Brown Seaweeds",
-      "media_style": "color-plate",
+      "media_style": "plate",
       "facets": {
         "languages": [
           "English",
@@ -1905,7 +1905,7 @@
       "title": "Plate 16. Narcomedusae — Clasp Medusae",
       "url": "https://geometor.github.io/haeckel/kunstformen_der_natur/decade_02/plate_016/",
       "kicker": "GEOMETOR • haeckel",
-      "description": "Plate 16 depicts six delicate oceanic clasp-medusae (Narcomedusae / Spangenquallen)—all described by Haeckel—lithographed by Adolf Giltsch.",
+      "description": "Plate 16 depicts six delicate oceanic clasp-medusae (Narcomedusae / Spangenquallen)—all described by Haeckel—lithographed by Adolf Giltsch in translucent rose-blush, celadon green, and soft sepia around the sixteen-ra…",
       "description_source": "meta",
       "emblem": "https://geometor.github.io/haeckel/_static/medallion.svg",
       "image": "https://geometor.github.io/haeckel/kunstformen_der_natur/decade_02/plate_016/0089.g1.jpg",
@@ -1916,7 +1916,7 @@
       "image_hero_width": 960,
       "image_hero_height": 1371,
       "image_alt": "Plate 16. Narcomedusae — Clasp Medusae",
-      "media_style": "color-plate",
+      "media_style": "plate",
       "facets": {
         "languages": [
           "English",
@@ -2028,7 +2028,7 @@
       "image_hero_width": 960,
       "image_hero_height": 1371,
       "image_alt": "Plate 17. Siphonophorae — Shield Siphonophores",
-      "media_style": "color-plate",
+      "media_style": "plate",
       "facets": {
         "languages": [
           "English",
@@ -2129,7 +2129,7 @@
       "title": "Plate 18. Discomedusae — Disc Medusae (Cannostomae)",
       "url": "https://geometor.github.io/haeckel/kunstformen_der_natur/decade_02/plate_018/",
       "kicker": "GEOMETOR • haeckel",
-      "description": "Plate 18 illustrates six coronate disc-medusae (Discomedusae, suborder Cannostomae / Scheibenquallen) in crystalline glacier-blue and pearl-grey lithography by Adolf Giltsch.",
+      "description": "Plate 18 illustrates six coronate disc-medusae (Discomedusae, suborder Cannostomae / Scheibenquallen) in crystalline glacier-blue and pearl-grey lithography by Adolf Giltsch, anchored by the subumbrellar rosette of Li…",
       "description_source": "meta",
       "emblem": "https://geometor.github.io/haeckel/_static/medallion.svg",
       "image": "https://geometor.github.io/haeckel/kunstformen_der_natur/decade_02/plate_018/0097.g1.jpg",
@@ -2140,7 +2140,7 @@
       "image_hero_width": 960,
       "image_hero_height": 1371,
       "image_alt": "Plate 18. Discomedusae — Disc Medusae (Cannostomae)",
-      "media_style": "color-plate",
+      "media_style": "plate",
       "facets": {
         "languages": [
           "English",
@@ -2241,7 +2241,7 @@
       "title": "Plate 19. Pennatulida — Sea Pens",
       "url": "https://geometor.github.io/haeckel/kunstformen_der_natur/decade_02/plate_019/",
       "kicker": "GEOMETOR • haeckel",
-      "description": "Plate 19 depicts ten deep- and shallow-water sea pens (Pennatulida / Federkorallen, order Octocoralla).",
+      "description": "Plate 19 depicts ten deep- and shallow-water sea pens (Pennatulida / Federkorallen, order Octocoralla) in warm sepia monochrome lithography by Adolf Giltsch, framed by the sweeping whiplash curve of Stylatula Finmarch…",
       "description_source": "meta",
       "emblem": "https://geometor.github.io/haeckel/_static/medallion.svg",
       "image": "https://geometor.github.io/haeckel/kunstformen_der_natur/decade_02/plate_019/0101.g1.jpg",
@@ -2252,7 +2252,7 @@
       "image_hero_width": 960,
       "image_hero_height": 1371,
       "image_alt": "Plate 19. Pennatulida — Sea Pens",
-      "media_style": "color-plate",
+      "media_style": "plate",
       "facets": {
         "languages": [
           "English",
@@ -2364,7 +2364,7 @@
       "image_hero_width": 960,
       "image_hero_height": 1371,
       "image_alt": "Plate 20. Crinoidea — Sea Lilies",
-      "media_style": "color-plate",
+      "media_style": "plate",
       "facets": {
         "languages": [
           "English",
@@ -2469,7 +2469,7 @@
       "image_hero_width": 960,
       "image_hero_height": 1371,
       "image_alt": "Third Decade (Tafeln 21–30)",
-      "media_style": "color-plate",
+      "media_style": "plate",
       "facets": {
         "languages": [
           "English"
@@ -2524,7 +2524,7 @@
       "image_hero_width": 960,
       "image_hero_height": 1371,
       "image_alt": "Plate 21. Acanthometra — Spiny Radiolarians",
-      "media_style": "color-plate",
+      "media_style": "plate",
       "facets": {
         "languages": [
           "English",
@@ -2626,7 +2626,7 @@
       "title": "Plate 22. Spyroidea — Nutlet Radiolarians",
       "url": "https://geometor.github.io/haeckel/kunstformen_der_natur/decade_03/plate_022/",
       "kicker": "GEOMETOR • haeckel",
-      "description": "Tafel 22 presents thirteen siliceous lattice skeletons of the nassellarian radiolarian order Spyroidea (bilobed “nutlet radiolarians”).",
+      "description": "Tafel 22 presents thirteen siliceous lattice skeletons of the nassellarian radiolarian order Spyroidea (bilobed “nutlet radiolarians”), characterized by a median sagittal ring or vertical constriction dividing the tes…",
       "description_source": "meta",
       "emblem": "https://geometor.github.io/haeckel/_static/medallion.svg",
       "image": "https://geometor.github.io/haeckel/kunstformen_der_natur/decade_03/plate_022/0119.g1.jpg",
@@ -2637,7 +2637,7 @@
       "image_hero_width": 960,
       "image_hero_height": 1371,
       "image_alt": "Plate 22. Spyroidea — Nutlet Radiolarians",
-      "media_style": "color-plate",
+      "media_style": "plate",
       "facets": {
         "languages": [
           "English",
@@ -2738,7 +2738,7 @@
       "title": "Plate 23. Bryozoa — Moss Animals",
       "url": "https://geometor.github.io/haeckel/kunstformen_der_natur/decade_03/plate_023/",
       "kicker": "GEOMETOR • haeckel",
-      "description": "Tafel 23 illustrates four genera of freshwater moss animals (Bryozoa, order Lophopoda / Phylactolaemata)—Cristatella, Plumatella, Alcyonella, and Lophopus—spanning discoid floating statoblasts, emerging zooids.",
+      "description": "Tafel 23 illustrates four genera of freshwater moss animals (Bryozoa, order Lophopoda / Phylactolaemata)—Cristatella, Plumatella, Alcyonella, and Lophopus—spanning discoid floating statoblasts, emerging zooids, and mo…",
       "description_source": "meta",
       "emblem": "https://geometor.github.io/haeckel/_static/medallion.svg",
       "image": "https://geometor.github.io/haeckel/kunstformen_der_natur/decade_03/plate_023/0123.g1.jpg",
@@ -2749,7 +2749,7 @@
       "image_hero_width": 960,
       "image_hero_height": 1371,
       "image_alt": "Plate 23. Bryozoa — Moss Animals",
-      "media_style": "color-plate",
+      "media_style": "plate",
       "facets": {
         "languages": [
           "English",
@@ -2850,7 +2850,7 @@
       "title": "Plate 24. Desmidiea — Desmids",
       "url": "https://geometor.github.io/haeckel/kunstformen_der_natur/decade_03/plate_024/",
       "kicker": "GEOMETOR • haeckel",
-      "description": "Tafel 24 presents thirteen unicellular freshwater desmid algae (Desmidiea / Zierdinge) spanning Staurastrum, Micrasterias, Spirotaenia, Closterium, and Euastrum.",
+      "description": "Tafel 24 presents thirteen unicellular freshwater desmid algae (Desmidiea / Zierdinge) spanning Staurastrum, Micrasterias, Spirotaenia, Closterium, and Euastrum, illustrating both semicell mitosis and spiny zygospore…",
       "description_source": "meta",
       "emblem": "https://geometor.github.io/haeckel/_static/medallion.svg",
       "image": "https://geometor.github.io/haeckel/kunstformen_der_natur/decade_03/plate_024/0127.g1.jpg",
@@ -2861,7 +2861,7 @@
       "image_hero_width": 960,
       "image_hero_height": 1371,
       "image_alt": "Plate 24. Desmidiea — Desmids",
-      "media_style": "color-plate",
+      "media_style": "plate",
       "facets": {
         "languages": [
           "English",
@@ -2962,7 +2962,7 @@
       "title": "Plate 25. Sertulariae — Row-Polyps",
       "url": "https://geometor.github.io/haeckel/kunstformen_der_natur/decade_03/plate_025/",
       "kicker": "GEOMETOR • haeckel",
-      "description": "Tafel 25 surveys eleven figures of thecate marine hydroids of the order Sertulariae (Reihenpolypen).",
+      "description": "Tafel 25 surveys eleven figures of thecate marine hydroids of the order Sertulariae (Reihenpolypen), demonstrating colonial division of labor between tentacled feeding hydranths in biseriate hydrothecae and mouthless…",
       "description_source": "meta",
       "emblem": "https://geometor.github.io/haeckel/_static/medallion.svg",
       "image": "https://geometor.github.io/haeckel/kunstformen_der_natur/decade_03/plate_025/0131.g1.jpg",
@@ -2973,7 +2973,7 @@
       "image_hero_width": 960,
       "image_hero_height": 1371,
       "image_alt": "Plate 25. Sertulariae — Row-Polyps",
-      "media_style": "color-plate",
+      "media_style": "plate",
       "facets": {
         "languages": [
           "English",
@@ -3074,7 +3074,7 @@
       "title": "Plate 26. Trachomedusae — Club-Medusae",
       "url": "https://geometor.github.io/haeckel/kunstformen_der_natur/decade_03/plate_026/",
       "kicker": "GEOMETOR • haeckel",
-      "description": "Tafel 26 showcases three hexamerous proboscis-medusae of the trachomedusan family Geryonidae (Carmaris Giltschi, Carmarina hastata, and Geryones elephas).",
+      "description": "Tafel 26 showcases three hexamerous proboscis-medusae of the trachomedusan family Geryonidae (Carmaris Giltschi, Carmarina hastata, and Geryones elephas), including developmental larvae and the signature species dedic…",
       "description_source": "meta",
       "emblem": "https://geometor.github.io/haeckel/_static/medallion.svg",
       "image": "https://geometor.github.io/haeckel/kunstformen_der_natur/decade_03/plate_026/0135.g1.jpg",
@@ -3085,7 +3085,7 @@
       "image_hero_width": 960,
       "image_hero_height": 1371,
       "image_alt": "Plate 26. Trachomedusae — Club-Medusae",
-      "media_style": "color-plate",
+      "media_style": "plate",
       "facets": {
         "languages": [
           "English",
@@ -3186,7 +3186,7 @@
       "title": "Plate 27. Ctenophorae — Comb Jellies",
       "url": "https://geometor.github.io/haeckel/kunstformen_der_natur/decade_03/plate_027/",
       "kicker": "GEOMETOR • haeckel",
-      "description": "Tafel 27 illustrates five pelagic comb jellies (Ctenophorae, order Cydippeae)—Haeckelia rubra, Hormiphora foliosa, Callianira bialata, Tinerfe cyanea.",
+      "description": "Tafel 27 illustrates five pelagic comb jellies (Ctenophorae, order Cydippeae)—Haeckelia rubra, Hormiphora foliosa, Callianira bialata, Tinerfe cyanea, and Lampetia pancerina—renowned for their 96–99% watery transparen…",
       "description_source": "meta",
       "emblem": "https://geometor.github.io/haeckel/_static/medallion.svg",
       "image": "https://geometor.github.io/haeckel/kunstformen_der_natur/decade_03/plate_027/0139.g1.jpg",
@@ -3197,7 +3197,7 @@
       "image_hero_width": 960,
       "image_hero_height": 1371,
       "image_alt": "Plate 27. Ctenophorae — Comb Jellies",
-      "media_style": "color-plate",
+      "media_style": "plate",
       "facets": {
         "languages": [
           "English",
@@ -3298,7 +3298,7 @@
       "title": "Plate 28. Discomedusae — Disc Medusae",
       "url": "https://geometor.github.io/haeckel/kunstformen_der_natur/decade_03/plate_028/",
       "kicker": "GEOMETOR • haeckel",
-      "description": "Tafel 28 presents three root-mouthed scyphozoan jellyfish of the suborder Rhizostomae (Discomedusae)—Toreuma bellagemma (drawn from life by Haeckel in Ceylon, December 1881), Toreuma thamnostoma.",
+      "description": "Tafel 28 presents three root-mouthed scyphozoan jellyfish of the suborder Rhizostomae (Discomedusae)—Toreuma bellagemma (drawn from life by Haeckel in Ceylon, December 1881), Toreuma thamnostoma, and Cassiopeja cyclob…",
       "description_source": "meta",
       "emblem": "https://geometor.github.io/haeckel/_static/medallion.svg",
       "image": "https://geometor.github.io/haeckel/kunstformen_der_natur/decade_03/plate_028/0143.g1.jpg",
@@ -3309,7 +3309,7 @@
       "image_hero_width": 960,
       "image_hero_height": 1371,
       "image_alt": "Plate 28. Discomedusae — Disc Medusae",
-      "media_style": "color-plate",
+      "media_style": "plate",
       "facets": {
         "languages": [
           "English",
@@ -3410,7 +3410,7 @@
       "title": "Plate 29. Tetracoralla — Four-Rayed Star Corals",
       "url": "https://geometor.github.io/haeckel/kunstformen_der_natur/decade_03/plate_029/",
       "kicker": "GEOMETOR • haeckel",
-      "description": "Tafel 29 depicts fifteen extinct Paleozoic four-rayed star corals (Tetracoralla / Rugosa, plus the tabulate Alveolites) from Silurian, Devonian, and Carboniferous strata.",
+      "description": "Tafel 29 depicts fifteen extinct Paleozoic four-rayed star corals (Tetracoralla / Rugosa, plus the tabulate Alveolites) from Silurian, Devonian, and Carboniferous strata, spanning solitary horn corals (Omphyma, Zaphre…",
       "description_source": "meta",
       "emblem": "https://geometor.github.io/haeckel/_static/medallion.svg",
       "image": "https://geometor.github.io/haeckel/kunstformen_der_natur/decade_03/plate_029/0149.g1.jpg",
@@ -3421,7 +3421,7 @@
       "image_hero_width": 960,
       "image_hero_height": 1371,
       "image_alt": "Plate 29. Tetracoralla — Four-Rayed Star Corals",
-      "media_style": "color-plate",
+      "media_style": "plate",
       "facets": {
         "languages": [
           "English",
@@ -3522,7 +3522,7 @@
       "title": "Plate 30. Echinidea — Sea Urchins",
       "url": "https://geometor.github.io/haeckel/kunstformen_der_natur/decade_03/plate_030/",
       "kicker": "GEOMETOR • haeckel",
-      "description": "Tafel 30 concludes the Third Decade with three irregular clypeasteroid sea urchins (Echinidea / Echinoidea)—Clypeaster rosaceus, Encope emarginata.",
+      "description": "Tafel 30 concludes the Third Decade with three irregular clypeasteroid sea urchins (Echinidea / Echinoidea)—Clypeaster rosaceus, Encope emarginata, and the complete larval-to-juvenile metamorphosis of Echinocyamus pus…",
       "description_source": "meta",
       "emblem": "https://geometor.github.io/haeckel/_static/medallion.svg",
       "image": "https://geometor.github.io/haeckel/kunstformen_der_natur/decade_03/plate_030/0155.g1.jpg",
@@ -3533,7 +3533,7 @@
       "image_hero_width": 960,
       "image_hero_height": 1371,
       "image_alt": "Plate 30. Echinidea — Sea Urchins",
-      "media_style": "color-plate",
+      "media_style": "plate",
       "facets": {
         "languages": [
           "English",
@@ -3638,7 +3638,7 @@
       "image_hero_width": 960,
       "image_hero_height": 1371,
       "image_alt": "Fourth Decade (Tafeln 31–40)",
-      "media_style": "color-plate",
+      "media_style": "plate",
       "facets": {
         "languages": [
           "English"
@@ -3682,7 +3682,7 @@
       "title": "Plate 31. Cyrtoidea — Flask Radiolarians",
       "url": "https://geometor.github.io/haeckel/kunstformen_der_natur/decade_04/plate_031/",
       "kicker": "GEOMETOR • haeckel",
-      "description": "Plate 31 (Cyrtoidea — Flaschenstrahlinge) presents eleven microscopic siliceous lattice skeletons of flask-radiolarians (Nassellaria) engraved.",
+      "description": "Plate 31 (Cyrtoidea — Flaschenstrahlinge) presents eleven microscopic siliceous lattice skeletons of flask-radiolarians (Nassellaria) engraved in luminous white-on-black monochrome lithography by Adolf Giltsch around…",
       "description_source": "meta",
       "emblem": "https://geometor.github.io/haeckel/_static/medallion.svg",
       "image": "https://geometor.github.io/haeckel/kunstformen_der_natur/decade_04/plate_031/0165.g1.jpg",
@@ -3693,7 +3693,7 @@
       "image_hero_width": 960,
       "image_hero_height": 1371,
       "image_alt": "Plate 31. Cyrtoidea — Flask Radiolarians",
-      "media_style": "color-plate",
+      "media_style": "plate",
       "facets": {
         "languages": [
           "English",
@@ -3799,7 +3799,7 @@
       "image_hero_width": 960,
       "image_hero_height": 1371,
       "image_alt": "Plate 32. Rotatoria — Wheel Animalcules",
-      "media_style": "color-plate",
+      "media_style": "plate",
       "facets": {
         "languages": [
           "English",
@@ -3901,7 +3901,7 @@
       "title": "Plate 33. Bryozoa — Moss Animals",
       "url": "https://geometor.github.io/haeckel/kunstformen_der_natur/decade_04/plate_033/",
       "kicker": "GEOMETOR • haeckel",
-      "description": "Plate 33 (Bryozoa — Moostiere) assembles twenty-one magnified calcified skeletal dwellings (zooecia) and colonial fragments of marine cheilostome moss-animals.",
+      "description": "Plate 33 (Bryozoa — Moostiere) assembles twenty-one magnified calcified skeletal dwellings (zooecia) and colonial fragments of marine cheilostome moss-animals rendered by Adolf Giltsch in high-contrast monochrome silv…",
       "description_source": "meta",
       "emblem": "https://geometor.github.io/haeckel/_static/medallion.svg",
       "image": "https://geometor.github.io/haeckel/kunstformen_der_natur/decade_04/plate_033/0175.g1.jpg",
@@ -3912,7 +3912,7 @@
       "image_hero_width": 960,
       "image_hero_height": 1371,
       "image_alt": "Plate 33. Bryozoa — Moss Animals",
-      "media_style": "color-plate",
+      "media_style": "plate",
       "facets": {
         "languages": [
           "English",
@@ -4013,7 +4013,7 @@
       "title": "Plate 34. Melethallia — Colonial Green Algae",
       "url": "https://geometor.github.io/haeckel/kunstformen_der_natur/decade_04/plate_034/",
       "kicker": "GEOMETOR • haeckel",
-      "description": "Plate 34 (Melethallia — Gesellige Algetten) presents fifteen planar microscopic green algal colonies of the freshwater genus Pediastrum.",
+      "description": "Plate 34 (Melethallia — Gesellige Algetten) presents fifteen planar microscopic green algal colonies of the freshwater genus Pediastrum, rendered by Adolf Giltsch in crisp olive-green and coral-dotted chromolithograph…",
       "description_source": "meta",
       "emblem": "https://geometor.github.io/haeckel/_static/medallion.svg",
       "image": "https://geometor.github.io/haeckel/kunstformen_der_natur/decade_04/plate_034/0179.g1.jpg",
@@ -4024,7 +4024,7 @@
       "image_hero_width": 960,
       "image_hero_height": 1371,
       "image_alt": "Plate 34. Melethallia — Colonial Green Algae",
-      "media_style": "color-plate",
+      "media_style": "plate",
       "facets": {
         "languages": [
           "English",
@@ -4126,7 +4126,7 @@
       "title": "Plate 35. Hexactinellae — Glass Sponges",
       "url": "https://geometor.github.io/haeckel/kunstformen_der_natur/decade_04/plate_035/",
       "kicker": "GEOMETOR • haeckel",
-      "description": "Plate 35 (Hexactinellae) unites deep-sea siliceous glass sponges with high-magnification studies of their orthogonal lattice spicules.",
+      "description": "Plate 35 (Hexactinellae — Glasschwämme) unites deep-sea siliceous glass sponges (Farrea Haeckelii, Euplectella aspergillum, Holtenia crateromorpha, Sclerothamnus spiralis) with high-magnification studies of their orth…",
       "description_source": "meta",
       "emblem": "https://geometor.github.io/haeckel/_static/medallion.svg",
       "image": "https://geometor.github.io/haeckel/kunstformen_der_natur/decade_04/plate_035/0183.g1.jpg",
@@ -4137,7 +4137,7 @@
       "image_hero_width": 960,
       "image_hero_height": 1371,
       "image_alt": "Plate 35. Hexactinellae — Glass Sponges",
-      "media_style": "color-plate",
+      "media_style": "plate",
       "facets": {
         "languages": [
           "English",
@@ -4238,7 +4238,7 @@
       "title": "Plate 36. Leptomedusae — Sun Jellies",
       "url": "https://geometor.github.io/haeckel/kunstformen_der_natur/decade_04/plate_036/",
       "kicker": "GEOMETOR • haeckel",
-      "description": "Plate 36 (Leptomedusae) presents five pelagic sun-jellies of the family Aequoridae rendered by Adolf Giltsch.",
+      "description": "Plate 36 (Leptomedusae — Faltenquallen) presents five pelagic sun-jellies of the family Aequoridae (Aequorea discus, Zygocanna diploconus, Polycanna germanica, Zygocannula diploconus, and Orchistoma elegans) rendered…",
       "description_source": "meta",
       "emblem": "https://geometor.github.io/haeckel/_static/medallion.svg",
       "image": "https://geometor.github.io/haeckel/kunstformen_der_natur/decade_04/plate_036/0187.g1.jpg",
@@ -4249,7 +4249,7 @@
       "image_hero_width": 960,
       "image_hero_height": 1371,
       "image_alt": "Plate 36. Leptomedusae — Sun Jellies",
-      "media_style": "color-plate",
+      "media_style": "plate",
       "facets": {
         "languages": [
           "English",
@@ -4350,7 +4350,7 @@
       "title": "Plate 37. Siphonophorae — Colonial Jellyfishes",
       "url": "https://geometor.github.io/haeckel/kunstformen_der_natur/decade_04/plate_037/",
       "kicker": "GEOMETOR • haeckel",
-      "description": "Plate 37 (Siphonophorae — Staatsquallen) devotes five finely shaded monochrome lithographic studies by Adolf Giltsch entirely to the colonial Indian Ocean physonect Discolabe quadrigata.",
+      "description": "Plate 37 (Siphonophorae — Staatsquallen) devotes five finely shaded monochrome lithographic studies by Adolf Giltsch entirely to the colonial Indian Ocean physonect Discolabe quadrigata, drawn from life by Haeckel at…",
       "description_source": "meta",
       "emblem": "https://geometor.github.io/haeckel/_static/medallion.svg",
       "image": "https://geometor.github.io/haeckel/kunstformen_der_natur/decade_04/plate_037/0191.g1.jpg",
@@ -4361,7 +4361,7 @@
       "image_hero_width": 960,
       "image_hero_height": 1371,
       "image_alt": "Plate 37. Siphonophorae — Colonial Jellyfishes",
-      "media_style": "color-plate",
+      "media_style": "plate",
       "facets": {
         "languages": [
           "English",
@@ -4462,7 +4462,7 @@
       "title": "Plate 38. Peromedusae — Pouch Medusae",
       "url": "https://geometor.github.io/haeckel/kunstformen_der_natur/decade_04/plate_038/",
       "kicker": "GEOMETOR • haeckel",
-      "description": "Plate 38 (Peromedusae) celebrates deep-sea crown-jellies of the genus Periphylla in luminous rose-pink, amber-gold, and slate-blue chromolithography by Adolf Giltsch.",
+      "description": "Plate 38 (Peromedusae — Taschenquallen) celebrates deep-sea crown-jellies of the genus Periphylla (P.",
       "description_source": "meta",
       "emblem": "https://geometor.github.io/haeckel/_static/medallion.svg",
       "image": "https://geometor.github.io/haeckel/kunstformen_der_natur/decade_04/plate_038/0195.g1.jpg",
@@ -4473,7 +4473,7 @@
       "image_hero_width": 960,
       "image_hero_height": 1371,
       "image_alt": "Plate 38. Peromedusae — Pouch Medusae",
-      "media_style": "color-plate",
+      "media_style": "plate",
       "facets": {
         "languages": [
           "English",
@@ -4574,7 +4574,7 @@
       "title": "Plate 39. Gorgonida — Bark Corals",
       "url": "https://geometor.github.io/haeckel/kunstformen_der_natur/decade_04/plate_039/",
       "kicker": "GEOMETOR • haeckel",
-      "description": "Plate 39 (Gorgonida — Rindenkorallen) assembles sixteen sculptural monochrome studies of eight-rayed bark-corals (Octocoralla).",
+      "description": "Plate 39 (Gorgonida — Rindenkorallen) assembles sixteen sculptural monochrome studies of eight-rayed bark-corals (Octocoralla) rendered by Adolf Giltsch in luminous ivory-silver relief against a solid black ground, ac…",
       "description_source": "meta",
       "emblem": "https://geometor.github.io/haeckel/_static/medallion.svg",
       "image": "https://geometor.github.io/haeckel/kunstformen_der_natur/decade_04/plate_039/0201.g1.jpg",
@@ -4585,7 +4585,7 @@
       "image_hero_width": 960,
       "image_hero_height": 1371,
       "image_alt": "Plate 39. Gorgonida — Bark Corals",
-      "media_style": "color-plate",
+      "media_style": "plate",
       "facets": {
         "languages": [
           "English",
@@ -4686,7 +4686,7 @@
       "title": "Plate 40. Asteridea — Sea Stars",
       "url": "https://geometor.github.io/haeckel/kunstformen_der_natur/decade_04/plate_040/",
       "kicker": "GEOMETOR • haeckel",
-      "description": "Plate 40 (Asteridea) brings Decade 4 to a vivid climax in Adolf Giltsch’s chromolithograph documenting the fivefold radial splendor of adult sea-stars and pentacerotid embryos.",
+      "description": "Plate 40 (Asteridea — Seesterne) brings Decade 4 to a vivid coral-red and golden-ochre climax in Adolf Giltsch’s chromolithograph documenting both the radial splendor of adult sea-stars (Asterias rubens, Hymenaster ec…",
       "description_source": "meta",
       "emblem": "https://geometor.github.io/haeckel/_static/medallion.svg",
       "image": "https://geometor.github.io/haeckel/kunstformen_der_natur/decade_04/plate_040/0205.g1.jpg",
@@ -4697,7 +4697,7 @@
       "image_hero_width": 960,
       "image_hero_height": 1371,
       "image_alt": "Plate 40. Asteridea — Sea Stars",
-      "media_style": "color-plate",
+      "media_style": "plate",
       "facets": {
         "languages": [
           "English",
@@ -4802,7 +4802,7 @@
       "image_hero_width": 960,
       "image_hero_height": 1371,
       "image_alt": "Fifth Decade (Tafeln 41–50)",
-      "media_style": "color-plate",
+      "media_style": "plate",
       "facets": {
         "languages": [
           "English"
@@ -4846,7 +4846,7 @@
       "title": "Plate 41. Acanthophracta — Marvel Radiolarians",
       "url": "https://geometor.github.io/haeckel/kunstformen_der_natur/decade_05/plate_041/",
       "kicker": "GEOMETOR • haeckel",
-      "description": "Plate 41 opens the Fifth Delivery (Fünfte Lieferung, 1900) with ten luminous acanthophract radiolarian (Wunderstrahlinge) skeletons.",
+      "description": "Plate 41 opens the Fifth Delivery (Fünfte Lieferung, 1900) with ten luminous acanthophract radiolarian (Wunderstrahlinge) skeletons rendered by Adolf Giltsch in crisp monochrome silver-white against solid velvet black…",
       "description_source": "meta",
       "emblem": "https://geometor.github.io/haeckel/_static/medallion.svg",
       "image": "https://geometor.github.io/haeckel/kunstformen_der_natur/decade_05/plate_041/0217.g1.jpg",
@@ -4857,7 +4857,7 @@
       "image_hero_width": 960,
       "image_hero_height": 1371,
       "image_alt": "Plate 41. Acanthophracta — Marvel Radiolarians",
-      "media_style": "color-plate",
+      "media_style": "plate",
       "facets": {
         "languages": [
           "English",
@@ -4958,7 +4958,7 @@
       "title": "Plate 42. Ostraciontes — Trunkfishes",
       "url": "https://geometor.github.io/haeckel/kunstformen_der_natur/decade_05/plate_042/",
       "kicker": "GEOMETOR • haeckel",
-      "description": "Plate 42 showcases four armored tropical trunkfishes or boxfishes (Ostraciontes / Kofferfische, modern Ostraciidae and Aracanidae) executed by Adolf Giltsch.",
+      "description": "Plate 42 showcases four armored tropical trunkfishes or boxfishes (Ostraciontes / Kofferfische, modern Ostraciidae and Aracanidae) executed by Adolf Giltsch in warm ochre, burnt sienna, and terracotta chromolithograph…",
       "description_source": "meta",
       "emblem": "https://geometor.github.io/haeckel/_static/medallion.svg",
       "image": "https://geometor.github.io/haeckel/kunstformen_der_natur/decade_05/plate_042/0221.g1.jpg",
@@ -4969,7 +4969,7 @@
       "image_hero_width": 960,
       "image_hero_height": 1371,
       "image_alt": "Plate 42. Ostraciontes — Trunkfishes",
-      "media_style": "color-plate",
+      "media_style": "plate",
       "facets": {
         "languages": [
           "English",
@@ -5070,7 +5070,7 @@
       "title": "Plate 43. Nudibranchia — Nudibranch Sea Slugs",
       "url": "https://geometor.github.io/haeckel/kunstformen_der_natur/decade_05/plate_043/",
       "kicker": "GEOMETOR • haeckel",
-      "description": "Plate 43 illustrates seven soft-bodied marine sea slugs (Nudibranchia / Nacktkiemen-Schnecken, plus the sacoglossan Hermaea bifida).",
+      "description": "Plate 43 illustrates seven soft-bodied marine sea slugs (Nudibranchia / Nacktkiemen-Schnecken, plus the sacoglossan Hermaea bifida) rendered by Adolf Giltsch in luminous rose-coral, golden ochre, and pearl-white chrom…",
       "description_source": "meta",
       "emblem": "https://geometor.github.io/haeckel/_static/medallion.svg",
       "image": "https://geometor.github.io/haeckel/kunstformen_der_natur/decade_05/plate_043/0225.g1.jpg",
@@ -5081,7 +5081,7 @@
       "image_hero_width": 960,
       "image_hero_height": 1371,
       "image_alt": "Plate 43. Nudibranchia — Nudibranch Sea Slugs",
-      "media_style": "color-plate",
+      "media_style": "plate",
       "facets": {
         "languages": [
           "English",
@@ -5182,7 +5182,7 @@
       "title": "Plate 44. Ammonitida — Ammonites",
       "url": "https://geometor.github.io/haeckel/kunstformen_der_natur/decade_05/plate_044/",
       "kicker": "GEOMETOR • haeckel",
-      "description": "Plate 44 presents seven fossilized Mesozoic ammonite species (Ammonitida / Ammonshörner) in ten lateral, ventral, and frontal-section figures modeled by Adolf Giltsch.",
+      "description": "Plate 44 presents seven fossilized Mesozoic ammonite species (Ammonitida / Ammonshörner) in ten lateral, ventral, and frontal-section figures modeled by Adolf Giltsch in dramatic silver-grey relief against matte black…",
       "description_source": "meta",
       "emblem": "https://geometor.github.io/haeckel/_static/medallion.svg",
       "image": "https://geometor.github.io/haeckel/kunstformen_der_natur/decade_05/plate_044/0231.g1.jpg",
@@ -5193,7 +5193,7 @@
       "image_hero_width": 960,
       "image_hero_height": 1371,
       "image_alt": "Plate 44. Ammonitida — Ammonites",
-      "media_style": "color-plate",
+      "media_style": "plate",
       "facets": {
         "languages": [
           "English",
@@ -5294,7 +5294,7 @@
       "title": "Plate 45. Campanariae — Bell Polyps",
       "url": "https://geometor.github.io/haeckel/kunstformen_der_natur/decade_05/plate_045/",
       "kicker": "GEOMETOR • haeckel",
-      "description": "Plate 45 portrays seven colonial thecate hydroids (Campanariae / Leptothecata) and the free-swimming medusa Obelia lucifera rendered by Adolf Giltsch.",
+      "description": "Plate 45 portrays seven colonial thecate hydroids (Campanariae / Glockenpolypen, modern Leptothecata) and the free-swimming medusa Obelia lucifera (Fig.",
       "description_source": "meta",
       "emblem": "https://geometor.github.io/haeckel/_static/medallion.svg",
       "image": "https://geometor.github.io/haeckel/kunstformen_der_natur/decade_05/plate_045/0235.g1.jpg",
@@ -5305,7 +5305,7 @@
       "image_hero_width": 960,
       "image_hero_height": 1371,
       "image_alt": "Plate 45. Campanariae — Bell Polyps",
-      "media_style": "color-plate",
+      "media_style": "plate",
       "facets": {
         "languages": [
           "English",
@@ -5406,7 +5406,7 @@
       "title": "Plate 46. Anthomedusae — Flower Medusae",
       "url": "https://geometor.github.io/haeckel/kunstformen_der_natur/decade_05/plate_046/",
       "kicker": "GEOMETOR • haeckel",
-      "description": "Plate 46 showcases five jewel-like flower-medusae (Anthomedusae / Blumenquallen, order Anthoathecata).",
+      "description": "Plate 46 showcases five jewel-like flower-medusae (Anthomedusae / Blumenquallen, order Anthoathecata) rendered by Adolf Giltsch in luminous carmine-crimson and pearlescent silver-grey chromolithography without a tissu…",
       "description_source": "meta",
       "emblem": "https://geometor.github.io/haeckel/_static/medallion.svg",
       "image": "https://geometor.github.io/haeckel/kunstformen_der_natur/decade_05/plate_046/0239.g1.jpg",
@@ -5417,7 +5417,7 @@
       "image_hero_width": 960,
       "image_hero_height": 1371,
       "image_alt": "Plate 46. Anthomedusae — Flower Medusae",
-      "media_style": "color-plate",
+      "media_style": "plate",
       "facets": {
         "languages": [
           "English",
@@ -5518,7 +5518,7 @@
       "title": "Plate 47. Aspidonia — Shield Arthropods",
       "url": "https://geometor.github.io/haeckel/kunstformen_der_natur/decade_05/plate_047/",
       "kicker": "GEOMETOR • haeckel",
-      "description": "Plate 47 assembles twenty-three fossil and extant views of armored chelicerates and trilobites (Limulus, Eurypterus, Pterygotus, and fifteen trilobite genera) on velvet black.",
+      "description": "Plate 47 assembles twenty-three fossil and extant views of armored chelicerates and trilobites (Aspidonia / Schildtiere—Limulus, Paleozoic sea scorpions Eurypterus and Pterygotus, and fifteen trilobite genera) in a st…",
       "description_source": "meta",
       "emblem": "https://geometor.github.io/haeckel/_static/medallion.svg",
       "image": "https://geometor.github.io/haeckel/kunstformen_der_natur/decade_05/plate_047/0245.g1.jpg",
@@ -5529,7 +5529,7 @@
       "image_hero_width": 960,
       "image_hero_height": 1371,
       "image_alt": "Plate 47. Aspidonia — Shield Arthropods",
-      "media_style": "color-plate",
+      "media_style": "plate",
       "facets": {
         "languages": [
           "English",
@@ -5641,7 +5641,7 @@
       "image_hero_width": 960,
       "image_hero_height": 1371,
       "image_alt": "Plate 48. Stauromedusae — Goblet Medusae",
-      "media_style": "color-plate",
+      "media_style": "plate",
       "facets": {
         "languages": [
           "English",
@@ -5742,7 +5742,7 @@
       "title": "Plate 49. Actiniae — Sea Anemones",
       "url": "https://geometor.github.io/haeckel/kunstformen_der_natur/decade_05/plate_049/",
       "kicker": "GEOMETOR • haeckel",
-      "description": "Plate 49 immerses the viewer in a richly colored submarine garden of fifteen sea anemone species (Actiniae / Seeanemonen, order Actiniaria plus the corallimorpharian Corynactis viridis).",
+      "description": "Plate 49 immerses the viewer in a richly colored submarine garden of fifteen sea anemone species (Actiniae / Seeanemonen, order Actiniaria plus the corallimorpharian Corynactis viridis) rendered by Adolf Giltsch in fu…",
       "description_source": "meta",
       "emblem": "https://geometor.github.io/haeckel/_static/medallion.svg",
       "image": "https://geometor.github.io/haeckel/kunstformen_der_natur/decade_05/plate_049/0255.g1.jpg",
@@ -5753,7 +5753,7 @@
       "image_hero_width": 960,
       "image_hero_height": 1371,
       "image_alt": "Plate 49. Actiniae — Sea Anemones",
-      "media_style": "color-plate",
+      "media_style": "plate",
       "facets": {
         "languages": [
           "English",
@@ -5854,7 +5854,7 @@
       "title": "Plate 50. Thuroidea — Sea Cucumbers",
       "url": "https://geometor.github.io/haeckel/kunstformen_der_natur/decade_05/plate_050/",
       "kicker": "GEOMETOR • haeckel",
-      "description": "Plate 50 closes the Fifth Delivery with an encyclopedic dark-ground lithograph of sea cucumbers (Thuroidea / Holothuroidea) spanning pelagic forms and microscopic calcareous ossicles.",
+      "description": "Plate 50 closes the Fifth Delivery (Fünfte Lieferung, 1900) and the original fifty-plate half-century of Kunstformen der Natur with an encyclopedic dark-ground lithograph of sea cucumbers (Thuroidea / Gurkensterne, cl…",
       "description_source": "meta",
       "emblem": "https://geometor.github.io/haeckel/_static/medallion.svg",
       "image": "https://geometor.github.io/haeckel/kunstformen_der_natur/decade_05/plate_050/0261.g1.jpg",
@@ -5865,7 +5865,7 @@
       "image_hero_width": 960,
       "image_hero_height": 1371,
       "image_alt": "Plate 50. Thuroidea — Sea Cucumbers",
-      "media_style": "color-plate",
+      "media_style": "plate",
       "facets": {
         "languages": [
           "English",
@@ -5970,7 +5970,7 @@
       "image_hero_width": 960,
       "image_hero_height": 1371,
       "image_alt": "Sixth Decade (Tafeln 51–60)",
-      "media_style": "color-plate",
+      "media_style": "plate",
       "facets": {
         "languages": [
           "English"
@@ -6014,7 +6014,7 @@
       "title": "Plate 51. Polycyttaria — Colonial Radiolarians",
       "url": "https://geometor.github.io/haeckel/kunstformen_der_natur/decade_06/plate_051/",
       "kicker": "GEOMETOR • haeckel",
-      "description": "Plate 51 opens the Sixth Delivery with twelve colonial radiolarians of the order Polycyttaria (Vereins-Strahlinge, Spumellaria).",
+      "description": "Plate 51 opens the Sixth Delivery with twelve colonial radiolarians of the order Polycyttaria (Vereins-Strahlinge, Spumellaria), lithographed by Adolf Giltsch in translucent saffron-yellow, sky-blue, and finely stippl…",
       "description_source": "meta",
       "emblem": "https://geometor.github.io/haeckel/_static/medallion.svg",
       "image": "https://geometor.github.io/haeckel/kunstformen_der_natur/decade_06/plate_051/0271.g1.jpg",
@@ -6025,7 +6025,7 @@
       "image_hero_width": 960,
       "image_hero_height": 1371,
       "image_alt": "Plate 51. Polycyttaria — Colonial Radiolarians",
-      "media_style": "color-plate",
+      "media_style": "plate",
       "facets": {
         "languages": [
           "English",
@@ -6126,7 +6126,7 @@
       "title": "Plate 52. Filicinae — True Ferns",
       "url": "https://geometor.github.io/haeckel/kunstformen_der_natur/decade_06/plate_052/",
       "kicker": "GEOMETOR • haeckel",
-      "description": "Plate 52 showcases three species of epiphytic staghorn ferns (Platycerium grande, P. stemmaria, and P. hilli) rendered by Adolf Giltsch in serene sage-green lithography.",
+      "description": "Plate 52 showcases three species of epiphytic staghorn ferns (Platycerium grande, P.",
       "description_source": "meta",
       "emblem": "https://geometor.github.io/haeckel/_static/medallion.svg",
       "image": "https://geometor.github.io/haeckel/kunstformen_der_natur/decade_06/plate_052/0277.g1.jpg",
@@ -6137,7 +6137,7 @@
       "image_hero_width": 960,
       "image_hero_height": 1371,
       "image_alt": "Plate 52. Filicinae — True Ferns",
-      "media_style": "color-plate",
+      "media_style": "plate",
       "facets": {
         "languages": [
           "English",
@@ -6238,7 +6238,7 @@
       "title": "Plate 53. Ctenobranchia — Comb-Gilled Snails",
       "url": "https://geometor.github.io/haeckel/kunstformen_der_natur/decade_06/plate_053/",
       "kicker": "GEOMETOR • haeckel",
-      "description": "Plate 53 presents seven sculptured marine gastropod shells of the prosobranch order Ctenobranchia (Kammkiemen-Schnecken), engraved by Adolf Giltsch.",
+      "description": "Plate 53 presents seven sculptured marine gastropod shells of the prosobranch order Ctenobranchia (Kammkiemen-Schnecken), engraved by Adolf Giltsch in crisp chalk-white chiaroscuro against a solid matte-black lithogra…",
       "description_source": "meta",
       "emblem": "https://geometor.github.io/haeckel/_static/medallion.svg",
       "image": "https://geometor.github.io/haeckel/kunstformen_der_natur/decade_06/plate_053/0283.g1.jpg",
@@ -6249,7 +6249,7 @@
       "image_hero_width": 960,
       "image_hero_height": 1371,
       "image_alt": "Plate 53. Ctenobranchia — Comb-Gilled Snails",
-      "media_style": "color-plate",
+      "media_style": "plate",
       "facets": {
         "languages": [
           "English",
@@ -6350,7 +6350,7 @@
       "title": "Plate 54. Gamochonia — Tubular-Funnel Cephalopods",
       "url": "https://geometor.github.io/haeckel/kunstformen_der_natur/decade_06/plate_054/",
       "kicker": "GEOMETOR • haeckel",
-      "description": "Plate 54 presents five dibranchiate cephalopods of Haeckel’s legion Gamochonia (Trichterkraken — tubular-funnel squids and octopuses).",
+      "description": "Plate 54 presents five dibranchiate cephalopods of Haeckel’s legion Gamochonia (Trichterkraken — tubular-funnel squids and octopuses), lithographed by Adolf Giltsch in warm terracotta-ochre, buff, and olive-sepia tone…",
       "description_source": "meta",
       "emblem": "https://geometor.github.io/haeckel/_static/medallion.svg",
       "image": "https://geometor.github.io/haeckel/kunstformen_der_natur/decade_06/plate_054/0287.g1.jpg",
@@ -6361,7 +6361,7 @@
       "image_hero_width": 960,
       "image_hero_height": 1371,
       "image_alt": "Plate 54. Gamochonia — Tubular-Funnel Cephalopods",
-      "media_style": "color-plate",
+      "media_style": "plate",
       "facets": {
         "languages": [
           "English",
@@ -6473,7 +6473,7 @@
       "image_hero_width": 960,
       "image_hero_height": 1371,
       "image_alt": "Plate 55. Acephala — Bivalve Mollusks",
-      "media_style": "color-plate",
+      "media_style": "plate",
       "facets": {
         "languages": [
           "English",
@@ -6574,7 +6574,7 @@
       "title": "Plate 56. Copepoda — Copepods",
       "url": "https://geometor.github.io/haeckel/kunstformen_der_natur/decade_06/plate_056/",
       "kicker": "GEOMETOR • haeckel",
-      "description": "Plate 56 celebrates eight microscopic pelagic Copepoda (Ruderkrebse) drawn at high magnification by Adolf Giltsch in vermilion-orange, translucent grey.",
+      "description": "Plate 56 celebrates eight microscopic pelagic Copepoda (Ruderkrebse) drawn at high magnification by Adolf Giltsch in vermilion-orange, translucent grey, and iridescent blue-green washes on cream paper without a tissue…",
       "description_source": "meta",
       "emblem": "https://geometor.github.io/haeckel/_static/medallion.svg",
       "image": "https://geometor.github.io/haeckel/kunstformen_der_natur/decade_06/plate_056/0297.g1.jpg",
@@ -6585,7 +6585,7 @@
       "image_hero_width": 960,
       "image_hero_height": 1371,
       "image_alt": "Plate 56. Copepoda — Copepods",
-      "media_style": "color-plate",
+      "media_style": "plate",
       "facets": {
         "languages": [
           "English",
@@ -6697,7 +6697,7 @@
       "image_hero_width": 960,
       "image_hero_height": 1371,
       "image_alt": "Plate 57. Cirripedia — Barnacles",
-      "media_style": "color-plate",
+      "media_style": "plate",
       "facets": {
         "languages": [
           "English",
@@ -6798,7 +6798,7 @@
       "title": "Plate 58. Tineida — Moths",
       "url": "https://geometor.github.io/haeckel/kunstformen_der_natur/decade_06/plate_058/",
       "kicker": "GEOMETOR • haeckel",
-      "description": "Plate 58 magnifies six delicate microlepidopteran moths (Tineida and Pterophorida) together with four microscopic wing-scale insets rendered by Adolf Giltsch.",
+      "description": "Plate 58 magnifies six delicate microlepidopteran moths (Tineida and Pterophorida) together with four microscopic wing-scale insets (Figs.",
       "description_source": "meta",
       "emblem": "https://geometor.github.io/haeckel/_static/medallion.svg",
       "image": "https://geometor.github.io/haeckel/kunstformen_der_natur/decade_06/plate_058/0309.g1.jpg",
@@ -6809,7 +6809,7 @@
       "image_hero_width": 960,
       "image_hero_height": 1371,
       "image_alt": "Plate 58. Tineida — Moths",
-      "media_style": "color-plate",
+      "media_style": "plate",
       "facets": {
         "languages": [
           "English",
@@ -6910,7 +6910,7 @@
       "title": "Plate 59. Siphonophorae — Colonial Jellyfishes",
       "url": "https://geometor.github.io/haeckel/kunstformen_der_natur/decade_06/plate_059/",
       "kicker": "GEOMETOR • haeckel",
-      "description": "Plate 59 devotes all nine figures to Strobalia cupola (Siphonophorae, order Physonectae), a translucent pelagic colony drawn by Haeckel from life at Matara, Ceylon in 1881.",
+      "description": "Plate 59 devotes all nine figures to Strobalia cupola (Siphonophorae, order Physonectae), a translucent pelagic colony drawn by Haeckel from life at Matara, Ceylon in 1881 and lithographed by Adolf Giltsch in celadon-…",
       "description_source": "meta",
       "emblem": "https://geometor.github.io/haeckel/_static/medallion.svg",
       "image": "https://geometor.github.io/haeckel/kunstformen_der_natur/decade_06/plate_059/0313.g1.jpg",
@@ -6921,7 +6921,7 @@
       "image_hero_width": 960,
       "image_hero_height": 1371,
       "image_alt": "Plate 59. Siphonophorae — Colonial Jellyfishes",
-      "media_style": "color-plate",
+      "media_style": "plate",
       "facets": {
         "languages": [
           "English",
@@ -7022,7 +7022,7 @@
       "title": "Plate 60. Echinidea — Sea Urchins",
       "url": "https://geometor.github.io/haeckel/kunstformen_der_natur/decade_06/plate_060/",
       "kicker": "GEOMETOR • haeckel",
-      "description": "Plate 60 closes the Sixth Delivery with eleven anatomical and microstructural views of regular sea urchins (Echinidea, order Cidaronia).",
+      "description": "Plate 60 closes the Sixth Delivery with eleven anatomical and microstructural views of regular sea urchins (Echinidea, order Cidaronia), lithographed by Adolf Giltsch in crisp white chiaroscuro against a solid black g…",
       "description_source": "meta",
       "emblem": "https://geometor.github.io/haeckel/_static/medallion.svg",
       "image": "https://geometor.github.io/haeckel/kunstformen_der_natur/decade_06/plate_060/0319.g1.jpg",
@@ -7033,7 +7033,7 @@
       "image_hero_width": 960,
       "image_hero_height": 1371,
       "image_alt": "Plate 60. Echinidea — Sea Urchins",
-      "media_style": "color-plate",
+      "media_style": "plate",
       "facets": {
         "languages": [
           "English",
@@ -7138,7 +7138,7 @@
       "image_hero_width": 960,
       "image_hero_height": 1371,
       "image_alt": "Seventh Decade (Tafeln 61–70)",
-      "media_style": "color-plate",
+      "media_style": "plate",
       "facets": {
         "languages": [
           "English"
@@ -7182,7 +7182,7 @@
       "title": "Plate 61. Phaeodaria — Tube Radiolarians",
       "url": "https://geometor.github.io/haeckel/kunstformen_der_natur/decade_07/plate_061/",
       "kicker": "GEOMETOR • haeckel",
-      "description": "Plate 61 returns to the deep-sea Phaeodaria (Rohrstrahlinge) in a striking black-ground monochrome lithograph by Adolf Giltsch, showcasing sixteen opaline siliceous architectures across Aulacanthida, Phaeosphaeria.",
+      "description": "Plate 61 returns to the deep-sea Phaeodaria (Rohrstrahlinge) in a striking black-ground monochrome lithograph by Adolf Giltsch, showcasing sixteen opaline siliceous architectures across Aulacanthida, Phaeosphaeria, an…",
       "description_source": "meta",
       "emblem": "https://geometor.github.io/haeckel/_static/medallion.svg",
       "image": "https://geometor.github.io/haeckel/kunstformen_der_natur/decade_07/plate_061/0331.g1.jpg",
@@ -7193,7 +7193,7 @@
       "image_hero_width": 960,
       "image_hero_height": 1371,
       "image_alt": "Plate 61. Phaeodaria — Tube Radiolarians",
-      "media_style": "color-plate",
+      "media_style": "plate",
       "facets": {
         "languages": [
           "English",
@@ -7288,7 +7288,7 @@
       "title": "Plate 62. Nepenthaceae — Pitcher Plants",
       "url": "https://geometor.github.io/haeckel/kunstformen_der_natur/decade_07/plate_062/",
       "kicker": "GEOMETOR • haeckel",
-      "description": "Plate 62 presents Nepenthes melamphora (modern synonym Nepenthes gymnamphora), painted from life by Ernst Haeckel on 4 January 1901 at the Tjibodas mountain laboratory in West Java and lithographed in rich crimson.",
+      "description": "Plate 62 presents Nepenthes melamphora (modern synonym Nepenthes gymnamphora), painted from life by Ernst Haeckel on 4 January 1901 at the Tjibodas mountain laboratory in West Java and lithographed in rich crimson, ol…",
       "description_source": "meta",
       "emblem": "https://geometor.github.io/haeckel/_static/medallion.svg",
       "image": "https://geometor.github.io/haeckel/kunstformen_der_natur/decade_07/plate_062/0335.g1.jpg",
@@ -7299,7 +7299,7 @@
       "image_hero_width": 960,
       "image_hero_height": 1371,
       "image_alt": "Plate 62. Nepenthaceae — Pitcher Plants",
-      "media_style": "color-plate",
+      "media_style": "plate",
       "facets": {
         "languages": [
           "English",
@@ -7400,7 +7400,7 @@
       "title": "Plate 63. Basimycetes — Basidiomycete Fungi",
       "url": "https://geometor.github.io/haeckel/kunstformen_der_natur/decade_07/plate_063/",
       "kicker": "GEOMETOR • haeckel",
-      "description": "Plate 63 renders eleven architectural Basidiomycetes (Schwammpilze) — principally phalloid stinkhorns, clathracean lattice cages, and the earthstar Geaster.",
+      "description": "Plate 63 renders eleven architectural Basidiomycetes (Schwammpilze) — principally phalloid stinkhorns, clathracean lattice cages, and the earthstar Geaster — in dramatic silver-white monochrome against a dense black l…",
       "description_source": "meta",
       "emblem": "https://geometor.github.io/haeckel/_static/medallion.svg",
       "image": "https://geometor.github.io/haeckel/kunstformen_der_natur/decade_07/plate_063/0339.g1.jpg",
@@ -7411,7 +7411,7 @@
       "image_hero_width": 960,
       "image_hero_height": 1371,
       "image_alt": "Plate 63. Basimycetes — Basidiomycete Fungi",
-      "media_style": "color-plate",
+      "media_style": "plate",
       "facets": {
         "languages": [
           "English",
@@ -7512,7 +7512,7 @@
       "title": "Plate 64. Siphoneae — Giant Siphon Algae",
       "url": "https://geometor.github.io/haeckel/kunstformen_der_natur/decade_07/plate_064/",
       "kicker": "GEOMETOR • haeckel",
-      "description": "Plate 64 illustrates eleven siphonous giant green algae (Siphoneae, Riesen-Algetten) — multinucleate single-celled Caulerpa, Struvea, and calcified dasycladaceans (Neomeris, Acetabularia, Bornetella).",
+      "description": "Plate 64 illustrates eleven siphonous giant green algae (Siphoneae, Riesen-Algetten) — multinucleate single-celled Caulerpa, Struvea, and calcified dasycladaceans (Neomeris, Acetabularia, Bornetella) — lithographed in…",
       "description_source": "meta",
       "emblem": "https://geometor.github.io/haeckel/_static/medallion.svg",
       "image": "https://geometor.github.io/haeckel/kunstformen_der_natur/decade_07/plate_064/0343.g1.jpg",
@@ -7523,7 +7523,7 @@
       "image_hero_width": 960,
       "image_hero_height": 1371,
       "image_alt": "Plate 64. Siphoneae — Giant Siphon Algae",
-      "media_style": "color-plate",
+      "media_style": "plate",
       "facets": {
         "languages": [
           "English",
@@ -7624,7 +7624,7 @@
       "title": "Plate 65. Florideae — Red Algae",
       "url": "https://geometor.github.io/haeckel/kunstformen_der_natur/decade_07/plate_065/",
       "kicker": "GEOMETOR • haeckel",
-      "description": "Plate 65 displays eleven marine red algae (Florideae / Rhodophyceae, Rotalgen) lithographed in luminous carmine-rose monochrome by Adolf Giltsch.",
+      "description": "Plate 65 displays eleven marine red algae (Florideae / Rhodophyceae, Rotalgen) lithographed in luminous carmine-rose monochrome by Adolf Giltsch, spanning dichotomous rosettes (Chondrus crispus), helical ribbons (Riss…",
       "description_source": "meta",
       "emblem": "https://geometor.github.io/haeckel/_static/medallion.svg",
       "image": "https://geometor.github.io/haeckel/kunstformen_der_natur/decade_07/plate_065/0347.g1.jpg",
@@ -7635,7 +7635,7 @@
       "image_hero_width": 960,
       "image_hero_height": 1371,
       "image_alt": "Plate 65. Florideae — Red Algae",
-      "media_style": "color-plate",
+      "media_style": "plate",
       "facets": {
         "languages": [
           "English",
@@ -7737,7 +7737,7 @@
       "title": "Plate 66. Arachnida — Arachnids",
       "url": "https://geometor.github.io/haeckel/kunstformen_der_natur/decade_07/plate_066/",
       "kicker": "GEOMETOR • haeckel",
-      "description": "Plate 66 surveys fifteen Arachnida (Spinnentiere) — four microscopic moss-mite nymphs (Oribatidae), an amblypygid whip-spider (Phrynus), nine spiny and geometric orb-weavers (Arkys, Gasteracantha, Acrosoma, Epeira).",
+      "description": "Plate 66 surveys fifteen Arachnida (Spinnentiere) — four microscopic moss-mite nymphs (Oribatidae), an amblypygid whip-spider (Phrynus), nine spiny and geometric orb-weavers (Arkys, Gasteracantha, Acrosoma, Epeira), a…",
       "description_source": "meta",
       "emblem": "https://geometor.github.io/haeckel/_static/medallion.svg",
       "image": "https://geometor.github.io/haeckel/kunstformen_der_natur/decade_07/plate_066/0351.g1.jpg",
@@ -7748,7 +7748,7 @@
       "image_hero_width": 960,
       "image_hero_height": 1371,
       "image_alt": "Plate 66. Arachnida — Arachnids",
-      "media_style": "color-plate",
+      "media_style": "plate",
       "facets": {
         "languages": [
           "English",
@@ -7849,7 +7849,7 @@
       "title": "Plate 67. Chiroptera — Bats",
       "url": "https://geometor.github.io/haeckel/kunstformen_der_natur/decade_07/plate_067/",
       "kicker": "GEOMETOR • haeckel",
-      "description": "Plate 67 presents fifteen monochrome lithographic portraits of insectivorous bats (Chiroptera, Fledertiere) — spanning smooth-nosed Gymnorhina and leaf-nosed Phyllorhina — drawn.",
+      "description": "Plate 67 presents fifteen monochrome lithographic portraits of insectivorous bats (Chiroptera, Fledertiere) — spanning smooth-nosed Gymnorhina and leaf-nosed Phyllorhina — drawn in crisp graphite-grey stippling by Ado…",
       "description_source": "meta",
       "emblem": "https://geometor.github.io/haeckel/_static/medallion.svg",
       "image": "https://geometor.github.io/haeckel/kunstformen_der_natur/decade_07/plate_067/0355.g1.jpg",
@@ -7860,7 +7860,7 @@
       "image_hero_width": 960,
       "image_hero_height": 1371,
       "image_alt": "Plate 67. Chiroptera — Bats",
-      "media_style": "color-plate",
+      "media_style": "plate",
       "facets": {
         "languages": [
           "English",
@@ -7961,7 +7961,7 @@
       "title": "Plate 68. Batrachia — Frogs",
       "url": "https://geometor.github.io/haeckel/kunstformen_der_natur/decade_07/plate_068/",
       "kicker": "GEOMETOR • haeckel",
-      "description": "Plate 68 depicts ten ground and tree frogs (Batrachia / Anura, Frösche) in a richly modeled olive-umber pictorial lithograph by Adolf Giltsch.",
+      "description": "Plate 68 depicts ten ground and tree frogs (Batrachia / Anura, Frösche) in a richly modeled olive-umber pictorial lithograph by Adolf Giltsch, showcasing dramatic adaptive variations of the pentadactyl tetrapod body p…",
       "description_source": "meta",
       "emblem": "https://geometor.github.io/haeckel/_static/medallion.svg",
       "image": "https://geometor.github.io/haeckel/kunstformen_der_natur/decade_07/plate_068/0359.g1.jpg",
@@ -7972,7 +7972,7 @@
       "image_hero_width": 960,
       "image_hero_height": 1371,
       "image_alt": "Plate 68. Batrachia — Frogs",
-      "media_style": "color-plate",
+      "media_style": "plate",
       "facets": {
         "languages": [
           "English",
@@ -8073,7 +8073,7 @@
       "title": "Plate 69. Hexacoralla — Six-Rayed Star Corals",
       "url": "https://geometor.github.io/haeckel/kunstformen_der_natur/decade_07/plate_069/",
       "kicker": "GEOMETOR • haeckel",
-      "description": "Plate 69 assembles twelve bleached calcareous skeletons of tropical Indo-Malayan stony corals (Hexacoralla) in sculptural dark-ground monochrome lithography by Adolf Giltsch.",
+      "description": "Plate 69 assembles twelve bleached calcareous skeletons of tropical Indo-Malayan stony corals (Hexacoralla, Sechsstrahlige Sternkorallen) in a densely sculptural monochrome dark-ground lithograph by Adolf Giltsch acco…",
       "description_source": "meta",
       "emblem": "https://geometor.github.io/haeckel/_static/medallion.svg",
       "image": "https://geometor.github.io/haeckel/kunstformen_der_natur/decade_07/plate_069/0365.g1.jpg",
@@ -8084,7 +8084,7 @@
       "image_hero_width": 960,
       "image_hero_height": 1371,
       "image_alt": "Plate 69. Hexacoralla — Six-Rayed Star Corals",
-      "media_style": "color-plate",
+      "media_style": "plate",
       "facets": {
         "languages": [
           "English",
@@ -8185,7 +8185,7 @@
       "title": "Plate 70. Ophiodea — Brittle Stars",
       "url": "https://geometor.github.io/haeckel/kunstformen_der_natur/decade_07/plate_070/",
       "kicker": "GEOMETOR • haeckel",
-      "description": "Plate 70 crowns Decade 7 with a celebrated white-on-black lithograph of seven brittle- and basket-stars (Ophiodea, Schlangensterne) by Adolf Giltsch.",
+      "description": "Plate 70 crowns Decade 7 with a celebrated white-on-black lithograph of seven brittle- and basket-stars (Ophiodea, Schlangensterne) by Adolf Giltsch, centered on the thousandfold dichotomously branching fractal rosett…",
       "description_source": "meta",
       "emblem": "https://geometor.github.io/haeckel/_static/medallion.svg",
       "image": "https://geometor.github.io/haeckel/kunstformen_der_natur/decade_07/plate_070/0369.g1.jpg",
@@ -8196,7 +8196,7 @@
       "image_hero_width": 960,
       "image_hero_height": 1371,
       "image_alt": "Plate 70. Ophiodea — Brittle Stars",
-      "media_style": "color-plate",
+      "media_style": "plate",
       "facets": {
         "languages": [
           "English",
@@ -8301,7 +8301,7 @@
       "image_hero_width": 960,
       "image_hero_height": 1371,
       "image_alt": "Eighth Decade (Tafeln 71–80)",
-      "media_style": "color-plate",
+      "media_style": "plate",
       "facets": {
         "languages": [
           "English"
@@ -8345,7 +8345,7 @@
       "title": "Plate 71. Stephoidea — Ring Radiolarians",
       "url": "https://geometor.github.io/haeckel/kunstformen_der_natur/decade_08/plate_071/",
       "kicker": "GEOMETOR • haeckel",
-      "description": "Plate 71 opens the Eighth Delivery (Achte Lieferung, 1902) with thirteen siliceous ring-radiolarians (Stephoidea, Nassellaria).",
+      "description": "Plate 71 opens the Eighth Delivery (Achte Lieferung, 1902) with thirteen siliceous ring-radiolarians (Stephoidea, Nassellaria) rendered by Adolf Giltsch in luminous silver-white opaline filigree upon a velvet-black da…",
       "description_source": "meta",
       "emblem": "https://geometor.github.io/haeckel/_static/medallion.svg",
       "image": "https://geometor.github.io/haeckel/kunstformen_der_natur/decade_08/plate_071/0379.g1.jpg",
@@ -8356,7 +8356,7 @@
       "image_hero_width": 960,
       "image_hero_height": 1371,
       "image_alt": "Plate 71. Stephoidea — Ring Radiolarians",
-      "media_style": "color-plate",
+      "media_style": "plate",
       "facets": {
         "languages": [
           "English",
@@ -8468,7 +8468,7 @@
       "image_hero_width": 960,
       "image_hero_height": 1371,
       "image_alt": "Plate 72. Muscinae — True Mosses",
-      "media_style": "color-plate",
+      "media_style": "plate",
       "facets": {
         "languages": [
           "English",
@@ -8569,7 +8569,7 @@
       "title": "Plate 73. Ascomycetes — Sac Fungi",
       "url": "https://geometor.github.io/haeckel/kunstformen_der_natur/decade_08/plate_073/",
       "kicker": "GEOMETOR • haeckel",
-      "description": "Plate 73 renders nine microscopic sac fungi (Ascomycetes, Carpascodii) in luminous silver-white chalk lithography.",
+      "description": "Plate 73 renders nine microscopic sac fungi (Ascomycetes, Carpascodii) in luminous silver-white chalk lithography on a pure velvet-black ground by Adolf Giltsch, pairing four radially crowned powdery mildews (Erysiphe…",
       "description_source": "meta",
       "emblem": "https://geometor.github.io/haeckel/_static/medallion.svg",
       "image": "https://geometor.github.io/haeckel/kunstformen_der_natur/decade_08/plate_073/0389.g1.jpg",
@@ -8580,7 +8580,7 @@
       "image_hero_width": 960,
       "image_hero_height": 1371,
       "image_alt": "Plate 73. Ascomycetes — Sac Fungi",
-      "media_style": "color-plate",
+      "media_style": "plate",
       "facets": {
         "languages": [
           "English",
@@ -8681,7 +8681,7 @@
       "title": "Plate 74. Orchideae — Orchids",
       "url": "https://geometor.github.io/haeckel/kunstformen_der_natur/decade_08/plate_074/",
       "kicker": "GEOMETOR • haeckel",
-      "description": "Plate 74 presents sixteen life-size tropical orchids (Orchideae, Venusblumen) in sumptuous polychrome lithography by Adolf Giltsch—accompanied by a numbered tissue Deckblatt (Zur Tafel N)—as the botanical exemplar.",
+      "description": "Plate 74 presents sixteen life-size tropical orchids (Orchideae, Venusblumen) in sumptuous polychrome lithography by Adolf Giltsch—accompanied by a numbered tissue Deckblatt (Zur Tafel N)—as the botanical exemplar of…",
       "description_source": "meta",
       "emblem": "https://geometor.github.io/haeckel/_static/medallion.svg",
       "image": "https://geometor.github.io/haeckel/kunstformen_der_natur/decade_08/plate_074/0395.g1.jpg",
@@ -8692,7 +8692,7 @@
       "image_hero_width": 960,
       "image_hero_height": 1371,
       "image_alt": "Plate 74. Orchideae — Orchids",
-      "media_style": "color-plate",
+      "media_style": "plate",
       "facets": {
         "languages": [
           "English",
@@ -8793,7 +8793,7 @@
       "title": "Plate 75. Platodes — Flatworms",
       "url": "https://geometor.github.io/haeckel/kunstformen_der_natur/decade_08/plate_075/",
       "kicker": "GEOMETOR • haeckel",
-      "description": "Plate 75 renders fourteen parasitic flatworms (Platodes: flukes and tapeworms) in luminous ivory and golden-ochre lithography against a deep olive-charcoal ground by Adolf Giltsch.",
+      "description": "Plate 75 renders fourteen parasitic flatworms (Platodes: flukes and tapeworms) in luminous ivory and golden-ochre lithography against a deep olive-charcoal ground by Adolf Giltsch, keyed via a translucent tissue Deckb…",
       "description_source": "meta",
       "emblem": "https://geometor.github.io/haeckel/_static/medallion.svg",
       "image": "https://geometor.github.io/haeckel/kunstformen_der_natur/decade_08/plate_075/0401.g1.jpg",
@@ -8804,7 +8804,7 @@
       "image_hero_width": 960,
       "image_hero_height": 1371,
       "image_alt": "Plate 75. Platodes — Flatworms",
-      "media_style": "color-plate",
+      "media_style": "plate",
       "facets": {
         "languages": [
           "English",
@@ -8916,7 +8916,7 @@
       "image_hero_width": 960,
       "image_hero_height": 1371,
       "image_alt": "Plate 76. Thoracostraca — Armored Crustaceans",
-      "media_style": "color-plate",
+      "media_style": "plate",
       "facets": {
         "languages": [
           "English",
@@ -9017,7 +9017,7 @@
       "title": "Plate 77. Siphonophorae — Calycophoran Siphonophores",
       "url": "https://geometor.github.io/haeckel/kunstformen_der_natur/decade_08/plate_077/",
       "kicker": "GEOMETOR • haeckel",
-      "description": "Plate 77 depicts two Canary Islands calycophoran siphonophores—the smoothly rounded Praya galea and the crystalline twin bells of Diphyes dispar.",
+      "description": "Plate 77 depicts two Canary Islands calycophoran siphonophores—the smoothly rounded Praya galea (Figs.",
       "description_source": "meta",
       "emblem": "https://geometor.github.io/haeckel/_static/medallion.svg",
       "image": "https://geometor.github.io/haeckel/kunstformen_der_natur/decade_08/plate_077/0409.g1.jpg",
@@ -9028,7 +9028,7 @@
       "image_hero_width": 960,
       "image_hero_height": 1371,
       "image_alt": "Plate 77. Siphonophorae — Calycophoran Siphonophores",
-      "media_style": "color-plate",
+      "media_style": "plate",
       "facets": {
         "languages": [
           "English",
@@ -9140,7 +9140,7 @@
       "image_hero_width": 960,
       "image_hero_height": 1371,
       "image_alt": "Plate 78. Cubomedusae — Box Jellyfishes",
-      "media_style": "color-plate",
+      "media_style": "plate",
       "facets": {
         "languages": [
           "English",
@@ -9252,7 +9252,7 @@
       "image_hero_width": 960,
       "image_hero_height": 1371,
       "image_alt": "Plate 79. Lacertilia — Lizards",
-      "media_style": "color-plate",
+      "media_style": "plate",
       "facets": {
         "languages": [
           "English",
@@ -9353,7 +9353,7 @@
       "title": "Plate 80. Blastoidea — Blastoids",
       "url": "https://geometor.github.io/haeckel/kunstformen_der_natur/decade_08/plate_080/",
       "kicker": "GEOMETOR • haeckel",
-      "description": "Plate 80 closes the Eighth Delivery with seventeen jewel-like projections of twelve extinct Paleozoic blastoids (Blastoidea) rendered in silver and gold on velvet black by Adolf Giltsch.",
+      "description": "Plate 80 closes the Eighth Delivery with seventeen jewel-like projections of twelve extinct Paleozoic bud-stars (Blastoidea, Knospensterne) rendered in metallic silver-pewter and golden-ochre on velvet black by Adolf…",
       "description_source": "meta",
       "emblem": "https://geometor.github.io/haeckel/_static/medallion.svg",
       "image": "https://geometor.github.io/haeckel/kunstformen_der_natur/decade_08/plate_080/0423.g1.jpg",
@@ -9364,7 +9364,7 @@
       "image_hero_width": 960,
       "image_hero_height": 1371,
       "image_alt": "Plate 80. Blastoidea — Blastoids",
-      "media_style": "color-plate",
+      "media_style": "plate",
       "facets": {
         "languages": [
           "English",
@@ -9469,7 +9469,7 @@
       "image_hero_width": 960,
       "image_hero_height": 1371,
       "image_alt": "Ninth Decade (Tafeln 81–90)",
-      "media_style": "color-plate",
+      "media_style": "plate",
       "facets": {
         "languages": [
           "English"
@@ -9513,7 +9513,7 @@
       "title": "Plate 81. Thalamophora — Chambered Foraminifera",
       "url": "https://geometor.github.io/haeckel/kunstformen_der_natur/decade_09/plate_081/",
       "kicker": "GEOMETOR • haeckel",
-      "description": "Plate 81 opens the Ninth Decade with twenty-two species of calcareous perforate Thalamophora (Kammerlinge / Foraminifera — not Radiolaria).",
+      "description": "Plate 81 opens the Ninth Decade with twenty-two species of calcareous perforate Thalamophora (Kammerlinge / Foraminifera — not Radiolaria), rendered by Adolf Giltsch as luminous pearl-and-silver stippled forms floatin…",
       "description_source": "meta",
       "emblem": "https://geometor.github.io/haeckel/_static/medallion.svg",
       "image": "https://geometor.github.io/haeckel/kunstformen_der_natur/decade_09/plate_081/0435.g1.jpg",
@@ -9524,7 +9524,7 @@
       "image_hero_width": 960,
       "image_hero_height": 1371,
       "image_alt": "Plate 81. Thalamophora — Chambered Foraminifera",
-      "media_style": "color-plate",
+      "media_style": "plate",
       "facets": {
         "languages": [
           "English",
@@ -9625,7 +9625,7 @@
       "title": "Plate 82. Hepaticae — Liverworts",
       "url": "https://geometor.github.io/haeckel/kunstformen_der_natur/decade_09/plate_082/",
       "kicker": "GEOMETOR • haeckel",
-      "description": "Plate 82 presents seventeen liverworts (Hepaticae) spanning both thallose and leafy bryophytes rendered by Adolf Giltsch in naturalistic olive and ochre tones.",
+      "description": "Plate 82 presents seventeen liverworts (Hepaticae / Lebermoose) spanning both thallose (Thallobryia, Figs.",
       "description_source": "meta",
       "emblem": "https://geometor.github.io/haeckel/_static/medallion.svg",
       "image": "https://geometor.github.io/haeckel/kunstformen_der_natur/decade_09/plate_082/0439.g1.jpg",
@@ -9636,7 +9636,7 @@
       "image_hero_width": 960,
       "image_hero_height": 1371,
       "image_alt": "Plate 82. Hepaticae — Liverworts",
-      "media_style": "color-plate",
+      "media_style": "plate",
       "facets": {
         "languages": [
           "English",
@@ -9748,7 +9748,7 @@
       "image_hero_width": 960,
       "image_hero_height": 1371,
       "image_alt": "Plate 83. Lichenes — Lichens",
-      "media_style": "color-plate",
+      "media_style": "plate",
       "facets": {
         "languages": [
           "English",
@@ -9849,7 +9849,7 @@
       "title": "Plate 84. Diatomea — Diatoms",
       "url": "https://geometor.github.io/haeckel/kunstformen_der_natur/decade_09/plate_084/",
       "kicker": "GEOMETOR • haeckel",
-      "description": "Plate 84 showcases seventeen siliceous Diatomea (Schachtellinge)—both solitary frustules and colonial catenal/arboral coenobia—rendered by Adolf Giltsch.",
+      "description": "Plate 84 showcases seventeen siliceous Diatomea (Schachtellinge)—both solitary frustules and colonial catenal/arboral coenobia—rendered by Adolf Giltsch in crisp silver-and-charcoal lithography on a matte black ground…",
       "description_source": "meta",
       "emblem": "https://geometor.github.io/haeckel/_static/medallion.svg",
       "image": "https://geometor.github.io/haeckel/kunstformen_der_natur/decade_09/plate_084/0451.g1.jpg",
@@ -9860,7 +9860,7 @@
       "image_hero_width": 960,
       "image_hero_height": 1371,
       "image_alt": "Plate 84. Diatomea — Diatoms",
-      "media_style": "color-plate",
+      "media_style": "plate",
       "facets": {
         "languages": [
           "English",
@@ -9961,7 +9961,7 @@
       "title": "Plate 85. Ascidiae — Sea-Squirts",
       "url": "https://geometor.github.io/haeckel/kunstformen_der_natur/decade_09/plate_085/",
       "kicker": "GEOMETOR • haeckel",
-      "description": "Plate 85 pairs solitary sea-squirts (Monascidiae) with colonial rosettes (Synascidiae) of the Ascidiae rendered by Adolf Giltsch in vibrant chromolithography.",
+      "description": "Plate 85 pairs solitary sea-squirts (Monascidiae, Figs.",
       "description_source": "meta",
       "emblem": "https://geometor.github.io/haeckel/_static/medallion.svg",
       "image": "https://geometor.github.io/haeckel/kunstformen_der_natur/decade_09/plate_085/0457.g1.jpg",
@@ -9972,7 +9972,7 @@
       "image_hero_width": 960,
       "image_hero_height": 1371,
       "image_alt": "Plate 85. Ascidiae — Sea-Squirts",
-      "media_style": "color-plate",
+      "media_style": "plate",
       "facets": {
         "languages": [
           "English",
@@ -10073,7 +10073,7 @@
       "title": "Plate 86. Decapoda — Decapod Crustaceans",
       "url": "https://geometor.github.io/haeckel/kunstformen_der_natur/decade_09/plate_086/",
       "kicker": "GEOMETOR • haeckel",
-      "description": "Plate 86 surveys ten stalk-eyed decapod crustaceans (Decapoda / Zehnfußkrebse) spanning Brachyura, Macrura, and Anomura.",
+      "description": "Plate 86 surveys ten stalk-eyed decapod crustaceans (Decapoda / Zehnfußkrebse) spanning Brachyura, Macrura, and Anomura, rendered by Adolf Giltsch in bold monochrome silver-and-charcoal lithography on a matte black gr…",
       "description_source": "meta",
       "emblem": "https://geometor.github.io/haeckel/_static/medallion.svg",
       "image": "https://geometor.github.io/haeckel/kunstformen_der_natur/decade_09/plate_086/0461.g1.jpg",
@@ -10084,7 +10084,7 @@
       "image_hero_width": 960,
       "image_hero_height": 1371,
       "image_alt": "Plate 86. Decapoda — Decapod Crustaceans",
-      "media_style": "color-plate",
+      "media_style": "plate",
       "facets": {
         "languages": [
           "English",
@@ -10185,7 +10185,7 @@
       "title": "Plate 87. Teleostei — Bony Fishes",
       "url": "https://geometor.github.io/haeckel/kunstformen_der_natur/decade_09/plate_087/",
       "kicker": "GEOMETOR • haeckel",
-      "description": "Plate 87 sets four bizarre bony fishes inside an ornamental wreath of twelve magnified teleost scales, uniting geometric dermal armor with baroque osteology.",
+      "description": "Plate 87 sets four bizarre bony fishes (Pegasus chiropterus, Hippocampus antiquorum, Phyllopteryx eques, and Antennarius tridens) swimming inside an ornamental wreath of twelve magnified teleost scales (Teleostei / Kn…",
       "description_source": "meta",
       "emblem": "https://geometor.github.io/haeckel/_static/medallion.svg",
       "image": "https://geometor.github.io/haeckel/kunstformen_der_natur/decade_09/plate_087/0467.g1.jpg",
@@ -10196,7 +10196,7 @@
       "image_hero_width": 960,
       "image_hero_height": 1371,
       "image_alt": "Plate 87. Teleostei — Bony Fishes",
-      "media_style": "color-plate",
+      "media_style": "plate",
       "facets": {
         "languages": [
           "English",
@@ -10297,7 +10297,7 @@
       "title": "Plate 88. Discomedusae — Disc-Jellies",
       "url": "https://geometor.github.io/haeckel/kunstformen_der_natur/decade_09/plate_088/",
       "kicker": "GEOMETOR • haeckel",
-      "description": "Plate 88 presents four root-mouthed scyphomedusae (Discomedusae / Scheibenquallen, suborder Rhizostomae) rendered by Adolf Giltsch in luminous emerald-teal monochrome lithography without an overlay.",
+      "description": "Plate 88 presents four root-mouthed scyphomedusae (Discomedusae / Scheibenquallen, suborder Rhizostomae) rendered by Adolf Giltsch in luminous emerald-teal monochrome lithography without an overlay, crowned by two dee…",
       "description_source": "meta",
       "emblem": "https://geometor.github.io/haeckel/_static/medallion.svg",
       "image": "https://geometor.github.io/haeckel/kunstformen_der_natur/decade_09/plate_088/0471.g1.jpg",
@@ -10308,7 +10308,7 @@
       "image_hero_width": 960,
       "image_hero_height": 1371,
       "image_alt": "Plate 88. Discomedusae — Disc-Jellies",
-      "media_style": "color-plate",
+      "media_style": "plate",
       "facets": {
         "languages": [
           "English",
@@ -10409,7 +10409,7 @@
       "title": "Plate 89. Chelonia — Turtles and Tortoises",
       "url": "https://geometor.github.io/haeckel/kunstformen_der_natur/decade_09/plate_089/",
       "kicker": "GEOMETOR • haeckel",
-      "description": "Plate 89 surveys seven marine, freshwater, and terrestrial chelonians (Chelonia / Schildkröten).",
+      "description": "Plate 89 surveys seven marine, freshwater, and terrestrial chelonians (Chelonia / Schildkröten) rendered by Adolf Giltsch in a naturalistic earth-brown and sea-grey tinted lithograph spanning ocean surface to arid lan…",
       "description_source": "meta",
       "emblem": "https://geometor.github.io/haeckel/_static/medallion.svg",
       "image": "https://geometor.github.io/haeckel/kunstformen_der_natur/decade_09/plate_089/0475.g1.jpg",
@@ -10420,7 +10420,7 @@
       "image_hero_width": 960,
       "image_hero_height": 1371,
       "image_alt": "Plate 89. Chelonia — Turtles and Tortoises",
-      "media_style": "color-plate",
+      "media_style": "plate",
       "facets": {
         "languages": [
           "English",
@@ -10521,7 +10521,7 @@
       "title": "Plate 90. Cystoidea — Cystoids",
       "url": "https://geometor.github.io/haeckel/kunstformen_der_natur/decade_09/plate_090/",
       "kicker": "GEOMETOR • haeckel",
-      "description": "Plate 90 concludes the Ninth Decade with fifteen Paleozoic Silurian fossil cystoids (Cystoidea / Beutelsterne).",
+      "description": "Plate 90 concludes the Ninth Decade with fifteen Paleozoic Silurian fossil cystoids (Cystoidea / Beutelsterne), rendered by Adolf Giltsch as sharply faceted silver-and-charcoal mineral polyhedra on a matte black groun…",
       "description_source": "meta",
       "emblem": "https://geometor.github.io/haeckel/_static/medallion.svg",
       "image": "https://geometor.github.io/haeckel/kunstformen_der_natur/decade_09/plate_090/0481.g1.jpg",
@@ -10532,7 +10532,7 @@
       "image_hero_width": 960,
       "image_hero_height": 1371,
       "image_alt": "Plate 90. Cystoidea — Cystoids",
-      "media_style": "color-plate",
+      "media_style": "plate",
       "facets": {
         "languages": [
           "English",
@@ -10637,7 +10637,7 @@
       "image_hero_width": 960,
       "image_hero_height": 1371,
       "image_alt": "Tenth Decade (Tafeln 91–100)",
-      "media_style": "color-plate",
+      "media_style": "plate",
       "facets": {
         "languages": [
           "English"
@@ -10682,7 +10682,7 @@
       "title": "Plate 91. Spumellaria — Foam Radiolarians",
       "url": "https://geometor.github.io/haeckel/kunstformen_der_natur/decade_10/plate_091/",
       "kicker": "GEOMETOR • haeckel",
-      "description": "Plate 91 opens the Tenth Decade with a dramatic dark-ground monochrome lithograph by Adolf Giltsch depicting fifteen opaline-silica Spumellaria (Schaumstrahlinge) spanning all four orders of Haeckel’s radiolarian legi.",
+      "description": "Plate 91 opens the Tenth Decade with a dramatic dark-ground monochrome lithograph by Adolf Giltsch depicting fifteen opaline-silica Spumellaria (Schaumstrahlinge) spanning all four orders of Haeckel’s radiolarian legi…",
       "description_source": "meta",
       "emblem": "https://geometor.github.io/haeckel/_static/medallion.svg",
       "image": "https://geometor.github.io/haeckel/kunstformen_der_natur/decade_10/plate_091/0493.g1.jpg",
@@ -10693,7 +10693,7 @@
       "image_hero_width": 960,
       "image_hero_height": 1371,
       "image_alt": "Plate 91. Spumellaria — Foam Radiolarians",
-      "media_style": "color-plate",
+      "media_style": "plate",
       "facets": {
         "languages": [
           "English",
@@ -10788,7 +10788,7 @@
       "title": "Plate 92. Filicinae — Leaf Ferns",
       "url": "https://geometor.github.io/haeckel/kunstformen_der_natur/decade_10/plate_092/",
       "kicker": "GEOMETOR • haeckel",
-      "description": "Plate 92 portrays a Javanese montane fern grove drawn from nature by Ernst Haeckel on 4 January 1901 at the Tjiburrum waterfalls beneath Mount Pangerango.",
+      "description": "Plate 92 portrays a Javanese montane fern grove drawn from nature by Ernst Haeckel on 4 January 1901 at the Tjiburrum waterfalls beneath Mount Pangerango, translated by Adolf Giltsch into a painterly chromolithograph…",
       "description_source": "meta",
       "emblem": "https://geometor.github.io/haeckel/_static/medallion.svg",
       "image": "https://geometor.github.io/haeckel/kunstformen_der_natur/decade_10/plate_092/0497.g1.jpg",
@@ -10799,7 +10799,7 @@
       "image_hero_width": 960,
       "image_hero_height": 1371,
       "image_alt": "Plate 92. Filicinae — Leaf Ferns",
-      "media_style": "color-plate",
+      "media_style": "plate",
       "facets": {
         "languages": [
           "English",
@@ -10912,7 +10912,7 @@
       "image_hero_width": 960,
       "image_hero_height": 1371,
       "image_alt": "Plate 93. Mycetozoa — Slime Molds",
-      "media_style": "color-plate",
+      "media_style": "plate",
       "facets": {
         "languages": [
           "English",
@@ -11013,7 +11013,7 @@
       "title": "Plate 94. Coniferae — Conifers",
       "url": "https://geometor.github.io/haeckel/kunstformen_der_natur/decade_10/plate_094/",
       "kicker": "GEOMETOR • haeckel",
-      "description": "Plate 94 brings together thirteen gymnosperm cones and foliage branches—spanning Araucaria, Abies, Ginkgo biloba, Sequoya, and Pinus—rendered by Adolf Giltsch.",
+      "description": "Plate 94 brings together thirteen gymnosperm cones and foliage branches—headed by Araucaria brasiliana (Fig.",
       "description_source": "meta",
       "emblem": "https://geometor.github.io/haeckel/_static/medallion.svg",
       "image": "https://geometor.github.io/haeckel/kunstformen_der_natur/decade_10/plate_094/0507.g1.jpg",
@@ -11024,7 +11024,7 @@
       "image_hero_width": 960,
       "image_hero_height": 1371,
       "image_alt": "Plate 94. Coniferae — Conifers",
-      "media_style": "color-plate",
+      "media_style": "plate",
       "facets": {
         "languages": [
           "English",
@@ -11125,7 +11125,7 @@
       "title": "Plate 95. Amphoridea — Urn-Stars",
       "url": "https://geometor.github.io/haeckel/kunstformen_der_natur/decade_10/plate_095/",
       "kicker": "GEOMETOR • haeckel",
-      "description": "Plate 95 pairs Paleozoic fossil cystoids (Amphoridea) with free-swimming bilateral echinoderm larvae and newly metamorphosed pentaradial juveniles.",
+      "description": "Plate 95 pairs Paleozoic fossil urn-stars (Amphoridea / Urnensterne, Figs.",
       "description_source": "meta",
       "emblem": "https://geometor.github.io/haeckel/_static/medallion.svg",
       "image": "https://geometor.github.io/haeckel/kunstformen_der_natur/decade_10/plate_095/0513.g1.jpg",
@@ -11136,7 +11136,7 @@
       "image_hero_width": 960,
       "image_hero_height": 1371,
       "image_alt": "Plate 95. Amphoridea — Urn-Stars",
-      "media_style": "color-plate",
+      "media_style": "plate",
       "facets": {
         "languages": [
           "English",
@@ -11237,7 +11237,7 @@
       "title": "Plate 96. Chaetopoda — Bristle Worms",
       "url": "https://geometor.github.io/haeckel/kunstformen_der_natur/decade_10/plate_096/",
       "kicker": "GEOMETOR • haeckel",
-      "description": "Plate 96 gathers seven marine polychaete bristle-worms—four sessile tube-worms and three free-roving predators—in a rich dark-ground chromolithograph by Adolf Giltsch.",
+      "description": "Plate 96 gathers seven marine polychaete bristle-worms (Chaetopoda / Borstenwürmer)—four sessile tube-worms (Sabella, Serpula, Spirographis, Terebella) and three free-roving predators (Eunice, Hermione, Chloëia)—in a…",
       "description_source": "meta",
       "emblem": "https://geometor.github.io/haeckel/_static/medallion.svg",
       "image": "https://geometor.github.io/haeckel/kunstformen_der_natur/decade_10/plate_096/0517.g1.jpg",
@@ -11248,7 +11248,7 @@
       "image_hero_width": 960,
       "image_hero_height": 1371,
       "image_alt": "Plate 96. Chaetopoda — Bristle Worms",
-      "media_style": "color-plate",
+      "media_style": "plate",
       "facets": {
         "languages": [
           "English",
@@ -11349,7 +11349,7 @@
       "title": "Plate 97. Spirobranchia — Brachiopods",
       "url": "https://geometor.github.io/haeckel/kunstformen_der_natur/decade_10/plate_097/",
       "kicker": "GEOMETOR • haeckel",
-      "description": "Plate 97 presents twenty-six fossil and living brachiopod views (Spirobranchia / Spiralkiemer) across eighteen species—spanning Paleozoic Dayia, Strophomena, Cyrtina, Spirifer, Rhynchonella, Atrypa, Spirigerina.",
+      "description": "Plate 97 presents twenty-six fossil and living brachiopod views (Spirobranchia / Spiralkiemer) across eighteen species—spanning Paleozoic Dayia, Strophomena, Cyrtina, Spirifer, Rhynchonella, Atrypa, Spirigerina, and N…",
       "description_source": "meta",
       "emblem": "https://geometor.github.io/haeckel/_static/medallion.svg",
       "image": "https://geometor.github.io/haeckel/kunstformen_der_natur/decade_10/plate_097/0523.g1.jpg",
@@ -11360,7 +11360,7 @@
       "image_hero_width": 960,
       "image_hero_height": 1371,
       "image_alt": "Plate 97. Spirobranchia — Brachiopods",
-      "media_style": "color-plate",
+      "media_style": "plate",
       "facets": {
         "languages": [
           "English",
@@ -11461,7 +11461,7 @@
       "title": "Plate 98. Discomedusae — Disc Medusae",
       "url": "https://geometor.github.io/haeckel/kunstformen_der_natur/decade_10/plate_098/",
       "kicker": "GEOMETOR • haeckel",
-      "description": "Plate 98 showcases nine views of flag-mouthed scyphozoan disc-medusae (Discomedusae / Scheibenquallen)—including Aurelia insulinda, Aurelia aurita (strobila), Undosa undulata, Floresca parthenia, Pelagia perla.",
+      "description": "Plate 98 showcases nine views of flag-mouthed scyphozoan disc-medusae (Discomedusae / Scheibenquallen)—including Aurelia insulinda, Aurelia aurita (strobila), Undosa undulata, Floresca parthenia, Pelagia perla, Drymon…",
       "description_source": "meta",
       "emblem": "https://geometor.github.io/haeckel/_static/medallion.svg",
       "image": "https://geometor.github.io/haeckel/kunstformen_der_natur/decade_10/plate_098/0527.g1.jpg",
@@ -11472,7 +11472,7 @@
       "image_hero_width": 960,
       "image_hero_height": 1371,
       "image_alt": "Plate 98. Discomedusae — Disc Medusae",
-      "media_style": "color-plate",
+      "media_style": "plate",
       "facets": {
         "languages": [
           "English",
@@ -11573,7 +11573,7 @@
       "title": "Plate 99. Trochilidae — Hummingbirds",
       "url": "https://geometor.github.io/haeckel/kunstformen_der_natur/decade_10/plate_099/",
       "kicker": "GEOMETOR • haeckel",
-      "description": "Plate 99 assembles twelve Neotropical hummingbird species (Trochilidae), contrasting emerald, sapphire, and crimson plumage across varied bill curvatures.",
+      "description": "Plate 99 assembles twelve Neotropical hummingbird species (Trochilidae / Kolibris)—from the ruby-throated Trochilus colubris (Fig.",
       "description_source": "meta",
       "emblem": "https://geometor.github.io/haeckel/_static/medallion.svg",
       "image": "https://geometor.github.io/haeckel/kunstformen_der_natur/decade_10/plate_099/0531.g1.jpg",
@@ -11584,7 +11584,7 @@
       "image_hero_width": 960,
       "image_hero_height": 1371,
       "image_alt": "Plate 99. Trochilidae — Hummingbirds",
-      "media_style": "color-plate",
+      "media_style": "plate",
       "facets": {
         "languages": [
           "English",
@@ -11685,7 +11685,7 @@
       "title": "Plate 100. Antilopina — Antelopes",
       "url": "https://geometor.github.io/haeckel/kunstformen_der_natur/decade_10/plate_100/",
       "kicker": "GEOMETOR • haeckel",
-      "description": "Plate 100 closes Ernst Haeckel’s 100-plate atlas Kunstformen der Natur with nine hollow-horned antelopes (Antilopina / Antilopen).",
+      "description": "Plate 100 closes Ernst Haeckel’s 100-plate atlas Kunstformen der Natur with nine hollow-horned antelopes (Antilopina / Antilopen) rendered by Adolf Giltsch in finely stippled monochrome charcoal-grey lithography on cr…",
       "description_source": "meta",
       "emblem": "https://geometor.github.io/haeckel/_static/medallion.svg",
       "image": "https://geometor.github.io/haeckel/kunstformen_der_natur/decade_10/plate_100/0535.g1.jpg",
@@ -11696,7 +11696,7 @@
       "image_hero_width": 960,
       "image_hero_height": 1371,
       "image_alt": "Plate 100. Antilopina — Antelopes",
-      "media_style": "color-plate",
+      "media_style": "plate",
       "facets": {
         "languages": [
           "English",
@@ -11802,8 +11802,8 @@
       "image_hero": "https://geometor.github.io/haeckel/_thumbs/0009_g1_hero_bea1ebfba5.webp",
       "image_hero_width": 960,
       "image_hero_height": 1378,
-      "image_alt": "Art Forms in Nature",
-      "media_style": "color-plate",
+      "image_alt": "Ernst Haeckel, Kunstformen der Natur — chromolithograph title cover plate (1899–1904).",
+      "media_style": "plate",
       "featured": 1,
       "facets": {
         "author": "Ernst Haeckel",
@@ -11847,7 +11847,7 @@
       "title": "Preface",
       "url": "https://geometor.github.io/haeckel/kunstformen_der_natur/preface/",
       "kicker": "GEOMETOR • haeckel",
-      "description": "Dated at Jena on 16 February 1899, Haeckel’s opening Vorwort frames Kunstformen der Natur as an aesthetic-morphological atlas unlocking microscopic marine protists and lower invertebrates for artists, architects.",
+      "description": "Dated at Jena on 16 February 1899, Haeckel’s opening Vorwort frames Kunstformen der Natur as an aesthetic-morphological atlas unlocking microscopic marine protists and lower invertebrates for artists, architects, and…",
       "description_source": "meta",
       "emblem": "https://geometor.github.io/haeckel/_static/medallion.svg",
       "image_alt": "Preface",
@@ -11920,7 +11920,7 @@
       "image_hero": "https://geometor.github.io/haeckel/_thumbs/0009_g1_300w_31ce0652_hero_c3a7552830.webp",
       "image_hero_width": 209,
       "image_hero_height": 300,
-      "image_alt": "Kunstformen der Natur — Erste Lieferung (1899)",
+      "image_alt": "Ernst Haeckel, Kunstformen der Natur — chromolithograph title cover plate (1899–1904).",
       "facets": {
         "languages": [
           "English",
@@ -11958,7 +11958,7 @@
       "title": "III.C. Art Forms of the Lower Animals (Coelenteria)",
       "url": "https://geometor.github.io/haeckel/kunstformen_der_natur/supplement/coelenteria/",
       "kicker": "GEOMETOR • haeckel",
-      "description": "Section III.C introduces multicellular tissue-forming animals (Metazoa) from the ancestral monaxial Gastraea archetype and divides them into Coelenteria and Coelomaria.",
+      "description": "Section III.C introduces multicellular tissue-forming animals (Metazoa) from the ancestral monaxial Gastraea archetype and divides them into acoelomate lower animals (Coelenteria) and coelomate higher animals (Coeloma…",
       "description_source": "meta",
       "emblem": "https://geometor.github.io/haeckel/_static/medallion.svg",
       "image_alt": "III.C. Art Forms of the Lower Animals (Coelenteria)",
@@ -12041,7 +12041,7 @@
       "title": "III.D. Art Forms of the Higher Animals (Coelomaria)",
       "url": "https://geometor.github.io/haeckel/kunstformen_der_natur/supplement/coelomaria/",
       "kicker": "GEOMETOR • haeckel",
-      "description": "Section III.D characterizes the higher animals (Coelomaria or Bilateria) by their distinct body cavity (Coeloma), vascular system, two-opening digestive tract.",
+      "description": "Section III.D characterizes the higher animals (Coelomaria or Bilateria) by their distinct body cavity (Coeloma), vascular system, two-opening digestive tract, and primary bilateral (Centroplana / zygopleure) symmetry…",
       "description_source": "meta",
       "emblem": "https://geometor.github.io/haeckel/_static/medallion.svg",
       "image_alt": "III.D. Art Forms of the Higher Animals (Coelomaria)",
@@ -12124,7 +12124,7 @@
       "title": "II. The Fundamental Forms of Organisms",
       "url": "https://geometor.github.io/haeckel/kunstformen_der_natur/supplement/grundformen/",
       "kicker": "GEOMETOR • haeckel",
-      "description": "Part II (Die Grundformen der Organismen) presents Haeckel’s core exposition of organic Promorphologie, bridging the six classical crystal systems with living symmetry axes.",
+      "description": "Part II (Die Grundformen der Organismen) presents Haeckel’s core exposition of organic Promorphologie, systematically bridging the six classical crystal systems (0, 1, 3, 5, 7, and 9 symmetry planes) with the far rich…",
       "description_source": "meta",
       "emblem": "https://geometor.github.io/haeckel/_static/medallion.svg",
       "image_alt": "II. The Fundamental Forms of Organisms",
@@ -12198,7 +12198,7 @@
       "image_hero_width": 960,
       "image_hero_height": 1371,
       "image_alt": "Supplement — General Explanations and Systematic Survey",
-      "media_style": "color-plate",
+      "media_style": "plate",
       "facets": {
         "languages": [
           "English"
@@ -12235,7 +12235,7 @@
       "title": "III.B. Art Forms of the Multicellular Plants (Metaphyta)",
       "url": "https://geometor.github.io/haeckel/kunstformen_der_natur/supplement/metaphyta/",
       "kicker": "GEOMETOR • haeckel",
-      "description": "Section III.B (Metaphyta) traces the twelve botanical plates across the evolution of multicellular tissue-forming plants.",
+      "description": "Section III.B (Metaphyta) traces the twelve botanical plates across the evolution of multicellular tissue-forming plants, organized by three principles of cellular centralization from aquatic Thallophyta (Algae and Fu…",
       "description_source": "meta",
       "emblem": "https://geometor.github.io/haeckel/_static/medallion.svg",
       "image_alt": "III.B. Art Forms of the Multicellular Plants (Metaphyta)",
@@ -12319,7 +12319,7 @@
       "title": "Afterword, Contents & Scale Proportions",
       "url": "https://geometor.github.io/haeckel/kunstformen_der_natur/supplement/nachwort/",
       "kicker": "GEOMETOR • haeckel",
-      "description": "Written in Jena in spring 1904 upon the completion of the tenth delivery, Ernst Haeckel’s Nachwort frames the Supplement-Heft as the general aesthetic and morphological introduction promised in 1899.",
+      "description": "Written in Jena in spring 1904 upon the completion of the tenth delivery, Ernst Haeckel’s Nachwort frames the Supplement-Heft as the general aesthetic and morphological introduction promised in 1899, linking the 100 l…",
       "description_source": "meta",
       "emblem": "https://geometor.github.io/haeckel/_static/medallion.svg",
       "image_alt": "Afterword, Contents & Scale Proportions",
@@ -12402,7 +12402,7 @@
       "title": "I. Natural Forms",
       "url": "https://geometor.github.io/haeckel/kunstformen_der_natur/supplement/naturformen/",
       "kicker": "GEOMETOR • haeckel",
-      "description": "Part I (Die Naturformen) lays the biophysical and philosophical foundation of Kunstformen der Natur by synthesizing four nineteenth-century revolutions—the cell theory (1838), plasma theory (1858).",
+      "description": "Part I (Die Naturformen) lays the biophysical and philosophical foundation of Kunstformen der Natur by synthesizing four nineteenth-century revolutions—the cell theory (1838), plasma theory (1858), theory of descent (…",
       "description_source": "meta",
       "emblem": "https://geometor.github.io/haeckel/_static/medallion.svg",
       "image_alt": "I. Natural Forms",
@@ -12486,7 +12486,7 @@
       "title": "III.A. Art Forms of the Unicellular Protists (Protista)",
       "url": "https://geometor.github.io/haeckel/kunstformen_der_natur/supplement/protista/",
       "kicker": "GEOMETOR • haeckel",
-      "description": "Section III.A (Protista) surveys the fifteen unicellular classes—seven plasmodomic Protophyta (Chromacea through Siphoneae) and eight plasmophagic Protozoa (Bacteria through Ciliata)—accounting for 22 of the atlas’s 1.",
+      "description": "Section III.A (Protista) surveys the fifteen unicellular classes—seven plasmodomic Protophyta (Chromacea through Siphoneae) and eight plasmophagic Protozoa (Bacteria through Ciliata)—accounting for 22 of the atlas’s 1…",
       "description_source": "meta",
       "emblem": "https://geometor.github.io/haeckel/_static/medallion.svg",
       "image_alt": "III.A. Art Forms of the Unicellular Protists (Protista)",
@@ -12590,7 +12590,7 @@
       "title": "Four Tables: Systematic and Promorphological Surveys",
       "url": "https://geometor.github.io/haeckel/kunstformen_der_natur/supplement/tables/",
       "kicker": "GEOMETOR • haeckel",
-      "description": "The four concluding tables of the 1904 Supplement-Heft survey all hundred plates alongside their phyla, classes, and promorphological symmetry archetypes.",
+      "description": "The four concluding tables of the 1904 Supplement-Heft (pp.",
       "description_source": "meta",
       "emblem": "https://geometor.github.io/haeckel/_static/medallion.svg",
       "image_alt": "Four Tables: Systematic and Promorphological Surveys",
@@ -12696,6 +12696,26 @@
         ],
         "categories": [
           "release"
+        ]
+      }
+    },
+    "log/26.342-193000/index": {
+      "id": "log/26.342-193000/index",
+      "docname": "log/26.342-193000/index",
+      "type": "log",
+      "title": "Cover Wiring & Deckblatt Folio Caption Hygiene (v0.1.1)",
+      "url": "https://geometor.github.io/haeckel/log/26.342-193000/",
+      "kicker": "GEOMETOR • haeckel",
+      "description": "fixed: Added cover 0009.g1.jpg (preserving natural chromatic tones) and scrubbed Deckblatt (folio 0xxx) leaks across resource folios; verified zero-diff publish assemble --check and clean HTML + EPUB 3.",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/haeckel/_static/medallion.svg",
+      "image_alt": "Cover Wiring & Deckblatt Folio Caption Hygiene (v0.1.1)",
+      "facets": {
+        "author": "phi",
+        "date": "26.342-193000",
+        "tags": [
+          "release",
+          "v0.1.1"
         ]
       }
     },

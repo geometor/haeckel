@@ -6,12 +6,12 @@
 :breadcrumb_title: Plate 51
 :canonical_id: Tafel 51
 :original_id: Tafel 51
-:excerpt: Plate 51 opens the Sixth Delivery with twelve colonial radiolarians of the order Polycyttaria (Vereins-Strahlinge, Spumellaria).
+:excerpt: Plate 51 opens the Sixth Delivery with twelve colonial radiolarians of the order Polycyttaria (Vereins-Strahlinge, Spumellaria), lithographed by Adolf Giltsch in translucent saffron-yellow, sky-blue, and finely stippl...
 :folio: 0269
 :folios: 0269, 0270, 0271
 :tracks: English: index | German: de | Summary: summary | Notes: notes
 :card_image: 0271.g1.jpg
-:media_style: color-plate
+:media_style: plate
 
 .. _kunstformen_der_natur-decade_06-plate_051:
 

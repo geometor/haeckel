@@ -6,12 +6,12 @@
 :breadcrumb_title: Plate 36
 :canonical_id: Tafel 36
 :original_id: Tafel 36
-:excerpt: Plate 36 (Leptomedusae) presents five pelagic sun-jellies of the family Aequoridae rendered by Adolf Giltsch.
+:excerpt: Plate 36 (Leptomedusae — Faltenquallen) presents five pelagic sun-jellies of the family Aequoridae (Aequorea discus, Zygocanna diploconus, Polycanna germanica, Zygocannula diploconus, and Orchistoma elegans) rendered...
 :folio: 0185
 :folios: 0185, 0186, 0187
 :tracks: English: index | German: de | Summary: summary | Notes: notes
 :card_image: 0187.g1.jpg
-:media_style: color-plate
+:media_style: plate
 
 .. _kunstformen_der_natur-decade_04-plate_036:
 

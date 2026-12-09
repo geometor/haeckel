@@ -6,7 +6,7 @@
 :breadcrumb_title: II. Fundamental Forms
 :canonical_id: supplement-grundformen
 :original_id: supplement-grundformen
-:excerpt: Part II (Die Grundformen der Organismen) presents Haeckel's core exposition of organic Promorphologie, bridging the six classical crystal systems with living symmetry axes.
+:excerpt: Part II (Die Grundformen der Organismen) presents Haeckel's core exposition of organic Promorphologie, systematically bridging the six classical crystal systems (0, 1, 3, 5, 7, and 9 symmetry planes) with the far rich...
 :folio: 0549
 :folios: 0549, 0550, 0551
 :tracks: English: index | German: de | Summary: summary | Notes: notes

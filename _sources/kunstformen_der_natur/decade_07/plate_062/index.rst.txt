@@ -6,12 +6,12 @@
 :breadcrumb_title: Plate 62
 :canonical_id: Tafel 62
 :original_id: Tafel 62
-:excerpt: Plate 62 presents Nepenthes melamphora (modern synonym Nepenthes gymnamphora), painted from life by Ernst Haeckel on 4 January 1901 at the Tjibodas mountain laboratory in West Java and lithographed in rich crimson.
+:excerpt: Plate 62 presents Nepenthes melamphora (modern synonym Nepenthes gymnamphora), painted from life by Ernst Haeckel on 4 January 1901 at the Tjibodas mountain laboratory in West Java and lithographed in rich crimson, ol...
 :folio: 0333
 :folios: 0333, 0334, 0335
 :tracks: English: index | German: de | Summary: summary | Notes: notes
 :card_image: 0335.g1.jpg
-:media_style: color-plate
+:media_style: plate
 
 .. _kunstformen_der_natur-decade_07-plate_062:
 

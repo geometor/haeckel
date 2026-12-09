@@ -6,12 +6,12 @@
 :breadcrumb_title: Plate 89
 :canonical_id: Tafel 89
 :original_id: Tafel 89
-:excerpt: Plate 89 surveys seven marine, freshwater, and terrestrial chelonians (Chelonia / Schildkröten).
+:excerpt: Plate 89 surveys seven marine, freshwater, and terrestrial chelonians (Chelonia / Schildkröten) rendered by Adolf Giltsch in a naturalistic earth-brown and sea-grey tinted lithograph spanning ocean surface to arid lan...
 :folio: 0473
 :folios: 0473, 0474, 0475
 :tracks: English: index | German: de | Summary: summary | Notes: notes
 :card_image: 0475.g1.jpg
-:media_style: color-plate
+:media_style: plate
 
 .. _kunstformen_der_natur-decade_09-plate_089:
 

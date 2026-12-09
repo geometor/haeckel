@@ -6,12 +6,12 @@
 :breadcrumb_title: Plate 63
 :canonical_id: Tafel 63
 :original_id: Tafel 63
-:excerpt: Plate 63 renders eleven architectural Basidiomycetes (Schwammpilze) — principally phalloid stinkhorns, clathracean lattice cages, and the earthstar Geaster.
+:excerpt: Plate 63 renders eleven architectural Basidiomycetes (Schwammpilze) — principally phalloid stinkhorns, clathracean lattice cages, and the earthstar Geaster — in dramatic silver-white monochrome against a dense black l...
 :folio: 0337
 :folios: 0337, 0338, 0339
 :tracks: English: index | German: de | Summary: summary | Notes: notes
 :card_image: 0339.g1.jpg
-:media_style: color-plate
+:media_style: plate
 
 .. _kunstformen_der_natur-decade_07-plate_063:
 

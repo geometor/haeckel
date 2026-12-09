@@ -11,7 +11,7 @@
 :folios: 0415, 0416, 0417
 :tracks: English: index | German: de | Summary: summary | Notes: notes
 :card_image: 0417.g1.jpg
-:media_style: color-plate
+:media_style: plate
 
 .. _kunstformen_der_natur-decade_08-plate_079:
 

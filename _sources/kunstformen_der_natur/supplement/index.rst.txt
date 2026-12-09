@@ -8,7 +8,7 @@
 :folio: 0539
 :excerpt: The 51-page 1904 Elfte Lieferung (Supplement-Heft): Postscript, Natural Forms, Fundamental Forms (Promorphology), Systematic Class Surveys (Protista through Vertebrata), and all four systematic tables (including Table 2 on p. 49).
 :card_image: 0539.g1.jpg
-:media_style: color-plate
+:media_style: plate
 :canonical_id: Elfte Lieferung (Supplement-Heft, 1904)
 
 .. _kunstformen_der_natur-supplement:

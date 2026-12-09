@@ -6,7 +6,7 @@
 :breadcrumb_title: Four Tables
 :canonical_id: supplement-tables
 :original_id: supplement-tables
-:excerpt: The four concluding tables of the 1904 Supplement-Heft survey all hundred plates alongside their phyla, classes, and promorphological symmetry archetypes.
+:excerpt: The four concluding tables of the 1904 Supplement-Heft (pp.
 :folio: 0588
 :folios: 0588, 0589, 0590, 0591
 :tracks: English: index | German: de | Summary: summary | Notes: notes

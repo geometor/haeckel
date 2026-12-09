@@ -6,12 +6,12 @@
 :breadcrumb_title: Plate 81
 :canonical_id: Tafel 81
 :original_id: Tafel 81
-:excerpt: Plate 81 opens the Ninth Decade with twenty-two species of calcareous perforate Thalamophora (Kammerlinge / Foraminifera — not Radiolaria).
+:excerpt: Plate 81 opens the Ninth Decade with twenty-two species of calcareous perforate Thalamophora (Kammerlinge / Foraminifera — not Radiolaria), rendered by Adolf Giltsch as luminous pearl-and-silver stippled forms floatin...
 :folio: 0431
 :folios: 0431, 0432, 0433, 0435
 :tracks: English: index | German: de | Summary: summary | Notes: notes
 :card_image: 0435.g1.jpg
-:media_style: color-plate
+:media_style: plate
 
 .. _kunstformen_der_natur-decade_09-plate_081:
 

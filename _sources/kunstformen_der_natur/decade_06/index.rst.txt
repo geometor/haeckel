@@ -8,7 +8,7 @@
 :folio: 0265
 :excerpt: Sechste Lieferung (1901): Tafeln 51–60, opening with Polycyttaria, Filicinae, Ctenobranchia, Gamochonia, Acephala, and five further plates.
 :card_image: plate_051/0271.g1.jpg
-:media_style: color-plate
+:media_style: plate
 :canonical_id: Sechste Lieferung (Tafeln 51–60)
 
 .. _kunstformen_der_natur-decade_06:

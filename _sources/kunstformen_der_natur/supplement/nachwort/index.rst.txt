@@ -6,7 +6,7 @@
 :breadcrumb_title: Afterword
 :canonical_id: supplement-nachwort
 :original_id: supplement-nachwort
-:excerpt: Written in Jena in spring 1904 upon the completion of the tenth delivery, Ernst Haeckel's Nachwort frames the Supplement-Heft as the general aesthetic and morphological introduction promised in 1899.
+:excerpt: Written in Jena in spring 1904 upon the completion of the tenth delivery, Ernst Haeckel's Nachwort frames the Supplement-Heft as the general aesthetic and morphological introduction promised in 1899, linking the 100 l...
 :folio: 0543
 :folios: 0543, 0544, 0545, 0546
 :tracks: English: index | German: de | Summary: summary | Notes: notes

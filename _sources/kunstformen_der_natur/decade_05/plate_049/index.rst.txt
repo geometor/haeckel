@@ -6,12 +6,12 @@
 :breadcrumb_title: Plate 49
 :canonical_id: Tafel 49
 :original_id: Tafel 49
-:excerpt: Plate 49 immerses the viewer in a richly colored submarine garden of fifteen sea anemone species (Actiniae / Seeanemonen, order Actiniaria plus the corallimorpharian Corynactis viridis).
+:excerpt: Plate 49 immerses the viewer in a richly colored submarine garden of fifteen sea anemone species (Actiniae / Seeanemonen, order Actiniaria plus the corallimorpharian Corynactis viridis) rendered by Adolf Giltsch in fu...
 :folio: 0251
 :folios: 0251, 0252, 0253, 0255
 :tracks: English: index | German: de | Summary: summary | Notes: notes
 :card_image: 0255.g1.jpg
-:media_style: color-plate
+:media_style: plate
 
 .. _kunstformen_der_natur-decade_05-plate_049:
 

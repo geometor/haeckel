@@ -6,12 +6,12 @@
 :breadcrumb_title: Plate 34
 :canonical_id: Tafel 34
 :original_id: Tafel 34
-:excerpt: Plate 34 (Melethallia — Gesellige Algetten) presents fifteen planar microscopic green algal colonies of the freshwater genus Pediastrum.
+:excerpt: Plate 34 (Melethallia — Gesellige Algetten) presents fifteen planar microscopic green algal colonies of the freshwater genus Pediastrum, rendered by Adolf Giltsch in crisp olive-green and coral-dotted chromolithograph...
 :folio: 0177
 :folios: 0177, 0178, 0179
 :tracks: English: index | German: de | Summary: summary | Notes: notes
 :card_image: 0179.g1.jpg
-:media_style: color-plate
+:media_style: plate
 
 .. _kunstformen_der_natur-decade_04-plate_034:
 
