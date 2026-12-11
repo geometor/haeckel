@@ -2,11 +2,12 @@
 :layout: book
 :type: en
 :language: en
-:title: Plate 43. Nudibranchia — Nudibranch Sea Slugs
+:title: Plate 43
+:subtitle: Nudibranchia — Nudibranch Sea Slugs
 :breadcrumb_title: Plate 43
 :canonical_id: Tafel 43
 :original_id: Tafel 43
-:excerpt: Plate 43 illustrates seven soft-bodied marine sea slugs (Nudibranchia / Nacktkiemen-Schnecken, plus the sacoglossan Hermaea bifida) rendered by Adolf Giltsch in luminous rose-coral, golden ochre, and pearl-white chrom...
+:excerpt: Seven shell-less nudibranch sea slugs recovering bilateral external symmetry enriched by cerata and radial dorsal gill rosettes.
 :folio: 0223
 :folios: 0223, 0224, 0225
 :tracks: English: index | German: de | Summary: summary | Notes: notes
@@ -15,15 +16,15 @@
 
 .. _kunstformen_der_natur-decade_05-plate_043:
 
-=============================================
-Plate 43. Nudibranchia — Nudibranch Sea Slugs
-=============================================
+========
+Plate 43
+========
 
-.. rubric:: Ernst Haeckel — Art Forms in Nature (1899–1904)
+.. rubric:: Tafel 43. Nudibranchia — Nacktkiemen-Schnecken
 
 .. picture:: 0225.g1.jpg
-   :alt: Plate 43. Nudibranchia — Nudibranch Sea Slugs
-   :caption: Ernst Haeckel, Art Forms in Nature — Plate 43. Nudibranchia — Nudibranch Sea Slugs (lithography by Adolf Giltsch).
+   :alt: Plate 43: Nudibranchia — Nudibranch Sea Slugs
+   :caption: Ernst Haeckel, Art Forms in Nature — Plate 43: Nudibranchia — Nudibranch Sea Slugs (lithography by Adolf Giltsch).
 
 *Phylum of the Mollusca (Weichtiere); — Class of the Gasteropoda (Schnecken); — Legion of the Opisthobranchia (Hinterkiemer); — Order of the Nudibranchia (Nacktkiemer).*
 

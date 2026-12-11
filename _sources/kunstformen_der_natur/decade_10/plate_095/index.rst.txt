@@ -2,11 +2,12 @@
 :layout: book
 :type: en
 :language: en
-:title: Plate 95. Amphoridea — Urn-Stars
+:title: Plate 95
+:subtitle: Amphoridea — Urn-Stars
 :breadcrumb_title: Plate 95
 :canonical_id: Tafel 95
 :original_id: Tafel 95
-:excerpt: Plate 95 pairs Paleozoic fossil urn-stars (Amphoridea / Urnensterne, Figs.
+:excerpt: Paleozoic fossil urn-stars paired with bilateral echinoderm larvae transforming into pentaradial juveniles framed by hexagonal plates.
 :folio: 0509
 :folios: 0509, 0510, 0511, 0513
 :tracks: English: index | German: de | Summary: summary | Notes: notes
@@ -15,15 +16,15 @@
 
 .. _kunstformen_der_natur-decade_10-plate_095:
 
-================================
-Plate 95. Amphoridea — Urn-Stars
-================================
+========
+Plate 95
+========
 
-.. rubric:: Ernst Haeckel — Art Forms in Nature (1899–1904)
+.. rubric:: Tafel 95. Amphoridea — Urnensterne
 
 .. picture:: 0513.g1.jpg
-   :alt: Plate 95. Amphoridea — Urn-Stars
-   :caption: Ernst Haeckel, Art Forms in Nature — Plate 95. Amphoridea — Urn-Stars (lithography by Adolf Giltsch).
+   :alt: Plate 95: Amphoridea — Urn-Stars
+   :caption: Ernst Haeckel, Art Forms in Nature — Plate 95: Amphoridea — Urn-Stars (lithography by Adolf Giltsch).
 
 *Phylum of the Echinoderms (Echinoderma); — Superclass of the Noncincta (Monorchonia); — Class of the Urn-Stars (Amphoridea).*
 

@@ -2,7 +2,8 @@
 :layout: book
 :type: de
 :language: de
-:title: Tafel 81. Thalamophora — Kammerlinge
+:title: Tafel 81
+:subtitle: Thalamophora — Kammerlinge
 :breadcrumb_title: Tafel 81
 :canonical_id: Tafel 81
 :original_id: Tafel 81
@@ -12,15 +13,15 @@
 
 .. _kunstformen_der_natur-decade_09-plate_081-de:
 
-====================================
-Tafel 81. Thalamophora — Kammerlinge
-====================================
+========
+Tafel 81
+========
 
-.. rubric:: Kunstformen der Natur (Leipzig und Wien, Bibliographisches Institut, 1899–1904)
+.. rubric:: Kunstformen der Natur (1899–1904)
 
 .. picture:: 0435.g1.jpg
-   :alt: Tafel 81. Thalamophora — Kammerlinge
-   :caption: Ernst Haeckel, Kunstformen der Natur — Tafel 81. Thalamophora — Kammerlinge (Lithographie: Adolf Giltsch).
+   :alt: Tafel 81: Thalamophora — Kammerlinge
+   :caption: Ernst Haeckel, Kunstformen der Natur — Tafel 81: Thalamophora — Kammerlinge (Lithographie: Adolf Giltsch).
 
 .. note::
 

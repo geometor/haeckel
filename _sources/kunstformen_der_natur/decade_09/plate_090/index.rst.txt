@@ -2,11 +2,12 @@
 :layout: book
 :type: en
 :language: en
-:title: Plate 90. Cystoidea — Cystoids
+:title: Plate 90
+:subtitle: Cystoidea — Cystoids
 :breadcrumb_title: Plate 90
 :canonical_id: Tafel 90
 :original_id: Tafel 90
-:excerpt: Plate 90 concludes the Ninth Decade with fifteen Paleozoic Silurian fossil cystoids (Cystoidea / Beutelsterne), rendered by Adolf Giltsch as sharply faceted silver-and-charcoal mineral polyhedra on a matte black groun...
+:excerpt: Fifteen Silurian fossil cystoids charting fivefold, chiral five-spiral, four-, three-, and two-rayed symmetries on rhomb-ribbed plates.
 :folio: 0477
 :folios: 0477, 0478, 0479, 0481
 :tracks: English: index | German: de | Summary: summary | Notes: notes
@@ -15,15 +16,15 @@
 
 .. _kunstformen_der_natur-decade_09-plate_090:
 
-==============================
-Plate 90. Cystoidea — Cystoids
-==============================
+========
+Plate 90
+========
 
-.. rubric:: Ernst Haeckel — Art Forms in Nature (1899–1904)
+.. rubric:: Tafel 90. Cystoidea — Beutelsterne
 
 .. picture:: 0481.g1.jpg
-   :alt: Plate 90. Cystoidea — Cystoids
-   :caption: Ernst Haeckel, Art Forms in Nature — Plate 90. Cystoidea — Cystoids (lithography by Adolf Giltsch).
+   :alt: Plate 90: Cystoidea — Cystoids
+   :caption: Ernst Haeckel, Art Forms in Nature — Plate 90: Cystoidea — Cystoids (lithography by Adolf Giltsch).
 
 *Phylum of the Echinoderms (Echinoderma); — Superclass of the Monorchonia; — Class of the Cystoids (Cystoidea).*
 

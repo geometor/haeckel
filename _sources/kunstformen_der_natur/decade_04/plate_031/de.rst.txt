@@ -2,7 +2,8 @@
 :layout: book
 :type: de
 :language: de
-:title: Tafel 31. Cyrtoidea — Flaschenstrahlinge
+:title: Tafel 31
+:subtitle: Cyrtoidea — Flaschenstrahlinge
 :breadcrumb_title: Tafel 31
 :canonical_id: Tafel 31
 :original_id: Tafel 31
@@ -12,15 +13,15 @@
 
 .. _kunstformen_der_natur-decade_04-plate_031-de:
 
-========================================
-Tafel 31. Cyrtoidea — Flaschenstrahlinge
-========================================
+========
+Tafel 31
+========
 
-.. rubric:: Kunstformen der Natur (Leipzig und Wien, Bibliographisches Institut, 1899–1904)
+.. rubric:: Kunstformen der Natur (1899–1904)
 
 .. picture:: 0165.g1.jpg
-   :alt: Tafel 31. Cyrtoidea — Flaschenstrahlinge
-   :caption: Ernst Haeckel, Kunstformen der Natur — Tafel 31. Cyrtoidea — Flaschenstrahlinge (Lithographie: Adolf Giltsch).
+   :alt: Tafel 31: Cyrtoidea — Flaschenstrahlinge
+   :caption: Ernst Haeckel, Kunstformen der Natur — Tafel 31: Cyrtoidea — Flaschenstrahlinge (Lithographie: Adolf Giltsch).
 
 .. note::
 

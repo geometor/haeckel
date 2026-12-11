@@ -2,11 +2,12 @@
 :layout: book
 :type: en
 :language: en
-:title: Plate 60. Echinidea — Sea Urchins
+:title: Plate 60
+:subtitle: Echinidea — Sea Urchins
 :breadcrumb_title: Plate 60
 :canonical_id: Tafel 60
 :original_id: Tafel 60
-:excerpt: Plate 60 closes the Sixth Delivery with eleven anatomical and microstructural views of regular sea urchins (Echinidea, order Cidaronia), lithographed by Adolf Giltsch in crisp white chiaroscuro against a solid black g...
+:excerpt: Eleven regular sea urchin dissections revealing twenty-row Cidaris armor, five-jawed Aristotle's Lantern, and twenty-four-rayed spines.
 :folio: 0315
 :folios: 0315, 0316, 0317, 0319
 :tracks: English: index | German: de | Summary: summary | Notes: notes
@@ -15,15 +16,15 @@
 
 .. _kunstformen_der_natur-decade_06-plate_060:
 
-=================================
-Plate 60. Echinidea — Sea Urchins
-=================================
+========
+Plate 60
+========
 
-.. rubric:: Ernst Haeckel — Art Forms in Nature (1899–1904)
+.. rubric:: Tafel 60. Echinidea — Igelsterne
 
 .. picture:: 0319.g1.jpg
-   :alt: Plate 60. Echinidea — Sea Urchins
-   :caption: Ernst Haeckel, Art Forms in Nature — Plate 60. Echinidea — Sea Urchins (lithography by Adolf Giltsch).
+   :alt: Plate 60: Echinidea — Sea Urchins
+   :caption: Ernst Haeckel, Art Forms in Nature — Plate 60: Echinidea — Sea Urchins (lithography by Adolf Giltsch).
 
 *Phylum of the Echinoderms (Echinoderma / Sterntiere); — Superclass of the Pygocincta (Pentorchonia); — Class of the Sea Urchins (Echinidea / Igelsterne); — Subclass of the Modern Sea Urchins (Autechinida); — Order of the Turban Urchins or Desmosticha (Cidaronia).*
 

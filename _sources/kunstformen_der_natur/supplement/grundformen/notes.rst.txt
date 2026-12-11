@@ -1,7 +1,7 @@
 :order: 3
 :layout: book
 :type: notes
-:title: Notes — II. The Fundamental Forms of Organisms
+:title: Notes — II. Fundamental Forms
 :breadcrumb_title: Notes
 :canonical_id: supplement-grundformen (Notes)
 :folio: 0549
@@ -10,9 +10,9 @@
 
 .. _kunstformen_der_natur-supplement-grundformen-notes:
 
-==============================================
-Notes — II. The Fundamental Forms of Organisms
-==============================================
+=============================
+Notes — II. Fundamental Forms
+=============================
 
 **Promorphology & Modern Point-Group Correspondence**
    Section II (folios ``0549``–``0551``, concluding at the top of folio ``0552`` immediately above Section III.A) is the mathematical heart of the *Supplement-Heft*, distilling Book IV of :ref:`person-haeckel`'s *Generelle Morphologie* (1866) into the four-class, nine-order :term:`Promorphologie (Grundformenlehre)` codified in *Tabelle 2*. Haeckel's four diagnostic invariants—axes, axial polarity, mirror *Symplanen*, and the dimension of the fixed geometric center (0D point, 1D line, 2D plane, or empty set)—map cleanly onto modern 3D orthogonal and Schoenflies point groups:

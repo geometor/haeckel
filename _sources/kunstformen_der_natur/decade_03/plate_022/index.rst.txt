@@ -2,11 +2,12 @@
 :layout: book
 :type: en
 :language: en
-:title: Plate 22. Spyroidea — Nutlet Radiolarians
+:title: Plate 22
+:subtitle: Spyroidea — Nutlet Radiolarians
 :breadcrumb_title: Plate 22
 :canonical_id: Tafel 22
 :original_id: Tafel 22
-:excerpt: Tafel 22 presents thirteen siliceous lattice skeletons of the nassellarian radiolarian order Spyroidea (bilobed "nutlet radiolarians"), characterized by a median sagittal ring or vertical constriction dividing the tes...
+:excerpt: Thirteen bilobed Spyroidea radiolarian lattice skeletons divided by a median sagittal ring around horned Dorcadospyris dinoceras.
 :folio: 0117
 :folios: 0117, 0118, 0119
 :tracks: English: index | German: de | Summary: summary | Notes: notes
@@ -15,15 +16,15 @@
 
 .. _kunstformen_der_natur-decade_03-plate_022:
 
-=========================================
-Plate 22. Spyroidea — Nutlet Radiolarians
-=========================================
+========
+Plate 22
+========
 
-.. rubric:: Ernst Haeckel — Art Forms in Nature (1899–1904)
+.. rubric:: Tafel 22. Spyroidea — Nüßchenstrahlinge
 
 .. picture:: 0119.g1.jpg
-   :alt: Plate 22. Spyroidea — Nutlet Radiolarians
-   :caption: Ernst Haeckel, Art Forms in Nature — Plate 22. Spyroidea — Nutlet Radiolarians (lithography by Adolf Giltsch).
+   :alt: Plate 22: Spyroidea — Nutlet Radiolarians
+   :caption: Ernst Haeckel, Art Forms in Nature — Plate 22: Spyroidea — Nutlet Radiolarians (lithography by Adolf Giltsch).
 
 *Phylum of Protozoa; — Superclass of Rhizopoda (Root-Footed Protists); — Class of Radiolaria; — Legion of Basket Radiolarians or Monopylea (Nassellaria); — Order of Nutlet Radiolarians (Spyroidea).*
 

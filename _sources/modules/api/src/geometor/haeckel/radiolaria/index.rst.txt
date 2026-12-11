@@ -317,6 +317,6 @@ Module Contents
    :param style: ``geometor.polyhedra`` SVG style (default ``"elemental"``).
    :param graphic_id: Optional SVG ``data-graphic-id`` attribute.
 
-   :returns: Valid XML SVG string with ``class="euclid-graphic"``.
+   :returns: Valid XML SVG string with ``class="geometor-svg euclid-graphic"``.
 
 

@@ -1,7 +1,7 @@
 :order: 4
 :layout: book
 :type: notes
-:title: Notes — Plate 94. Coniferae — Conifers
+:title: Notes — Plate 94
 :breadcrumb_title: Notes
 :canonical_id: Tafel 94 (Notes)
 :folio: 0505
@@ -10,9 +10,9 @@
 
 .. _kunstformen_der_natur-decade_10-plate_094-notes:
 
-======================================
-Notes — Plate 94. Coniferae — Conifers
-======================================
+================
+Notes — Plate 94
+================
 
 Promorphological & Geometric Analysis
 -------------------------------------

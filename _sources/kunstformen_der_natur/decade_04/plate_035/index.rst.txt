@@ -2,11 +2,12 @@
 :layout: book
 :type: en
 :language: en
-:title: Plate 35. Hexactinellae — Glass Sponges
+:title: Plate 35
+:subtitle: Hexactinellae — Glass Sponges
 :breadcrumb_title: Plate 35
 :canonical_id: Tafel 35
 :original_id: Tafel 35
-:excerpt: Plate 35 (Hexactinellae — Glasschwämme) unites deep-sea siliceous glass sponges (Farrea Haeckelii, Euplectella aspergillum, Holtenia crateromorpha, Sclerothamnus spiralis) with high-magnification studies of their orth...
+:excerpt: Deep-sea siliceous glass sponges uniting triaxial octahedral-cubic spicules (O_h) with 45-degree rotated square dictyonine lattices.
 :folio: 0181
 :folios: 0181, 0182, 0183
 :tracks: English: index | German: de | Summary: summary | Notes: notes
@@ -15,15 +16,15 @@
 
 .. _kunstformen_der_natur-decade_04-plate_035:
 
-=======================================
-Plate 35. Hexactinellae — Glass Sponges
-=======================================
+========
+Plate 35
+========
 
-.. rubric:: Ernst Haeckel — Art Forms in Nature (1899–1904)
+.. rubric:: Tafel 35. Hexactinellae — Glasschwämme
 
 .. picture:: 0183.g1.jpg
-   :alt: Plate 35. Hexactinellae — Glass Sponges
-   :caption: Ernst Haeckel, Art Forms in Nature — Plate 35. Hexactinellae — Glass Sponges (lithography by Adolf Giltsch).
+   :alt: Plate 35: Hexactinellae — Glass Sponges
+   :caption: Ernst Haeckel, Art Forms in Nature — Plate 35: Hexactinellae — Glass Sponges (lithography by Adolf Giltsch).
 
 *Phylum of the Spongiae (Schwämme); — Class of the Silicispongiae (Kieselschwämme); — Order of the Hexactinellae or Hyalospongiae (Glasschwämme).*
 

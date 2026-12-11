@@ -2,11 +2,12 @@
 :layout: book
 :type: en
 :language: en
-:title: Plate 13. Flagellata — Flagellates
+:title: Plate 13
+:subtitle: Flagellata — Flagellates
 :breadcrumb_title: Plate 13
 :canonical_id: Tafel 13
 :original_id: Tafel 13
-:excerpt: Plate 13 surveys solitary and colonial Flagellata (Geißlinge) in monochrome sepia-grey stipple lithography by Adolf Giltsch, anchored by the organ-pipe fan colony Rhipidodendron splendidum (Fig.
+:excerpt: Solitary and colonial flagellates anchored by the organ-pipe fan colony Rhipidodendron and binary branching Codonosiga and Dinobryon.
 :folio: 0075
 :folios: 0075, 0076, 0077
 :tracks: English: index | German: de | Summary: summary | Notes: notes
@@ -15,19 +16,15 @@
 
 .. _kunstformen_der_natur-decade_02-plate_013:
 
-==================================
-Plate 13. Flagellata — Flagellates
-==================================
+========
+Plate 13
+========
 
-.. rubric:: Ernst Haeckel — Art Forms in Nature (1899–1904)
+.. rubric:: Tafel 13. Flagellata — Geißlinge
 
 .. picture:: 0077.g1.jpg
-   :alt: Plate 13. Flagellata — Flagellates
-   :caption: Ernst Haeckel, Art Forms in Nature — Plate 13. Flagellata — Flagellates (lithography by Adolf Giltsch).
-
-.. note::
-
-   Verbatim German archival transcription of text folios ``0075`` and ``0076`` (``0075.png``, ``0076.png``) is deferred (``transcription_blocked: true``); consult the preserved BHL archival scans and paleographic notes ``0075.notes.rst`` and ``0076.notes.rst`` directly. The complete English translation below is rendered directly from the archival scans ``0075.png`` and ``0076.png``.
+   :alt: Plate 13: Flagellata — Flagellates
+   :caption: Ernst Haeckel, Art Forms in Nature — Plate 13: Flagellata — Flagellates (lithography by Adolf Giltsch).
 
 *Phylum of the Protozoa (Urtiere); — Superclass of the Infusoria (Infusionstiere); — Class of the Flagellata (Geißlinge).*
 

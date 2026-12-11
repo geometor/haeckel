@@ -1,7 +1,7 @@
 :order: 8
 :layout: book
 :type: notes
-:title: Notes — Plate 98. Discomedusae — Disc Medusae
+:title: Notes — Plate 98
 :breadcrumb_title: Notes
 :canonical_id: Tafel 98 (Notes)
 :folio: 0525
@@ -10,9 +10,9 @@
 
 .. _kunstformen_der_natur-decade_10-plate_098-notes:
 
-=============================================
-Notes — Plate 98. Discomedusae — Disc Medusae
-=============================================
+================
+Notes — Plate 98
+================
 
 Promorphological & Geometric Analysis
 -------------------------------------

@@ -1,7 +1,7 @@
 :layout: book
 :type: summary
-:title: Summary — Second Decade (Tafeln 11–20)
-:canonical_id: Second Decade (Tafeln 11–20) (Summary)
+:title: Summary — Second Decade
+:canonical_id: Second Decade (Summary)
 :breadcrumb_title: Summary
 :folio: 0009
 :folios: 0009
@@ -9,9 +9,9 @@
 
 .. _kunstformen_der_natur-decade_02-summary:
 
-======================================
-Summary — Second Decade (Tafeln 11–20)
-======================================
+=======================
+Summary — Second Decade
+=======================
 
 *Zweite Lieferung* (1899) comprises Tafeln 11–20 of Ernst Haeckel's *Kunstformen der Natur*, lithographed in Jena by Adolf Giltsch.
 

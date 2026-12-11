@@ -2,7 +2,8 @@
 :layout: book
 :type: de
 :language: de
-:title: Tafel 46. Anthomedusae — Blumenquallen
+:title: Tafel 46
+:subtitle: Anthomedusae — Blumenquallen
 :breadcrumb_title: Tafel 46
 :canonical_id: Tafel 46
 :original_id: Tafel 46
@@ -12,15 +13,15 @@
 
 .. _kunstformen_der_natur-decade_05-plate_046-de:
 
-======================================
-Tafel 46. Anthomedusae — Blumenquallen
-======================================
+========
+Tafel 46
+========
 
-.. rubric:: Kunstformen der Natur (Leipzig und Wien, Bibliographisches Institut, 1899–1904)
+.. rubric:: Kunstformen der Natur (1899–1904)
 
 .. picture:: 0239.g1.jpg
-   :alt: Tafel 46. Anthomedusae — Blumenquallen
-   :caption: Ernst Haeckel, Kunstformen der Natur — Tafel 46. Anthomedusae — Blumenquallen (Lithographie: Adolf Giltsch).
+   :alt: Tafel 46: Anthomedusae — Blumenquallen
+   :caption: Ernst Haeckel, Kunstformen der Natur — Tafel 46: Anthomedusae — Blumenquallen (Lithographie: Adolf Giltsch).
 
 .. note::
 

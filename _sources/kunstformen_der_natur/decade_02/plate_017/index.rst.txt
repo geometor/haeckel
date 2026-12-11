@@ -2,11 +2,12 @@
 :layout: book
 :type: en
 :language: en
-:title: Plate 17. Siphonophorae — Shield Siphonophores
+:title: Plate 17
+:subtitle: Siphonophorae — Shield Siphonophores
 :breadcrumb_title: Plate 17
 :canonical_id: Tafel 17
 :original_id: Tafel 17
-:excerpt: Plate 17 showcases four pelagic colonial shield-jellies (Siphonophorae, order Disconectae / Staatsquallen) in radiant cerulean-blue, coral-crimson, and golden-ochre chromolithography by Adolf Giltsch.
+:excerpt: Four colonial shield-siphonophores embodying pure octamerous radial symmetry (C_8v) across Disconalia, Discalia, and Porpema floats.
 :folio: 0091
 :folios: 0091, 0092, 0093
 :tracks: English: index | German: de | Summary: summary | Notes: notes
@@ -15,19 +16,15 @@
 
 .. _kunstformen_der_natur-decade_02-plate_017:
 
-==============================================
-Plate 17. Siphonophorae — Shield Siphonophores
-==============================================
+========
+Plate 17
+========
 
-.. rubric:: Ernst Haeckel — Art Forms in Nature (1899–1904)
+.. rubric:: Tafel 17. Siphonophorae — Staatsquallen
 
 .. picture:: 0093.g1.jpg
-   :alt: Plate 17. Siphonophorae — Shield Siphonophores
-   :caption: Ernst Haeckel, Art Forms in Nature — Plate 17. Siphonophorae — Shield Siphonophores (lithography by Adolf Giltsch).
-
-.. note::
-
-   Verbatim German archival transcription of text folios ``0091`` and ``0092`` (``0091.png``, ``0092.png``) is deferred (``transcription_blocked: true``); consult the preserved BHL archival scans and paleographic notes ``0091.notes.rst`` and ``0092.notes.rst`` directly. The complete English translation below is rendered directly from the archival scans ``0091.png`` and ``0092.png``.
+   :alt: Plate 17: Siphonophorae — Shield Siphonophores
+   :caption: Ernst Haeckel, Art Forms in Nature — Plate 17: Siphonophorae — Shield Siphonophores (lithography by Adolf Giltsch).
 
 *Phylum of the Cnidaria (Nesseltiere); — Class of the Siphonophorae (Staatsquallen); — Order of the Disconectae (Schildquallen).*
 

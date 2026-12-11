@@ -2,7 +2,8 @@
 :layout: book
 :type: de
 :language: de
-:title: Tafel 59. Siphonophorae — Staatsquallen
+:title: Tafel 59
+:subtitle: Siphonophorae — Staatsquallen
 :breadcrumb_title: Tafel 59
 :canonical_id: Tafel 59
 :original_id: Tafel 59
@@ -12,15 +13,15 @@
 
 .. _kunstformen_der_natur-decade_06-plate_059-de:
 
-=======================================
-Tafel 59. Siphonophorae — Staatsquallen
-=======================================
+========
+Tafel 59
+========
 
-.. rubric:: Kunstformen der Natur (Leipzig und Wien, Bibliographisches Institut, 1899–1904)
+.. rubric:: Kunstformen der Natur (1899–1904)
 
 .. picture:: 0313.g1.jpg
-   :alt: Tafel 59. Siphonophorae — Staatsquallen
-   :caption: Ernst Haeckel, Kunstformen der Natur — Tafel 59. Siphonophorae — Staatsquallen (Lithographie: Adolf Giltsch).
+   :alt: Tafel 59: Siphonophorae — Staatsquallen
+   :caption: Ernst Haeckel, Kunstformen der Natur — Tafel 59: Siphonophorae — Staatsquallen (Lithographie: Adolf Giltsch).
 
 .. note::
 

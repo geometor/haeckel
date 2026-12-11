@@ -2,7 +2,8 @@
 :layout: book
 :type: de
 :language: de
-:title: Tafel 44. Ammonitida — Ammonshörner
+:title: Tafel 44
+:subtitle: Ammonitida — Ammonshörner
 :breadcrumb_title: Tafel 44
 :canonical_id: Tafel 44
 :original_id: Tafel 44
@@ -12,15 +13,15 @@
 
 .. _kunstformen_der_natur-decade_05-plate_044-de:
 
-===================================
-Tafel 44. Ammonitida — Ammonshörner
-===================================
+========
+Tafel 44
+========
 
-.. rubric:: Kunstformen der Natur (Leipzig und Wien, Bibliographisches Institut, 1899–1904)
+.. rubric:: Kunstformen der Natur (1899–1904)
 
 .. picture:: 0231.g1.jpg
-   :alt: Tafel 44. Ammonitida — Ammonshörner
-   :caption: Ernst Haeckel, Kunstformen der Natur — Tafel 44. Ammonitida — Ammonshörner (Lithographie: Adolf Giltsch).
+   :alt: Tafel 44: Ammonitida — Ammonshörner
+   :caption: Ernst Haeckel, Kunstformen der Natur — Tafel 44: Ammonitida — Ammonshörner (Lithographie: Adolf Giltsch).
 
 .. note::
 

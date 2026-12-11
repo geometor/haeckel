@@ -1,7 +1,7 @@
 :order: 5
 :layout: book
 :type: notes
-:title: Notes — Plate 85. Ascidiae — Sea-Squirts
+:title: Notes — Plate 85
 :breadcrumb_title: Notes
 :canonical_id: Tafel 85 (Notes)
 :folio: 0453
@@ -10,9 +10,9 @@
 
 .. _kunstformen_der_natur-decade_09-plate_085-notes:
 
-========================================
-Notes — Plate 85. Ascidiae — Sea-Squirts
-========================================
+================
+Notes — Plate 85
+================
 
 **Hierarchical Promorphology (Bilateral Chordate Zooids :math:`C_s` Assembling Radial *Stauraxonia* Cormidia :math:`C_{nv}`)**
    Plate 85 is one of Haeckel's most instructive demonstrations of symmetry emergence across biological levels of organization:

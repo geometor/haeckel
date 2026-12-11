@@ -1,7 +1,7 @@
 :order: 2
 :layout: book
 :type: notes
-:title: Notes — Plate 42. Ostraciontes — Trunkfishes
+:title: Notes — Plate 42
 :breadcrumb_title: Notes
 :canonical_id: Tafel 42 (Notes)
 :folio: 0219
@@ -10,9 +10,9 @@
 
 .. _kunstformen_der_natur-decade_05-plate_042-notes:
 
-============================================
-Notes — Plate 42. Ostraciontes — Trunkfishes
-============================================
+================
+Notes — Plate 42
+================
 
 **Bilateral Body Plan (:math:`C_s`) & Hexagonal Dermal Tessellation**
    As a vertebrate teleost, every trunkfish on Plate 42 obeys strict bilateral :term:`Eudipleura / Zygopleura (Zweiseitig-Symmetrische)` symmetry (:math:`C_s`, order 2), dramatized by Haeckel's compositional axis: the full-length dorsal aspect of *Ostracion cornutus* (Fig. 1) aligned vertically above its frontal face-on aspect (Fig. 2) and opened mouth (Fig. 3). Yet superimposed upon this bilateral prismatic trunk (trapezoidal or pentagonal in cross-section) is a rigid interlocking mosaic of hexagonal bony osteoderms (Figs. 5, 7, 8).

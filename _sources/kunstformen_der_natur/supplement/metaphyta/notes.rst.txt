@@ -1,7 +1,7 @@
 :order: 5
 :layout: book
 :type: notes
-:title: Notes — III.B. Art Forms of the Multicellular Plants (Metaphyta)
+:title: Notes — III.B. Metaphyta
 :breadcrumb_title: Notes
 :canonical_id: supplement-metaphyta (Notes)
 :folio: 0558
@@ -10,9 +10,9 @@
 
 .. _kunstformen_der_natur-supplement-metaphyta-notes:
 
-================================================================
-Notes — III.B. Art Forms of the Multicellular Plants (Metaphyta)
-================================================================
+========================
+Notes — III.B. Metaphyta
+========================
 
 **Botanical Symmetry & Phyllotactic Geometry**
    Covering folios ``0558``–``0560`` (pages 18–20, with the concluding ten lines of *B. 6) Decksamer* carrying over onto the top of folio ``0561`` before Section III.C opens), Section III.B systematically links twelve atlas plates (*Algae* 15, 65; *Fungi/Lichens* 63, 73, 83; *Bryophyta* 72, 82; *Pteridophyta* 52, 92; *Gymnospermae* 94; *Angiospermae* 62, 74) directly to :ref:`person-haeckel`'s promorphological framework from Section II and the comparative botanical metamorphosis of :ref:`person-goethe`:

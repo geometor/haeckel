@@ -2,7 +2,8 @@
 :layout: book
 :type: de
 :language: de
-:title: Tafel 97. Spirobranchia — Spiralkiemer
+:title: Tafel 97
+:subtitle: Spirobranchia — Spiralkiemer
 :breadcrumb_title: Tafel 97
 :canonical_id: Tafel 97
 :original_id: Tafel 97
@@ -12,15 +13,15 @@
 
 .. _kunstformen_der_natur-decade_10-plate_097-de:
 
-======================================
-Tafel 97. Spirobranchia — Spiralkiemer
-======================================
+========
+Tafel 97
+========
 
-.. rubric:: Kunstformen der Natur (Leipzig und Wien, Bibliographisches Institut, 1899–1904)
+.. rubric:: Kunstformen der Natur (1899–1904)
 
 .. picture:: 0523.g1.jpg
-   :alt: Tafel 97. Spirobranchia — Spiralkiemer
-   :caption: Ernst Haeckel, Kunstformen der Natur — Tafel 97. Spirobranchia — Spiralkiemer (Lithographie: Adolf Giltsch).
+   :alt: Tafel 97: Spirobranchia — Spiralkiemer
+   :caption: Ernst Haeckel, Kunstformen der Natur — Tafel 97: Spirobranchia — Spiralkiemer (Lithographie: Adolf Giltsch).
 
 .. note::
 

@@ -1,7 +1,7 @@
 :order: 4
 :layout: book
 :type: summary
-:title: Summary — III.A. Art Forms of the Unicellular Protists (Protista)
+:title: Summary — III.A. Protista
 :breadcrumb_title: Summary
 :canonical_id: supplement-protista (Summary)
 :folio: 0552
@@ -10,8 +10,8 @@
 
 .. _kunstformen_der_natur-supplement-protista-summary:
 
-=================================================================
-Summary — III.A. Art Forms of the Unicellular Protists (Protista)
-=================================================================
+=========================
+Summary — III.A. Protista
+=========================
 
 Section III.A (*Protista*) surveys the fifteen unicellular classes—seven plasmodomic *Protophyta* (Chromacea through Siphoneae) and eight plasmophagic *Protozoa* (Bacteria through Ciliata)—accounting for 22 of the atlas's 100 plates. At its center stand the ten plates of *Radiolaria* (Spumellaria, Acantharia, Nassellaria, and Phaeodaria), which Haeckel hails as the supreme geometric workshop of nature, realizing every promorphological symmetry class from radial diatom and desmid bipyramids to the 20-spine *Icosacantha Law* and endospheric Platonic polyhedra, contrasted with the calcareous planospiral and turbospiral *Thalamophora*.

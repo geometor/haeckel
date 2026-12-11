@@ -2,26 +2,23 @@
 :layout: book
 :type: en
 :language: en
-:title: III.A. Art Forms of the Unicellular Protists (Protista)
+:title: III.A. Protista
+:subtitle: Art Forms of the Unicellular Protists
 :breadcrumb_title: III.A. Protista
 :canonical_id: supplement-protista
 :original_id: supplement-protista
-:excerpt: Section III.A (Protista) surveys the fifteen unicellular classes—seven plasmodomic Protophyta (Chromacea through Siphoneae) and eight plasmophagic Protozoa (Bacteria through Ciliata)—accounting for 22 of the atlas's 1...
+:excerpt: Systematic survey of the fifteen unicellular Protista classes across twenty-two plates, centered on the geometric workshop of Radiolaria.
 :folio: 0552
 :folios: 0552, 0553, 0554, 0555, 0556, 0557
 :tracks: English: index | German: de | Summary: summary | Notes: notes
 
 .. _kunstformen_der_natur-supplement-protista:
 
-=======================================================
-III.A. Art Forms of the Unicellular Protists (Protista)
-=======================================================
+===============
+III.A. Protista
+===============
 
-.. rubric:: Ernst Haeckel — Art Forms in Nature (1899–1904)
-
-.. note::
-
-   **Archival Notice (III.A. Protista, 1904)** — Folios ``0554``, ``0556``, and ``0557`` (pp. 14, 16, 17) are transcribed verbatim in the German source track, whereas verbatim German transcription of folios ``0552``, ``0553``, and ``0555`` (pp. 12, 13, 15) is deferred (``transcription_blocked: true``). Consult the Smithsonian / BHL primary witness scans (`0552.png <https://github.com/geometor/haeckel/blob/main/resources/kunstformen_der_natur/folios/0552.png>`_, `0553.png <https://github.com/geometor/haeckel/blob/main/resources/kunstformen_der_natur/folios/0553.png>`_, `0555.png <https://github.com/geometor/haeckel/blob/main/resources/kunstformen_der_natur/folios/0555.png>`_) directly. The brief concluding lines of Section II (*Centroplana* conclusion and *Centraporia*) standing at the top of folio ``0552`` are translated in Section II.
+.. rubric:: III.A. Die Kunstformen der Zellinge (Protista)
 
 Under the concept of *Protista* (unicellular organisms) we unite all single-celled living beings, attaching to them on the one side those simplest and lowest organisms whose anucleate plasma body has not even attained the formal value of a true (nucleated) cell (*cytodes*), and on the other side those simplest multicellular bodies that form a loose society of uniform cells without yet forming tissues (cell-associations or *coenobia*). Common to all these *Protista* (in the widest sense) is the absence of tissue formation and the consequent absence of true organs (in the morphological sense), which occur only among the *Histona*—the tissue-forming animals and plants. One may indeed find in most protists distinct body parts serving definite purposes (thus "organs" in the physiological sense, such as cell nucleus and cell body); yet these differentiated parts of the unicellular organism are better termed *organelles*, in contrast to the more complex organs of *Histona*, which are usually composed of many cells.
 

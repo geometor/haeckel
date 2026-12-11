@@ -2,11 +2,12 @@
 :layout: book
 :type: en
 :language: en
-:title: Plate 99. Trochilidae — Hummingbirds
+:title: Plate 99
+:subtitle: Trochilidae — Hummingbirds
 :breadcrumb_title: Plate 99
 :canonical_id: Tafel 99
 :original_id: Tafel 99
-:excerpt: Plate 99 assembles twelve Neotropical hummingbird species (Trochilidae / Kolibris)—from the ruby-throated Trochilus colubris (Fig.
+:excerpt: Twelve Neotropical hummingbirds pairing bilateral vertebrate flight symmetry with iridescent ruffs and flower-matched arc bills.
 :folio: 0529
 :folios: 0529, 0530, 0531
 :tracks: English: index | German: de | Summary: summary | Notes: notes
@@ -15,15 +16,15 @@
 
 .. _kunstformen_der_natur-decade_10-plate_099:
 
-====================================
-Plate 99. Trochilidae — Hummingbirds
-====================================
+========
+Plate 99
+========
 
-.. rubric:: Ernst Haeckel — Art Forms in Nature (1899–1904)
+.. rubric:: Tafel 99. Trochilidae — Kolibris
 
 .. picture:: 0531.g1.jpg
-   :alt: Plate 99. Trochilidae — Hummingbirds
-   :caption: Ernst Haeckel, Art Forms in Nature — Plate 99. Trochilidae — Hummingbirds (lithography by Adolf Giltsch).
+   :alt: Plate 99: Trochilidae — Hummingbirds
+   :caption: Ernst Haeckel, Art Forms in Nature — Plate 99: Trochilidae — Hummingbirds (lithography by Adolf Giltsch).
 
 *Phylum of the Vertebrates (Vertebrata); — Superclass of the Jaw-Mouthed Animals (Gnathostoma); — Class of the Birds (Aves); — Subclass of the Carinate Birds (Carinatae); — Order of the Air-Sailors (Macrochires); — Family of the Hummingbirds (Trochilidae).*
 

@@ -2,7 +2,8 @@
 :layout: book
 :type: de
 :language: de
-:title: Tafel 26. Trachomedusae — Kolbenquallen
+:title: Tafel 26
+:subtitle: Trachomedusae — Kolbenquallen
 :breadcrumb_title: Tafel 26
 :canonical_id: Tafel 26
 :original_id: Tafel 26
@@ -12,15 +13,15 @@
 
 .. _kunstformen_der_natur-decade_03-plate_026-de:
 
-=======================================
-Tafel 26. Trachomedusae — Kolbenquallen
-=======================================
+========
+Tafel 26
+========
 
-.. rubric:: Kunstformen der Natur (Leipzig und Wien, Bibliographisches Institut, 1899–1904)
+.. rubric:: Kunstformen der Natur (1899–1904)
 
 .. picture:: 0135.g1.jpg
-   :alt: Tafel 26. Trachomedusae — Kolbenquallen
-   :caption: Ernst Haeckel, Kunstformen der Natur — Tafel 26. Trachomedusae — Kolbenquallen (Lithographie: Adolf Giltsch).
+   :alt: Tafel 26: Trachomedusae — Kolbenquallen
+   :caption: Ernst Haeckel, Kunstformen der Natur — Tafel 26: Trachomedusae — Kolbenquallen (Lithographie: Adolf Giltsch).
 
 .. note::
 

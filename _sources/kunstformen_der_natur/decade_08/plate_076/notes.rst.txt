@@ -1,7 +1,7 @@
 :order: 6
 :layout: book
 :type: notes
-:title: Notes — Plate 76. Thoracostraca — Armored Crustaceans
+:title: Notes — Plate 76
 :breadcrumb_title: Notes
 :canonical_id: Tafel 76 (Notes)
 :folio: 0403
@@ -10,9 +10,9 @@
 
 .. _kunstformen_der_natur-decade_08-plate_076-notes:
 
-=====================================================
-Notes — Plate 76. Thoracostraca — Armored Crustaceans
-=====================================================
+================
+Notes — Plate 76
+================
 
 **Ontogenetic Symmetry Cascade (:math:`C_{\infty v} \to C_s`) & the 20-Segment Malacostracan Invariant**
    Plate 76 is unique among the arthropod plates of *Kunstformen der Natur* in presenting exclusively larval and embryonic forms—turning a single lithographic sheet into a visual diagram of :ref:`person-haeckel`'s Biogenetic Law and *Gastraea* theory:

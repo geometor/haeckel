@@ -1,7 +1,7 @@
 :order: 7
 :layout: book
 :type: notes
-:title: Notes — Plate 37. Siphonophorae — Colonial Jellyfishes
+:title: Notes — Plate 37
 :breadcrumb_title: Notes
 :canonical_id: Tafel 37 (Notes)
 :folio: 0189
@@ -10,9 +10,9 @@
 
 .. _kunstformen_der_natur-decade_04-plate_037-notes:
 
-======================================================
-Notes — Plate 37. Siphonophorae — Colonial Jellyfishes
-======================================================
+================
+Notes — Plate 37
+================
 
 **Promorphology & Multi-Symmetry Colonial Architecture**
 

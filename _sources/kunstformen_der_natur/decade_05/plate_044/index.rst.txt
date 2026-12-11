@@ -2,11 +2,12 @@
 :layout: book
 :type: en
 :language: en
-:title: Plate 44. Ammonitida — Ammonites
+:title: Plate 44
+:subtitle: Ammonitida — Ammonites
 :breadcrumb_title: Plate 44
 :canonical_id: Tafel 44
 :original_id: Tafel 44
-:excerpt: Plate 44 presents seven fossilized Mesozoic ammonite species (Ammonitida / Ammonshörner) in ten lateral, ventral, and frontal-section figures modeled by Adolf Giltsch in dramatic silver-grey relief against matte black...
+:excerpt: Seven Mesozoic ammonite species combining bilateral median mirror symmetry with logarithmic spiral coiling and dendritic sutures.
 :folio: 0227
 :folios: 0227, 0228, 0229, 0231
 :tracks: English: index | German: de | Summary: summary | Notes: notes
@@ -15,15 +16,15 @@
 
 .. _kunstformen_der_natur-decade_05-plate_044:
 
-================================
-Plate 44. Ammonitida — Ammonites
-================================
+========
+Plate 44
+========
 
-.. rubric:: Ernst Haeckel — Art Forms in Nature (1899–1904)
+.. rubric:: Tafel 44. Ammonitida — Ammonshörner
 
 .. picture:: 0231.g1.jpg
-   :alt: Plate 44. Ammonitida — Ammonites
-   :caption: Ernst Haeckel, Art Forms in Nature — Plate 44. Ammonitida — Ammonites (lithography by Adolf Giltsch).
+   :alt: Plate 44: Ammonitida — Ammonites
+   :caption: Ernst Haeckel, Art Forms in Nature — Plate 44: Ammonitida — Ammonites (lithography by Adolf Giltsch).
 
 *Phylum of the Mollusca (Weichtiere); — Class of the Cephalopoda (Kraken oder Tintenfische); — Family of the Ammonitida or Ammonoidea (Ammonshörner).*
 

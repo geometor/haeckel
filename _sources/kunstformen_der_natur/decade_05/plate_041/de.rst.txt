@@ -2,7 +2,8 @@
 :layout: book
 :type: de
 :language: de
-:title: Tafel 41. Acanthophracta — Wunderstrahlinge
+:title: Tafel 41
+:subtitle: Acanthophracta — Wunderstrahlinge
 :breadcrumb_title: Tafel 41
 :canonical_id: Tafel 41
 :original_id: Tafel 41
@@ -12,15 +13,15 @@
 
 .. _kunstformen_der_natur-decade_05-plate_041-de:
 
-===========================================
-Tafel 41. Acanthophracta — Wunderstrahlinge
-===========================================
+========
+Tafel 41
+========
 
-.. rubric:: Kunstformen der Natur (Leipzig und Wien, Bibliographisches Institut, 1899–1904)
+.. rubric:: Kunstformen der Natur (1899–1904)
 
 .. picture:: 0217.g1.jpg
-   :alt: Tafel 41. Acanthophracta — Wunderstrahlinge
-   :caption: Ernst Haeckel, Kunstformen der Natur — Tafel 41. Acanthophracta — Wunderstrahlinge (Lithographie: Adolf Giltsch).
+   :alt: Tafel 41: Acanthophracta — Wunderstrahlinge
+   :caption: Ernst Haeckel, Kunstformen der Natur — Tafel 41: Acanthophracta — Wunderstrahlinge (Lithographie: Adolf Giltsch).
 
 .. note::
 

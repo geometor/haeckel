@@ -2,7 +2,8 @@
 :layout: book
 :type: de
 :language: de
-:title: Tafel 19. Pennatulida — Federkorallen
+:title: Tafel 19
+:subtitle: Pennatulida — Federkorallen
 :breadcrumb_title: Tafel 19
 :canonical_id: Tafel 19
 :original_id: Tafel 19
@@ -12,15 +13,15 @@
 
 .. _kunstformen_der_natur-decade_02-plate_019-de:
 
-=====================================
-Tafel 19. Pennatulida — Federkorallen
-=====================================
+========
+Tafel 19
+========
 
-.. rubric:: Kunstformen der Natur (Leipzig und Wien, Bibliographisches Institut, 1899–1904)
+.. rubric:: Kunstformen der Natur (1899–1904)
 
 .. picture:: 0101.g1.jpg
-   :alt: Tafel 19. Pennatulida — Federkorallen
-   :caption: Ernst Haeckel, Kunstformen der Natur — Tafel 19. Pennatulida — Federkorallen (Lithographie: Adolf Giltsch).
+   :alt: Tafel 19: Pennatulida — Federkorallen
+   :caption: Ernst Haeckel, Kunstformen der Natur — Tafel 19: Pennatulida — Federkorallen (Lithographie: Adolf Giltsch).
 
 .. note::
 

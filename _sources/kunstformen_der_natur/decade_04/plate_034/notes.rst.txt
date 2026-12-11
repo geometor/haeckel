@@ -1,7 +1,7 @@
 :order: 4
 :layout: book
 :type: notes
-:title: Notes — Plate 34. Melethallia — Colonial Green Algae
+:title: Notes — Plate 34
 :breadcrumb_title: Notes
 :canonical_id: Tafel 34 (Notes)
 :folio: 0177
@@ -10,9 +10,9 @@
 
 .. _kunstformen_der_natur-decade_04-plate_034-notes:
 
-====================================================
-Notes — Plate 34. Melethallia — Colonial Green Algae
-====================================================
+================
+Notes — Plate 34
+================
 
 **Promorphology & Binary Concentric Packing**
 

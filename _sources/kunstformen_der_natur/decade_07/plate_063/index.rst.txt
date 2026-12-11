@@ -2,11 +2,12 @@
 :layout: book
 :type: en
 :language: en
-:title: Plate 63. Basimycetes — Basidiomycete Fungi
+:title: Plate 63
+:subtitle: Basimycetes — Basidiomycete Fungi
 :breadcrumb_title: Plate 63
 :canonical_id: Tafel 63
 :original_id: Tafel 63
-:excerpt: Plate 63 renders eleven architectural Basidiomycetes (Schwammpilze) — principally phalloid stinkhorns, clathracean lattice cages, and the earthstar Geaster — in dramatic silver-white monochrome against a dense black l...
+:excerpt: Eleven architectural basidiomycete fungi spanning Dictyophora's hexagonal veil, eight-armed Aseroë, and lattice-caged Clathrus.
 :folio: 0337
 :folios: 0337, 0338, 0339
 :tracks: English: index | German: de | Summary: summary | Notes: notes
@@ -15,15 +16,15 @@
 
 .. _kunstformen_der_natur-decade_07-plate_063:
 
-===========================================
-Plate 63. Basimycetes — Basidiomycete Fungi
-===========================================
+========
+Plate 63
+========
 
-.. rubric:: Ernst Haeckel — Art Forms in Nature (1899–1904)
+.. rubric:: Tafel 63. Basimycetes — Schwammpilze
 
 .. picture:: 0339.g1.jpg
-   :alt: Plate 63. Basimycetes — Basidiomycete Fungi
-   :caption: Ernst Haeckel, Art Forms in Nature — Plate 63. Basimycetes — Basidiomycete Fungi (lithography by Adolf Giltsch).
+   :alt: Plate 63: Basimycetes — Basidiomycete Fungi
+   :caption: Ernst Haeckel, Art Forms in Nature — Plate 63: Basimycetes — Basidiomycete Fungi (lithography by Adolf Giltsch).
 
 *Phylum of the Fungi (Pilze, Fungi or Mycetes); — Class of the Basidiomycetes (Schwammpilze, Basimycetes or Basidiomycetes); — Legion of the Hymenial Fungi (Autobasidii).*
 

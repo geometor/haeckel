@@ -1,7 +1,7 @@
 :order: 2
 :layout: book
 :type: notes
-:title: Notes — Plate 12. Thalamophora — Chambered Foraminifera (Miliolida)
+:title: Notes — Plate 12
 :breadcrumb_title: Notes
 :canonical_id: Tafel 12 (Notes)
 :folio: 0071
@@ -10,9 +10,9 @@
 
 .. _kunstformen_der_natur-decade_02-plate_012-notes:
 
-===================================================================
-Notes — Plate 12. Thalamophora — Chambered Foraminifera (Miliolida)
-===================================================================
+================
+Notes — Plate 12
+================
 
 **Promorphology & Morphogenetic Transitions in Coiling**
    Paired directly with Plate 2 (*Foraminifera / Perforata*), Plate 12 documents the imperforate porcelaneous chamber-builders (*Eforaminia / Miliolida*), which within Haeckel's :term:`Promorphologie (Grundformenlehre)` fall under *Anaxonia* (:math:`C_1`) due to sequential, chiral chamber accretion. Even so, the plate is curated as a systematic geometric progression of growth laws:

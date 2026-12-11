@@ -2,7 +2,8 @@
 :layout: book
 :type: de
 :language: de
-:title: Tafel 67. Chiroptera — Fledertiere
+:title: Tafel 67
+:subtitle: Chiroptera — Fledertiere
 :breadcrumb_title: Tafel 67
 :canonical_id: Tafel 67
 :original_id: Tafel 67
@@ -12,15 +13,15 @@
 
 .. _kunstformen_der_natur-decade_07-plate_067-de:
 
-==================================
-Tafel 67. Chiroptera — Fledertiere
-==================================
+========
+Tafel 67
+========
 
-.. rubric:: Kunstformen der Natur (Leipzig und Wien, Bibliographisches Institut, 1899–1904)
+.. rubric:: Kunstformen der Natur (1899–1904)
 
 .. picture:: 0355.g1.jpg
-   :alt: Tafel 67. Chiroptera — Fledertiere
-   :caption: Ernst Haeckel, Kunstformen der Natur — Tafel 67. Chiroptera — Fledertiere (Lithographie: Adolf Giltsch).
+   :alt: Tafel 67: Chiroptera — Fledertiere
+   :caption: Ernst Haeckel, Kunstformen der Natur — Tafel 67: Chiroptera — Fledertiere (Lithographie: Adolf Giltsch).
 
 .. note::
 

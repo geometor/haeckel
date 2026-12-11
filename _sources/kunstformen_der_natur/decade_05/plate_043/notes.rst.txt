@@ -1,7 +1,7 @@
 :order: 3
 :layout: book
 :type: notes
-:title: Notes — Plate 43. Nudibranchia — Nudibranch Sea Slugs
+:title: Notes — Plate 43
 :breadcrumb_title: Notes
 :canonical_id: Tafel 43 (Notes)
 :folio: 0223
@@ -10,9 +10,9 @@
 
 .. _kunstformen_der_natur-decade_05-plate_043-notes:
 
-=====================================================
-Notes — Plate 43. Nudibranchia — Nudibranch Sea Slugs
-=====================================================
+================
+Notes — Plate 43
+================
 
 **Secondary Bilateral Restoration (:math:`C_s`) & Branching Surface-Area Geometry**
    Unlike typical shelled gastropods whose visceral torsion and helicospiral coiling break left-right mirror symmetry to trivial :math:`C_1` (:term:`Anaxonia / Asymmetria <Promorphologie (Grundformenlehre)>`), nudibranchs undergo secondary detorsion and complete adult shell loss, restoring an external :term:`Eudipleura / Zygopleura (Zweiseitig-Symmetrische)` body plan (:math:`C_s`, order 2):

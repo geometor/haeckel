@@ -1,7 +1,7 @@
 :order: 9
 :layout: book
 :type: notes
-:title: Notes — Plate 9. Hexacoralla — Six-Rayed Star Corals
+:title: Notes — Plate 9
 :breadcrumb_title: Notes
 :canonical_id: Tafel 9 (Notes)
 :folio: 0051
@@ -10,9 +10,9 @@
 
 .. _kunstformen_der_natur-decade_01-plate_009-notes:
 
-====================================================
-Notes — Plate 9. Hexacoralla — Six-Rayed Star Corals
-====================================================
+===============
+Notes — Plate 9
+===============
 
 **Hexamerous Septal Hierarchies (D_6h / C_6v over Q(sqrt(3))) & Tessellation**
    Plate 9 is one of Haeckel's clearest geometric treatises on sixfold organic architecture, defined over the quadratic field :math:`\mathbb{Q}(\sqrt{3})` (:math:`60^\circ` septal increments, spread :math:`s = 3/4`):

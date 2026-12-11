@@ -2,7 +2,8 @@
 :layout: book
 :type: de
 :language: de
-:title: Tafel 43. Nudibranchia — Nacktkiemen-Schnecken
+:title: Tafel 43
+:subtitle: Nudibranchia — Nacktkiemen-Schnecken
 :breadcrumb_title: Tafel 43
 :canonical_id: Tafel 43
 :original_id: Tafel 43
@@ -12,15 +13,15 @@
 
 .. _kunstformen_der_natur-decade_05-plate_043-de:
 
-==============================================
-Tafel 43. Nudibranchia — Nacktkiemen-Schnecken
-==============================================
+========
+Tafel 43
+========
 
-.. rubric:: Kunstformen der Natur (Leipzig und Wien, Bibliographisches Institut, 1899–1904)
+.. rubric:: Kunstformen der Natur (1899–1904)
 
 .. picture:: 0225.g1.jpg
-   :alt: Tafel 43. Nudibranchia — Nacktkiemen-Schnecken
-   :caption: Ernst Haeckel, Kunstformen der Natur — Tafel 43. Nudibranchia — Nacktkiemen-Schnecken (Lithographie: Adolf Giltsch).
+   :alt: Tafel 43: Nudibranchia — Nacktkiemen-Schnecken
+   :caption: Ernst Haeckel, Kunstformen der Natur — Tafel 43: Nudibranchia — Nacktkiemen-Schnecken (Lithographie: Adolf Giltsch).
 
 .. note::
 

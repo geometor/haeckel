@@ -1,20 +1,21 @@
 :layout: book
 :type: part
+:canonical_id: Elfte Lieferung (Supplement-Heft, 1904)
 :order: 12
 :breadcrumb_title: Supplement (1904)
-:title: Supplement — General Explanations and Systematic Survey
+:title: Supplement
+:subtitle: General Explanations and Systematic Survey (1904)
 :tracks: English: index | Summary: summary
 :folios: 0539, 0541
 :folio: 0539
-:excerpt: The 51-page 1904 Elfte Lieferung (Supplement-Heft): Postscript, Natural Forms, Fundamental Forms (Promorphology), Systematic Class Surveys (Protista through Vertebrata), and all four systematic tables (including Table 2 on p. 49).
+:excerpt: General introduction, Promorphology, systematic class surveys from Protista to Vertebrata, and all four concluding tables (1904).
 :card_image: 0539.g1.jpg
 :media_style: plate
-:canonical_id: Elfte Lieferung (Supplement-Heft, 1904)
 
 .. _kunstformen_der_natur-supplement:
 
-Supplement — General Explanations and Systematic Survey
-=======================================================
+Supplement
+==========
 
 .. rubric:: *Elfte Lieferung (Supplement-Heft)* · Allgemeine Erläuterung und systematische Übersicht (1904)
 

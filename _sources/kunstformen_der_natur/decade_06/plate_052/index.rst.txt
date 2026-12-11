@@ -2,11 +2,12 @@
 :layout: book
 :type: en
 :language: en
-:title: Plate 52. Filicinae — True Ferns
+:title: Plate 52
+:subtitle: Filicinae — True Ferns
 :breadcrumb_title: Plate 52
 :canonical_id: Tafel 52
 :original_id: Tafel 52
-:excerpt: Plate 52 showcases three species of epiphytic staghorn ferns (Platycerium grande, P.
+:excerpt: Three epiphytic staghorn fern species demonstrating foliar division of labor across mantle, niche, and dichotomous antler fronds.
 :folio: 0273
 :folios: 0273, 0274, 0275, 0277
 :tracks: English: index | German: de | Summary: summary | Notes: notes
@@ -15,15 +16,15 @@
 
 .. _kunstformen_der_natur-decade_06-plate_052:
 
-================================
-Plate 52. Filicinae — True Ferns
-================================
+========
+Plate 52
+========
 
-.. rubric:: Ernst Haeckel — Art Forms in Nature (1899–1904)
+.. rubric:: Tafel 52. Filicinae — Laubfarne
 
 .. picture:: 0277.g1.jpg
-   :alt: Plate 52. Filicinae — True Ferns
-   :caption: Ernst Haeckel, Art Forms in Nature — Plate 52. Filicinae — True Ferns (lithography by Adolf Giltsch).
+   :alt: Plate 52: Filicinae — True Ferns
+   :caption: Ernst Haeckel, Art Forms in Nature — Plate 52: Filicinae — True Ferns (lithography by Adolf Giltsch).
 
 *Phylum of the Prothallial Plants (Diaphyta or Archegoniata); — Superclass of the Fern Plants (Pteridophyta); — Class of the True Ferns (Filicinae); — Family of the Polypody Ferns (Polypodiaceae).*
 

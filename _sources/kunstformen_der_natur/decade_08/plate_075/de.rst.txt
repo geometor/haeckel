@@ -2,7 +2,8 @@
 :layout: book
 :type: de
 :language: de
-:title: Tafel 75. Platodes — Plattentiere
+:title: Tafel 75
+:subtitle: Platodes — Plattentiere
 :breadcrumb_title: Tafel 75
 :canonical_id: Tafel 75
 :original_id: Tafel 75
@@ -12,15 +13,15 @@
 
 .. _kunstformen_der_natur-decade_08-plate_075-de:
 
-=================================
-Tafel 75. Platodes — Plattentiere
-=================================
+========
+Tafel 75
+========
 
-.. rubric:: Kunstformen der Natur (Leipzig und Wien, Bibliographisches Institut, 1899–1904)
+.. rubric:: Kunstformen der Natur (1899–1904)
 
 .. picture:: 0401.g1.jpg
-   :alt: Tafel 75. Platodes — Plattentiere
-   :caption: Ernst Haeckel, Kunstformen der Natur — Tafel 75. Platodes — Plattentiere (Lithographie: Adolf Giltsch).
+   :alt: Tafel 75: Platodes — Plattentiere
+   :caption: Ernst Haeckel, Kunstformen der Natur — Tafel 75: Platodes — Plattentiere (Lithographie: Adolf Giltsch).
 
 .. note::
 

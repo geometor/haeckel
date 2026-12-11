@@ -2,7 +2,8 @@
 :layout: book
 :type: de
 :language: de
-:title: Nachwort, Inhalt und Größenverhältnisse
+:title: Nachwort & Maßstab
+:subtitle: Inhalt und fünf Größenklassen
 :breadcrumb_title: Nachwort
 :canonical_id: supplement-nachwort
 :original_id: supplement-nachwort
@@ -12,11 +13,11 @@
 
 .. _kunstformen_der_natur-supplement-nachwort-de:
 
-=======================================
-Nachwort, Inhalt und Größenverhältnisse
-=======================================
+==================
+Nachwort & Maßstab
+==================
 
-.. rubric:: Kunstformen der Natur (Leipzig und Wien, Bibliographisches Institut, 1899–1904)
+.. rubric:: Elfte Lieferung (Supplement-Heft, 1904)
 
 .. note::
 

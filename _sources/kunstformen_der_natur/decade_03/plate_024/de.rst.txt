@@ -2,7 +2,8 @@
 :layout: book
 :type: de
 :language: de
-:title: Tafel 24. Desmidiea — Zierdinge
+:title: Tafel 24
+:subtitle: Desmidiea — Zierdinge
 :breadcrumb_title: Tafel 24
 :canonical_id: Tafel 24
 :original_id: Tafel 24
@@ -12,15 +13,15 @@
 
 .. _kunstformen_der_natur-decade_03-plate_024-de:
 
-===============================
-Tafel 24. Desmidiea — Zierdinge
-===============================
+========
+Tafel 24
+========
 
-.. rubric:: Kunstformen der Natur (Leipzig und Wien, Bibliographisches Institut, 1899–1904)
+.. rubric:: Kunstformen der Natur (1899–1904)
 
 .. picture:: 0127.g1.jpg
-   :alt: Tafel 24. Desmidiea — Zierdinge
-   :caption: Ernst Haeckel, Kunstformen der Natur — Tafel 24. Desmidiea — Zierdinge (Lithographie: Adolf Giltsch).
+   :alt: Tafel 24: Desmidiea — Zierdinge
+   :caption: Ernst Haeckel, Kunstformen der Natur — Tafel 24: Desmidiea — Zierdinge (Lithographie: Adolf Giltsch).
 
 .. note::
 

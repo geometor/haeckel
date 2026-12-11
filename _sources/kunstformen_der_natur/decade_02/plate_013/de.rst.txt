@@ -2,7 +2,8 @@
 :layout: book
 :type: de
 :language: de
-:title: Tafel 13. Flagellata — Geißlinge
+:title: Tafel 13
+:subtitle: Flagellata — Geißlinge
 :breadcrumb_title: Tafel 13
 :canonical_id: Tafel 13
 :original_id: Tafel 13
@@ -12,15 +13,15 @@
 
 .. _kunstformen_der_natur-decade_02-plate_013-de:
 
-================================
-Tafel 13. Flagellata — Geißlinge
-================================
+========
+Tafel 13
+========
 
-.. rubric:: Kunstformen der Natur (Leipzig und Wien, Bibliographisches Institut, 1899–1904)
+.. rubric:: Kunstformen der Natur (1899–1904)
 
 .. picture:: 0077.g1.jpg
-   :alt: Tafel 13. Flagellata — Geißlinge
-   :caption: Ernst Haeckel, Kunstformen der Natur — Tafel 13. Flagellata — Geißlinge (Lithographie: Adolf Giltsch).
+   :alt: Tafel 13: Flagellata — Geißlinge
+   :caption: Ernst Haeckel, Kunstformen der Natur — Tafel 13: Flagellata — Geißlinge (Lithographie: Adolf Giltsch).
 
 .. note::
 

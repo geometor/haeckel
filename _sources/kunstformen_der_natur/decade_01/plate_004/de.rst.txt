@@ -2,7 +2,8 @@
 :layout: book
 :type: de
 :language: de
-:title: Tafel 4. Diatomea — Schachtellinge
+:title: Tafel 4
+:subtitle: Diatomea — Schachtellinge
 :breadcrumb_title: Tafel 4
 :canonical_id: Tafel 4
 :original_id: Tafel 4
@@ -12,15 +13,15 @@
 
 .. _kunstformen_der_natur-decade_01-plate_004-de:
 
-==================================
-Tafel 4. Diatomea — Schachtellinge
-==================================
+=======
+Tafel 4
+=======
 
-.. rubric:: Kunstformen der Natur (Leipzig und Wien, Bibliographisches Institut, 1899–1904)
+.. rubric:: Kunstformen der Natur (1899–1904)
 
 .. picture:: 0031.g1.jpg
-   :alt: Tafel 4. Diatomea — Schachtellinge
-   :caption: Ernst Haeckel, Kunstformen der Natur — Tafel 4. Diatomea — Schachtellinge (Lithographie: Adolf Giltsch).
+   :alt: Tafel 4: Diatomea — Schachtellinge
+   :caption: Ernst Haeckel, Kunstformen der Natur — Tafel 4: Diatomea — Schachtellinge (Lithographie: Adolf Giltsch).
 
 .. note::
 

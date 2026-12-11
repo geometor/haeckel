@@ -1,7 +1,7 @@
 :order: 5
 :layout: book
 :type: notes
-:title: Notes — Plate 95. Amphoridea — Urn-Stars
+:title: Notes — Plate 95
 :breadcrumb_title: Notes
 :canonical_id: Tafel 95 (Notes)
 :folio: 0509
@@ -10,9 +10,9 @@
 
 .. _kunstformen_der_natur-decade_10-plate_095-notes:
 
-========================================
-Notes — Plate 95. Amphoridea — Urn-Stars
-========================================
+================
+Notes — Plate 95
+================
 
 Promorphological & Geometric Analysis
 -------------------------------------

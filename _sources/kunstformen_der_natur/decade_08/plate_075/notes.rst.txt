@@ -1,7 +1,7 @@
 :order: 5
 :layout: book
 :type: notes
-:title: Notes — Plate 75. Platodes — Flatworms
+:title: Notes — Plate 75
 :breadcrumb_title: Notes
 :canonical_id: Tafel 75 (Notes)
 :folio: 0397
@@ -10,9 +10,9 @@
 
 .. _kunstformen_der_natur-decade_08-plate_075-notes:
 
-======================================
-Notes — Plate 75. Platodes — Flatworms
-======================================
+================
+Notes — Plate 75
+================
 
 **Symmetry Multiplication, Chiasmatic Fusion & Tetraradial Scoleces**
    Plate 75 reveals a striking morphological inversion: whereas free-living echinoderms and orchids break radial symmetry down into bilaterality, parasitic *Platyhelminthes* repeatedly evolve **secondary radial and paired symmetries** on their holdfast organs inside an ancestrally bilateral (:math:`C_s`, :term:`Eudipleura / Zygopleura (Zweiseitig-Symmetrische)`) body plan:

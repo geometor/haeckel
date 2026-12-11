@@ -2,11 +2,12 @@
 :layout: book
 :type: en
 :language: en
-:title: Plate 18. Discomedusae — Disc Medusae (Cannostomae)
+:title: Plate 18
+:subtitle: Discomedusae — Disc Medusae (Cannostomae)
 :breadcrumb_title: Plate 18
 :canonical_id: Tafel 18
 :original_id: Tafel 18
-:excerpt: Plate 18 illustrates six coronate disc-medusae (Discomedusae, suborder Cannostomae / Scheibenquallen) in crystalline glacier-blue and pearl-grey lithography by Adolf Giltsch, anchored by the subumbrellar rosette of Li...
+:excerpt: Six coronate disc-medusae anchored by Linantha and Palephyra, articulating four perradial, four interradial, and eight adradial axes.
 :folio: 0095
 :folios: 0095, 0096, 0097
 :tracks: English: index | German: de | Summary: summary | Notes: notes
@@ -15,19 +16,15 @@
 
 .. _kunstformen_der_natur-decade_02-plate_018:
 
-===================================================
-Plate 18. Discomedusae — Disc Medusae (Cannostomae)
-===================================================
+========
+Plate 18
+========
 
-.. rubric:: Ernst Haeckel — Art Forms in Nature (1899–1904)
+.. rubric:: Tafel 18. Discomedusae — Scheibenquallen
 
 .. picture:: 0097.g1.jpg
-   :alt: Plate 18. Discomedusae — Disc Medusae (Cannostomae)
-   :caption: Ernst Haeckel, Art Forms in Nature — Plate 18. Discomedusae — Disc Medusae (Cannostomae) (lithography by Adolf Giltsch).
-
-.. note::
-
-   Verbatim German archival transcription of text folios ``0095`` and ``0096`` (``0095.png``, ``0096.png``) is deferred (``transcription_blocked: true``); consult the preserved BHL archival scans and paleographic notes ``0095.notes.rst`` and ``0096.notes.rst`` directly. The complete English translation below is rendered directly from the archival scans ``0095.png`` and ``0096.png``.
+   :alt: Plate 18: Discomedusae — Disc Medusae (Cannostomae)
+   :caption: Ernst Haeckel, Art Forms in Nature — Plate 18: Discomedusae — Disc Medusae (Cannostomae) (lithography by Adolf Giltsch).
 
 *Phylum of the Cnidaria (Nesseltiere); — Class of the Acraspedae (Lappenquallen); — Order of the Discomedusae (Scheibenquallen); — Suborder of the Cannostomae (Rohrmündige).*
 

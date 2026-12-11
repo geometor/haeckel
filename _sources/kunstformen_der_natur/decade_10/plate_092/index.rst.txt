@@ -2,11 +2,12 @@
 :layout: book
 :type: en
 :language: en
-:title: Plate 92. Filicinae — Leaf Ferns
+:title: Plate 92
+:subtitle: Filicinae — Leaf Ferns
 :breadcrumb_title: Plate 92
 :canonical_id: Tafel 92
 :original_id: Tafel 92
-:excerpt: Plate 92 portrays a Javanese montane fern grove drawn from nature by Ernst Haeckel on 4 January 1901 at the Tjiburrum waterfalls beneath Mount Pangerango, translated by Adolf Giltsch into a painterly chromolithograph...
+:excerpt: Javanese montane fern grove painted from life, pairing Fibonacci-spiral tree-fern crowns and croziers with bilateral frond venation.
 :folio: 0495
 :folios: 0495, 0496, 0497
 :tracks: English: index | German: de | Summary: summary | Notes: notes
@@ -15,15 +16,15 @@
 
 .. _kunstformen_der_natur-decade_10-plate_092:
 
-================================
-Plate 92. Filicinae — Leaf Ferns
-================================
+========
+Plate 92
+========
 
-.. rubric:: Ernst Haeckel — Art Forms in Nature (1899–1904)
+.. rubric:: Tafel 92. Filicinae — Laubfarne
 
 .. picture:: 0497.g1.jpg
-   :alt: Plate 92. Filicinae — Leaf Ferns
-   :caption: Ernst Haeckel, Art Forms in Nature — Plate 92. Filicinae — Leaf Ferns (lithography by Adolf Giltsch).
+   :alt: Plate 92: Filicinae — Leaf Ferns
+   :caption: Ernst Haeckel, Art Forms in Nature — Plate 92: Filicinae — Leaf Ferns (lithography by Adolf Giltsch).
 
 *Phylum of the Prothallial Plants (Diaphyta or Archegoniata); — Superclass of the Fern Plants (Pteridophyta); — Class of the Leaf-Ferns (Filicinae).*
 

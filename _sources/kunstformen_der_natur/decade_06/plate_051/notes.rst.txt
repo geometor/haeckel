@@ -1,7 +1,7 @@
 :order: 1
 :layout: book
 :type: notes
-:title: Notes — Plate 51. Polycyttaria — Colonial Radiolarians
+:title: Notes — Plate 51
 :breadcrumb_title: Notes
 :canonical_id: Tafel 51 (Notes)
 :folio: 0269
@@ -10,9 +10,9 @@
 
 .. _kunstformen_der_natur-decade_06-plate_051-notes:
 
-======================================================
-Notes — Plate 51. Polycyttaria — Colonial Radiolarians
-======================================================
+================
+Notes — Plate 51
+================
 
 **Colonial Radiolarian Geometry & Symmetries**
    Plate 51 marks the sixth consecutive opening Radiolaria plate in Haeckel's decadal rhythm (joining Tafeln 1, 11, 21, 31, and 41), shifting from solitary *Eremobia* to social *Coenobia* (*Polycyttaria*). Across its twelve figures, the plate spans three distinct geometric levels:

@@ -1,7 +1,7 @@
 :order: 7
 :layout: book
 :type: notes
-:title: Notes — Plate 27. Ctenophorae — Comb Jellies
+:title: Notes — Plate 27
 :breadcrumb_title: Notes
 :canonical_id: Tafel 27 (Notes)
 :folio: 0137
@@ -10,9 +10,9 @@
 
 .. _kunstformen_der_natur-decade_03-plate_027-notes:
 
-============================================
-Notes — Plate 27. Ctenophorae — Comb Jellies
-============================================
+================
+Notes — Plate 27
+================
 
 Promorphology & Biradial Symmetry (*Amphithecta*)
 -------------------------------------------------

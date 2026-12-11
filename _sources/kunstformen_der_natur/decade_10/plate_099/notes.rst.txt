@@ -1,7 +1,7 @@
 :order: 9
 :layout: book
 :type: notes
-:title: Notes — Plate 99. Trochilidae — Hummingbirds
+:title: Notes — Plate 99
 :breadcrumb_title: Notes
 :canonical_id: Tafel 99 (Notes)
 :folio: 0529
@@ -10,9 +10,9 @@
 
 .. _kunstformen_der_natur-decade_10-plate_099-notes:
 
-============================================
-Notes — Plate 99. Trochilidae — Hummingbirds
-============================================
+================
+Notes — Plate 99
+================
 
 Promorphological & Geometric Analysis
 -------------------------------------

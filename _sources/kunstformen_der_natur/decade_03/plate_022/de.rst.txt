@@ -2,7 +2,8 @@
 :layout: book
 :type: de
 :language: de
-:title: Tafel 22. Spyroidea — Nüßchenstrahlinge
+:title: Tafel 22
+:subtitle: Spyroidea — Nüßchenstrahlinge
 :breadcrumb_title: Tafel 22
 :canonical_id: Tafel 22
 :original_id: Tafel 22
@@ -12,15 +13,15 @@
 
 .. _kunstformen_der_natur-decade_03-plate_022-de:
 
-=======================================
-Tafel 22. Spyroidea — Nüßchenstrahlinge
-=======================================
+========
+Tafel 22
+========
 
-.. rubric:: Kunstformen der Natur (Leipzig und Wien, Bibliographisches Institut, 1899–1904)
+.. rubric:: Kunstformen der Natur (1899–1904)
 
 .. picture:: 0119.g1.jpg
-   :alt: Tafel 22. Spyroidea — Nüßchenstrahlinge
-   :caption: Ernst Haeckel, Kunstformen der Natur — Tafel 22. Spyroidea — Nüßchenstrahlinge (Lithographie: Adolf Giltsch).
+   :alt: Tafel 22: Spyroidea — Nüßchenstrahlinge
+   :caption: Ernst Haeckel, Kunstformen der Natur — Tafel 22: Spyroidea — Nüßchenstrahlinge (Lithographie: Adolf Giltsch).
 
 .. note::
 

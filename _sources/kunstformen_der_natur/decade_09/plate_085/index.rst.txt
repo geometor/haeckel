@@ -2,11 +2,12 @@
 :layout: book
 :type: en
 :language: en
-:title: Plate 85. Ascidiae — Sea-Squirts
+:title: Plate 85
+:subtitle: Ascidiae — Sea-Squirts
 :breadcrumb_title: Plate 85
 :canonical_id: Tafel 85
 :original_id: Tafel 85
-:excerpt: Plate 85 pairs solitary sea-squirts (Monascidiae, Figs.
+:excerpt: Fourteen solitary and colonial sea-squirts showing cyclic radial rosettes emerging from bilateral chordate zooids around Cynthia.
 :folio: 0453
 :folios: 0453, 0454, 0455, 0457
 :tracks: English: index | German: de | Summary: summary | Notes: notes
@@ -15,15 +16,15 @@
 
 .. _kunstformen_der_natur-decade_09-plate_085:
 
-================================
-Plate 85. Ascidiae — Sea-Squirts
-================================
+========
+Plate 85
+========
 
-.. rubric:: Ernst Haeckel — Art Forms in Nature (1899–1904)
+.. rubric:: Tafel 85. Ascidiae — Seescheiden
 
 .. picture:: 0457.g1.jpg
-   :alt: Plate 85. Ascidiae — Sea-Squirts
-   :caption: Ernst Haeckel, Art Forms in Nature — Plate 85. Ascidiae — Sea-Squirts (lithography by Adolf Giltsch).
+   :alt: Plate 85: Ascidiae — Sea-Squirts
+   :caption: Ernst Haeckel, Art Forms in Nature — Plate 85: Ascidiae — Sea-Squirts (lithography by Adolf Giltsch).
 
 *Phylum of the Tunicates (Tunicata); — Class of the Sea-Squirts (Ascidiae).*
 

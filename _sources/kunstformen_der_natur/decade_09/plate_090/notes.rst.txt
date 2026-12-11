@@ -1,7 +1,7 @@
 :order: 10
 :layout: book
 :type: notes
-:title: Notes — Plate 90. Cystoidea — Cystoids
+:title: Notes — Plate 90
 :breadcrumb_title: Notes
 :canonical_id: Tafel 90 (Notes)
 :folio: 0477
@@ -10,9 +10,9 @@
 
 .. _kunstformen_der_natur-decade_09-plate_090-notes:
 
-======================================
-Notes — Plate 90. Cystoidea — Cystoids
-======================================
+================
+Notes — Plate 90
+================
 
 **Paleozoic *Stauraxonia* Symmetry Spectrum (:math:`C_{5v}` Pentamerism, :math:`C_5` Chiral Vortices & Polyhedral Thecae)**
    Plate 90 provides a fossil evolutionary laboratory for Haeckel's echinoderm :term:`Stauraxonia (Kreuzachsige Grundformen)` geometry, showing that early Paleozoic cystoids experimented with nearly every low-order cyclic symmetry before pentamerism (:math:`C_{5v}`) became fixed across modern echinoderms:

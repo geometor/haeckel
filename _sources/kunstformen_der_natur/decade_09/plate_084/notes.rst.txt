@@ -1,7 +1,7 @@
 :order: 4
 :layout: book
 :type: notes
-:title: Notes — Plate 84. Diatomea — Diatoms
+:title: Notes — Plate 84
 :breadcrumb_title: Notes
 :canonical_id: Tafel 84 (Notes)
 :folio: 0447
@@ -10,9 +10,9 @@
 
 .. _kunstformen_der_natur-decade_09-plate_084-notes:
 
-====================================
-Notes — Plate 84. Diatomea — Diatoms
-====================================
+================
+Notes — Plate 84
+================
 
 **Polygonal *Stauraxonia* (:math:`D_{3h}` / :math:`D_{4h}` / :math:`D_{6h}` / :math:`D_{8h}`) & Biradial *Amphithecta* (:math:`D_{2h}`)**
    Plate 84 is a miniature stereometric atlas of two-dimensional crystallographic point groups realized in biogenic opaline silica, pairing homopolar radial centric valves with biradial pennate valves:

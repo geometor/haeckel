@@ -2,11 +2,12 @@
 :layout: book
 :type: en
 :language: en
-:title: Plate 56. Copepoda — Copepods
+:title: Plate 56
+:subtitle: Copepoda — Copepods
 :breadcrumb_title: Plate 56
 :canonical_id: Tafel 56
 :original_id: Tafel 56
-:excerpt: Plate 56 celebrates eight microscopic pelagic Copepoda (Ruderkrebse) drawn at high magnification by Adolf Giltsch in vermilion-orange, translucent grey, and iridescent blue-green washes on cream paper without a tissue...
+:excerpt: Eight pelagic copepods framed around Calanus pavo's plumose fans, displaying the conserved fifteen-metamere bilateral crustacean plan.
 :folio: 0295
 :folios: 0295, 0296, 0297
 :tracks: English: index | German: de | Summary: summary | Notes: notes
@@ -15,15 +16,15 @@
 
 .. _kunstformen_der_natur-decade_06-plate_056:
 
-=============================
-Plate 56. Copepoda — Copepods
-=============================
+========
+Plate 56
+========
 
-.. rubric:: Ernst Haeckel — Art Forms in Nature (1899–1904)
+.. rubric:: Tafel 56. Copepoda — Ruderkrebse
 
 .. picture:: 0297.g1.jpg
-   :alt: Plate 56. Copepoda — Copepods
-   :caption: Ernst Haeckel, Art Forms in Nature — Plate 56. Copepoda — Copepods (lithography by Adolf Giltsch).
+   :alt: Plate 56: Copepoda — Copepods
+   :caption: Ernst Haeckel, Art Forms in Nature — Plate 56: Copepoda — Copepods (lithography by Adolf Giltsch).
 
 *Phylum of the Articulata (Gliedertiere); — Superclass of the Crustaceans (Crustacea); — Class of the Higher Crustaceans (Caridonia); — Order of the Oar-Crabs (Copepoda).*
 

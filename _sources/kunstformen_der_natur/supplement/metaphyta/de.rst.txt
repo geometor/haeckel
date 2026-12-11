@@ -2,7 +2,8 @@
 :layout: book
 :type: de
 :language: de
-:title: III.B. Die Kunstformen der Gewebpflanzen (Metaphyta)
+:title: III.B. Metaphyta (Gewebpflanzen)
+:subtitle: Die Kunstformen der vielzelligen Pflanzen
 :breadcrumb_title: III.B. Metaphyta
 :canonical_id: supplement-metaphyta
 :original_id: supplement-metaphyta
@@ -12,11 +13,11 @@
 
 .. _kunstformen_der_natur-supplement-metaphyta-de:
 
-====================================================
-III.B. Die Kunstformen der Gewebpflanzen (Metaphyta)
-====================================================
+================================
+III.B. Metaphyta (Gewebpflanzen)
+================================
 
-.. rubric:: Kunstformen der Natur (Leipzig und Wien, Bibliographisches Institut, 1899–1904)
+.. rubric:: Supplement-Heft · Dritter Abschnitt B (1904)
 
 .. note::
 

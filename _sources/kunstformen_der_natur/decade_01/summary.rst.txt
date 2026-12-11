@@ -1,7 +1,7 @@
 :layout: book
 :type: summary
-:title: Summary — First Decade (Tafeln 1–10)
-:canonical_id: First Decade (Tafeln 1–10) (Summary)
+:title: Summary — First Decade
+:canonical_id: First Decade (Summary)
 :breadcrumb_title: Summary
 :folio: 0009
 :folios: 0009
@@ -9,9 +9,9 @@
 
 .. _kunstformen_der_natur-decade_01-summary:
 
-====================================
-Summary — First Decade (Tafeln 1–10)
-====================================
+======================
+Summary — First Decade
+======================
 
 *Erste Lieferung* (1899) comprises Tafeln 1–10 of Ernst Haeckel's *Kunstformen der Natur*, lithographed in Jena by Adolf Giltsch.
 

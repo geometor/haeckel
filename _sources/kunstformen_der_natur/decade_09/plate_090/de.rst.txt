@@ -2,7 +2,8 @@
 :layout: book
 :type: de
 :language: de
-:title: Tafel 90. Cystoidea — Beutelsterne
+:title: Tafel 90
+:subtitle: Cystoidea — Beutelsterne
 :breadcrumb_title: Tafel 90
 :canonical_id: Tafel 90
 :original_id: Tafel 90
@@ -12,15 +13,15 @@
 
 .. _kunstformen_der_natur-decade_09-plate_090-de:
 
-==================================
-Tafel 90. Cystoidea — Beutelsterne
-==================================
+========
+Tafel 90
+========
 
-.. rubric:: Kunstformen der Natur (Leipzig und Wien, Bibliographisches Institut, 1899–1904)
+.. rubric:: Kunstformen der Natur (1899–1904)
 
 .. picture:: 0481.g1.jpg
-   :alt: Tafel 90. Cystoidea — Beutelsterne
-   :caption: Ernst Haeckel, Kunstformen der Natur — Tafel 90. Cystoidea — Beutelsterne (Lithographie: Adolf Giltsch).
+   :alt: Tafel 90: Cystoidea — Beutelsterne
+   :caption: Ernst Haeckel, Kunstformen der Natur — Tafel 90: Cystoidea — Beutelsterne (Lithographie: Adolf Giltsch).
 
 .. note::
 

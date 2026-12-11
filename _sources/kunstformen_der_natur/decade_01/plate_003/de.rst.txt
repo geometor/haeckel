@@ -2,7 +2,8 @@
 :layout: book
 :type: de
 :language: de
-:title: Tafel 3. Ciliata — Wimperlinge
+:title: Tafel 3
+:subtitle: Ciliata — Wimperlinge
 :breadcrumb_title: Tafel 3
 :canonical_id: Tafel 3
 :original_id: Tafel 3
@@ -12,15 +13,15 @@
 
 .. _kunstformen_der_natur-decade_01-plate_003-de:
 
-==============================
-Tafel 3. Ciliata — Wimperlinge
-==============================
+=======
+Tafel 3
+=======
 
-.. rubric:: Kunstformen der Natur (Leipzig und Wien, Bibliographisches Institut, 1899–1904)
+.. rubric:: Kunstformen der Natur (1899–1904)
 
 .. picture:: 0027.g1.jpg
-   :alt: Tafel 3. Ciliata — Wimperlinge
-   :caption: Ernst Haeckel, Kunstformen der Natur — Tafel 3. Ciliata — Wimperlinge (Lithographie: Adolf Giltsch).
+   :alt: Tafel 3: Ciliata — Wimperlinge
+   :caption: Ernst Haeckel, Kunstformen der Natur — Tafel 3: Ciliata — Wimperlinge (Lithographie: Adolf Giltsch).
 
 .. note::
 

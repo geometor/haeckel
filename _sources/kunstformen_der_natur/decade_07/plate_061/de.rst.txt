@@ -2,7 +2,8 @@
 :layout: book
 :type: de
 :language: de
-:title: Tafel 61. Phaeodaria — Rohrstrahlinge
+:title: Tafel 61
+:subtitle: Phaeodaria — Rohrstrahlinge
 :breadcrumb_title: Tafel 61
 :canonical_id: Tafel 61
 :original_id: Tafel 61
@@ -12,15 +13,15 @@
 
 .. _kunstformen_der_natur-decade_07-plate_061-de:
 
-=====================================
-Tafel 61. Phaeodaria — Rohrstrahlinge
-=====================================
+========
+Tafel 61
+========
 
-.. rubric:: Kunstformen der Natur (Leipzig und Wien, Bibliographisches Institut, 1899–1904)
+.. rubric:: Kunstformen der Natur (1899–1904)
 
 .. picture:: 0331.g1.jpg
-   :alt: Tafel 61. Phaeodaria — Rohrstrahlinge
-   :caption: Ernst Haeckel, Kunstformen der Natur — Tafel 61. Phaeodaria — Rohrstrahlinge (Lithographie: Adolf Giltsch).
+   :alt: Tafel 61: Phaeodaria — Rohrstrahlinge
+   :caption: Ernst Haeckel, Kunstformen der Natur — Tafel 61: Phaeodaria — Rohrstrahlinge (Lithographie: Adolf Giltsch).
 
 .. note::
 

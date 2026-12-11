@@ -1,7 +1,7 @@
 :order: 6
 :layout: book
 :type: notes
-:title: Notes — Plate 46. Anthomedusae — Flower Medusae
+:title: Notes — Plate 46
 :breadcrumb_title: Notes
 :canonical_id: Tafel 46 (Notes)
 :folio: 0237
@@ -10,9 +10,9 @@
 
 .. _kunstformen_der_natur-decade_05-plate_046-notes:
 
-===============================================
-Notes — Plate 46. Anthomedusae — Flower Medusae
-===============================================
+================
+Notes — Plate 46
+================
 
 **Tetramerous Ground-Plan (:math:`C_{4v}`) & Subgroup Transitions (:math:`C_{8v}`, :math:`C_{2v}`)**
    Plate 46 offers a remarkably transparent visual diagram of nested dihedral/pyramidal subgroups within Haeckel's :term:`Stauraxonia (Kreuzachsige Grundformen)`:

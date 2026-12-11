@@ -2,11 +2,12 @@
 :layout: book
 :type: en
 :language: en
-:title: Plate 72. Muscinae — True Mosses
+:title: Plate 72
+:subtitle: Muscinae — True Mosses
 :breadcrumb_title: Plate 72
 :canonical_id: Tafel 72
 :original_id: Tafel 72
-:excerpt: Plate 72 composes sixteen European bryophytes (Muscinae, true mosses) into a single low-magnification woodland diorama chromolithographed by Adolf Giltsch, accompanied by a named tissue Deckblatt (Zur Tafel N).
+:excerpt: Sixteen European true mosses in a woodland diorama uniting spiral leaf rosettes, axisymmetric urns, and four-valved Andreaea capsules.
 :folio: 0381
 :folios: 0381, 0382, 0383, 0385
 :tracks: English: index | German: de | Summary: summary | Notes: notes
@@ -15,19 +16,15 @@
 
 .. _kunstformen_der_natur-decade_08-plate_072:
 
-================================
-Plate 72. Muscinae — True Mosses
-================================
+========
+Plate 72
+========
 
-.. rubric:: Ernst Haeckel — Art Forms in Nature (1899–1904)
+.. rubric:: Tafel 72. Muscinae — Laubmoose
 
 .. picture:: 0385.g1.jpg
-   :alt: Plate 72. Muscinae — True Mosses
-   :caption: Ernst Haeckel, Art Forms in Nature — Plate 72. Muscinae — True Mosses (lithography by Adolf Giltsch).
-
-.. note::
-
-   Archival verbatim German transcription of the descriptive text leaves (folios ``0381.png`` and ``0382.png``) is deferred (``transcription_blocked: true``). Consult the preserved BHL archival scans and paleographic notes ``0381.notes.rst`` and ``0382.notes.rst`` alongside the faithful English translation below.
+   :alt: Plate 72: Muscinae — True Mosses
+   :caption: Ernst Haeckel, Art Forms in Nature — Plate 72: Muscinae — True Mosses (lithography by Adolf Giltsch).
 
 *Phylum of the Prothallophyte Plants (Diaphyta or Archegoniata); — Superclass of the Bryophytes or Moss-Plants (Bryophyta); — Class of the True Mosses (Muscinae).*
 

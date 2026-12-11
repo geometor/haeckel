@@ -1,7 +1,7 @@
 :order: 2
 :layout: book
 :type: notes
-:title: Notes — Plate 32. Rotatoria — Wheel Animalcules
+:title: Notes — Plate 32
 :breadcrumb_title: Notes
 :canonical_id: Tafel 32 (Notes)
 :folio: 0167
@@ -10,9 +10,9 @@
 
 .. _kunstformen_der_natur-decade_04-plate_032-notes:
 
-===============================================
-Notes — Plate 32. Rotatoria — Wheel Animalcules
-===============================================
+================
+Notes — Plate 32
+================
 
 **Promorphology & Morphological Contrasts**
 

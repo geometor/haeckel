@@ -2,7 +2,8 @@
 :layout: book
 :type: de
 :language: de
-:title: Tafel 56. Copepoda — Ruderkrebse
+:title: Tafel 56
+:subtitle: Copepoda — Ruderkrebse
 :breadcrumb_title: Tafel 56
 :canonical_id: Tafel 56
 :original_id: Tafel 56
@@ -12,15 +13,15 @@
 
 .. _kunstformen_der_natur-decade_06-plate_056-de:
 
-================================
-Tafel 56. Copepoda — Ruderkrebse
-================================
+========
+Tafel 56
+========
 
-.. rubric:: Kunstformen der Natur (Leipzig und Wien, Bibliographisches Institut, 1899–1904)
+.. rubric:: Kunstformen der Natur (1899–1904)
 
 .. picture:: 0297.g1.jpg
-   :alt: Tafel 56. Copepoda — Ruderkrebse
-   :caption: Ernst Haeckel, Kunstformen der Natur — Tafel 56. Copepoda — Ruderkrebse (Lithographie: Adolf Giltsch).
+   :alt: Tafel 56: Copepoda — Ruderkrebse
+   :caption: Ernst Haeckel, Kunstformen der Natur — Tafel 56: Copepoda — Ruderkrebse (Lithographie: Adolf Giltsch).
 
 .. note::
 

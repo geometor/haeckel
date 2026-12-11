@@ -16,7 +16,7 @@
 :folio: 0009
 :kicker: Jena · 1899–1904 · 10 Decades · 100 Color Plates · Supplement-Heft
 :description: Complete Digital Scriptorium Book Codex of Ernst Haeckel's Kunstformen der Natur (1899–1904) and 1904 Supplement-Heft (including Table 2, Promorphologisches System), digitized from the Smithsonian Libraries / BHL witness.
-:excerpt: Ernst Haeckel's complete 100-plate morphological atlas and 1904 Promorphology Supplement, uniting Adolf Giltsch's true-color chromolithographs with exact symbolic Schoenflies and polyhedral geometry.
+:excerpt: Complete 100-plate morphological atlas and 1904 Promorphology Supplement uniting Giltsch's chromolithographs with exact Schoenflies geometry.
 :card_image: kunstformen_der_natur/0009.g1.jpg
 :media_style: plate
 :featured: 1

@@ -2,7 +2,8 @@
 :layout: book
 :type: de
 :language: de
-:title: Tafel 98. Discomedusae — Scheibenquallen
+:title: Tafel 98
+:subtitle: Discomedusae — Scheibenquallen
 :breadcrumb_title: Tafel 98
 :canonical_id: Tafel 98
 :original_id: Tafel 98
@@ -12,15 +13,15 @@
 
 .. _kunstformen_der_natur-decade_10-plate_098-de:
 
-========================================
-Tafel 98. Discomedusae — Scheibenquallen
-========================================
+========
+Tafel 98
+========
 
-.. rubric:: Kunstformen der Natur (Leipzig und Wien, Bibliographisches Institut, 1899–1904)
+.. rubric:: Kunstformen der Natur (1899–1904)
 
 .. picture:: 0527.g1.jpg
-   :alt: Tafel 98. Discomedusae — Scheibenquallen
-   :caption: Ernst Haeckel, Kunstformen der Natur — Tafel 98. Discomedusae — Scheibenquallen (Lithographie: Adolf Giltsch).
+   :alt: Tafel 98: Discomedusae — Scheibenquallen
+   :caption: Ernst Haeckel, Kunstformen der Natur — Tafel 98: Discomedusae — Scheibenquallen (Lithographie: Adolf Giltsch).
 
 .. note::
 

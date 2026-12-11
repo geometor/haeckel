@@ -1,7 +1,7 @@
 :order: 6
 :layout: book
 :type: notes
-:title: Notes — Plate 66. Arachnida — Arachnids
+:title: Notes — Plate 66
 :breadcrumb_title: Notes
 :canonical_id: Tafel 66 (Notes)
 :folio: 0349
@@ -10,9 +10,9 @@
 
 .. _kunstformen_der_natur-decade_07-plate_066-notes:
 
-=======================================
-Notes — Plate 66. Arachnida — Arachnids
-=======================================
+================
+Notes — Plate 66
+================
 
 **Strict Bilateral Symmetry & Polygonal Armored Abdomens (C_s)**
    Plate 66 exemplifies :term:`Eudipleura / Zygopleura (Zweiseitig-Symmetrische)` (:math:`C_s`) organization both in each individual arachnid and in the plate's overall architectural composition:

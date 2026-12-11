@@ -2,11 +2,12 @@
 :layout: book
 :type: en
 :language: en
-:title: Plate 49. Actiniae — Sea Anemones
+:title: Plate 49
+:subtitle: Actiniae — Sea Anemones
 :breadcrumb_title: Plate 49
 :canonical_id: Tafel 49
 :original_id: Tafel 49
-:excerpt: Plate 49 immerses the viewer in a richly colored submarine garden of fifteen sea anemone species (Actiniae / Seeanemonen, order Actiniaria plus the corallimorpharian Corynactis viridis) rendered by Adolf Giltsch in fu...
+:excerpt: Fifteen polychrome sea anemones superposing biradial slit-mouth symmetry (D_2h) directly upon hexamerous mesenterial and tentacle cycles.
 :folio: 0251
 :folios: 0251, 0252, 0253, 0255
 :tracks: English: index | German: de | Summary: summary | Notes: notes
@@ -15,15 +16,15 @@
 
 .. _kunstformen_der_natur-decade_05-plate_049:
 
-=================================
-Plate 49. Actiniae — Sea Anemones
-=================================
+========
+Plate 49
+========
 
-.. rubric:: Ernst Haeckel — Art Forms in Nature (1899–1904)
+.. rubric:: Tafel 49. Actiniae — Seeanemonen
 
 .. picture:: 0255.g1.jpg
-   :alt: Plate 49. Actiniae — Sea Anemones
-   :caption: Ernst Haeckel, Art Forms in Nature — Plate 49. Actiniae — Sea Anemones (lithography by Adolf Giltsch).
+   :alt: Plate 49: Actiniae — Sea Anemones
+   :caption: Ernst Haeckel, Art Forms in Nature — Plate 49: Actiniae — Sea Anemones (lithography by Adolf Giltsch).
 
 *Phylum of the Cnidaria (Nesseltiere); — Class of the Anthozoa (Korallen); — Legion of the Zoantharia (Sternkorallen); — Order of the Hexacoralla (sechsstrahlige Sternkorallen); — Suborder of the Actiniae or Actiniaria (Seeanemonen oder Fleischkorallen).*
 

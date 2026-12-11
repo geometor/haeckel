@@ -2,7 +2,8 @@
 :layout: book
 :type: de
 :language: de
-:title: Tafel 10. Ophiodea — Schlangensterne
+:title: Tafel 10
+:subtitle: Ophiodea — Schlangensterne
 :breadcrumb_title: Tafel 10
 :canonical_id: Tafel 10
 :original_id: Tafel 10
@@ -12,15 +13,15 @@
 
 .. _kunstformen_der_natur-decade_01-plate_010-de:
 
-====================================
-Tafel 10. Ophiodea — Schlangensterne
-====================================
+========
+Tafel 10
+========
 
-.. rubric:: Kunstformen der Natur (Leipzig und Wien, Bibliographisches Institut, 1899–1904)
+.. rubric:: Kunstformen der Natur (1899–1904)
 
 .. picture:: 0059.g1.jpg
-   :alt: Tafel 10. Ophiodea — Schlangensterne
-   :caption: Ernst Haeckel, Kunstformen der Natur — Tafel 10. Ophiodea — Schlangensterne (Lithographie: Adolf Giltsch).
+   :alt: Tafel 10: Ophiodea — Schlangensterne
+   :caption: Ernst Haeckel, Kunstformen der Natur — Tafel 10: Ophiodea — Schlangensterne (Lithographie: Adolf Giltsch).
 
 .. note::
 

@@ -2,11 +2,12 @@
 :layout: book
 :type: en
 :language: en
-:title: Plate 2. Thalamophora — Chambered Foraminifera
+:title: Plate 2
+:subtitle: Thalamophora — Chambered Foraminifera
 :breadcrumb_title: Plate 2
 :canonical_id: Tafel 2
 :original_id: Tafel 2
-:excerpt: Plate 2 showcases twenty perforate calcareous Thalamophora (Foraminifera / Kammerlinge) arranged by Adolf Giltsch in pearl-white relief against a deep velvet-black ground, accompanied by the first translucent Deckblat...
+:excerpt: Twenty perforate calcareous Foraminifera spanning single-chambered flasks to gnomonic logarithmic spirals centered on Globigerina bulloides.
 :folio: 0019
 :folios: 0019, 0020, 0021, 0023
 :tracks: English: index | German: de | Summary: summary | Notes: notes
@@ -15,15 +16,15 @@
 
 .. _kunstformen_der_natur-decade_01-plate_002:
 
-==============================================
-Plate 2. Thalamophora — Chambered Foraminifera
-==============================================
+=======
+Plate 2
+=======
 
-.. rubric:: Ernst Haeckel — Art Forms in Nature (1899–1904)
+.. rubric:: Tafel 2. Thalamophora — Kammerlinge
 
 .. picture:: 0023.g1.jpg
-   :alt: Plate 2. Thalamophora — Chambered Foraminifera
-   :caption: Ernst Haeckel, Art Forms in Nature — Plate 2. Thalamophora — Chambered Foraminifera (lithography by Adolf Giltsch).
+   :alt: Plate 2: Thalamophora — Chambered Foraminifera
+   :caption: Ernst Haeckel, Art Forms in Nature — Plate 2: Thalamophora — Chambered Foraminifera (lithography by Adolf Giltsch).
 
 *Phylum of the Protozoa (Urtiere); — Superclass of the Rhizopoda (Wurzelfüßer); — Class of the Thalamophora (Kammerlinge); — Legion of the Perforata (Foraminifera / Siebwandige).*
 

@@ -1,7 +1,7 @@
 :order: 7
 :layout: book
 :type: notes
-:title: Notes — Plate 67. Chiroptera — Bats
+:title: Notes — Plate 67
 :breadcrumb_title: Notes
 :canonical_id: Tafel 67 (Notes)
 :folio: 0353
@@ -10,9 +10,9 @@
 
 .. _kunstformen_der_natur-decade_07-plate_067-notes:
 
-===================================
-Notes — Plate 67. Chiroptera — Bats
-===================================
+================
+Notes — Plate 67
+================
 
 **Bilateral Facial Architecture & Acoustic Waveguides (C_s)**
    Plate 67 is one of :ref:`person-haeckel`'s canonical exemplars of vertebrate :term:`Eudipleura / Zygopleura (Zweiseitig-Symmetrische)` (:math:`C_s`, single sagittal reflection plane):

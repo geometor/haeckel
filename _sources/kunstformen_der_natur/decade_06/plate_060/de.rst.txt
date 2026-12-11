@@ -2,7 +2,8 @@
 :layout: book
 :type: de
 :language: de
-:title: Tafel 60. Echinidea — Igelsterne
+:title: Tafel 60
+:subtitle: Echinidea — Igelsterne
 :breadcrumb_title: Tafel 60
 :canonical_id: Tafel 60
 :original_id: Tafel 60
@@ -12,15 +13,15 @@
 
 .. _kunstformen_der_natur-decade_06-plate_060-de:
 
-================================
-Tafel 60. Echinidea — Igelsterne
-================================
+========
+Tafel 60
+========
 
-.. rubric:: Kunstformen der Natur (Leipzig und Wien, Bibliographisches Institut, 1899–1904)
+.. rubric:: Kunstformen der Natur (1899–1904)
 
 .. picture:: 0319.g1.jpg
-   :alt: Tafel 60. Echinidea — Igelsterne
-   :caption: Ernst Haeckel, Kunstformen der Natur — Tafel 60. Echinidea — Igelsterne (Lithographie: Adolf Giltsch).
+   :alt: Tafel 60: Echinidea — Igelsterne
+   :caption: Ernst Haeckel, Kunstformen der Natur — Tafel 60: Echinidea — Igelsterne (Lithographie: Adolf Giltsch).
 
 .. note::
 

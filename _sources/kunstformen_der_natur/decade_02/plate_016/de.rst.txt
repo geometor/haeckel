@@ -2,7 +2,8 @@
 :layout: book
 :type: de
 :language: de
-:title: Tafel 16. Narcomedusae — Spangenquallen
+:title: Tafel 16
+:subtitle: Narcomedusae — Spangenquallen
 :breadcrumb_title: Tafel 16
 :canonical_id: Tafel 16
 :original_id: Tafel 16
@@ -12,15 +13,15 @@
 
 .. _kunstformen_der_natur-decade_02-plate_016-de:
 
-=======================================
-Tafel 16. Narcomedusae — Spangenquallen
-=======================================
+========
+Tafel 16
+========
 
-.. rubric:: Kunstformen der Natur (Leipzig und Wien, Bibliographisches Institut, 1899–1904)
+.. rubric:: Kunstformen der Natur (1899–1904)
 
 .. picture:: 0089.g1.jpg
-   :alt: Tafel 16. Narcomedusae — Spangenquallen
-   :caption: Ernst Haeckel, Kunstformen der Natur — Tafel 16. Narcomedusae — Spangenquallen (Lithographie: Adolf Giltsch).
+   :alt: Tafel 16: Narcomedusae — Spangenquallen
+   :caption: Ernst Haeckel, Kunstformen der Natur — Tafel 16: Narcomedusae — Spangenquallen (Lithographie: Adolf Giltsch).
 
 .. note::
 

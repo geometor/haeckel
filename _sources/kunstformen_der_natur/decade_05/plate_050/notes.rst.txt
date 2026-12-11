@@ -1,7 +1,7 @@
 :order: 10
 :layout: book
 :type: notes
-:title: Notes — Plate 50. Thuroidea — Sea Cucumbers
+:title: Notes — Plate 50
 :breadcrumb_title: Notes
 :canonical_id: Tafel 50 (Notes)
 :folio: 0257
@@ -10,9 +10,9 @@
 
 .. _kunstformen_der_natur-decade_05-plate_050-notes:
 
-===========================================
-Notes — Plate 50. Thuroidea — Sea Cucumbers
-===========================================
+================
+Notes — Plate 50
+================
 
 **Ontogenetic Symmetry Metamorphosis (:math:`C_s \to C_{5v}`) & Calcite Ossicle Micro-Symmetry**
    Closing the first five decades (*Hefte* 1–5, Plates 1–50), Plate 50 acts as a virtual compendium of Haeckelian :term:`Promorphologie (Grundformenlehre)` across three nested biological scales:

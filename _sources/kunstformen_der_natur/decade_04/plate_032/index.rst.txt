@@ -2,11 +2,12 @@
 :layout: book
 :type: en
 :language: en
-:title: Plate 32. Rotatoria — Wheel Animalcules
+:title: Plate 32
+:subtitle: Rotatoria — Wheel Animalcules
 :breadcrumb_title: Plate 32
 :canonical_id: Tafel 32
 :original_id: Tafel 32
-:excerpt: Plate 32 (Rotatoria — Rädertiere) showcases eight microscopic wheel-animalcules rendered by Adolf Giltsch in translucent ochre-and-graphite lithography that reveals both external chitinous loricae and internal anatomy.
+:excerpt: Eight microscopic rotifers spanning feathered Pedalion mirum, five-armed Stephanoceros, and spherical colonial Lacinularia rosettes.
 :folio: 0167
 :folios: 0167, 0168, 0169
 :tracks: English: index | German: de | Summary: summary | Notes: notes
@@ -15,15 +16,15 @@
 
 .. _kunstformen_der_natur-decade_04-plate_032:
 
-=======================================
-Plate 32. Rotatoria — Wheel Animalcules
-=======================================
+========
+Plate 32
+========
 
-.. rubric:: Ernst Haeckel — Art Forms in Nature (1899–1904)
+.. rubric:: Tafel 32. Rotatoria — Rädertiere
 
 .. picture:: 0169.g1.jpg
-   :alt: Plate 32. Rotatoria — Wheel Animalcules
-   :caption: Ernst Haeckel, Art Forms in Nature — Plate 32. Rotatoria — Wheel Animalcules (lithography by Adolf Giltsch).
+   :alt: Plate 32: Rotatoria — Wheel Animalcules
+   :caption: Ernst Haeckel, Art Forms in Nature — Plate 32: Rotatoria — Wheel Animalcules (lithography by Adolf Giltsch).
 
 *Phylum of the Vermalia (Wurmtiere); — Class of the Rotatoria (Rädertiere).*
 

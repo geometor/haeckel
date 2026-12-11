@@ -1,7 +1,7 @@
 :order: 3
 :layout: book
 :type: notes
-:title: Notes — Plate 33. Bryozoa — Moss Animals
+:title: Notes — Plate 33
 :breadcrumb_title: Notes
 :canonical_id: Tafel 33 (Notes)
 :folio: 0171
@@ -10,9 +10,9 @@
 
 .. _kunstformen_der_natur-decade_04-plate_033-notes:
 
-========================================
-Notes — Plate 33. Bryozoa — Moss Animals
-========================================
+================
+Notes — Plate 33
+================
 
 **Promorphology & Colonial Modularity**
 

@@ -2,7 +2,8 @@
 :layout: book
 :type: de
 :language: de
-:title: Tafel 50. Thuroidea — Gurkensterne
+:title: Tafel 50
+:subtitle: Thuroidea — Gurkensterne
 :breadcrumb_title: Tafel 50
 :canonical_id: Tafel 50
 :original_id: Tafel 50
@@ -12,15 +13,15 @@
 
 .. _kunstformen_der_natur-decade_05-plate_050-de:
 
-==================================
-Tafel 50. Thuroidea — Gurkensterne
-==================================
+========
+Tafel 50
+========
 
-.. rubric:: Kunstformen der Natur (Leipzig und Wien, Bibliographisches Institut, 1899–1904)
+.. rubric:: Kunstformen der Natur (1899–1904)
 
 .. picture:: 0261.g1.jpg
-   :alt: Tafel 50. Thuroidea — Gurkensterne
-   :caption: Ernst Haeckel, Kunstformen der Natur — Tafel 50. Thuroidea — Gurkensterne (Lithographie: Adolf Giltsch).
+   :alt: Tafel 50: Thuroidea — Gurkensterne
+   :caption: Ernst Haeckel, Kunstformen der Natur — Tafel 50: Thuroidea — Gurkensterne (Lithographie: Adolf Giltsch).
 
 .. note::
 

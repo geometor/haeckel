@@ -2,11 +2,12 @@
 :layout: book
 :type: en
 :language: en
-:title: Plate 86. Decapoda — Decapod Crustaceans
+:title: Plate 86
+:subtitle: Decapoda — Decapod Crustaceans
 :breadcrumb_title: Plate 86
 :canonical_id: Tafel 86
 :original_id: Tafel 86
-:excerpt: Plate 86 surveys ten stalk-eyed decapod crustaceans (Decapoda / Zehnfußkrebse) spanning Brachyura, Macrura, and Anomura, rendered by Adolf Giltsch in bold monochrome silver-and-charcoal lithography on a matte black gr...
+:excerpt: Ten decapod crustaceans exemplifying the invariant twenty-somite bilateral arthropod ground-plan and asymmetric chela handedness.
 :folio: 0459
 :folios: 0459, 0460, 0461
 :tracks: English: index | German: de | Summary: summary | Notes: notes
@@ -15,15 +16,15 @@
 
 .. _kunstformen_der_natur-decade_09-plate_086:
 
-========================================
-Plate 86. Decapoda — Decapod Crustaceans
-========================================
+========
+Plate 86
+========
 
-.. rubric:: Ernst Haeckel — Art Forms in Nature (1899–1904)
+.. rubric:: Tafel 86. Decapoda — Zehnfußkrebse
 
 .. picture:: 0461.g1.jpg
-   :alt: Plate 86. Decapoda — Decapod Crustaceans
-   :caption: Ernst Haeckel, Art Forms in Nature — Plate 86. Decapoda — Decapod Crustaceans (lithography by Adolf Giltsch).
+   :alt: Plate 86: Decapoda — Decapod Crustaceans
+   :caption: Ernst Haeckel, Art Forms in Nature — Plate 86: Decapoda — Decapod Crustaceans (lithography by Adolf Giltsch).
 
 *Phylum of the Articulata (Gliedertiere); — Superclass of the Crustacea (Krustentiere); — Class of the Caridonia (Krebstiere); — Legion of the Thoracostraca (Panzerkrebse); — Order of the Decapoda (Zehnfußkrebse).*
 

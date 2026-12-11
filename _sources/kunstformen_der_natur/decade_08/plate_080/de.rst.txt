@@ -2,7 +2,8 @@
 :layout: book
 :type: de
 :language: de
-:title: Tafel 80. Blastoidea — Knospensterne
+:title: Tafel 80
+:subtitle: Blastoidea — Knospensterne
 :breadcrumb_title: Tafel 80
 :canonical_id: Tafel 80
 :original_id: Tafel 80
@@ -12,15 +13,15 @@
 
 .. _kunstformen_der_natur-decade_08-plate_080-de:
 
-====================================
-Tafel 80. Blastoidea — Knospensterne
-====================================
+========
+Tafel 80
+========
 
-.. rubric:: Kunstformen der Natur (Leipzig und Wien, Bibliographisches Institut, 1899–1904)
+.. rubric:: Kunstformen der Natur (1899–1904)
 
 .. picture:: 0423.g1.jpg
-   :alt: Tafel 80. Blastoidea — Knospensterne
-   :caption: Ernst Haeckel, Kunstformen der Natur — Tafel 80. Blastoidea — Knospensterne (Lithographie: Adolf Giltsch).
+   :alt: Tafel 80: Blastoidea — Knospensterne
+   :caption: Ernst Haeckel, Kunstformen der Natur — Tafel 80: Blastoidea — Knospensterne (Lithographie: Adolf Giltsch).
 
 .. note::
 

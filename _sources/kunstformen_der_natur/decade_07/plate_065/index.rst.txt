@@ -2,11 +2,12 @@
 :layout: book
 :type: en
 :language: en
-:title: Plate 65. Florideae — Red Algae
+:title: Plate 65
+:subtitle: Florideae — Red Algae
 :breadcrumb_title: Plate 65
 :canonical_id: Tafel 65
 :original_id: Tafel 65
-:excerpt: Plate 65 displays eleven marine red algae (Florideae / Rhodophyceae, Rotalgen) lithographed in luminous carmine-rose monochrome by Adolf Giltsch, spanning dichotomous rosettes (Chondrus crispus), helical ribbons (Riss...
+:excerpt: Eleven marine red algae contrasting bilateral pinnate fronds and glide-alternating blades with radial rosettes and helical ribbons.
 :folio: 0345
 :folios: 0345, 0346, 0347
 :tracks: English: index | German: de | Summary: summary | Notes: notes
@@ -15,15 +16,15 @@
 
 .. _kunstformen_der_natur-decade_07-plate_065:
 
-===============================
-Plate 65. Florideae — Red Algae
-===============================
+========
+Plate 65
+========
 
-.. rubric:: Ernst Haeckel — Art Forms in Nature (1899–1904)
+.. rubric:: Tafel 65. Florideae — Rotalgen
 
 .. picture:: 0347.g1.jpg
-   :alt: Plate 65. Florideae — Red Algae
-   :caption: Ernst Haeckel, Art Forms in Nature — Plate 65. Florideae — Red Algae (lithography by Adolf Giltsch).
+   :alt: Plate 65: Florideae — Red Algae
+   :caption: Ernst Haeckel, Art Forms in Nature — Plate 65: Florideae — Red Algae (lithography by Adolf Giltsch).
 
 *Phylum of the Seaweeds (Tange, Algae); — Class of the Red Algae (Rotalgen, Florideae or Rhodophyceae).*
 

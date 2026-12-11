@@ -2,7 +2,8 @@
 :layout: book
 :type: de
 :language: de
-:title: Tafel 96. Chaetopoda — Borstenwürmer
+:title: Tafel 96
+:subtitle: Chaetopoda — Borstenwürmer
 :breadcrumb_title: Tafel 96
 :canonical_id: Tafel 96
 :original_id: Tafel 96
@@ -12,15 +13,15 @@
 
 .. _kunstformen_der_natur-decade_10-plate_096-de:
 
-====================================
-Tafel 96. Chaetopoda — Borstenwürmer
-====================================
+========
+Tafel 96
+========
 
-.. rubric:: Kunstformen der Natur (Leipzig und Wien, Bibliographisches Institut, 1899–1904)
+.. rubric:: Kunstformen der Natur (1899–1904)
 
 .. picture:: 0517.g1.jpg
-   :alt: Tafel 96. Chaetopoda — Borstenwürmer
-   :caption: Ernst Haeckel, Kunstformen der Natur — Tafel 96. Chaetopoda — Borstenwürmer (Lithographie: Adolf Giltsch).
+   :alt: Tafel 96: Chaetopoda — Borstenwürmer
+   :caption: Ernst Haeckel, Kunstformen der Natur — Tafel 96: Chaetopoda — Borstenwürmer (Lithographie: Adolf Giltsch).
 
 .. note::
 

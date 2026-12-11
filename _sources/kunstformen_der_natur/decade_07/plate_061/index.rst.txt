@@ -2,11 +2,12 @@
 :layout: book
 :type: en
 :language: en
-:title: Plate 61. Phaeodaria — Tube Radiolarians
+:title: Plate 61
+:subtitle: Phaeodaria — Tube Radiolarians
 :breadcrumb_title: Plate 61
 :canonical_id: Tafel 61
 :original_id: Tafel 61
-:excerpt: Plate 61 returns to the deep-sea Phaeodaria (Rohrstrahlinge) in a striking black-ground monochrome lithograph by Adolf Giltsch, showcasing sixteen opaline siliceous architectures across Aulacanthida, Phaeosphaeria, an...
+:excerpt: Sixteen deep-sea Phaeodaria contrasting geodesic triangulated lattice spheres (I_h) and cyclic Aulographis crowns with bivalved shells.
 :folio: 0327
 :folios: 0327, 0328, 0329, 0331
 :tracks: English: index | German: de | Summary: summary | Notes: notes
@@ -15,15 +16,15 @@
 
 .. _kunstformen_der_natur-decade_07-plate_061:
 
-========================================
-Plate 61. Phaeodaria — Tube Radiolarians
-========================================
+========
+Plate 61
+========
 
-.. rubric:: Ernst Haeckel — Art Forms in Nature (1899–1904)
+.. rubric:: Tafel 61. Phaeodaria — Rohrstrahlinge
 
 .. picture:: 0331.g1.jpg
-   :alt: Plate 61. Phaeodaria — Tube Radiolarians
-   :caption: Ernst Haeckel, Art Forms in Nature — Plate 61. Phaeodaria — Tube Radiolarians (lithography by Adolf Giltsch).
+   :alt: Plate 61: Phaeodaria — Tube Radiolarians
+   :caption: Ernst Haeckel, Art Forms in Nature — Plate 61: Phaeodaria — Tube Radiolarians (lithography by Adolf Giltsch).
 
 *Phylum of the Protozoa (Urtiere); — Superclass of the Rhizopoda (Wurzelfüßer); — Class of the Radiolaria (Strahlinge); — Legion of the Cannopylea (Phaeodaria).*
 

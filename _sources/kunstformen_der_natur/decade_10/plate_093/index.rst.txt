@@ -2,11 +2,12 @@
 :layout: book
 :type: en
 :language: en
-:title: Plate 93. Mycetozoa — Slime Molds
+:title: Plate 93
+:subtitle: Mycetozoa — Slime Molds
 :breadcrumb_title: Plate 93
 :canonical_id: Tafel 93
 :original_id: Tafel 93
-:excerpt: Plate 93 presents twenty microscopic stages and fruiting sporangia of the slime molds (Mycetozoa / Pilztiere) in a stark dark-ground monochrome lithograph by Adolf Giltsch accompanied by a numbered tissue overlay.
+:excerpt: Twenty microscopic slime-mold stages tracing morphogenesis from amoeboid plasmodia to helical elaters and geodesic Cribraria domes.
 :folio: 0499
 :folios: 0499, 0500, 0501, 0503
 :tracks: English: index | German: de | Summary: summary | Notes: notes
@@ -15,15 +16,15 @@
 
 .. _kunstformen_der_natur-decade_10-plate_093:
 
-=================================
-Plate 93. Mycetozoa — Slime Molds
-=================================
+========
+Plate 93
+========
 
-.. rubric:: Ernst Haeckel — Art Forms in Nature (1899–1904)
+.. rubric:: Tafel 93. Mycetozoa — Pilztiere
 
 .. picture:: 0503.g1.jpg
-   :alt: Plate 93. Mycetozoa — Slime Molds
-   :caption: Ernst Haeckel, Art Forms in Nature — Plate 93. Mycetozoa — Slime Molds (lithography by Adolf Giltsch).
+   :alt: Plate 93: Mycetozoa — Slime Molds
+   :caption: Ernst Haeckel, Art Forms in Nature — Plate 93: Mycetozoa — Slime Molds (lithography by Adolf Giltsch).
 
 *Phylum of the Protozoa (Urtiere); — Superclass of the Rhizopoda (Wurzelfüßer); — Class of the Mycetozoa (Pilztiere).*
 

@@ -2,7 +2,8 @@
 :layout: book
 :type: de
 :language: de
-:title: Tafel 52. Filicinae — Laubfarne
+:title: Tafel 52
+:subtitle: Filicinae — Laubfarne
 :breadcrumb_title: Tafel 52
 :canonical_id: Tafel 52
 :original_id: Tafel 52
@@ -12,15 +13,15 @@
 
 .. _kunstformen_der_natur-decade_06-plate_052-de:
 
-===============================
-Tafel 52. Filicinae — Laubfarne
-===============================
+========
+Tafel 52
+========
 
-.. rubric:: Kunstformen der Natur (Leipzig und Wien, Bibliographisches Institut, 1899–1904)
+.. rubric:: Kunstformen der Natur (1899–1904)
 
 .. picture:: 0277.g1.jpg
-   :alt: Tafel 52. Filicinae — Laubfarne
-   :caption: Ernst Haeckel, Kunstformen der Natur — Tafel 52. Filicinae — Laubfarne (Lithographie: Adolf Giltsch).
+   :alt: Tafel 52: Filicinae — Laubfarne
+   :caption: Ernst Haeckel, Kunstformen der Natur — Tafel 52: Filicinae — Laubfarne (Lithographie: Adolf Giltsch).
 
 .. note::
 

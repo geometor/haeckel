@@ -2,26 +2,23 @@
 :layout: book
 :type: en
 :language: en
-:title: III.B. Art Forms of the Multicellular Plants (Metaphyta)
+:title: III.B. Metaphyta
+:subtitle: Art Forms of the Multicellular Plants
 :breadcrumb_title: III.B. Metaphyta
 :canonical_id: supplement-metaphyta
 :original_id: supplement-metaphyta
-:excerpt: Section III.B (Metaphyta) traces the twelve botanical plates across the evolution of multicellular tissue-forming plants, organized by three principles of cellular centralization from aquatic Thallophyta (Algae and Fu...
+:excerpt: Botanical survey of twelve plates tracing multicellular plant architecture from aquatic algae and fungi to symmetric angiosperm blossoms.
 :folio: 0558
 :folios: 0558, 0559, 0560
 :tracks: English: index | German: de | Summary: summary | Notes: notes
 
 .. _kunstformen_der_natur-supplement-metaphyta:
 
-========================================================
-III.B. Art Forms of the Multicellular Plants (Metaphyta)
-========================================================
+================
+III.B. Metaphyta
+================
 
-.. rubric:: Ernst Haeckel — Art Forms in Nature (1899–1904)
-
-.. note::
-
-   **Archival Notice (III.B. Metaphyta, 1904)** — Verbatim German transcription of folios ``0558``–``0560`` (pp. 18–20) is deferred (``transcription_blocked: true``). Consult the primary Smithsonian / BHL archival witness scans (`0558.png <https://github.com/geometor/haeckel/blob/main/resources/kunstformen_der_natur/folios/0558.png>`_, `0559.png <https://github.com/geometor/haeckel/blob/main/resources/kunstformen_der_natur/folios/0559.png>`_, `0560.png <https://github.com/geometor/haeckel/blob/main/resources/kunstformen_der_natur/folios/0560.png>`_) directly. The concluding sentence of *B. 6) Angiosperms* (breaking mid-word across the foot of folio ``0560`` onto the top lines of folio ``0561`` before Section III.C opens) is completed here so the chapter reads continuously.
+.. rubric:: III.B. Die Kunstformen der Gewebpflanzen (Metaphyta)
 
 To the unicellular organism of the unicellular plants (*Protophyta*) we oppose the multicellular body of the tissue-forming plants (*Metaphyta*): there it was the simple cell that directly generated the characteristic form of the tissue-less plant; here, by contrast, it is the tissue in which socially united cells appear as subordinate individuals and bring forth the multicellular tissue-body. Three great principles henceforth govern the higher development of the metaphyte body: first, the increasing number and interdependence of the united cells; second, their progressive division of labor; and third, the rising integration or centralization of the organized cell-association—the more varied the life tasks in this republican cell-state become through division of labor, and the more dependent the various tissues and organs thereby become on one another, the more centralized the state becomes and the more capable of higher achievements as a unified whole.
 

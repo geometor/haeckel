@@ -1,7 +1,7 @@
 :order: 7
 :layout: book
 :type: notes
-:title: Notes — Plate 57. Cirripedia — Barnacles
+:title: Notes — Plate 57
 :breadcrumb_title: Notes
 :canonical_id: Tafel 57 (Notes)
 :folio: 0299
@@ -10,9 +10,9 @@
 
 .. _kunstformen_der_natur-decade_06-plate_057-notes:
 
-========================================
-Notes — Plate 57. Cirripedia — Barnacles
-========================================
+================
+Notes — Plate 57
+================
 
 **Promorphological Convergence: From Bilateral Arthropod to Radial Fortress**
    Plate 57 offers one of Haeckel's clearest demonstrations of **secondary radial symmetry** emerging from an ancestral bilateral (:math:`C_s`, :term:`Eudipleura / Zygopleura (Zweiseitig-Symmetrische)`) crustacean body plan through sessile adaptation:

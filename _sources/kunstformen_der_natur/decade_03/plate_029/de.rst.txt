@@ -2,7 +2,8 @@
 :layout: book
 :type: de
 :language: de
-:title: Tafel 29. Tetracoralla — Vierstrahlige Sternkorallen
+:title: Tafel 29
+:subtitle: Tetracoralla — Vierstrahlige Sternkorallen
 :breadcrumb_title: Tafel 29
 :canonical_id: Tafel 29
 :original_id: Tafel 29
@@ -12,15 +13,15 @@
 
 .. _kunstformen_der_natur-decade_03-plate_029-de:
 
-====================================================
-Tafel 29. Tetracoralla — Vierstrahlige Sternkorallen
-====================================================
+========
+Tafel 29
+========
 
-.. rubric:: Kunstformen der Natur (Leipzig und Wien, Bibliographisches Institut, 1899–1904)
+.. rubric:: Kunstformen der Natur (1899–1904)
 
 .. picture:: 0149.g1.jpg
-   :alt: Tafel 29. Tetracoralla — Vierstrahlige Sternkorallen
-   :caption: Ernst Haeckel, Kunstformen der Natur — Tafel 29. Tetracoralla — Vierstrahlige Sternkorallen (Lithographie: Adolf Giltsch).
+   :alt: Tafel 29: Tetracoralla — Vierstrahlige Sternkorallen
+   :caption: Ernst Haeckel, Kunstformen der Natur — Tafel 29: Tetracoralla — Vierstrahlige Sternkorallen (Lithographie: Adolf Giltsch).
 
 .. note::
 

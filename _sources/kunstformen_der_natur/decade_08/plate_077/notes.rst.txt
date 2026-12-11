@@ -1,7 +1,7 @@
 :order: 7
 :layout: book
 :type: notes
-:title: Notes — Plate 77. Siphonophorae — Calycophoran Siphonophores
+:title: Notes — Plate 77
 :breadcrumb_title: Notes
 :canonical_id: Tafel 77 (Notes)
 :folio: 0407
@@ -10,9 +10,9 @@
 
 .. _kunstformen_der_natur-decade_08-plate_077-notes:
 
-============================================================
-Notes — Plate 77. Siphonophorae — Calycophoran Siphonophores
-============================================================
+================
+Notes — Plate 77
+================
 
 **Polyhedral Mesoglea: Prisms, Obelisks & Square Pyramids in Soft Jelly**
    Plate 77 illustrates one of marine biology's rarest geometric surprises: *Abylinae* siphonophores such as *Bassia obeliscus* (modern *Bassia bassensis*) construct razor-sharp, flat-faceted gelatinous hulls that resemble carved quartz crystals despite lacking any mineral skeleton:

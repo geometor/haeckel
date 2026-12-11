@@ -1,7 +1,7 @@
 :order: 10
 :layout: book
 :type: notes
-:title: Notes — Plate 10. Ophiodea — Brittle Stars
+:title: Notes — Plate 10
 :breadcrumb_title: Notes
 :canonical_id: Tafel 10 (Notes)
 :folio: 0057
@@ -10,9 +10,9 @@
 
 .. _kunstformen_der_natur-decade_01-plate_010-notes:
 
-==========================================
-Notes — Plate 10. Ophiodea — Brittle Stars
-==========================================
+================
+Notes — Plate 10
+================
 
 **Pentamerous Stauraxonia (C_5v) & Ontogenetic Symmetry Transition (C_s -> C_5v)**
    Plate 10 bookends the First Delivery alongside Plate 1's icosahedral *Circogonia* by returning to non-crystallographic fivefold geometry:

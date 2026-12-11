@@ -1,7 +1,7 @@
 :order: 2
 :layout: book
 :type: notes
-:title: Notes — Plate 2. Thalamophora — Chambered Foraminifera
+:title: Notes — Plate 2
 :breadcrumb_title: Notes
 :canonical_id: Tafel 2 (Notes)
 :folio: 0019
@@ -10,9 +10,9 @@
 
 .. _kunstformen_der_natur-decade_01-plate_002-notes:
 
-======================================================
-Notes — Plate 2. Thalamophora — Chambered Foraminifera
-======================================================
+===============
+Notes — Plate 2
+===============
 
 **Promorphology & Gnomonic Growth Geometry**
    Within Haeckel's :term:`Promorphologie (Grundformenlehre)`, Plate 2 belongs canonically to *Anaxonia* (:math:`C_1`) because multi-chambered foraminiferans grow by sequential gnomonic accretion of unequal chambers along chiral helices (*Bulimina*, Fig. 12; *Globigerina*, Fig. 10) or planar logarithmic spirals (*Cristellaria*, Figs. 4–6; *Polystomella*, Figs. 7–8; *Nummulites*, Fig. 9). Yet the plate simultaneously operates as a miniature taxonomic museum of local geometric symmetries: spherical *Orbulina universa* (Fig. 16), sixteen-ribbed radial *Lagena interrupta* (8 perradial + 8 interradial ribs, Fig. 18), helical torsion in *Lagena spiralis* (Fig. 20), mirror-symmetric chevron accretion in *Frondicularia alata* (Fig. 13), and star-like fivefold rays in *Tinoporus baculatus* (Fig. 15).

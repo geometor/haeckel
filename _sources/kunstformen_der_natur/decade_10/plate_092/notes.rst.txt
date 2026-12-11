@@ -1,7 +1,7 @@
 :order: 2
 :layout: book
 :type: notes
-:title: Notes — Plate 92. Filicinae — Leaf Ferns
+:title: Notes — Plate 92
 :breadcrumb_title: Notes
 :canonical_id: Tafel 92 (Notes)
 :folio: 0495
@@ -10,9 +10,9 @@
 
 .. _kunstformen_der_natur-decade_10-plate_092-notes:
 
-========================================
-Notes — Plate 92. Filicinae — Leaf Ferns
-========================================
+================
+Notes — Plate 92
+================
 
 Promorphological & Geometric Analysis
 -------------------------------------

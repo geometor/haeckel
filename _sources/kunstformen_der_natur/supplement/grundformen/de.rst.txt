@@ -3,6 +3,7 @@
 :type: de
 :language: de
 :title: II. Die Grundformen der Organismen
+:subtitle: Promorphologie und die Geometrie der Grundformen
 :breadcrumb_title: II. Grundformen
 :canonical_id: supplement-grundformen
 :original_id: supplement-grundformen
@@ -16,7 +17,7 @@
 II. Die Grundformen der Organismen
 ==================================
 
-.. rubric:: Kunstformen der Natur (Leipzig und Wien, Bibliographisches Institut, 1899–1904)
+.. rubric:: Supplement-Heft · Zweiter Abschnitt (1904)
 
 .. note::
 

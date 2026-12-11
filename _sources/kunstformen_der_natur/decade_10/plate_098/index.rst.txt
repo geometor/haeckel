@@ -2,11 +2,12 @@
 :layout: book
 :type: en
 :language: en
-:title: Plate 98. Discomedusae — Disc Medusae
+:title: Plate 98
+:subtitle: Discomedusae — Disc Medusae
 :breadcrumb_title: Plate 98
 :canonical_id: Tafel 98
 :original_id: Tafel 98
-:excerpt: Plate 98 showcases nine views of flag-mouthed scyphozoan disc-medusae (Discomedusae / Scheibenquallen)—including Aurelia insulinda, Aurelia aurita (strobila), Undosa undulata, Floresca parthenia, Pelagia perla, Drymon...
+:excerpt: Nine views of flag-mouthed disc-medusae illustrating dyadic tetramerous subdivision across four, eight, and sixteen radial axes.
 :folio: 0525
 :folios: 0525, 0526, 0527
 :tracks: English: index | German: de | Summary: summary | Notes: notes
@@ -15,15 +16,15 @@
 
 .. _kunstformen_der_natur-decade_10-plate_098:
 
-=====================================
-Plate 98. Discomedusae — Disc Medusae
-=====================================
+========
+Plate 98
+========
 
-.. rubric:: Ernst Haeckel — Art Forms in Nature (1899–1904)
+.. rubric:: Tafel 98. Discomedusae — Scheibenquallen
 
 .. picture:: 0527.g1.jpg
-   :alt: Plate 98. Discomedusae — Disc Medusae
-   :caption: Ernst Haeckel, Art Forms in Nature — Plate 98. Discomedusae — Disc Medusae (lithography by Adolf Giltsch).
+   :alt: Plate 98: Discomedusae — Disc Medusae
+   :caption: Ernst Haeckel, Art Forms in Nature — Plate 98: Discomedusae — Disc Medusae (lithography by Adolf Giltsch).
 
 *Phylum of the Cnidarians (Cnidaria); — Class of the Lobe-Medusae (Acraspedae); — Order of the Disc-Medusae (Discomedusae); — Suborder of the Flag-Mouthed Medusae (Semostomae).*
 

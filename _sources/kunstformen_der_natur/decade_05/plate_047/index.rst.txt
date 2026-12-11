@@ -2,11 +2,12 @@
 :layout: book
 :type: en
 :language: en
-:title: Plate 47. Aspidonia — Shield Arthropods
+:title: Plate 47
+:subtitle: Aspidonia — Shield Arthropods
 :breadcrumb_title: Plate 47
 :canonical_id: Tafel 47
 :original_id: Tafel 47
-:excerpt: Plate 47 assembles twenty-three fossil and extant views of armored chelicerates and trilobites (Aspidonia / Schildtiere—Limulus, Paleozoic sea scorpions Eurypterus and Pterygotus, and fifteen trilobite genera) in a st...
+:excerpt: Twenty-three fossil trilobites, sea scorpions, and Limulus specimens exemplifying bilateral metamerism and tripartite carapace division.
 :folio: 0241
 :folios: 0241, 0242, 0243, 0245
 :tracks: English: index | German: de | Summary: summary | Notes: notes
@@ -15,15 +16,15 @@
 
 .. _kunstformen_der_natur-decade_05-plate_047:
 
-=======================================
-Plate 47. Aspidonia — Shield Arthropods
-=======================================
+========
+Plate 47
+========
 
-.. rubric:: Ernst Haeckel — Art Forms in Nature (1899–1904)
+.. rubric:: Tafel 47. Aspidonia — Schildtiere
 
 .. picture:: 0245.g1.jpg
-   :alt: Plate 47. Aspidonia — Shield Arthropods
-   :caption: Ernst Haeckel, Art Forms in Nature — Plate 47. Aspidonia — Shield Arthropods (lithography by Adolf Giltsch).
+   :alt: Plate 47: Aspidonia — Shield Arthropods
+   :caption: Ernst Haeckel, Art Forms in Nature — Plate 47: Aspidonia — Shield Arthropods (lithography by Adolf Giltsch).
 
 *Phylum of the Articulata (Gliedertiere); — Superclass of the Crustacea (Krustentiere); — Class of the Aspidonia (Schildtiere).*
 

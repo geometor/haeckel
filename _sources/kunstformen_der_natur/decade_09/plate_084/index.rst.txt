@@ -2,11 +2,12 @@
 :layout: book
 :type: en
 :language: en
-:title: Plate 84. Diatomea — Diatoms
+:title: Plate 84
+:subtitle: Diatomea — Diatoms
 :breadcrumb_title: Plate 84
 :canonical_id: Tafel 84
 :original_id: Tafel 84
-:excerpt: Plate 84 showcases seventeen siliceous Diatomea (Schachtellinge)—both solitary frustules and colonial catenal/arboral coenobia—rendered by Adolf Giltsch in crisp silver-and-charcoal lithography on a matte black ground...
+:excerpt: Seventeen siliceous diatoms cataloging trigonal, tetragonal, octamerous, biradial, and asymmetric frustules alongside colonial coenobia.
 :folio: 0447
 :folios: 0447, 0448, 0449, 0451
 :tracks: English: index | German: de | Summary: summary | Notes: notes
@@ -15,15 +16,15 @@
 
 .. _kunstformen_der_natur-decade_09-plate_084:
 
-============================
-Plate 84. Diatomea — Diatoms
-============================
+========
+Plate 84
+========
 
-.. rubric:: Ernst Haeckel — Art Forms in Nature (1899–1904)
+.. rubric:: Tafel 84. Diatomea — Schachtellinge
 
 .. picture:: 0451.g1.jpg
-   :alt: Plate 84. Diatomea — Diatoms
-   :caption: Ernst Haeckel, Art Forms in Nature — Plate 84. Diatomea — Diatoms (lithography by Adolf Giltsch).
+   :alt: Plate 84: Diatomea — Diatoms
+   :caption: Ernst Haeckel, Art Forms in Nature — Plate 84: Diatomea — Diatoms (lithography by Adolf Giltsch).
 
 *Phylum of the Protophyta (Urpflanzen); — Superclass of the Algaria (Algarien); — Class of the Diatomea or Bacillaria (Box- or Siliceous Algaria).*
 

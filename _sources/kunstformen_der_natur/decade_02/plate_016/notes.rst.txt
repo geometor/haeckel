@@ -1,7 +1,7 @@
 :order: 6
 :layout: book
 :type: notes
-:title: Notes — Plate 16. Narcomedusae — Clasp Medusae
+:title: Notes — Plate 16
 :breadcrumb_title: Notes
 :canonical_id: Tafel 16 (Notes)
 :folio: 0087
@@ -10,9 +10,9 @@
 
 .. _kunstformen_der_natur-decade_02-plate_016-notes:
 
-==============================================
-Notes — Plate 16. Narcomedusae — Clasp Medusae
-==============================================
+================
+Notes — Plate 16
+================
 
 **Promorphology & Dyadic / Harmonic Stauraxonia (C_4v, C_8v, C_12v, C_16v)**
    Every species on Plate 16 realizes a heteropolar radial pyramid (:term:`Stauraxonia (Kreuzachsige Grundformen)`) with a vertical oral-aboral principal axis (*Protaxon*) and cyclic rotational-plus-mirror symmetry :math:`C_{nv}` organized in exact integer multiples of the ancestral fourfold cnidarian cross:

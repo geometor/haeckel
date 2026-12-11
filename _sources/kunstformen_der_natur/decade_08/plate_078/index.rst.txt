@@ -2,11 +2,12 @@
 :layout: book
 :type: en
 :language: en
-:title: Plate 78. Cubomedusae — Box Jellyfishes
+:title: Plate 78
+:subtitle: Cubomedusae — Box Jellyfishes
 :breadcrumb_title: Plate 78
 :canonical_id: Tafel 78
 :original_id: Tafel 78
-:excerpt: Plate 78 portrays six tropical box jellyfishes (Cubomedusae, Würfelquallen)—all described by Ernst Haeckel—in luminous silver-white lithography against a deep sea-green ground by Adolf Giltsch.
+:excerpt: Six tropical box jellyfishes realizing tetragonal prismatic symmetry (C_4v) with four camera-eyed faces and four corner pedalia.
 :folio: 0411
 :folios: 0411, 0412, 0413
 :tracks: English: index | German: de | Summary: summary | Notes: notes
@@ -15,19 +16,15 @@
 
 .. _kunstformen_der_natur-decade_08-plate_078:
 
-=======================================
-Plate 78. Cubomedusae — Box Jellyfishes
-=======================================
+========
+Plate 78
+========
 
-.. rubric:: Ernst Haeckel — Art Forms in Nature (1899–1904)
+.. rubric:: Tafel 78. Cubomedusae — Würfelquallen
 
 .. picture:: 0413.g1.jpg
-   :alt: Plate 78. Cubomedusae — Box Jellyfishes
-   :caption: Ernst Haeckel, Art Forms in Nature — Plate 78. Cubomedusae — Box Jellyfishes (lithography by Adolf Giltsch).
-
-.. note::
-
-   Archival verbatim German transcription of the descriptive text leaves (folios ``0411.png`` and ``0412.png``) is deferred (``transcription_blocked: true``). Consult the preserved BHL archival scans and paleographic notes ``0411.notes.rst`` and ``0412.notes.rst`` alongside the faithful English translation below.
+   :alt: Plate 78: Cubomedusae — Box Jellyfishes
+   :caption: Ernst Haeckel, Art Forms in Nature — Plate 78: Cubomedusae — Box Jellyfishes (lithography by Adolf Giltsch).
 
 *Phylum of the Cnidarians (Cnidaria); — Class of the Scyphomedusae or Lobe-Medusae (Acraspedae); — Order of the Box Jellyfishes or Cube-Medusae (Cubomedusae).*
 

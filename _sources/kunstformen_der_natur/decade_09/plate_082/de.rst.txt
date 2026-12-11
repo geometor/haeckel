@@ -2,7 +2,8 @@
 :layout: book
 :type: de
 :language: de
-:title: Tafel 82. Hepaticae — Lebermoose
+:title: Tafel 82
+:subtitle: Hepaticae — Lebermoose
 :breadcrumb_title: Tafel 82
 :canonical_id: Tafel 82
 :original_id: Tafel 82
@@ -12,15 +13,15 @@
 
 .. _kunstformen_der_natur-decade_09-plate_082-de:
 
-================================
-Tafel 82. Hepaticae — Lebermoose
-================================
+========
+Tafel 82
+========
 
-.. rubric:: Kunstformen der Natur (Leipzig und Wien, Bibliographisches Institut, 1899–1904)
+.. rubric:: Kunstformen der Natur (1899–1904)
 
 .. picture:: 0439.g1.jpg
-   :alt: Tafel 82. Hepaticae — Lebermoose
-   :caption: Ernst Haeckel, Kunstformen der Natur — Tafel 82. Hepaticae — Lebermoose (Lithographie: Adolf Giltsch).
+   :alt: Tafel 82: Hepaticae — Lebermoose
+   :caption: Ernst Haeckel, Kunstformen der Natur — Tafel 82: Hepaticae — Lebermoose (Lithographie: Adolf Giltsch).
 
 .. note::
 

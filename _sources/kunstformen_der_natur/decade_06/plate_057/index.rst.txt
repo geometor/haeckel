@@ -2,11 +2,12 @@
 :layout: book
 :type: en
 :language: en
-:title: Plate 57. Cirripedia — Barnacles
+:title: Plate 57
+:subtitle: Cirripedia — Barnacles
 :breadcrumb_title: Plate 57
 :canonical_id: Tafel 57
 :original_id: Tafel 57
-:excerpt: Plate 57 illustrates fifteen forms of sessile and parasitic crustaceans of the order Cirripedia (Rankenkrebse), engraved by Adolf Giltsch in dramatic white-on-black lithography keyed by a tissue Deckblatt.
+:excerpt: Fifteen barnacle studies tracing evolutionary transformation from bilateral stalked Lepadina to six- and eight-plated sessile crowns.
 :folio: 0299
 :folios: 0299, 0300, 0301, 0303
 :tracks: English: index | German: de | Summary: summary | Notes: notes
@@ -15,15 +16,15 @@
 
 .. _kunstformen_der_natur-decade_06-plate_057:
 
-================================
-Plate 57. Cirripedia — Barnacles
-================================
+========
+Plate 57
+========
 
-.. rubric:: Ernst Haeckel — Art Forms in Nature (1899–1904)
+.. rubric:: Tafel 57. Cirripedia — Rankenkrebse
 
 .. picture:: 0303.g1.jpg
-   :alt: Plate 57. Cirripedia — Barnacles
-   :caption: Ernst Haeckel, Art Forms in Nature — Plate 57. Cirripedia — Barnacles (lithography by Adolf Giltsch).
+   :alt: Plate 57: Cirripedia — Barnacles
+   :caption: Ernst Haeckel, Art Forms in Nature — Plate 57: Cirripedia — Barnacles (lithography by Adolf Giltsch).
 
 *Phylum of the Articulata (Gliedertiere); — Superclass of the Crustaceans (Crustacea); — Class of the Higher Crustaceans (Caridonia); — Order of the Barnacles (Cirripedia).*
 

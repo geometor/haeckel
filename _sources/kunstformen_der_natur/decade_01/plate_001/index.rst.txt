@@ -2,11 +2,12 @@
 :layout: book
 :type: en
 :language: en
-:title: Plate 1. Phaeodaria — Tube Radiolarians
+:title: Plate 1
+:subtitle: Phaeodaria — Tube Radiolarians
 :breadcrumb_title: Plate 1
 :canonical_id: Tafel 1
 :original_id: Tafel 1
-:excerpt: Plate 1 inaugurates Kunstformen der Natur with six deep-sea siliceous Phaeodaria (Rohrstrahlinge) drawn from the H.M.S.
+:excerpt: Deep-sea siliceous Phaeodaria including icosahedral Circogonia (I_h) and endospheric polyhedral cages from the H.M.S. Challenger plankton.
 :folio: 0015
 :folios: 0015, 0016, 0017
 :tracks: English: index | German: de | Summary: summary | Notes: notes
@@ -15,15 +16,15 @@
 
 .. _kunstformen_der_natur-decade_01-plate_001:
 
-=======================================
-Plate 1. Phaeodaria — Tube Radiolarians
-=======================================
+=======
+Plate 1
+=======
 
-.. rubric:: Ernst Haeckel — Art Forms in Nature (1899–1904)
+.. rubric:: Tafel 1. Phaeodaria — Rohrstrahlinge
 
 .. picture:: 0017.g1.jpg
-   :alt: Plate 1. Phaeodaria — Tube Radiolarians
-   :caption: Ernst Haeckel, Art Forms in Nature — Plate 1. Phaeodaria — Tube Radiolarians (lithography by Adolf Giltsch).
+   :alt: Plate 1: Phaeodaria — Tube Radiolarians
+   :caption: Ernst Haeckel, Art Forms in Nature — Plate 1: Phaeodaria — Tube Radiolarians (lithography by Adolf Giltsch).
 
 *Phylum of the Protozoa (Urtiere); — Superclass of the Rhizopoda (Wurzelfüßer); — Class of the Radiolaria (Strahlinge); — Legion of the Cannopylea (Phaeodaria).*
 

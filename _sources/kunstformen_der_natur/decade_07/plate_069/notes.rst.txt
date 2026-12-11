@@ -1,7 +1,7 @@
 :order: 9
 :layout: book
 :type: notes
-:title: Notes — Plate 69. Hexacoralla — Six-Rayed Star Corals
+:title: Notes — Plate 69
 :breadcrumb_title: Notes
 :canonical_id: Tafel 69 (Notes)
 :folio: 0361
@@ -10,9 +10,9 @@
 
 .. _kunstformen_der_natur-decade_07-plate_069-notes:
 
-=====================================================
-Notes — Plate 69. Hexacoralla — Six-Rayed Star Corals
-=====================================================
+================
+Notes — Plate 69
+================
 
 **Hexamerous Septal Symmetry, Polygonal Close-Packing & Hyperbolic Ruffles (D_6h)**
    Plate 69 bridges three deep geometric regimes arising from a single six-rayed anthozoan ground plan (:term:`Stauraxonia (Kreuzachsige Grundformen)`, hexamerous :math:`D_{6h}` / :math:`C_{6v}` over :math:`\mathbb{Q}(\sqrt{3})`):

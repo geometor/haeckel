@@ -2,7 +2,8 @@
 :layout: book
 :type: de
 :language: de
-:title: Tafel 95. Amphoridea — Urnensterne
+:title: Tafel 95
+:subtitle: Amphoridea — Urnensterne
 :breadcrumb_title: Tafel 95
 :canonical_id: Tafel 95
 :original_id: Tafel 95
@@ -12,15 +13,15 @@
 
 .. _kunstformen_der_natur-decade_10-plate_095-de:
 
-==================================
-Tafel 95. Amphoridea — Urnensterne
-==================================
+========
+Tafel 95
+========
 
-.. rubric:: Kunstformen der Natur (Leipzig und Wien, Bibliographisches Institut, 1899–1904)
+.. rubric:: Kunstformen der Natur (1899–1904)
 
 .. picture:: 0513.g1.jpg
-   :alt: Tafel 95. Amphoridea — Urnensterne
-   :caption: Ernst Haeckel, Kunstformen der Natur — Tafel 95. Amphoridea — Urnensterne (Lithographie: Adolf Giltsch).
+   :alt: Tafel 95: Amphoridea — Urnensterne
+   :caption: Ernst Haeckel, Kunstformen der Natur — Tafel 95: Amphoridea — Urnensterne (Lithographie: Adolf Giltsch).
 
 .. note::
 

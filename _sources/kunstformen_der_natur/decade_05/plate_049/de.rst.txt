@@ -2,7 +2,8 @@
 :layout: book
 :type: de
 :language: de
-:title: Tafel 49. Actiniae — Seeanemonen
+:title: Tafel 49
+:subtitle: Actiniae — Seeanemonen
 :breadcrumb_title: Tafel 49
 :canonical_id: Tafel 49
 :original_id: Tafel 49
@@ -12,15 +13,15 @@
 
 .. _kunstformen_der_natur-decade_05-plate_049-de:
 
-================================
-Tafel 49. Actiniae — Seeanemonen
-================================
+========
+Tafel 49
+========
 
-.. rubric:: Kunstformen der Natur (Leipzig und Wien, Bibliographisches Institut, 1899–1904)
+.. rubric:: Kunstformen der Natur (1899–1904)
 
 .. picture:: 0255.g1.jpg
-   :alt: Tafel 49. Actiniae — Seeanemonen
-   :caption: Ernst Haeckel, Kunstformen der Natur — Tafel 49. Actiniae — Seeanemonen (Lithographie: Adolf Giltsch).
+   :alt: Tafel 49: Actiniae — Seeanemonen
+   :caption: Ernst Haeckel, Kunstformen der Natur — Tafel 49: Actiniae — Seeanemonen (Lithographie: Adolf Giltsch).
 
 .. note::
 

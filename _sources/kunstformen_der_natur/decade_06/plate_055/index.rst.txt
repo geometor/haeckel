@@ -2,11 +2,12 @@
 :layout: book
 :type: en
 :language: en
-:title: Plate 55. Acephala — Bivalve Mollusks
+:title: Plate 55
+:subtitle: Acephala — Bivalve Mollusks
 :breadcrumb_title: Plate 55
 :canonical_id: Tafel 55
 :original_id: Tafel 55
-:excerpt: Plate 55 displays fourteen sculptural views of five bivalve mollusks (Acephala / Bivalva / Lamellibranchia), lithographed by Adolf Giltsch in crisp white chiaroscuro on a matte black ground with a translucent Deckblatt.
+:excerpt: Fourteen views of five bivalve mollusks highlighting bilateral equivalve mirror symmetry and interlocking sinusoidal shell commissures.
 :folio: 0289
 :folios: 0289, 0290, 0291, 0293
 :tracks: English: index | German: de | Summary: summary | Notes: notes
@@ -15,15 +16,15 @@
 
 .. _kunstformen_der_natur-decade_06-plate_055:
 
-=====================================
-Plate 55. Acephala — Bivalve Mollusks
-=====================================
+========
+Plate 55
+========
 
-.. rubric:: Ernst Haeckel — Art Forms in Nature (1899–1904)
+.. rubric:: Tafel 55. Acephala — Muscheln
 
 .. picture:: 0293.g1.jpg
-   :alt: Plate 55. Acephala — Bivalve Mollusks
-   :caption: Ernst Haeckel, Art Forms in Nature — Plate 55. Acephala — Bivalve Mollusks (lithography by Adolf Giltsch).
+   :alt: Plate 55: Acephala — Bivalve Mollusks
+   :caption: Ernst Haeckel, Art Forms in Nature — Plate 55: Acephala — Bivalve Mollusks (lithography by Adolf Giltsch).
 
 *Phylum of the Mollusca (Weichtiere); — Class of the Bivalves (Acephala = Headless, — or Bivalva = Two-Valved, — or Lamellibranchia = Leaf-Gilled Mollusks).*
 

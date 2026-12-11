@@ -2,11 +2,12 @@
 :layout: book
 :type: en
 :language: en
-:title: Plate 5. Calcispongiae — Calcareous Sponges
+:title: Plate 5
+:subtitle: Calcispongiae — Calcareous Sponges
 :breadcrumb_title: Plate 5
 :canonical_id: Tafel 5
 :original_id: Tafel 5
-:excerpt: Plate 5 displays thirteen calcareous sponges (Calcispongiae / Kalkschwämme) drawn from Haeckel's landmark 1872 monograph and rendered by Adolf Giltsch in ivory and rose-tinted highlights on a black ground with a trans...
+:excerpt: Thirteen calcareous sponges uniting irregular dendritic Ascones with geometrically packed Sycones built on triradiate calcite spicules.
 :folio: 0033
 :folios: 0033, 0034, 0035, 0037
 :tracks: English: index | German: de | Summary: summary | Notes: notes
@@ -15,15 +16,15 @@
 
 .. _kunstformen_der_natur-decade_01-plate_005:
 
-===========================================
-Plate 5. Calcispongiae — Calcareous Sponges
-===========================================
+=======
+Plate 5
+=======
 
-.. rubric:: Ernst Haeckel — Art Forms in Nature (1899–1904)
+.. rubric:: Tafel 5. Calcispongiae — Kalkschwämme
 
 .. picture:: 0037.g1.jpg
-   :alt: Plate 5. Calcispongiae — Calcareous Sponges
-   :caption: Ernst Haeckel, Art Forms in Nature — Plate 5. Calcispongiae — Calcareous Sponges (lithography by Adolf Giltsch).
+   :alt: Plate 5: Calcispongiae — Calcareous Sponges
+   :caption: Ernst Haeckel, Art Forms in Nature — Plate 5: Calcispongiae — Calcareous Sponges (lithography by Adolf Giltsch).
 
 *Phylum of the Sponges (Spongiae); — Class of the Calcareous Sponges (Calcispongiae).*
 

@@ -1,7 +1,7 @@
 :order: 4
 :layout: book
 :type: summary
-:title: Summary — Plate 14. Peridinea — Armored Dinoflagellates
+:title: Summary — Plate 14
 :breadcrumb_title: Summary
 :canonical_id: Tafel 14 (Summary)
 :folio: 0079
@@ -10,8 +10,8 @@
 
 .. _kunstformen_der_natur-decade_02-plate_014-summary:
 
-=======================================================
-Summary — Plate 14. Peridinea — Armored Dinoflagellates
-=======================================================
+==================
+Summary — Plate 14
+==================
 
 Plate 14 presents eleven armored marine and freshwater dinoflagellates (*Peridinea* / *Geißelhütchen*) in precision monochrome stipple lithography by Adolf Giltsch, crowned by the sweeping arched horns of *Ceratium tripos* (Fig. 1). Geometrically, the plate exemplifies asymmetric chiral cell armor (*Anaxonia*, :math:`C_1`) bisected by an equatorial helical girdle-furrow (*cingulum*) and meridional *sulcus* driving dual-axis rotary propulsion, alongside quasi-bilateral horned silhouettes (*Ceratium*, *Peridinium*, *Dinophysis*).

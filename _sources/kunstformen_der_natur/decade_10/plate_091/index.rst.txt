@@ -2,11 +2,12 @@
 :layout: book
 :type: en
 :language: en
-:title: Plate 91. Spumellaria — Foam Radiolarians
+:title: Plate 91
+:subtitle: Spumellaria — Foam Radiolarians
 :breadcrumb_title: Plate 91
 :canonical_id: Tafel 91
 :original_id: Tafel 91
-:excerpt: Plate 91 opens the Tenth Decade with a dramatic dark-ground monochrome lithograph by Adolf Giltsch depicting fifteen opaline-silica Spumellaria (Schaumstrahlinge) spanning all four orders of Haeckel's radiolarian legi...
+:excerpt: Fifteen opaline Spumellaria spanning octahedral Hexancistra (O_h), twenty-spined Astrosphaera, bipolar spindles, and triaxial discs.
 :folio: 0489
 :folios: 0489, 0490, 0491, 0493
 :tracks: English: index | German: de | Summary: summary | Notes: notes
@@ -15,15 +16,15 @@
 
 .. _kunstformen_der_natur-decade_10-plate_091:
 
-=========================================
-Plate 91. Spumellaria — Foam Radiolarians
-=========================================
+========
+Plate 91
+========
 
-.. rubric:: Ernst Haeckel — Art Forms in Nature (1899–1904)
+.. rubric:: Tafel 91. Spumellaria — Schaumstrahlinge
 
 .. picture:: 0493.g1.jpg
-   :alt: Plate 91. Spumellaria — Foam Radiolarians
-   :caption: Ernst Haeckel, Art Forms in Nature — Plate 91. Spumellaria — Foam Radiolarians (lithography by Adolf Giltsch).
+   :alt: Plate 91: Spumellaria — Foam Radiolarians
+   :caption: Ernst Haeckel, Art Forms in Nature — Plate 91: Spumellaria — Foam Radiolarians (lithography by Adolf Giltsch).
 
 *Phylum of the Protozoa (Urtiere); — Superclass of the Rhizopoda (Wurzelfüßer); — Class of the Radiolaria (Strahlinge); — Legion of the Peripylea or Foam-Radiolarians (Spumellaria).*
 

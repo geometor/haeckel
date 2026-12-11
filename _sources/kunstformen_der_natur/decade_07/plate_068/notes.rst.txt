@@ -1,7 +1,7 @@
 :order: 8
 :layout: book
 :type: notes
-:title: Notes — Plate 68. Batrachia — Frogs
+:title: Notes — Plate 68
 :breadcrumb_title: Notes
 :canonical_id: Tafel 68 (Notes)
 :folio: 0357
@@ -10,9 +10,9 @@
 
 .. _kunstformen_der_natur-decade_07-plate_068-notes:
 
-===================================
-Notes — Plate 68. Batrachia — Frogs
-===================================
+================
+Notes — Plate 68
+================
 
 **Bilateral Tetrapod Plasticity & Collective Brood Symmetry (C_s)**
    Plate 68 explores the extreme morphological deformations attainable within the strictly bilateral (:math:`C_s`, :term:`Eudipleura / Zygopleura (Zweiseitig-Symmetrische)`) pentadactyl anuran body plan:

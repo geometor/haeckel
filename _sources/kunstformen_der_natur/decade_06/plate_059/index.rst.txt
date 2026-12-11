@@ -2,11 +2,12 @@
 :layout: book
 :type: en
 :language: en
-:title: Plate 59. Siphonophorae — Colonial Jellyfishes
+:title: Plate 59
+:subtitle: Siphonophorae — Colonial Jellyfishes
 :breadcrumb_title: Plate 59
 :canonical_id: Tafel 59
 :original_id: Tafel 59
-:excerpt: Plate 59 devotes all nine figures to Strobalia cupola (Siphonophorae, order Physonectae), a translucent pelagic colony drawn by Haeckel from life at Matara, Ceylon in 1881 and lithographed by Adolf Giltsch in celadon-...
+:excerpt: Nine studies of the Ceylon siphonophore Strobalia cupola uniting an octamerous float star with a spiral nectosome and fourfold medusae.
 :folio: 0311
 :folios: 0311, 0312, 0313
 :tracks: English: index | German: de | Summary: summary | Notes: notes
@@ -15,15 +16,15 @@
 
 .. _kunstformen_der_natur-decade_06-plate_059:
 
-==============================================
-Plate 59. Siphonophorae — Colonial Jellyfishes
-==============================================
+========
+Plate 59
+========
 
-.. rubric:: Ernst Haeckel — Art Forms in Nature (1899–1904)
+.. rubric:: Tafel 59. Siphonophorae — Staatsquallen
 
 .. picture:: 0313.g1.jpg
-   :alt: Plate 59. Siphonophorae — Colonial Jellyfishes
-   :caption: Ernst Haeckel, Art Forms in Nature — Plate 59. Siphonophorae — Colonial Jellyfishes (lithography by Adolf Giltsch).
+   :alt: Plate 59: Siphonophorae — Colonial Jellyfishes
+   :caption: Ernst Haeckel, Art Forms in Nature — Plate 59: Siphonophorae — Colonial Jellyfishes (lithography by Adolf Giltsch).
 
 *Phylum of the Cnidaria (Nesseltiere); — Class of the Siphonophores (Siphonophorae); — Order of the Physonectae (Prachtquallen).*
 

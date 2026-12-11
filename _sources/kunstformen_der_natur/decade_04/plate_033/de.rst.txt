@@ -2,7 +2,8 @@
 :layout: book
 :type: de
 :language: de
-:title: Tafel 33. Bryozoa — Moostiere
+:title: Tafel 33
+:subtitle: Bryozoa — Moostiere
 :breadcrumb_title: Tafel 33
 :canonical_id: Tafel 33
 :original_id: Tafel 33
@@ -12,15 +13,15 @@
 
 .. _kunstformen_der_natur-decade_04-plate_033-de:
 
-=============================
-Tafel 33. Bryozoa — Moostiere
-=============================
+========
+Tafel 33
+========
 
-.. rubric:: Kunstformen der Natur (Leipzig und Wien, Bibliographisches Institut, 1899–1904)
+.. rubric:: Kunstformen der Natur (1899–1904)
 
 .. picture:: 0175.g1.jpg
-   :alt: Tafel 33. Bryozoa — Moostiere
-   :caption: Ernst Haeckel, Kunstformen der Natur — Tafel 33. Bryozoa — Moostiere (Lithographie: Adolf Giltsch).
+   :alt: Tafel 33: Bryozoa — Moostiere
+   :caption: Ernst Haeckel, Kunstformen der Natur — Tafel 33: Bryozoa — Moostiere (Lithographie: Adolf Giltsch).
 
 .. note::
 

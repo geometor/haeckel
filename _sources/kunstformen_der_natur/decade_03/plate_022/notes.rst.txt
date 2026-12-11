@@ -1,7 +1,7 @@
 :order: 2
 :layout: book
 :type: notes
-:title: Notes — Plate 22. Spyroidea — Nutlet Radiolarians
+:title: Notes — Plate 22
 :breadcrumb_title: Notes
 :canonical_id: Tafel 22 (Notes)
 :folio: 0117
@@ -10,9 +10,9 @@
 
 .. _kunstformen_der_natur-decade_03-plate_022-notes:
 
-=================================================
-Notes — Plate 22. Spyroidea — Nutlet Radiolarians
-=================================================
+================
+Notes — Plate 22
+================
 
 Promorphology & Symmetry Analysis
 ---------------------------------

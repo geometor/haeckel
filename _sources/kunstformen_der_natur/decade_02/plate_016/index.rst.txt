@@ -2,11 +2,12 @@
 :layout: book
 :type: en
 :language: en
-:title: Plate 16. Narcomedusae — Clasp Medusae
+:title: Plate 16
+:subtitle: Narcomedusae — Clasp Medusae
 :breadcrumb_title: Plate 16
 :canonical_id: Tafel 16
 :original_id: Tafel 16
-:excerpt: Plate 16 depicts six delicate oceanic clasp-medusae (Narcomedusae / Spangenquallen)—all described by Haeckel—lithographed by Adolf Giltsch in translucent rose-blush, celadon green, and soft sepia around the sixteen-ra...
+:excerpt: Six pelagic clasp-medusae mapping a radial pyramid hierarchy from fourfold Cunarcha and eightfold Aeginura to sixteen-rayed Pegantha.
 :folio: 0087
 :folios: 0087, 0088, 0089
 :tracks: English: index | German: de | Summary: summary | Notes: notes
@@ -15,19 +16,15 @@
 
 .. _kunstformen_der_natur-decade_02-plate_016:
 
-======================================
-Plate 16. Narcomedusae — Clasp Medusae
-======================================
+========
+Plate 16
+========
 
-.. rubric:: Ernst Haeckel — Art Forms in Nature (1899–1904)
+.. rubric:: Tafel 16. Narcomedusae — Spangenquallen
 
 .. picture:: 0089.g1.jpg
-   :alt: Plate 16. Narcomedusae — Clasp Medusae
-   :caption: Ernst Haeckel, Art Forms in Nature — Plate 16. Narcomedusae — Clasp Medusae (lithography by Adolf Giltsch).
-
-.. note::
-
-   Verbatim German archival transcription of text folios ``0087`` and ``0088`` (``0087.png``, ``0088.png``) is deferred (``transcription_blocked: true``); consult the preserved BHL archival scans and paleographic notes ``0087.notes.rst`` and ``0088.notes.rst`` directly. The complete English translation below is rendered directly from the archival scans ``0087.png`` and ``0088.png``.
+   :alt: Plate 16: Narcomedusae — Clasp Medusae
+   :caption: Ernst Haeckel, Art Forms in Nature — Plate 16: Narcomedusae — Clasp Medusae (lithography by Adolf Giltsch).
 
 *Phylum of the Cnidaria (Nesseltiere); — Class of the Craspedotae (Schleierquallen); — Order of the Narcomedusae (Spangenquallen).*
 

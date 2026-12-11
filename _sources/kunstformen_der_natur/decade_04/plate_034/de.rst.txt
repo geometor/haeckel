@@ -2,7 +2,8 @@
 :layout: book
 :type: de
 :language: de
-:title: Tafel 34. Melethallia — Gesellige Algetten
+:title: Tafel 34
+:subtitle: Melethallia — Gesellige Algetten
 :breadcrumb_title: Tafel 34
 :canonical_id: Tafel 34
 :original_id: Tafel 34
@@ -12,15 +13,15 @@
 
 .. _kunstformen_der_natur-decade_04-plate_034-de:
 
-==========================================
-Tafel 34. Melethallia — Gesellige Algetten
-==========================================
+========
+Tafel 34
+========
 
-.. rubric:: Kunstformen der Natur (Leipzig und Wien, Bibliographisches Institut, 1899–1904)
+.. rubric:: Kunstformen der Natur (1899–1904)
 
 .. picture:: 0179.g1.jpg
-   :alt: Tafel 34. Melethallia — Gesellige Algetten
-   :caption: Ernst Haeckel, Kunstformen der Natur — Tafel 34. Melethallia — Gesellige Algetten (Lithographie: Adolf Giltsch).
+   :alt: Tafel 34: Melethallia — Gesellige Algetten
+   :caption: Ernst Haeckel, Kunstformen der Natur — Tafel 34: Melethallia — Gesellige Algetten (Lithographie: Adolf Giltsch).
 
 .. note::
 

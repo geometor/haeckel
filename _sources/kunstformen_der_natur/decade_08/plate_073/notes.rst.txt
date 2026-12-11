@@ -1,7 +1,7 @@
 :order: 3
 :layout: book
 :type: notes
-:title: Notes — Plate 73. Ascomycetes — Sac Fungi
+:title: Notes — Plate 73
 :breadcrumb_title: Notes
 :canonical_id: Tafel 73 (Notes)
 :folio: 0387
@@ -10,9 +10,9 @@
 
 .. _kunstformen_der_natur-decade_08-plate_073-notes:
 
-=========================================
-Notes — Plate 73. Ascomycetes — Sac Fungi
-=========================================
+================
+Notes — Plate 73
+================
 
 **Radial Dichotomous Appendages & Recursive Fractal Branching**
    Plate 73 translates sub-millimeter fungal cleistothecia (chasmothecia) and perithecia into crisp black-and-white geometric medallions:

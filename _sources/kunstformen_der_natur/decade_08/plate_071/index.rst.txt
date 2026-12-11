@@ -2,11 +2,12 @@
 :layout: book
 :type: en
 :language: en
-:title: Plate 71. Stephoidea — Ring Radiolarians
+:title: Plate 71
+:subtitle: Stephoidea — Ring Radiolarians
 :breadcrumb_title: Plate 71
 :canonical_id: Tafel 71
 :original_id: Tafel 71
-:excerpt: Plate 71 opens the Eighth Delivery (Achte Lieferung, 1902) with thirteen siliceous ring-radiolarians (Stephoidea, Nassellaria) rendered by Adolf Giltsch in luminous silver-white opaline filigree upon a velvet-black da...
+:excerpt: Thirteen ring-radiolarians progressing from single sagittal rings to orthogonal three-ring spheres and the skeletal cube of Lithocubus.
 :folio: 0377
 :folios: 0377, 0378, 0379
 :tracks: English: index | German: de | Summary: summary | Notes: notes
@@ -15,15 +16,15 @@
 
 .. _kunstformen_der_natur-decade_08-plate_071:
 
-========================================
-Plate 71. Stephoidea — Ring Radiolarians
-========================================
+========
+Plate 71
+========
 
-.. rubric:: Ernst Haeckel — Art Forms in Nature (1899–1904)
+.. rubric:: Tafel 71. Stephoidea — Ringelstrahlinge
 
 .. picture:: 0379.g1.jpg
-   :alt: Plate 71. Stephoidea — Ring Radiolarians
-   :caption: Ernst Haeckel, Art Forms in Nature — Plate 71. Stephoidea — Ring Radiolarians (lithography by Adolf Giltsch).
+   :alt: Plate 71: Stephoidea — Ring Radiolarians
+   :caption: Ernst Haeckel, Art Forms in Nature — Plate 71: Stephoidea — Ring Radiolarians (lithography by Adolf Giltsch).
 
 *Phylum of the Protozoa (Urtiere); — Superclass of the Rhizopoda (Wurzelfüßer); — Class of the Radiolaria (Strahlinge); — Legion of the Nassellaria or Monopylea (Korbstrahlinge oder Monopyleen); — Order of the Stephoidea (Ringelstrahlinge).*
 

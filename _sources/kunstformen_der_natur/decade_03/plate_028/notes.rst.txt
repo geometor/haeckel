@@ -1,7 +1,7 @@
 :order: 8
 :layout: book
 :type: notes
-:title: Notes — Plate 28. Discomedusae — Disc Medusae
+:title: Notes — Plate 28
 :breadcrumb_title: Notes
 :canonical_id: Tafel 28 (Notes)
 :folio: 0141
@@ -10,9 +10,9 @@
 
 .. _kunstformen_der_natur-decade_03-plate_028-notes:
 
-=============================================
-Notes — Plate 28. Discomedusae — Disc Medusae
-=============================================
+================
+Notes — Plate 28
+================
 
 Promorphology & Hierarchical :math:`C_{4v} \to C_{8v} \to C_{16v}` Doubling
 ---------------------------------------------------------------------------

@@ -2,11 +2,12 @@
 :layout: book
 :type: en
 :language: en
-:title: Plate 94. Coniferae — Conifers
+:title: Plate 94
+:subtitle: Coniferae — Conifers
 :breadcrumb_title: Plate 94
 :canonical_id: Tafel 94
 :original_id: Tafel 94
-:excerpt: Plate 94 brings together thirteen gymnosperm cones and foliage branches—headed by Araucaria brasiliana (Fig.
+:excerpt: Thirteen conifer cones and foliage sprays illustrating cylindrical Fibonacci parastichy spirals, Ginkgo fans, and peltate cone shields.
 :folio: 0505
 :folios: 0505, 0506, 0507
 :tracks: English: index | German: de | Summary: summary | Notes: notes
@@ -15,15 +16,15 @@
 
 .. _kunstformen_der_natur-decade_10-plate_094:
 
-==============================
-Plate 94. Coniferae — Conifers
-==============================
+========
+Plate 94
+========
 
-.. rubric:: Ernst Haeckel — Art Forms in Nature (1899–1904)
+.. rubric:: Tafel 94. Coniferae — Zapfenbäume
 
 .. picture:: 0507.g1.jpg
-   :alt: Plate 94. Coniferae — Conifers
-   :caption: Ernst Haeckel, Art Forms in Nature — Plate 94. Coniferae — Conifers (lithography by Adolf Giltsch).
+   :alt: Plate 94: Coniferae — Conifers
+   :caption: Ernst Haeckel, Art Forms in Nature — Plate 94: Coniferae — Conifers (lithography by Adolf Giltsch).
 
 *Phylum of the Flowering Plants (Phanerogamae or Anthophyta); — Superclass of the Naked-Seeded Plants (Gymnospermae); — Class of the Cone-Trees or Conifers (Coniferae).*
 

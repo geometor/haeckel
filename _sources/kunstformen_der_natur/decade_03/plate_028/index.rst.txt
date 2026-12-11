@@ -2,11 +2,12 @@
 :layout: book
 :type: en
 :language: en
-:title: Plate 28. Discomedusae — Disc Medusae
+:title: Plate 28
+:subtitle: Discomedusae — Disc Medusae
 :breadcrumb_title: Plate 28
 :canonical_id: Tafel 28
 :original_id: Tafel 28
-:excerpt: Tafel 28 presents three root-mouthed scyphozoan jellyfish of the suborder Rhizostomae (Discomedusae)—Toreuma bellagemma (drawn from life by Haeckel in Ceylon, December 1881), Toreuma thamnostoma, and Cassiopeja cyclob...
+:excerpt: Three root-mouthed scyphozoan jellyfishes from Ceylon pairing cruciform oral sutures with eight- and sixteenfold marginal rosettes.
 :folio: 0141
 :folios: 0141, 0142, 0143
 :tracks: English: index | German: de | Summary: summary | Notes: notes
@@ -15,15 +16,15 @@
 
 .. _kunstformen_der_natur-decade_03-plate_028:
 
-=====================================
-Plate 28. Discomedusae — Disc Medusae
-=====================================
+========
+Plate 28
+========
 
-.. rubric:: Ernst Haeckel — Art Forms in Nature (1899–1904)
+.. rubric:: Tafel 28. Discomedusae — Scheibenquallen
 
 .. picture:: 0143.g1.jpg
-   :alt: Plate 28. Discomedusae — Disc Medusae
-   :caption: Ernst Haeckel, Art Forms in Nature — Plate 28. Discomedusae — Disc Medusae (lithography by Adolf Giltsch).
+   :alt: Plate 28: Discomedusae — Disc Medusae
+   :caption: Ernst Haeckel, Art Forms in Nature — Plate 28: Discomedusae — Disc Medusae (lithography by Adolf Giltsch).
 
 *Phylum of Nettle-Animals (Cnidaria); — Class of Lappet-Medusae (Acraspedae); — Order of Disc-Medusae (Discomedusae); — Suborder of Root-Mouthed Medusae (Rhizostomae).*
 

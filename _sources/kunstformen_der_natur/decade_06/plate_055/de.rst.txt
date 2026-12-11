@@ -2,7 +2,8 @@
 :layout: book
 :type: de
 :language: de
-:title: Tafel 55. Acephala — Muscheln
+:title: Tafel 55
+:subtitle: Acephala — Muscheln
 :breadcrumb_title: Tafel 55
 :canonical_id: Tafel 55
 :original_id: Tafel 55
@@ -12,15 +13,15 @@
 
 .. _kunstformen_der_natur-decade_06-plate_055-de:
 
-=============================
-Tafel 55. Acephala — Muscheln
-=============================
+========
+Tafel 55
+========
 
-.. rubric:: Kunstformen der Natur (Leipzig und Wien, Bibliographisches Institut, 1899–1904)
+.. rubric:: Kunstformen der Natur (1899–1904)
 
 .. picture:: 0293.g1.jpg
-   :alt: Tafel 55. Acephala — Muscheln
-   :caption: Ernst Haeckel, Kunstformen der Natur — Tafel 55. Acephala — Muscheln (Lithographie: Adolf Giltsch).
+   :alt: Tafel 55: Acephala — Muscheln
+   :caption: Ernst Haeckel, Kunstformen der Natur — Tafel 55: Acephala — Muscheln (Lithographie: Adolf Giltsch).
 
 .. note::
 

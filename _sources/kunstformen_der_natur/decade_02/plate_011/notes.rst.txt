@@ -1,7 +1,7 @@
 :order: 1
 :layout: book
 :type: notes
-:title: Notes — Plate 11. Discoidea — Disc Radiolarians
+:title: Notes — Plate 11
 :breadcrumb_title: Notes
 :canonical_id: Tafel 11 (Notes)
 :folio: 0067
@@ -10,9 +10,9 @@
 
 .. _kunstformen_der_natur-decade_02-plate_011-notes:
 
-===============================================
-Notes — Plate 11. Discoidea — Disc Radiolarians
-===============================================
+================
+Notes — Plate 11
+================
 
 **Promorphological Dihedral Spectrum (D_3h through D_8h & C_s)**
    Unlike the three-dimensional polyaxial :term:`Centropolyeder (Endosphärisches Polyeder)` of Plate 1, every specimen on Plate 11 grows outward from a biconvex central lens strictly within its equatorial plane, yielding a systematic atlas of planar homopolar :term:`Stauraxonia (Kreuzachsige Grundformen)` dihedral symmetries (:math:`D_{nh}`):

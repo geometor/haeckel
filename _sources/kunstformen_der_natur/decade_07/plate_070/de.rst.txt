@@ -2,7 +2,8 @@
 :layout: book
 :type: de
 :language: de
-:title: Tafel 70. Ophiodea — Schlangensterne
+:title: Tafel 70
+:subtitle: Ophiodea — Schlangensterne
 :breadcrumb_title: Tafel 70
 :canonical_id: Tafel 70
 :original_id: Tafel 70
@@ -12,15 +13,15 @@
 
 .. _kunstformen_der_natur-decade_07-plate_070-de:
 
-====================================
-Tafel 70. Ophiodea — Schlangensterne
-====================================
+========
+Tafel 70
+========
 
-.. rubric:: Kunstformen der Natur (Leipzig und Wien, Bibliographisches Institut, 1899–1904)
+.. rubric:: Kunstformen der Natur (1899–1904)
 
 .. picture:: 0369.g1.jpg
-   :alt: Tafel 70. Ophiodea — Schlangensterne
-   :caption: Ernst Haeckel, Kunstformen der Natur — Tafel 70. Ophiodea — Schlangensterne (Lithographie: Adolf Giltsch).
+   :alt: Tafel 70: Ophiodea — Schlangensterne
+   :caption: Ernst Haeckel, Kunstformen der Natur — Tafel 70: Ophiodea — Schlangensterne (Lithographie: Adolf Giltsch).
 
 .. note::
 

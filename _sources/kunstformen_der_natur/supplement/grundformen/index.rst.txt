@@ -2,26 +2,23 @@
 :layout: book
 :type: en
 :language: en
-:title: II. The Fundamental Forms of Organisms
+:title: II. Fundamental Forms
+:subtitle: Promorphology and the Geometry of Symmetry
 :breadcrumb_title: II. Fundamental Forms
 :canonical_id: supplement-grundformen
 :original_id: supplement-grundformen
-:excerpt: Part II (Die Grundformen der Organismen) presents Haeckel's core exposition of organic Promorphologie, systematically bridging the six classical crystal systems (0, 1, 3, 5, 7, and 9 symmetry planes) with the far rich...
+:excerpt: Core exposition of organic Promorphology bridging the six inorganic crystal systems with four classes and nine orders of living symmetry.
 :folio: 0549
 :folios: 0549, 0550, 0551
 :tracks: English: index | German: de | Summary: summary | Notes: notes
 
 .. _kunstformen_der_natur-supplement-grundformen:
 
-======================================
-II. The Fundamental Forms of Organisms
-======================================
+=====================
+II. Fundamental Forms
+=====================
 
-.. rubric:: Ernst Haeckel — Art Forms in Nature (1899–1904)
-
-.. note::
-
-   **Archival Notice (II. Die Grundformen der Organismen, 1904)** — Verbatim German transcription of folios ``0549``–``0551`` (pp. 9–11) and the brief concluding lines of Section II at the top of folio ``0552`` (p. 12, indexed with Section III.A) is deferred (``transcription_blocked: true``). Consult the primary Smithsonian / BHL archival witness scans (`0549.png <https://github.com/geometor/haeckel/blob/main/resources/kunstformen_der_natur/folios/0549.png>`_, `0550.png <https://github.com/geometor/haeckel/blob/main/resources/kunstformen_der_natur/folios/0550.png>`_, `0551.png <https://github.com/geometor/haeckel/blob/main/resources/kunstformen_der_natur/folios/0551.png>`_, `0552.png <https://github.com/geometor/haeckel/blob/main/resources/kunstformen_der_natur/folios/0552.png>`_) directly.
+.. rubric:: II. Die Grundformen der Organismen
 
 The great majority of all natural bodies, upon careful investigation, measurement of their dimensions, and description of their shape and composition, reveal definite mathematical relationships. These find expression in a certain symmetry of the body parts and can be reduced to a geometric fundamental form when the length ratios of their ideal axes and the angles at which those axes intersect are mathematically determined. The two great groups of inorganic bodies (*Anorgane*) and organisms—lifeless and living natural bodies—present partly similar and partly distinct relationships in this respect.
 

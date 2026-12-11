@@ -2,7 +2,8 @@
 :layout: book
 :type: de
 :language: de
-:title: Tafel 74. Orchideae — Venusblumen
+:title: Tafel 74
+:subtitle: Orchideae — Venusblumen
 :breadcrumb_title: Tafel 74
 :canonical_id: Tafel 74
 :original_id: Tafel 74
@@ -12,15 +13,15 @@
 
 .. _kunstformen_der_natur-decade_08-plate_074-de:
 
-=================================
-Tafel 74. Orchideae — Venusblumen
-=================================
+========
+Tafel 74
+========
 
-.. rubric:: Kunstformen der Natur (Leipzig und Wien, Bibliographisches Institut, 1899–1904)
+.. rubric:: Kunstformen der Natur (1899–1904)
 
 .. picture:: 0395.g1.jpg
-   :alt: Tafel 74. Orchideae — Venusblumen
-   :caption: Ernst Haeckel, Kunstformen der Natur — Tafel 74. Orchideae — Venusblumen (Lithographie: Adolf Giltsch).
+   :alt: Tafel 74: Orchideae — Venusblumen
+   :caption: Ernst Haeckel, Kunstformen der Natur — Tafel 74: Orchideae — Venusblumen (Lithographie: Adolf Giltsch).
 
 .. note::
 

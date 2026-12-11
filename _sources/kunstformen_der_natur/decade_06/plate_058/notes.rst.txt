@@ -1,7 +1,7 @@
 :order: 8
 :layout: book
 :type: notes
-:title: Notes — Plate 58. Tineida — Moths
+:title: Notes — Plate 58
 :breadcrumb_title: Notes
 :canonical_id: Tafel 58 (Notes)
 :folio: 0305
@@ -10,9 +10,9 @@
 
 .. _kunstformen_der_natur-decade_06-plate_058-notes:
 
-=================================
-Notes — Plate 58. Tineida — Moths
-=================================
+================
+Notes — Plate 58
+================
 
 **Wing-Fission Arithmetic & Microscale Optics**
    Every insect on Plate 58 obeys strict bilateral sagittal symmetry (:term:`Eudipleura / Zygopleura (Zweiseitig-Symmetrische)`, :math:`C_s`), yet the plume-moths (*Pterophorida* and *Alucitidae*) transform the continuous lepidopteran wing membrane into discrete radiating feathered digits along the primary wing veins:

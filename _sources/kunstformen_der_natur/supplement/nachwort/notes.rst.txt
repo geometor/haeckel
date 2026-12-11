@@ -1,7 +1,7 @@
 :order: 1
 :layout: book
 :type: notes
-:title: Notes — Afterword, Contents & Scale Proportions
+:title: Notes — Afterword & Scale Notes
 :breadcrumb_title: Notes
 :canonical_id: supplement-nachwort (Notes)
 :folio: 0543
@@ -10,9 +10,9 @@
 
 .. _kunstformen_der_natur-supplement-nachwort-notes:
 
-===============================================
-Notes — Afterword, Contents & Scale Proportions
-===============================================
+===============================
+Notes — Afterword & Scale Notes
+===============================
 
 **Bibliographic & Editorial Framing (1904 Supplement-Heft)**
    The *Supplement-Heft* (1904, issued as the eleventh and concluding delivery of *Kunstformen der Natur*) opens with its decorative Jugendstil title leaf (folio ``0541``) and copyright verso (folio ``0542``), followed by the *Nachwort* (folios ``0543``–``0544``), the two-column *Inhalt des Supplement-Heftes* (folio ``0545``), and the five-class scale key *Bemerkung über die Größenverhältnisse* (folio ``0546``). Together these opening leaves bridge the 1899 *Vorwort* and the systematic exposition of promorphology and organic taxonomy that follows.

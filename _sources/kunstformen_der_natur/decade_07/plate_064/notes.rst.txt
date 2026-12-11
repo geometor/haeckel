@@ -1,7 +1,7 @@
 :order: 4
 :layout: book
 :type: notes
-:title: Notes — Plate 64. Siphoneae — Giant Siphon Algae
+:title: Notes — Plate 64
 :breadcrumb_title: Notes
 :canonical_id: Tafel 64 (Notes)
 :folio: 0341
@@ -10,9 +10,9 @@
 
 .. _kunstformen_der_natur-decade_07-plate_064-notes:
 
-================================================
-Notes — Plate 64. Siphoneae — Giant Siphon Algae
-================================================
+================
+Notes — Plate 64
+================
 
 **Unicellular Morphogenesis & Verticillate Symmetry (C_4v / C_nv / Hexagonal Cortex)**
    Plate 64 illustrates one of the classic paradoxes of comparative morphology: giant coenocytic (multinucleate, acellular-walled) green algae attaining centimeter- to meter-scale differentiation into creeping stolons, rhizoids, blades, and sporangial caps without internal cell partitions. Its geometric spine aligns three calcified *Dasycladales* down the plate's vertical symmetry axis:

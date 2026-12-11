@@ -2,11 +2,12 @@
 :layout: book
 :type: en
 :language: en
-:title: Plate 62. Nepenthaceae — Pitcher Plants
+:title: Plate 62
+:subtitle: Nepenthaceae — Pitcher Plants
 :breadcrumb_title: Plate 62
 :canonical_id: Tafel 62
 :original_id: Tafel 62
-:excerpt: Plate 62 presents Nepenthes melamphora (modern synonym Nepenthes gymnamphora), painted from life by Ernst Haeckel on 4 January 1901 at the Tjibodas mountain laboratory in West Java and lithographed in rich crimson, ol...
+:excerpt: Javanese pitcher plant Nepenthes melamphora painted from life, realizing bilateral hinged-lid vessel geometry in phyllotactic whorls.
 :folio: 0333
 :folios: 0333, 0334, 0335
 :tracks: English: index | German: de | Summary: summary | Notes: notes
@@ -15,15 +16,15 @@
 
 .. _kunstformen_der_natur-decade_07-plate_062:
 
-=======================================
-Plate 62. Nepenthaceae — Pitcher Plants
-=======================================
+========
+Plate 62
+========
 
-.. rubric:: Ernst Haeckel — Art Forms in Nature (1899–1904)
+.. rubric:: Tafel 62. Nepenthaceae — Kannenpflanzen
 
 .. picture:: 0335.g1.jpg
-   :alt: Plate 62. Nepenthaceae — Pitcher Plants
-   :caption: Ernst Haeckel, Art Forms in Nature — Plate 62. Nepenthaceae — Pitcher Plants (lithography by Adolf Giltsch).
+   :alt: Plate 62: Nepenthaceae — Pitcher Plants
+   :caption: Ernst Haeckel, Art Forms in Nature — Plate 62: Nepenthaceae — Pitcher Plants (lithography by Adolf Giltsch).
 
 *Phylum of the Flowering Plants (Phanerogamae or Anthophyta); — Superclass of the Angiosperms (Decksamige, Angiospermae); — Class of the Dicotyledons (Zweisamenlappige, Dicotyleae); — Legion of the Pitcher Plants (Krugpflanzen, Sarracenieae); — Family of the Nepenthaceae (Kannenpflanzen).*
 

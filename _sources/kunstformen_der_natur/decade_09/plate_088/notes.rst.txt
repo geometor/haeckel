@@ -1,7 +1,7 @@
 :order: 8
 :layout: book
 :type: notes
-:title: Notes — Plate 88. Discomedusae — Disc-Jellies
+:title: Notes — Plate 88
 :breadcrumb_title: Notes
 :canonical_id: Tafel 88 (Notes)
 :folio: 0469
@@ -10,9 +10,9 @@
 
 .. _kunstformen_der_natur-decade_09-plate_088-notes:
 
-=============================================
-Notes — Plate 88. Discomedusae — Disc-Jellies
-=============================================
+================
+Notes — Plate 88
+================
 
 **Exact Dyadic *Stauraxonia* Symmetry (:math:`C_{4v} \subset C_{8v} \subset C_{16v}`)**
    Plate 88 is explicitly indexed in both the :math:`C_{4v}` (*Stauraxonia tetramera*, order 8 over :math:`\mathbb{Q}`) and :math:`C_{8v}` (*Stauraxonia octomera*, order 16 over :math:`\mathbb{Q}(\sqrt{2})`) catalogs of Haeckel's :term:`Promorphologie (Grundformenlehre)`. Across all four rhizostomes, radial organs double cleanly in powers of two about the heteropolar oral-aboral principal axis (*Protaxon*):

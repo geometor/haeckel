@@ -1,7 +1,7 @@
 :order: 5
 :layout: book
 :type: notes
-:title: Notes — Plate 55. Acephala — Bivalve Mollusks
+:title: Notes — Plate 55
 :breadcrumb_title: Notes
 :canonical_id: Tafel 55 (Notes)
 :folio: 0289
@@ -10,9 +10,9 @@
 
 .. _kunstformen_der_natur-decade_06-plate_055-notes:
 
-=============================================
-Notes — Plate 55. Acephala — Bivalve Mollusks
-=============================================
+================
+Notes — Plate 55
+================
 
 **Equivalve Bilateral Symmetry & Corrugated Shell Mechanics**
    Whereas the gastropod shells of Plate 53 broke bilateral symmetry into chiral helices (:math:`C_1`), the bivalves (*Acephala* / *Bivalva*) of Plate 55 elevate the median sagittal mirror plane (:term:`Eudipleura / Zygopleura (Zweiseitig-Symmetrische)`, :math:`C_s`) into an articulated mechanical hinge. Left and right calcareous valves grow as mirror-image logarithmic gnomons (*enantiomorphs*) joined dorsally by an elastic tension ligament (*Schloßband*) and closed ventrally by transverse adductor muscles.

@@ -2,7 +2,8 @@
 :layout: book
 :type: de
 :language: de
-:title: Tafel 94. Coniferae — Zapfenbäume
+:title: Tafel 94
+:subtitle: Coniferae — Zapfenbäume
 :breadcrumb_title: Tafel 94
 :canonical_id: Tafel 94
 :original_id: Tafel 94
@@ -12,15 +13,15 @@
 
 .. _kunstformen_der_natur-decade_10-plate_094-de:
 
-=================================
-Tafel 94. Coniferae — Zapfenbäume
-=================================
+========
+Tafel 94
+========
 
-.. rubric:: Kunstformen der Natur (Leipzig und Wien, Bibliographisches Institut, 1899–1904)
+.. rubric:: Kunstformen der Natur (1899–1904)
 
 .. picture:: 0507.g1.jpg
-   :alt: Tafel 94. Coniferae — Zapfenbäume
-   :caption: Ernst Haeckel, Kunstformen der Natur — Tafel 94. Coniferae — Zapfenbäume (Lithographie: Adolf Giltsch).
+   :alt: Tafel 94: Coniferae — Zapfenbäume
+   :caption: Ernst Haeckel, Kunstformen der Natur — Tafel 94: Coniferae — Zapfenbäume (Lithographie: Adolf Giltsch).
 
 .. note::
 

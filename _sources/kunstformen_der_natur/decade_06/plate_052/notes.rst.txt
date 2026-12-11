@@ -1,7 +1,7 @@
 :order: 2
 :layout: book
 :type: notes
-:title: Notes — Plate 52. Filicinae — True Ferns
+:title: Notes — Plate 52
 :breadcrumb_title: Notes
 :canonical_id: Tafel 52 (Notes)
 :folio: 0273
@@ -10,9 +10,9 @@
 
 .. _kunstformen_der_natur-decade_06-plate_052-notes:
 
-========================================
-Notes — Plate 52. Filicinae — True Ferns
-========================================
+================
+Notes — Plate 52
+================
 
 **Morphological & Geometric Structure**
    Plate 52 exemplifies botanical heterophylly and recursive dichotomous bifurcation. While individual epiphytic fern colonies grow with organic asymmetry anchored to a tree bough, Haeckel and :ref:`person-giltsch` compose the central young *Platycerium grande* (Fig. 1) as a grand heraldic mirror composition aligned to a vertical sagittal axis (:term:`Eudipleura / Zygopleura (Zweiseitig-Symmetrische)`, :math:`C_s`): two spreading fan-ribbed sterile mantle fronds crown the upper half while twin pendent fertile spore fronds bifurcate iteratively downward like deer antlers. The detached niche fronds (Figs. 2–4) display striking geometric convergence with molluscan and acoustic curvature—Haeckel explicitly compares Fig. 3 to a *Nautilus* shell and Fig. 4 to a horn of plenty (*Füllhorn*), illustrating how radial venation and marginal expansion generate fluted logarithmic and fan surfaces across kingdoms.

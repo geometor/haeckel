@@ -1,7 +1,7 @@
 :order: 6
 :layout: book
 :type: notes
-:title: Notes — Plate 86. Decapoda — Decapod Crustaceans
+:title: Notes — Plate 86
 :breadcrumb_title: Notes
 :canonical_id: Tafel 86 (Notes)
 :folio: 0459
@@ -10,9 +10,9 @@
 
 .. _kunstformen_der_natur-decade_09-plate_086-notes:
 
-================================================
-Notes — Plate 86. Decapoda — Decapod Crustaceans
-================================================
+================
+Notes — Plate 86
+================
 
 **Promorphology & Metameric Conservation (*Eudipleura* :math:`C_s` & the :math:`5+8+7=20` Somite Invariant)**
    Plate 86 exemplifies Haeckel's bilateral class :term:`Eudipleura / Zygopleura (Zweiseitig-Symmetrische)` (:math:`C_s`, a single sagittal mirror plane dividing mirrored left and right antimera) combined with strict serial metamerism along the anteroposterior axis:

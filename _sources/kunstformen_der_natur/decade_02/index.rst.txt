@@ -1,20 +1,21 @@
 :layout: book
 :type: part
+:canonical_id: Zweite Lieferung (Tafeln 11–20)
 :order: 3
 :breadcrumb_title: Second Decade
-:title: Second Decade (Tafeln 11–20)
+:title: Second Decade
+:subtitle: Plates 11–20 (1899)
 :tracks: English: index | Summary: summary
 :folios: 0063
 :folio: 0063
 :excerpt: Zweite Lieferung (1899): Tafeln 11–20, opening with Discoidea, Thalamophora, Flagellata, Peridinea, Fucoideae, and five further plates.
 :card_image: plate_011/0069.g1.jpg
 :media_style: plate
-:canonical_id: Zweite Lieferung (Tafeln 11–20)
 
 .. _kunstformen_der_natur-decade_02:
 
-Second Decade (Tafeln 11–20)
-============================
+Second Decade
+=============
 
 .. rubric:: *Zweite Lieferung* (1899) · Tafeln 11–20
 

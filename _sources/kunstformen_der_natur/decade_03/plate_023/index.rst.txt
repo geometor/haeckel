@@ -2,11 +2,12 @@
 :layout: book
 :type: en
 :language: en
-:title: Plate 23. Bryozoa — Moss Animals
+:title: Plate 23
+:subtitle: Bryozoa — Moss Animals
 :breadcrumb_title: Plate 23
 :canonical_id: Tafel 23
 :original_id: Tafel 23
-:excerpt: Tafel 23 illustrates four genera of freshwater moss animals (Bryozoa, order Lophopoda / Phylactolaemata)—Cristatella, Plumatella, Alcyonella, and Lophopus—spanning discoid floating statoblasts, emerging zooids, and mo...
+:excerpt: Four freshwater bryozoan genera illustrating horseshoe-shaped bilateral lophophores, emerging zooids, and discoid floating statoblasts.
 :folio: 0121
 :folios: 0121, 0122, 0123
 :tracks: English: index | German: de | Summary: summary | Notes: notes
@@ -15,15 +16,15 @@
 
 .. _kunstformen_der_natur-decade_03-plate_023:
 
-================================
-Plate 23. Bryozoa — Moss Animals
-================================
+========
+Plate 23
+========
 
-.. rubric:: Ernst Haeckel — Art Forms in Nature (1899–1904)
+.. rubric:: Tafel 23. Bryozoa — Moostiere
 
 .. picture:: 0123.g1.jpg
-   :alt: Plate 23. Bryozoa — Moss Animals
-   :caption: Ernst Haeckel, Art Forms in Nature — Plate 23. Bryozoa — Moss Animals (lithography by Adolf Giltsch).
+   :alt: Plate 23: Bryozoa — Moss Animals
+   :caption: Ernst Haeckel, Art Forms in Nature — Plate 23: Bryozoa — Moss Animals (lithography by Adolf Giltsch).
 
 *Phylum of Worm-Animals (Vermalia); — Superclass of Bush-Worms (Prosopygia); — Class of Moss Animals (Bryozoa); — Order of Arm-Whirlers (Lophopoda).*
 

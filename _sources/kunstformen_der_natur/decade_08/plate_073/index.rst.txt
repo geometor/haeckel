@@ -2,11 +2,12 @@
 :layout: book
 :type: en
 :language: en
-:title: Plate 73. Ascomycetes — Sac Fungi
+:title: Plate 73
+:subtitle: Ascomycetes — Sac Fungi
 :breadcrumb_title: Plate 73
 :canonical_id: Tafel 73
 :original_id: Tafel 73
-:excerpt: Plate 73 renders nine microscopic sac fungi (Ascomycetes, Carpascodii) in luminous silver-white chalk lithography on a pure velvet-black ground by Adolf Giltsch, pairing four radially crowned powdery mildews (Erysiphe...
+:excerpt: Nine microscopic sac fungi pairing twelvefold dichotomous antler cleistothecia of Erysiphe Alni with pyrenomycete spore flasks.
 :folio: 0387
 :folios: 0387, 0388, 0389
 :tracks: English: index | German: de | Summary: summary | Notes: notes
@@ -15,19 +16,15 @@
 
 .. _kunstformen_der_natur-decade_08-plate_073:
 
-=================================
-Plate 73. Ascomycetes — Sac Fungi
-=================================
+========
+Plate 73
+========
 
-.. rubric:: Ernst Haeckel — Art Forms in Nature (1899–1904)
+.. rubric:: Tafel 73. Ascomycetes — Schlauchpilze
 
 .. picture:: 0389.g1.jpg
-   :alt: Plate 73. Ascomycetes — Sac Fungi
-   :caption: Ernst Haeckel, Art Forms in Nature — Plate 73. Ascomycetes — Sac Fungi (lithography by Adolf Giltsch).
-
-.. note::
-
-   Archival verbatim German transcription of the descriptive text leaves (folios ``0387.png`` and ``0388.png``) is deferred (``transcription_blocked: true``). Consult the preserved BHL archival scans and paleographic notes ``0387.notes.rst`` and ``0388.notes.rst`` alongside the faithful English translation below.
+   :alt: Plate 73: Ascomycetes — Sac Fungi
+   :caption: Ernst Haeckel, Art Forms in Nature — Plate 73: Ascomycetes — Sac Fungi (lithography by Adolf Giltsch).
 
 *Phylum of the Fungi (Fungi or Mycetes); — Class of the Sac Fungi (Ascomycetes or Ascodiomycetes); — Legion of the Fruit-Capsule Fungi (Carpascodii).*
 

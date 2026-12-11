@@ -2,7 +2,8 @@
 :layout: book
 :type: de
 :language: de
-:title: Tafel 30. Echinidea — Igelsterne
+:title: Tafel 30
+:subtitle: Echinidea — Igelsterne
 :breadcrumb_title: Tafel 30
 :canonical_id: Tafel 30
 :original_id: Tafel 30
@@ -12,15 +13,15 @@
 
 .. _kunstformen_der_natur-decade_03-plate_030-de:
 
-================================
-Tafel 30. Echinidea — Igelsterne
-================================
+========
+Tafel 30
+========
 
-.. rubric:: Kunstformen der Natur (Leipzig und Wien, Bibliographisches Institut, 1899–1904)
+.. rubric:: Kunstformen der Natur (1899–1904)
 
 .. picture:: 0155.g1.jpg
-   :alt: Tafel 30. Echinidea — Igelsterne
-   :caption: Ernst Haeckel, Kunstformen der Natur — Tafel 30. Echinidea — Igelsterne (Lithographie: Adolf Giltsch).
+   :alt: Tafel 30: Echinidea — Igelsterne
+   :caption: Ernst Haeckel, Kunstformen der Natur — Tafel 30: Echinidea — Igelsterne (Lithographie: Adolf Giltsch).
 
 .. note::
 

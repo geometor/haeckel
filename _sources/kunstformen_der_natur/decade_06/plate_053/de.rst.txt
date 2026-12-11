@@ -2,7 +2,8 @@
 :layout: book
 :type: de
 :language: de
-:title: Tafel 53. Ctenobranchia — Kammkiemen-Schnecken
+:title: Tafel 53
+:subtitle: Ctenobranchia — Kammkiemen-Schnecken
 :breadcrumb_title: Tafel 53
 :canonical_id: Tafel 53
 :original_id: Tafel 53
@@ -12,15 +13,15 @@
 
 .. _kunstformen_der_natur-decade_06-plate_053-de:
 
-==============================================
-Tafel 53. Ctenobranchia — Kammkiemen-Schnecken
-==============================================
+========
+Tafel 53
+========
 
-.. rubric:: Kunstformen der Natur (Leipzig und Wien, Bibliographisches Institut, 1899–1904)
+.. rubric:: Kunstformen der Natur (1899–1904)
 
 .. picture:: 0283.g1.jpg
-   :alt: Tafel 53. Ctenobranchia — Kammkiemen-Schnecken
-   :caption: Ernst Haeckel, Kunstformen der Natur — Tafel 53. Ctenobranchia — Kammkiemen-Schnecken (Lithographie: Adolf Giltsch).
+   :alt: Tafel 53: Ctenobranchia — Kammkiemen-Schnecken
+   :caption: Ernst Haeckel, Kunstformen der Natur — Tafel 53: Ctenobranchia — Kammkiemen-Schnecken (Lithographie: Adolf Giltsch).
 
 .. note::
 

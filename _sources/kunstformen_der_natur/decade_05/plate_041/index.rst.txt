@@ -2,11 +2,12 @@
 :layout: book
 :type: en
 :language: en
-:title: Plate 41. Acanthophracta — Marvel Radiolarians
+:title: Plate 41
+:subtitle: Acanthophracta — Marvel Radiolarians
 :breadcrumb_title: Plate 41
 :canonical_id: Tafel 41
 :original_id: Tafel 41
-:excerpt: Plate 41 opens the Fifth Delivery (Fünfte Lieferung, 1900) with ten luminous acanthophract radiolarian (Wunderstrahlinge) skeletons rendered by Adolf Giltsch in crisp monochrome silver-white against solid velvet black...
+:excerpt: Ten acanthophract radiolarians obeying Müller's twenty-spine Icosacantha Law across octahedral (O_h), tetragonal, and biconical shells.
 :folio: 0213
 :folios: 0213, 0214, 0215, 0217
 :tracks: English: index | German: de | Summary: summary | Notes: notes
@@ -15,15 +16,15 @@
 
 .. _kunstformen_der_natur-decade_05-plate_041:
 
-==============================================
-Plate 41. Acanthophracta — Marvel Radiolarians
-==============================================
+========
+Plate 41
+========
 
-.. rubric:: Ernst Haeckel — Art Forms in Nature (1899–1904)
+.. rubric:: Tafel 41. Acanthophracta — Wunderstrahlinge
 
 .. picture:: 0217.g1.jpg
-   :alt: Plate 41. Acanthophracta — Marvel Radiolarians
-   :caption: Ernst Haeckel, Art Forms in Nature — Plate 41. Acanthophracta — Marvel Radiolarians (lithography by Adolf Giltsch).
+   :alt: Plate 41: Acanthophracta — Marvel Radiolarians
+   :caption: Ernst Haeckel, Art Forms in Nature — Plate 41: Acanthophracta — Marvel Radiolarians (lithography by Adolf Giltsch).
 
 *Phylum of the Protozoa (Urtiere); — Superclass of the Rhizopoda (Wurzelfüßer); — Class of the Radiolaria (Strahlinge); — Legion of the Actipylea (Acantharia); — Order of the Acanthophracta (Wunderstrahlinge).*
 

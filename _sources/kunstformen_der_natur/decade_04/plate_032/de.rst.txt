@@ -2,7 +2,8 @@
 :layout: book
 :type: de
 :language: de
-:title: Tafel 32. Rotatoria — Rädertiere
+:title: Tafel 32
+:subtitle: Rotatoria — Rädertiere
 :breadcrumb_title: Tafel 32
 :canonical_id: Tafel 32
 :original_id: Tafel 32
@@ -12,15 +13,15 @@
 
 .. _kunstformen_der_natur-decade_04-plate_032-de:
 
-================================
-Tafel 32. Rotatoria — Rädertiere
-================================
+========
+Tafel 32
+========
 
-.. rubric:: Kunstformen der Natur (Leipzig und Wien, Bibliographisches Institut, 1899–1904)
+.. rubric:: Kunstformen der Natur (1899–1904)
 
 .. picture:: 0169.g1.jpg
-   :alt: Tafel 32. Rotatoria — Rädertiere
-   :caption: Ernst Haeckel, Kunstformen der Natur — Tafel 32. Rotatoria — Rädertiere (Lithographie: Adolf Giltsch).
+   :alt: Tafel 32: Rotatoria — Rädertiere
+   :caption: Ernst Haeckel, Kunstformen der Natur — Tafel 32: Rotatoria — Rädertiere (Lithographie: Adolf Giltsch).
 
 .. note::
 

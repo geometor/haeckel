@@ -2,7 +2,8 @@
 :layout: book
 :type: de
 :language: de
-:title: Tafel 91. Spumellaria — Schaumstrahlinge
+:title: Tafel 91
+:subtitle: Spumellaria — Schaumstrahlinge
 :breadcrumb_title: Tafel 91
 :canonical_id: Tafel 91
 :original_id: Tafel 91
@@ -12,15 +13,15 @@
 
 .. _kunstformen_der_natur-decade_10-plate_091-de:
 
-========================================
-Tafel 91. Spumellaria — Schaumstrahlinge
-========================================
+========
+Tafel 91
+========
 
-.. rubric:: Kunstformen der Natur (Leipzig und Wien, Bibliographisches Institut, 1899–1904)
+.. rubric:: Kunstformen der Natur (1899–1904)
 
 .. picture:: 0493.g1.jpg
-   :alt: Tafel 91. Spumellaria — Schaumstrahlinge
-   :caption: Ernst Haeckel, Kunstformen der Natur — Tafel 91. Spumellaria — Schaumstrahlinge (Lithographie: Adolf Giltsch).
+   :alt: Tafel 91: Spumellaria — Schaumstrahlinge
+   :caption: Ernst Haeckel, Kunstformen der Natur — Tafel 91: Spumellaria — Schaumstrahlinge (Lithographie: Adolf Giltsch).
 
 *Stamm der Urtiere (Protozoa); — Hauptklasse der Wurzelfüßer (Rhizopoda); — Klasse der Strahlinge (Radiolaria); — Legion der Peripyleen oder Schaumstrahlinge (Spumellaria).*
 

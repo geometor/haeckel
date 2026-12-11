@@ -2,7 +2,8 @@
 :layout: book
 :type: de
 :language: de
-:title: Tafel 99. Trochilidae — Kolibris
+:title: Tafel 99
+:subtitle: Trochilidae — Kolibris
 :breadcrumb_title: Tafel 99
 :canonical_id: Tafel 99
 :original_id: Tafel 99
@@ -12,15 +13,15 @@
 
 .. _kunstformen_der_natur-decade_10-plate_099-de:
 
-================================
-Tafel 99. Trochilidae — Kolibris
-================================
+========
+Tafel 99
+========
 
-.. rubric:: Kunstformen der Natur (Leipzig und Wien, Bibliographisches Institut, 1899–1904)
+.. rubric:: Kunstformen der Natur (1899–1904)
 
 .. picture:: 0531.g1.jpg
-   :alt: Tafel 99. Trochilidae — Kolibris
-   :caption: Ernst Haeckel, Kunstformen der Natur — Tafel 99. Trochilidae — Kolibris (Lithographie: Adolf Giltsch).
+   :alt: Tafel 99: Trochilidae — Kolibris
+   :caption: Ernst Haeckel, Kunstformen der Natur — Tafel 99: Trochilidae — Kolibris (Lithographie: Adolf Giltsch).
 
 .. note::
 

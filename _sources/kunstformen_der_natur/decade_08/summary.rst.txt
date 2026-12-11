@@ -1,7 +1,7 @@
 :layout: book
 :type: summary
-:title: Summary — Eighth Decade (Tafeln 71–80)
-:canonical_id: Eighth Decade (Tafeln 71–80) (Summary)
+:title: Summary — Eighth Decade
+:canonical_id: Eighth Decade (Summary)
 :breadcrumb_title: Summary
 :folio: 0009
 :folios: 0009
@@ -9,9 +9,9 @@
 
 .. _kunstformen_der_natur-decade_08-summary:
 
-======================================
-Summary — Eighth Decade (Tafeln 71–80)
-======================================
+=======================
+Summary — Eighth Decade
+=======================
 
 *Achte Lieferung* (1902) comprises Tafeln 71–80 of Ernst Haeckel's *Kunstformen der Natur*, lithographed in Jena by Adolf Giltsch.
 

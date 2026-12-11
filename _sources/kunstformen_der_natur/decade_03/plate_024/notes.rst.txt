@@ -1,7 +1,7 @@
 :order: 4
 :layout: book
 :type: notes
-:title: Notes — Plate 24. Desmidiea — Desmids
+:title: Notes — Plate 24
 :breadcrumb_title: Notes
 :canonical_id: Tafel 24 (Notes)
 :folio: 0125
@@ -10,9 +10,9 @@
 
 .. _kunstformen_der_natur-decade_03-plate_024-notes:
 
-=====================================
-Notes — Plate 24. Desmidiea — Desmids
-=====================================
+================
+Notes — Plate 24
+================
 
 Promorphology & Symmetry Analysis
 ---------------------------------

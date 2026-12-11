@@ -2,11 +2,12 @@
 :layout: book
 :type: en
 :language: en
-:title: Plate 96. Chaetopoda — Bristle Worms
+:title: Plate 96
+:subtitle: Chaetopoda — Bristle Worms
 :breadcrumb_title: Plate 96
 :canonical_id: Tafel 96
 :original_id: Tafel 96
-:excerpt: Plate 96 gathers seven marine polychaete bristle-worms (Chaetopoda / Borstenwürmer)—four sessile tube-worms (Sabella, Serpula, Spirographis, Terebella) and three free-roving predators (Eunice, Hermione, Chloëia)—in a...
+:excerpt: Seven marine bristle-worms combining bilateral trunk metamerism with radial gill crowns, six-rayed opercula, and helical Spirographis.
 :folio: 0515
 :folios: 0515, 0516, 0517
 :tracks: English: index | German: de | Summary: summary | Notes: notes
@@ -15,15 +16,15 @@
 
 .. _kunstformen_der_natur-decade_10-plate_096:
 
-====================================
-Plate 96. Chaetopoda — Bristle Worms
-====================================
+========
+Plate 96
+========
 
-.. rubric:: Ernst Haeckel — Art Forms in Nature (1899–1904)
+.. rubric:: Tafel 96. Chaetopoda — Borstenwürmer
 
 .. picture:: 0517.g1.jpg
-   :alt: Plate 96. Chaetopoda — Bristle Worms
-   :caption: Ernst Haeckel, Art Forms in Nature — Plate 96. Chaetopoda — Bristle Worms (lithography by Adolf Giltsch).
+   :alt: Plate 96: Chaetopoda — Bristle Worms
+   :caption: Ernst Haeckel, Art Forms in Nature — Plate 96: Chaetopoda — Bristle Worms (lithography by Adolf Giltsch).
 
 *Phylum of the Segmented Animals (Articulata); — Superclass of the Ringed Animals (Annelida); — Class of the Bristle-Worms (Chaetopoda); — Subclass of the Many-Bristled Worms (Polychaeta).*
 

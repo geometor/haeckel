@@ -2,11 +2,12 @@
 :layout: book
 :type: en
 :language: en
-:title: Plate 50. Thuroidea — Sea Cucumbers
+:title: Plate 50
+:subtitle: Thuroidea — Sea Cucumbers
 :breadcrumb_title: Plate 50
 :canonical_id: Tafel 50
 :original_id: Tafel 50
-:excerpt: Plate 50 closes the Fifth Delivery (Fünfte Lieferung, 1900) and the original fifty-plate half-century of Kunstformen der Natur with an encyclopedic dark-ground lithograph of sea cucumbers (Thuroidea / Gurkensterne, cl...
+:excerpt: Sea cucumbers uniting bilateral Auricularia larvae, pentamerous Doliolaria cross-sections, and fifteen crystalline calcite ossicles.
 :folio: 0257
 :folios: 0257, 0258, 0259, 0261
 :tracks: English: index | German: de | Summary: summary | Notes: notes
@@ -15,15 +16,15 @@
 
 .. _kunstformen_der_natur-decade_05-plate_050:
 
-===================================
-Plate 50. Thuroidea — Sea Cucumbers
-===================================
+========
+Plate 50
+========
 
-.. rubric:: Ernst Haeckel — Art Forms in Nature (1899–1904)
+.. rubric:: Tafel 50. Thuroidea — Gurkensterne
 
 .. picture:: 0261.g1.jpg
-   :alt: Plate 50. Thuroidea — Sea Cucumbers
-   :caption: Ernst Haeckel, Art Forms in Nature — Plate 50. Thuroidea — Sea Cucumbers (lithography by Adolf Giltsch).
+   :alt: Plate 50: Thuroidea — Sea Cucumbers
+   :caption: Ernst Haeckel, Art Forms in Nature — Plate 50: Thuroidea — Sea Cucumbers (lithography by Adolf Giltsch).
 
 *Phylum of the Echinoderma (Sterntiere); — Superclass of the Monorchonia (Monorchen [printed Moncincten]); — Class of the Thuroidea or Holothuria (Gurkensterne oder Seegurken).*
 

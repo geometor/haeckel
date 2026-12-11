@@ -2,7 +2,8 @@
 :layout: book
 :type: de
 :language: de
-:title: Tafel 6. Tubulariae — Röhrenpolypen
+:title: Tafel 6
+:subtitle: Tubulariae — Röhrenpolypen
 :breadcrumb_title: Tafel 6
 :canonical_id: Tafel 6
 :original_id: Tafel 6
@@ -12,15 +13,15 @@
 
 .. _kunstformen_der_natur-decade_01-plate_006-de:
 
-===================================
-Tafel 6. Tubulariae — Röhrenpolypen
-===================================
+=======
+Tafel 6
+=======
 
-.. rubric:: Kunstformen der Natur (Leipzig und Wien, Bibliographisches Institut, 1899–1904)
+.. rubric:: Kunstformen der Natur (1899–1904)
 
 .. picture:: 0041.g1.jpg
-   :alt: Tafel 6. Tubulariae — Röhrenpolypen
-   :caption: Ernst Haeckel, Kunstformen der Natur — Tafel 6. Tubulariae — Röhrenpolypen (Lithographie: Adolf Giltsch).
+   :alt: Tafel 6: Tubulariae — Röhrenpolypen
+   :caption: Ernst Haeckel, Kunstformen der Natur — Tafel 6: Tubulariae — Röhrenpolypen (Lithographie: Adolf Giltsch).
 
 .. note::
 

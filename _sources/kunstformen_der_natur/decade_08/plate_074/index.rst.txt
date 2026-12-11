@@ -2,11 +2,12 @@
 :layout: book
 :type: en
 :language: en
-:title: Plate 74. Orchideae — Orchids
+:title: Plate 74
+:subtitle: Orchideae — Orchids
 :breadcrumb_title: Plate 74
 :canonical_id: Tafel 74
 :original_id: Tafel 74
-:excerpt: Plate 74 presents sixteen life-size tropical orchids (Orchideae, Venusblumen) in sumptuous polychrome lithography by Adolf Giltsch—accompanied by a numbered tissue Deckblatt (Zur Tafel N)—as the botanical exemplar of...
+:excerpt: Sixteen tropical orchids illustrating evolutionary symmetry breaking from three-fold monocot blossoms to bilateral labellum architecture.
 :folio: 0391
 :folios: 0391, 0392, 0393, 0395
 :tracks: English: index | German: de | Summary: summary | Notes: notes
@@ -15,19 +16,15 @@
 
 .. _kunstformen_der_natur-decade_08-plate_074:
 
-=============================
-Plate 74. Orchideae — Orchids
-=============================
+========
+Plate 74
+========
 
-.. rubric:: Ernst Haeckel — Art Forms in Nature (1899–1904)
+.. rubric:: Tafel 74. Orchideae — Venusblumen
 
 .. picture:: 0395.g1.jpg
-   :alt: Plate 74. Orchideae — Orchids
-   :caption: Ernst Haeckel, Art Forms in Nature — Plate 74. Orchideae — Orchids (lithography by Adolf Giltsch).
-
-.. note::
-
-   Archival verbatim German transcription of the descriptive text leaves (folios ``0391.png`` and ``0392.png``) is deferred (``transcription_blocked: true``). Consult the preserved BHL archival scans and paleographic notes ``0391.notes.rst`` and ``0392.notes.rst`` alongside the faithful English translation below.
+   :alt: Plate 74: Orchideae — Orchids
+   :caption: Ernst Haeckel, Art Forms in Nature — Plate 74: Orchideae — Orchids (lithography by Adolf Giltsch).
 
 *Phylum of the Flowering Plants (Phanerogamae or Anthophyta); — Superclass of the Angiosperms (Angiospermae); — Class of the Monocotyledons (Monocotylae); — Legion of the Column-Styled Plants (Gynandrae); — Family of the Orchids or Venus-Flowers (Orchideae).*
 

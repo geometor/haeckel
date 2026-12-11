@@ -1,7 +1,7 @@
 :order: 8
 :layout: book
 :type: notes
-:title: Notes — Plate 48. Stauromedusae — Goblet Medusae
+:title: Notes — Plate 48
 :breadcrumb_title: Notes
 :canonical_id: Tafel 48 (Notes)
 :folio: 0247
@@ -10,9 +10,9 @@
 
 .. _kunstformen_der_natur-decade_05-plate_048-notes:
 
-================================================
-Notes — Plate 48. Stauromedusae — Goblet Medusae
-================================================
+================
+Notes — Plate 48
+================
 
 **Exact :math:`C_{4v}` / :math:`C_{8v}` Radial Architecture & :math:`45^\circ` Axis Rotation**
    Plate 48 is one of Haeckel's clearest geometric showcases of nested fourfold and eightfold :term:`Stauraxonia (Kreuzachsige Grundformen)` symmetry—directly cross-indexed in ``geometor.haeckel.promorphology`` under both ``stauraxonia_c4v`` (:math:`C_{4v}`, order 8 over :math:`\mathbb{Q}`) and ``stauraxonia_c8v`` (:math:`C_{8v}`, order 16 over :math:`\mathbb{Q}(\sqrt{2})`):

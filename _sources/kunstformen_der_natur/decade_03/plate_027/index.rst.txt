@@ -2,11 +2,12 @@
 :layout: book
 :type: en
 :language: en
-:title: Plate 27. Ctenophorae — Comb Jellies
+:title: Plate 27
+:subtitle: Ctenophorae — Comb Jellies
 :breadcrumb_title: Plate 27
 :canonical_id: Tafel 27
 :original_id: Tafel 27
-:excerpt: Tafel 27 illustrates five pelagic comb jellies (Ctenophorae, order Cydippeae)—Haeckelia rubra, Hormiphora foliosa, Callianira bialata, Tinerfe cyanea, and Lampetia pancerina—renowned for their 96–99% watery transparen...
+:excerpt: Five transparent comb jellies (Ctenophorae) with eight ciliary comb rows, embodying biradial rhombic-pyramidal symmetry (D_2h / C_2v).
 :folio: 0137
 :folios: 0137, 0138, 0139
 :tracks: English: index | German: de | Summary: summary | Notes: notes
@@ -15,15 +16,15 @@
 
 .. _kunstformen_der_natur-decade_03-plate_027:
 
-====================================
-Plate 27. Ctenophorae — Comb Jellies
-====================================
+========
+Plate 27
+========
 
-.. rubric:: Ernst Haeckel — Art Forms in Nature (1899–1904)
+.. rubric:: Tafel 27. Ctenophorae — Kammquallen
 
 .. picture:: 0139.g1.jpg
-   :alt: Plate 27. Ctenophorae — Comb Jellies
-   :caption: Ernst Haeckel, Art Forms in Nature — Plate 27. Ctenophorae — Comb Jellies (lithography by Adolf Giltsch).
+   :alt: Plate 27: Ctenophorae — Comb Jellies
+   :caption: Ernst Haeckel, Art Forms in Nature — Plate 27: Ctenophorae — Comb Jellies (lithography by Adolf Giltsch).
 
 *Phylum of Nettle-Animals (Cnidaria); — Class of Comb Jellies (Ctenophorae); — Legion of Cannocteniae (with simple rib canals); — Order of Saccatae (Cydippeae).*
 

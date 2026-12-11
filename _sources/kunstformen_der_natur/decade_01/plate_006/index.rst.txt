@@ -2,11 +2,12 @@
 :layout: book
 :type: en
 :language: en
-:title: Plate 6. Tubulariae — Tubular Polyps
+:title: Plate 6
+:subtitle: Tubulariae — Tubular Polyps
 :breadcrumb_title: Plate 6
 :canonical_id: Tafel 6
 :original_id: Tafel 6
-:excerpt: Plate 6 pairs four free-swimming tetramerous Anthomedusae (Codonium, Dipurena, Sarsia) with eight sessile Tubulariae hydropolyps (Thamnocnidia, Monocaulus, Corymorpha, Tubuletta, Syncoryne, Myriothela) in warm rose-se...
+:excerpt: Free-swimming tetramerous Anthomedusae paired with sessile Tubulariae hydropolyps to illustrate hydrozoan alternation of generations.
 :folio: 0039
 :folios: 0039, 0040, 0041
 :tracks: English: index | German: de | Summary: summary | Notes: notes
@@ -15,15 +16,15 @@
 
 .. _kunstformen_der_natur-decade_01-plate_006:
 
-====================================
-Plate 6. Tubulariae — Tubular Polyps
-====================================
+=======
+Plate 6
+=======
 
-.. rubric:: Ernst Haeckel — Art Forms in Nature (1899–1904)
+.. rubric:: Tafel 6. Tubulariae — Röhrenpolypen
 
 .. picture:: 0041.g1.jpg
-   :alt: Plate 6. Tubulariae — Tubular Polyps
-   :caption: Ernst Haeckel, Art Forms in Nature — Plate 6. Tubulariae — Tubular Polyps (lithography by Adolf Giltsch).
+   :alt: Plate 6: Tubulariae — Tubular Polyps
+   :caption: Ernst Haeckel, Art Forms in Nature — Plate 6: Tubulariae — Tubular Polyps (lithography by Adolf Giltsch).
 
 *Phylum of the Cnidaria (Nesseltiere); — Superclass of the Hydrozoa (Hydratiere); — Class of the Hydroidea (Hydropolypen); — Order of the Tubulariae (Röhrenpolypen).*
 

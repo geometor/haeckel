@@ -1,7 +1,7 @@
 :layout: book
 :type: summary
-:title: Summary — Ninth Decade (Tafeln 81–90)
-:canonical_id: Ninth Decade (Tafeln 81–90) (Summary)
+:title: Summary — Ninth Decade
+:canonical_id: Ninth Decade (Summary)
 :breadcrumb_title: Summary
 :folio: 0009
 :folios: 0009
@@ -9,9 +9,9 @@
 
 .. _kunstformen_der_natur-decade_09-summary:
 
-=====================================
-Summary — Ninth Decade (Tafeln 81–90)
-=====================================
+======================
+Summary — Ninth Decade
+======================
 
 *Neunte Lieferung* (1903) comprises Tafeln 81–90 of Ernst Haeckel's *Kunstformen der Natur*, lithographed in Jena by Adolf Giltsch.
 

@@ -2,11 +2,12 @@
 :layout: book
 :type: en
 :language: en
-:title: Plate 88. Discomedusae — Disc-Jellies
+:title: Plate 88
+:subtitle: Discomedusae — Disc-Jellies
 :breadcrumb_title: Plate 88
 :canonical_id: Tafel 88
 :original_id: Tafel 88
-:excerpt: Plate 88 presents four root-mouthed scyphomedusae (Discomedusae / Scheibenquallen, suborder Rhizostomae) rendered by Adolf Giltsch in luminous emerald-teal monochrome lithography without an overlay, crowned by two dee...
+:excerpt: Four root-mouthed scyphomedusae nesting fourfold crosses inside octamerous crowns, honoring Adolf Giltsch and Frida von Uslar-Gleichen.
 :folio: 0469
 :folios: 0469, 0470, 0471
 :tracks: English: index | German: de | Summary: summary | Notes: notes
@@ -15,15 +16,15 @@
 
 .. _kunstformen_der_natur-decade_09-plate_088:
 
-=====================================
-Plate 88. Discomedusae — Disc-Jellies
-=====================================
+========
+Plate 88
+========
 
-.. rubric:: Ernst Haeckel — Art Forms in Nature (1899–1904)
+.. rubric:: Tafel 88. Discomedusae — Scheibenquallen
 
 .. picture:: 0471.g1.jpg
-   :alt: Plate 88. Discomedusae — Disc-Jellies
-   :caption: Ernst Haeckel, Art Forms in Nature — Plate 88. Discomedusae — Disc-Jellies (lithography by Adolf Giltsch).
+   :alt: Plate 88: Discomedusae — Disc-Jellies
+   :caption: Ernst Haeckel, Art Forms in Nature — Plate 88: Discomedusae — Disc-Jellies (lithography by Adolf Giltsch).
 
 *Phylum of the Cnidarians (Cnidaria); — Class of the Lobe-Jellies (Acraspedae); — Order of the Disc-Jellies (Discomedusae); — Suborder of the Root-Mouthed Jellies (Rhizostomae).*
 

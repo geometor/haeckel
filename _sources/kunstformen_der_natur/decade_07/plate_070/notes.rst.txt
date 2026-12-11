@@ -1,7 +1,7 @@
 :order: 10
 :layout: book
 :type: notes
-:title: Notes — Plate 70. Ophiodea — Brittle Stars
+:title: Notes — Plate 70
 :breadcrumb_title: Notes
 :canonical_id: Tafel 70 (Notes)
 :folio: 0367
@@ -10,9 +10,9 @@
 
 .. _kunstformen_der_natur-decade_07-plate_070-notes:
 
-==========================================
-Notes — Plate 70. Ophiodea — Brittle Stars
-==========================================
+================
+Notes — Plate 70
+================
 
 **Exact Pentamerous Symmetry & Fractal Dichotomy (C_5v over Q(phi, sqrt(phi + 2)))**
    Plate 70 is one of the mathematical pinnacles of *Kunstformen der Natur*, coupling exact non-crystallographic fivefold symmetry (:math:`C_{5v}`, order 10, forbidden in 3D periodic mineral crystals by the :term:`Crystallographic Restriction Theorem` and defined over the golden cyclotomic field :math:`\mathbb{Q}(\phi, \sqrt{\phi + 2})`) with recursive dendritic branching:

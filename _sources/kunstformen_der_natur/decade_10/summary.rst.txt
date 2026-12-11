@@ -1,7 +1,7 @@
 :layout: book
 :type: summary
-:title: Summary — Tenth Decade (Tafeln 91–100)
-:canonical_id: Tenth Decade (Tafeln 91–100) (Summary)
+:title: Summary — Tenth Decade
+:canonical_id: Tenth Decade (Summary)
 :breadcrumb_title: Summary
 :folio: 0009
 :folios: 0009
@@ -9,9 +9,9 @@
 
 .. _kunstformen_der_natur-decade_10-summary:
 
-======================================
-Summary — Tenth Decade (Tafeln 91–100)
-======================================
+======================
+Summary — Tenth Decade
+======================
 
 *Zehnte Lieferung* (1903) comprises Tafeln 91–100 of Ernst Haeckel's *Kunstformen der Natur*, lithographed in Jena by Adolf Giltsch.
 

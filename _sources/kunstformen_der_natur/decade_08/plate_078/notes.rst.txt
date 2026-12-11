@@ -1,7 +1,7 @@
 :order: 8
 :layout: book
 :type: notes
-:title: Notes — Plate 78. Cubomedusae — Box Jellyfishes
+:title: Notes — Plate 78
 :breadcrumb_title: Notes
 :canonical_id: Tafel 78 (Notes)
 :folio: 0411
@@ -10,9 +10,9 @@
 
 .. _kunstformen_der_natur-decade_08-plate_078-notes:
 
-===============================================
-Notes — Plate 78. Cubomedusae — Box Jellyfishes
-===============================================
+================
+Notes — Plate 78
+================
 
 **Exact Tetragonal Symmetry (:math:`C_{4v}`) & Dual Perradial / Interradial Axes**
    Plate 78 is the quintessential biological blueprint of the **tetragonal pyramidal point group :math:`C_{4v}`** (order 8, :term:`Stauraxonia (Kreuzachsige Grundformen)`), directly realizing two interleaved orthogonal coordinate crosses offset by :math:`45^\circ` (spread :math:`s = 1/2`):

@@ -2,7 +2,8 @@
 :layout: book
 :type: de
 :language: de
-:title: Tafel 11. Discoidea — Scheiben-Strahlinge
+:title: Tafel 11
+:subtitle: Discoidea — Scheiben-Strahlinge
 :breadcrumb_title: Tafel 11
 :canonical_id: Tafel 11
 :original_id: Tafel 11
@@ -12,15 +13,15 @@
 
 .. _kunstformen_der_natur-decade_02-plate_011-de:
 
-=========================================
-Tafel 11. Discoidea — Scheiben-Strahlinge
-=========================================
+========
+Tafel 11
+========
 
-.. rubric:: Kunstformen der Natur (Leipzig und Wien, Bibliographisches Institut, 1899–1904)
+.. rubric:: Kunstformen der Natur (1899–1904)
 
 .. picture:: 0069.g1.jpg
-   :alt: Tafel 11. Discoidea — Scheiben-Strahlinge
-   :caption: Ernst Haeckel, Kunstformen der Natur — Tafel 11. Discoidea — Scheiben-Strahlinge (Lithographie: Adolf Giltsch).
+   :alt: Tafel 11: Discoidea — Scheiben-Strahlinge
+   :caption: Ernst Haeckel, Kunstformen der Natur — Tafel 11: Discoidea — Scheiben-Strahlinge (Lithographie: Adolf Giltsch).
 
 .. note::
 

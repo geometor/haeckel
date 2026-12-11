@@ -2,11 +2,12 @@
 :layout: book
 :type: en
 :language: en
-:title: Plate 30. Echinidea — Sea Urchins
+:title: Plate 30
+:subtitle: Echinidea — Sea Urchins
 :breadcrumb_title: Plate 30
 :canonical_id: Tafel 30
 :original_id: Tafel 30
-:excerpt: Tafel 30 concludes the Third Decade with three irregular clypeasteroid sea urchins (Echinidea / Echinoidea)—Clypeaster rosaceus, Encope emarginata, and the complete larval-to-juvenile metamorphosis of Echinocyamus pus...
+:excerpt: Three clypeasteroid sand dollars pairing five-petalled adult tests and Aristotle's Lantern with bilateral-to-pentaradial metamorphosis.
 :folio: 0151
 :folios: 0151, 0152, 0153, 0155
 :tracks: English: index | German: de | Summary: summary | Notes: notes
@@ -15,15 +16,15 @@
 
 .. _kunstformen_der_natur-decade_03-plate_030:
 
-=================================
-Plate 30. Echinidea — Sea Urchins
-=================================
+========
+Plate 30
+========
 
-.. rubric:: Ernst Haeckel — Art Forms in Nature (1899–1904)
+.. rubric:: Tafel 30. Echinidea — Igelsterne
 
 .. picture:: 0155.g1.jpg
-   :alt: Plate 30. Echinidea — Sea Urchins
-   :caption: Ernst Haeckel, Art Forms in Nature — Plate 30. Echinidea — Sea Urchins (lithography by Adolf Giltsch).
+   :alt: Plate 30: Echinidea — Sea Urchins
+   :caption: Ernst Haeckel, Art Forms in Nature — Plate 30: Echinidea — Sea Urchins (lithography by Adolf Giltsch).
 
 *Phylum of Star-Animals (Echinoderma); — Superclass of Pygocincta (Pentorchonia); — Class of Hedgehog-Stars or Sea Urchins (Echinidea); — Subclass of Modern Sea Urchins (Autechinida); — Order of Flower-Urchins or Anthosticha (Clypeastronia).*
 

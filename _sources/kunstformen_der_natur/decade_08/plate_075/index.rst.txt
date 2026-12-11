@@ -2,11 +2,12 @@
 :layout: book
 :type: en
 :language: en
-:title: Plate 75. Platodes — Flatworms
+:title: Plate 75
+:subtitle: Platodes — Flatworms
 :breadcrumb_title: Plate 75
 :canonical_id: Tafel 75
 :original_id: Tafel 75
-:excerpt: Plate 75 renders fourteen parasitic flatworms (Platodes: flukes and tapeworms) in luminous ivory and golden-ochre lithography against a deep olive-charcoal ground by Adolf Giltsch, keyed via a translucent tissue Deckb...
+:excerpt: Fourteen parasitic flatworms contrasting bilateral body plans with X-fused Diplozoon twins, fourfold scoleces, and seven-spoked suckers.
 :folio: 0397
 :folios: 0397, 0398, 0399, 0401
 :tracks: English: index | German: de | Summary: summary | Notes: notes
@@ -15,19 +16,15 @@
 
 .. _kunstformen_der_natur-decade_08-plate_075:
 
-==============================
-Plate 75. Platodes — Flatworms
-==============================
+========
+Plate 75
+========
 
-.. rubric:: Ernst Haeckel — Art Forms in Nature (1899–1904)
+.. rubric:: Tafel 75. Platodes — Plattentiere
 
 .. picture:: 0401.g1.jpg
-   :alt: Plate 75. Platodes — Flatworms
-   :caption: Ernst Haeckel, Art Forms in Nature — Plate 75. Platodes — Flatworms (lithography by Adolf Giltsch).
-
-.. note::
-
-   Archival verbatim German transcription of the descriptive text leaves (folios ``0397.png`` and ``0398.png``) is deferred (``transcription_blocked: true``). Consult the preserved BHL archival scans and paleographic notes ``0397.notes.rst`` and ``0398.notes.rst`` alongside the faithful English translation below.
+   :alt: Plate 75: Platodes — Flatworms
+   :caption: Ernst Haeckel, Art Forms in Nature — Plate 75: Platodes — Flatworms (lithography by Adolf Giltsch).
 
 *Phylum of the Flatworms (Platodes or Platyhelminthes); — Classes of the Flukes (Trematodes) and the Tapeworms (Cestodes).*
 

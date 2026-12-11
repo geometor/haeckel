@@ -2,11 +2,12 @@
 :layout: book
 :type: en
 :language: en
-:title: Plate 83. Lichenes — Lichens
+:title: Plate 83
+:subtitle: Lichenes — Lichens
 :breadcrumb_title: Plate 83
 :canonical_id: Tafel 83
 :original_id: Tafel 83
-:excerpt: Plate 83 celebrates eleven fruticose and foliose lichens (Lichenes / Flechten), rendered by Adolf Giltsch in dramatic monochrome black-ground lithography with a translucent numbered tissue Deckblatt.
+:excerpt: Eleven fruticose and foliose lichens contrasting fractal-reticulate algal-fungal thalli with circular rosettes and tiered Cladonia goblets.
 :folio: 0441
 :folios: 0441, 0442, 0443, 0445
 :tracks: English: index | German: de | Summary: summary | Notes: notes
@@ -15,15 +16,15 @@
 
 .. _kunstformen_der_natur-decade_09-plate_083:
 
-============================
-Plate 83. Lichenes — Lichens
-============================
+========
+Plate 83
+========
 
-.. rubric:: Ernst Haeckel — Art Forms in Nature (1899–1904)
+.. rubric:: Tafel 83. Lichenes — Flechten
 
 .. picture:: 0445.g1.jpg
-   :alt: Plate 83. Lichenes — Lichens
-   :caption: Ernst Haeckel, Art Forms in Nature — Plate 83. Lichenes — Lichens (lithography by Adolf Giltsch).
+   :alt: Plate 83: Lichenes — Lichens
+   :caption: Ernst Haeckel, Art Forms in Nature — Plate 83: Lichenes — Lichens (lithography by Adolf Giltsch).
 
 *Phylum of the Fungi (Fungi or Mycetes); — Class of the Lichens (Lichenes).*
 

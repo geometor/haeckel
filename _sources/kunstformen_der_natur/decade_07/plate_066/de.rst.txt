@@ -2,7 +2,8 @@
 :layout: book
 :type: de
 :language: de
-:title: Tafel 66. Arachnida — Spinnentiere
+:title: Tafel 66
+:subtitle: Arachnida — Spinnentiere
 :breadcrumb_title: Tafel 66
 :canonical_id: Tafel 66
 :original_id: Tafel 66
@@ -12,15 +13,15 @@
 
 .. _kunstformen_der_natur-decade_07-plate_066-de:
 
-==================================
-Tafel 66. Arachnida — Spinnentiere
-==================================
+========
+Tafel 66
+========
 
-.. rubric:: Kunstformen der Natur (Leipzig und Wien, Bibliographisches Institut, 1899–1904)
+.. rubric:: Kunstformen der Natur (1899–1904)
 
 .. picture:: 0351.g1.jpg
-   :alt: Tafel 66. Arachnida — Spinnentiere
-   :caption: Ernst Haeckel, Kunstformen der Natur — Tafel 66. Arachnida — Spinnentiere (Lithographie: Adolf Giltsch).
+   :alt: Tafel 66: Arachnida — Spinnentiere
+   :caption: Ernst Haeckel, Kunstformen der Natur — Tafel 66: Arachnida — Spinnentiere (Lithographie: Adolf Giltsch).
 
 .. note::
 
