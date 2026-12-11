@@ -2,7 +2,8 @@
 :layout: book
 :type: de
 :language: de
-:title: Tafel 51. Polycyttaria — Vereins-Strahlinge
+:title: Tafel 51
+:subtitle: Polycyttaria — Vereins-Strahlinge
 :breadcrumb_title: Tafel 51
 :canonical_id: Tafel 51
 :original_id: Tafel 51
@@ -12,15 +13,15 @@
 
 .. _kunstformen_der_natur-decade_06-plate_051-de:
 
-===========================================
-Tafel 51. Polycyttaria — Vereins-Strahlinge
-===========================================
+========
+Tafel 51
+========
 
-.. rubric:: Kunstformen der Natur (Leipzig und Wien, Bibliographisches Institut, 1899–1904)
+.. rubric:: Kunstformen der Natur (1899–1904)
 
 .. picture:: 0271.g1.jpg
-   :alt: Tafel 51. Polycyttaria — Vereins-Strahlinge
-   :caption: Ernst Haeckel, Kunstformen der Natur — Tafel 51. Polycyttaria — Vereins-Strahlinge (Lithographie: Adolf Giltsch).
+   :alt: Tafel 51: Polycyttaria — Vereins-Strahlinge
+   :caption: Ernst Haeckel, Kunstformen der Natur — Tafel 51: Polycyttaria — Vereins-Strahlinge (Lithographie: Adolf Giltsch).
 
 .. note::
 

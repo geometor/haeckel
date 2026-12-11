@@ -1,7 +1,7 @@
 :order: 1
 :layout: book
 :type: notes
-:title: Notes — Plate 91. Spumellaria — Foam Radiolarians
+:title: Notes — Plate 91
 :breadcrumb_title: Notes
 :canonical_id: Tafel 91 (Notes)
 :folio: 0489
@@ -10,9 +10,9 @@
 
 .. _kunstformen_der_natur-decade_10-plate_091-notes:
 
-=================================================
-Notes — Plate 91. Spumellaria — Foam Radiolarians
-=================================================
+================
+Notes — Plate 91
+================
 
 Promorphological & Geometric Analysis
 -------------------------------------
@@ -34,9 +34,9 @@ Taxonomic, Lithographic & Archival Notes
 
 .. figure:: haeckel_hexacontium_asteracanthion.svg
    :class: euclid-graphic
-   :alt: Exact symbolic 3D polyhedral model for Plate 91. Spumellaria — Foam Radiolarians
+   :alt: Exact symbolic 3D polyhedral model for Plate 91
 
-   Exact symbolic polyhedral reconstruction for Tafel 91. Spumellaria — Schaumstrahlinge.
+   Exact symbolic polyhedral reconstruction for Tafel 91.
 
 .. container:: provenance-colophon
 

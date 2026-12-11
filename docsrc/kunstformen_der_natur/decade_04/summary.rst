@@ -1,7 +1,7 @@
 :layout: book
 :type: summary
-:title: Summary — Fourth Decade (Tafeln 31–40)
-:canonical_id: Fourth Decade (Tafeln 31–40) (Summary)
+:title: Summary — Fourth Decade
+:canonical_id: Fourth Decade (Summary)
 :breadcrumb_title: Summary
 :folio: 0009
 :folios: 0009
@@ -9,9 +9,9 @@
 
 .. _kunstformen_der_natur-decade_04-summary:
 
-======================================
-Summary — Fourth Decade (Tafeln 31–40)
-======================================
+=======================
+Summary — Fourth Decade
+=======================
 
 *Vierte Lieferung* (1899) comprises Tafeln 31–40 of Ernst Haeckel's *Kunstformen der Natur*, lithographed in Jena by Adolf Giltsch.
 

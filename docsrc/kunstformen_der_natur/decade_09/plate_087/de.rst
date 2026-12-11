@@ -2,7 +2,8 @@
 :layout: book
 :type: de
 :language: de
-:title: Tafel 87. Teleostei — Knochenfische
+:title: Tafel 87
+:subtitle: Teleostei — Knochenfische
 :breadcrumb_title: Tafel 87
 :canonical_id: Tafel 87
 :original_id: Tafel 87
@@ -12,15 +13,15 @@
 
 .. _kunstformen_der_natur-decade_09-plate_087-de:
 
-===================================
-Tafel 87. Teleostei — Knochenfische
-===================================
+========
+Tafel 87
+========
 
-.. rubric:: Kunstformen der Natur (Leipzig und Wien, Bibliographisches Institut, 1899–1904)
+.. rubric:: Kunstformen der Natur (1899–1904)
 
 .. picture:: 0467.g1.jpg
-   :alt: Tafel 87. Teleostei — Knochenfische
-   :caption: Ernst Haeckel, Kunstformen der Natur — Tafel 87. Teleostei — Knochenfische (Lithographie: Adolf Giltsch).
+   :alt: Tafel 87: Teleostei — Knochenfische
+   :caption: Ernst Haeckel, Kunstformen der Natur — Tafel 87: Teleostei — Knochenfische (Lithographie: Adolf Giltsch).
 
 .. note::
 

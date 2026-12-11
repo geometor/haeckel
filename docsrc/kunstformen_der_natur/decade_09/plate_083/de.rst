@@ -2,7 +2,8 @@
 :layout: book
 :type: de
 :language: de
-:title: Tafel 83. Lichenes — Flechten
+:title: Tafel 83
+:subtitle: Lichenes — Flechten
 :breadcrumb_title: Tafel 83
 :canonical_id: Tafel 83
 :original_id: Tafel 83
@@ -12,15 +13,15 @@
 
 .. _kunstformen_der_natur-decade_09-plate_083-de:
 
-=============================
-Tafel 83. Lichenes — Flechten
-=============================
+========
+Tafel 83
+========
 
-.. rubric:: Kunstformen der Natur (Leipzig und Wien, Bibliographisches Institut, 1899–1904)
+.. rubric:: Kunstformen der Natur (1899–1904)
 
 .. picture:: 0445.g1.jpg
-   :alt: Tafel 83. Lichenes — Flechten
-   :caption: Ernst Haeckel, Kunstformen der Natur — Tafel 83. Lichenes — Flechten (Lithographie: Adolf Giltsch).
+   :alt: Tafel 83: Lichenes — Flechten
+   :caption: Ernst Haeckel, Kunstformen der Natur — Tafel 83: Lichenes — Flechten (Lithographie: Adolf Giltsch).
 
 .. note::
 

@@ -1,7 +1,7 @@
 :order: 6
 :layout: book
 :type: notes
-:title: Notes — III.C. Art Forms of the Lower Animals (Coelenteria)
+:title: Notes — III.C. Coelenteria
 :breadcrumb_title: Notes
 :canonical_id: supplement-coelenteria (Notes)
 :folio: 0561
@@ -10,9 +10,9 @@
 
 .. _kunstformen_der_natur-supplement-coelenteria-notes:
 
-===========================================================
-Notes — III.C. Art Forms of the Lower Animals (Coelenteria)
-===========================================================
+==========================
+Notes — III.C. Coelenteria
+==========================
 
 **Archival Pagination & Boundary Notes**
    Section III.C (*C. Die Kunstformen der Niedertiere (Coelenteria)*) opens mid-column on folio ``0561`` (p. 21, immediately following the final ten lines of Section III.B *Metaphyta*) and spans folios ``0561``–``0567`` (pp. 21–27, gathering signature ``4`` on p. 25 and ``4*`` on p. 27), with the final 21 lines of *C. 4) Plattentiere* carrying over into the upper-left column of folio ``0568`` (p. 28) right above the heading of Section III.D (*Coelomaria*). To preserve strictly disjoint physical folio ownership across sections while keeping every translated treatise section unbroken, folios ``0561``–``0567`` are assigned to this unit while the complete translation of *C. 4) Plattentiere* through its closing plate citation (*Tafel 75, Fig. 6–14*) is retained here.

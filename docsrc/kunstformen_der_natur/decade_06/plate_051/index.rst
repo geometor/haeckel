@@ -2,11 +2,12 @@
 :layout: book
 :type: en
 :language: en
-:title: Plate 51. Polycyttaria — Colonial Radiolarians
+:title: Plate 51
+:subtitle: Polycyttaria — Colonial Radiolarians
 :breadcrumb_title: Plate 51
 :canonical_id: Tafel 51
 :original_id: Tafel 51
-:excerpt: Plate 51 opens the Sixth Delivery with twelve colonial radiolarians of the order Polycyttaria (Vereins-Strahlinge, Spumellaria), lithographed by Adolf Giltsch in translucent saffron-yellow, sky-blue, and finely stippl...
+:excerpt: Twelve colonial Spumellaria radiolarians progressing from gelatinous rings and trigonal spicules to radially crowned lattice spheres.
 :folio: 0269
 :folios: 0269, 0270, 0271
 :tracks: English: index | German: de | Summary: summary | Notes: notes
@@ -15,15 +16,15 @@
 
 .. _kunstformen_der_natur-decade_06-plate_051:
 
-==============================================
-Plate 51. Polycyttaria — Colonial Radiolarians
-==============================================
+========
+Plate 51
+========
 
-.. rubric:: Ernst Haeckel — Art Forms in Nature (1899–1904)
+.. rubric:: Tafel 51. Polycyttaria — Vereins-Strahlinge
 
 .. picture:: 0271.g1.jpg
-   :alt: Plate 51. Polycyttaria — Colonial Radiolarians
-   :caption: Ernst Haeckel, Art Forms in Nature — Plate 51. Polycyttaria — Colonial Radiolarians (lithography by Adolf Giltsch).
+   :alt: Plate 51: Polycyttaria — Colonial Radiolarians
+   :caption: Ernst Haeckel, Art Forms in Nature — Plate 51: Polycyttaria — Colonial Radiolarians (lithography by Adolf Giltsch).
 
 *Phylum of the Protozoa (Urtiere); — Superclass of the Rhizopoda (Wurzelfüßer); — Class of the Radiolaria (Strahlinge); — Legion of the Peripylea or Foam-Stars (Spumellaria); — Order of the Social Radiolarians (Polycyttaria).*
 

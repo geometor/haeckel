@@ -1,7 +1,7 @@
 :order: 9
 :layout: book
 :type: notes
-:title: Notes — Plate 19. Pennatulida — Sea Pens
+:title: Notes — Plate 19
 :breadcrumb_title: Notes
 :canonical_id: Tafel 19 (Notes)
 :folio: 0099
@@ -10,9 +10,9 @@
 
 .. _kunstformen_der_natur-decade_02-plate_019-notes:
 
-========================================
-Notes — Plate 19. Pennatulida — Sea Pens
-========================================
+================
+Notes — Plate 19
+================
 
 **Nested Symmetry Hierarchy: Octamerous Polyps (C_8v) on Bilateral Cormi (C_s)**
    Plate 19 offers a textbook case study in :ref:`person-haeckel`'s theory of morphological individuality (*Tectologie* and :term:`Promorphologie (Grundformenlehre)`), showing how individual "persons" (*Personen*) and colonial "stocks" (*Cormi*) occupy distinct symmetry groups:

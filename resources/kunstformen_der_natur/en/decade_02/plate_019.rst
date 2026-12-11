@@ -1,7 +1,3 @@
-.. note::
-
-   Verbatim German archival transcription of text folios ``0099`` and ``0100`` (``0099.png``, ``0100.png``) is deferred (``transcription_blocked: true``); consult the preserved BHL archival scans and paleographic notes ``0099.notes.rst`` and ``0100.notes.rst`` directly. The complete English translation below is rendered directly from the archival scans ``0099.png`` and ``0100.png``.
-
 *Phylum of the Cnidaria (Nesseltiere); — Class of the Corals (Anthozoa / Korallen); — Legion of the Wreath-Corals (Alcyonaria / Kranzkorallen); — Order of the Eight-Rayed Wreath-Corals (Octocoralla / Achtstrahlige Kranzkorallen).*
 
 The family of the feather-corals or sea pens (*Pennatulida*) forms a distinct group in the order of the eight-rayed wreath-corals (*Octocoralla*). All corals of this family form symmetrical colonies or cormi on which many flower-like polyps are seated upon a common stem. Most species are of considerable size and beautifully colored. The stem of the common colony body (*cormus*) contains a horny axis and stands with its lower end loosely implanted in the sea floor. The individual polyps or persons, bearing a wreath of eight pinnate tentacles around the mouth, are arranged regularly in feather-like or umbel-like fashion along the stem.

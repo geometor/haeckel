@@ -1,7 +1,7 @@
 :order: 7
 :layout: book
 :type: notes
-:title: Notes — Plate 47. Aspidonia — Shield Arthropods
+:title: Notes — Plate 47
 :breadcrumb_title: Notes
 :canonical_id: Tafel 47 (Notes)
 :folio: 0241
@@ -10,9 +10,9 @@
 
 .. _kunstformen_der_natur-decade_05-plate_047-notes:
 
-===============================================
-Notes — Plate 47. Aspidonia — Shield Arthropods
-===============================================
+================
+Notes — Plate 47
+================
 
 **Bilateral Metamerism (:math:`C_s`) & Tripartite Carapace Topology**
    Plate 47 showcases the exact geometric discipline of segmented Paleozoic arthropods under Haeckel's :term:`Eudipleura / Zygopleura (Zweiseitig-Symmetrische)` symmetry (:math:`C_s`, order 2):

@@ -2,7 +2,8 @@
 :layout: book
 :type: de
 :language: de
-:title: Tafel 17. Siphonophorae — Staatsquallen
+:title: Tafel 17
+:subtitle: Siphonophorae — Staatsquallen
 :breadcrumb_title: Tafel 17
 :canonical_id: Tafel 17
 :original_id: Tafel 17
@@ -12,15 +13,15 @@
 
 .. _kunstformen_der_natur-decade_02-plate_017-de:
 
-=======================================
-Tafel 17. Siphonophorae — Staatsquallen
-=======================================
+========
+Tafel 17
+========
 
-.. rubric:: Kunstformen der Natur (Leipzig und Wien, Bibliographisches Institut, 1899–1904)
+.. rubric:: Kunstformen der Natur (1899–1904)
 
 .. picture:: 0093.g1.jpg
-   :alt: Tafel 17. Siphonophorae — Staatsquallen
-   :caption: Ernst Haeckel, Kunstformen der Natur — Tafel 17. Siphonophorae — Staatsquallen (Lithographie: Adolf Giltsch).
+   :alt: Tafel 17: Siphonophorae — Staatsquallen
+   :caption: Ernst Haeckel, Kunstformen der Natur — Tafel 17: Siphonophorae — Staatsquallen (Lithographie: Adolf Giltsch).
 
 .. note::
 

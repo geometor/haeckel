@@ -2,7 +2,8 @@
 :layout: book
 :type: de
 :language: de
-:title: Tafel 88. Discomedusae — Scheibenquallen
+:title: Tafel 88
+:subtitle: Discomedusae — Scheibenquallen
 :breadcrumb_title: Tafel 88
 :canonical_id: Tafel 88
 :original_id: Tafel 88
@@ -12,15 +13,15 @@
 
 .. _kunstformen_der_natur-decade_09-plate_088-de:
 
-========================================
-Tafel 88. Discomedusae — Scheibenquallen
-========================================
+========
+Tafel 88
+========
 
-.. rubric:: Kunstformen der Natur (Leipzig und Wien, Bibliographisches Institut, 1899–1904)
+.. rubric:: Kunstformen der Natur (1899–1904)
 
 .. picture:: 0471.g1.jpg
-   :alt: Tafel 88. Discomedusae — Scheibenquallen
-   :caption: Ernst Haeckel, Kunstformen der Natur — Tafel 88. Discomedusae — Scheibenquallen (Lithographie: Adolf Giltsch).
+   :alt: Tafel 88: Discomedusae — Scheibenquallen
+   :caption: Ernst Haeckel, Kunstformen der Natur — Tafel 88: Discomedusae — Scheibenquallen (Lithographie: Adolf Giltsch).
 
 .. note::
 

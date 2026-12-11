@@ -1,7 +1,7 @@
 :layout: book
 :type: summary
-:title: Summary — Seventh Decade (Tafeln 61–70)
-:canonical_id: Seventh Decade (Tafeln 61–70) (Summary)
+:title: Summary — Seventh Decade
+:canonical_id: Seventh Decade (Summary)
 :breadcrumb_title: Summary
 :folio: 0009
 :folios: 0009
@@ -9,9 +9,9 @@
 
 .. _kunstformen_der_natur-decade_07-summary:
 
-=======================================
-Summary — Seventh Decade (Tafeln 61–70)
-=======================================
+========================
+Summary — Seventh Decade
+========================
 
 *Siebente Lieferung* (1902) comprises Tafeln 61–70 of Ernst Haeckel's *Kunstformen der Natur*, lithographed in Jena by Adolf Giltsch.
 

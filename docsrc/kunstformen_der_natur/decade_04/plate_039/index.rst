@@ -2,11 +2,12 @@
 :layout: book
 :type: en
 :language: en
-:title: Plate 39. Gorgonida — Bark Corals
+:title: Plate 39
+:subtitle: Gorgonida — Bark Corals
 :breadcrumb_title: Plate 39
 :canonical_id: Tafel 39
 :original_id: Tafel 39
-:excerpt: Plate 39 (Gorgonida — Rindenkorallen) assembles sixteen sculptural monochrome studies of eight-rayed bark-corals (Octocoralla) rendered by Adolf Giltsch in luminous ivory-silver relief against a solid black ground, ac...
+:excerpt: Sixteen ivory-on-black studies of eight-rayed bark corals contrasting solitary octamerous polyps with whorled stems and sclerites.
 :folio: 0197
 :folios: 0197, 0198, 0199, 0201
 :tracks: English: index | German: de | Summary: summary | Notes: notes
@@ -15,15 +16,15 @@
 
 .. _kunstformen_der_natur-decade_04-plate_039:
 
-=================================
-Plate 39. Gorgonida — Bark Corals
-=================================
+========
+Plate 39
+========
 
-.. rubric:: Ernst Haeckel — Art Forms in Nature (1899–1904)
+.. rubric:: Tafel 39. Gorgonida — Rindenkorallen
 
 .. picture:: 0201.g1.jpg
-   :alt: Plate 39. Gorgonida — Bark Corals
-   :caption: Ernst Haeckel, Art Forms in Nature — Plate 39. Gorgonida — Bark Corals (lithography by Adolf Giltsch).
+   :alt: Plate 39: Gorgonida — Bark Corals
+   :caption: Ernst Haeckel, Art Forms in Nature — Plate 39: Gorgonida — Bark Corals (lithography by Adolf Giltsch).
 
 *Phylum of the Cnidaria (Nesseltiere); — Class of the Anthozoa (Korallen); — Legion of the Alcyonaria (Kranzkorallen); — Order of the Octocoralla (Achtstrahlige Kranzkorallen).*
 

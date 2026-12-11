@@ -2,7 +2,8 @@
 :layout: book
 :type: de
 :language: de
-:title: Tafel 25. Sertulariae — Reihenpolypen
+:title: Tafel 25
+:subtitle: Sertulariae — Reihenpolypen
 :breadcrumb_title: Tafel 25
 :canonical_id: Tafel 25
 :original_id: Tafel 25
@@ -12,15 +13,15 @@
 
 .. _kunstformen_der_natur-decade_03-plate_025-de:
 
-=====================================
-Tafel 25. Sertulariae — Reihenpolypen
-=====================================
+========
+Tafel 25
+========
 
-.. rubric:: Kunstformen der Natur (Leipzig und Wien, Bibliographisches Institut, 1899–1904)
+.. rubric:: Kunstformen der Natur (1899–1904)
 
 .. picture:: 0131.g1.jpg
-   :alt: Tafel 25. Sertulariae — Reihenpolypen
-   :caption: Ernst Haeckel, Kunstformen der Natur — Tafel 25. Sertulariae — Reihenpolypen (Lithographie: Adolf Giltsch).
+   :alt: Tafel 25: Sertulariae — Reihenpolypen
+   :caption: Ernst Haeckel, Kunstformen der Natur — Tafel 25: Sertulariae — Reihenpolypen (Lithographie: Adolf Giltsch).
 
 .. note::
 

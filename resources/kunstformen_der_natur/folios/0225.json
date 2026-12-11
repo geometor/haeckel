@@ -14,9 +14,19 @@
       "label": "Tafel 43",
       "caption": "Kunstformen der Natur, Tafel 43 (Adolf Giltsch, 1899–1904)",
       "publish_png": true,
-      "invert_png": false
+      "invert_png": false,
+      "bbox": [
+        80,
+        141,
+        958,
+        1343
+      ]
     }
   ],
   "unit": "decade_05/plate_043",
-  "transcription_blocked": false
+  "transcription_blocked": false,
+  "raw_size": [
+    1168,
+    1668
+  ]
 }

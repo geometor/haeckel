@@ -2,11 +2,12 @@
 :layout: book
 :type: en
 :language: en
-:title: Plate 53. Ctenobranchia — Comb-Gilled Snails
+:title: Plate 53
+:subtitle: Ctenobranchia — Comb-Gilled Snails
 :breadcrumb_title: Plate 53
 :canonical_id: Tafel 53
 :original_id: Tafel 53
-:excerpt: Plate 53 presents seven sculptured marine gastropod shells of the prosobranch order Ctenobranchia (Kammkiemen-Schnecken), engraved by Adolf Giltsch in crisp chalk-white chiaroscuro against a solid matte-black lithogra...
+:excerpt: Seven sculptured marine snail shells and columella sections illustrating chiral helicospiral growth arising from visceral torsion.
 :folio: 0279
 :folios: 0279, 0280, 0281, 0283
 :tracks: English: index | German: de | Summary: summary | Notes: notes
@@ -15,15 +16,15 @@
 
 .. _kunstformen_der_natur-decade_06-plate_053:
 
-============================================
-Plate 53. Ctenobranchia — Comb-Gilled Snails
-============================================
+========
+Plate 53
+========
 
-.. rubric:: Ernst Haeckel — Art Forms in Nature (1899–1904)
+.. rubric:: Tafel 53. Ctenobranchia — Kammkiemen-Schnecken
 
 .. picture:: 0283.g1.jpg
-   :alt: Plate 53. Ctenobranchia — Comb-Gilled Snails
-   :caption: Ernst Haeckel, Art Forms in Nature — Plate 53. Ctenobranchia — Comb-Gilled Snails (lithography by Adolf Giltsch).
+   :alt: Plate 53: Ctenobranchia — Comb-Gilled Snails
+   :caption: Ernst Haeckel, Art Forms in Nature — Plate 53: Ctenobranchia — Comb-Gilled Snails (lithography by Adolf Giltsch).
 
 *Phylum of the Mollusca (Weichtiere); — Class of the Snails (Gasteropoda); — Legion of the Prosobranchia (Vorderkiemer); — Order of the Comb-Gilled Snails (Ctenobranchia).*
 

@@ -2,7 +2,8 @@
 :layout: book
 :type: de
 :language: de
-:title: Tafel 54. Gamochonia — Trichterkraken
+:title: Tafel 54
+:subtitle: Gamochonia — Trichterkraken
 :breadcrumb_title: Tafel 54
 :canonical_id: Tafel 54
 :original_id: Tafel 54
@@ -12,15 +13,15 @@
 
 .. _kunstformen_der_natur-decade_06-plate_054-de:
 
-=====================================
-Tafel 54. Gamochonia — Trichterkraken
-=====================================
+========
+Tafel 54
+========
 
-.. rubric:: Kunstformen der Natur (Leipzig und Wien, Bibliographisches Institut, 1899–1904)
+.. rubric:: Kunstformen der Natur (1899–1904)
 
 .. picture:: 0287.g1.jpg
-   :alt: Tafel 54. Gamochonia — Trichterkraken
-   :caption: Ernst Haeckel, Kunstformen der Natur — Tafel 54. Gamochonia — Trichterkraken (Lithographie: Adolf Giltsch).
+   :alt: Tafel 54: Gamochonia — Trichterkraken
+   :caption: Ernst Haeckel, Kunstformen der Natur — Tafel 54: Gamochonia — Trichterkraken (Lithographie: Adolf Giltsch).
 
 .. note::
 

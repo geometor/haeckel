@@ -2,11 +2,12 @@
 :layout: book
 :type: en
 :language: en
-:title: Plate 36. Leptomedusae — Sun Jellies
+:title: Plate 36
+:subtitle: Leptomedusae — Sun Jellies
 :breadcrumb_title: Plate 36
 :canonical_id: Tafel 36
 :original_id: Tafel 36
-:excerpt: Plate 36 (Leptomedusae — Faltenquallen) presents five pelagic sun-jellies of the family Aequoridae (Aequorea discus, Zygocanna diploconus, Polycanna germanica, Zygocannula diploconus, and Orchistoma elegans) rendered...
+:excerpt: Five translucent Aequoridae sun-jellies illustrating binary canal multiplication from sixteen forked channels to thirty-two and more.
 :folio: 0185
 :folios: 0185, 0186, 0187
 :tracks: English: index | German: de | Summary: summary | Notes: notes
@@ -15,15 +16,15 @@
 
 .. _kunstformen_der_natur-decade_04-plate_036:
 
-====================================
-Plate 36. Leptomedusae — Sun Jellies
-====================================
+========
+Plate 36
+========
 
-.. rubric:: Ernst Haeckel — Art Forms in Nature (1899–1904)
+.. rubric:: Tafel 36. Leptomedusae — Faltenquallen
 
 .. picture:: 0187.g1.jpg
-   :alt: Plate 36. Leptomedusae — Sun Jellies
-   :caption: Ernst Haeckel, Art Forms in Nature — Plate 36. Leptomedusae — Sun Jellies (lithography by Adolf Giltsch).
+   :alt: Plate 36: Leptomedusae — Sun Jellies
+   :caption: Ernst Haeckel, Art Forms in Nature — Plate 36: Leptomedusae — Sun Jellies (lithography by Adolf Giltsch).
 
 *Phylum of the Cnidaria (Nesseltiere); — Class of the Craspedotae (Schleierquallen); — Order of the Leptomedusae (Faltenquallen); — Family of the Sun-Jellies (Aequoridae).*
 

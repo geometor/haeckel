@@ -2,7 +2,8 @@
 :layout: book
 :type: de
 :language: de
-:title: Tafel 14. Peridinea — Geißelhütchen
+:title: Tafel 14
+:subtitle: Peridinea — Geißelhütchen
 :breadcrumb_title: Tafel 14
 :canonical_id: Tafel 14
 :original_id: Tafel 14
@@ -12,15 +13,15 @@
 
 .. _kunstformen_der_natur-decade_02-plate_014-de:
 
-===================================
-Tafel 14. Peridinea — Geißelhütchen
-===================================
+========
+Tafel 14
+========
 
-.. rubric:: Kunstformen der Natur (Leipzig und Wien, Bibliographisches Institut, 1899–1904)
+.. rubric:: Kunstformen der Natur (1899–1904)
 
 .. picture:: 0081.g1.jpg
-   :alt: Tafel 14. Peridinea — Geißelhütchen
-   :caption: Ernst Haeckel, Kunstformen der Natur — Tafel 14. Peridinea — Geißelhütchen (Lithographie: Adolf Giltsch).
+   :alt: Tafel 14: Peridinea — Geißelhütchen
+   :caption: Ernst Haeckel, Kunstformen der Natur — Tafel 14: Peridinea — Geißelhütchen (Lithographie: Adolf Giltsch).
 
 .. note::
 

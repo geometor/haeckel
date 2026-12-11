@@ -2,11 +2,12 @@
 :layout: book
 :type: en
 :language: en
-:title: Plate 21. Acanthometra — Spiny Radiolarians
+:title: Plate 21
+:subtitle: Acanthometra — Spiny Radiolarians
 :breadcrumb_title: Plate 21
 :canonical_id: Tafel 21
 :original_id: Tafel 21
-:excerpt: Tafel 21 showcases seven marine radiolarians of the order Acanthometra (Acantharia), whose twenty radial spines obey Johannes Müller's celebrated Icosacantha Law across five latitudinal parallels.
+:excerpt: Seven acantharian radiolarians whose twenty radial spines obey Johannes Müller's Icosacantha Law across five latitudinal parallels.
 :folio: 0113
 :folios: 0113, 0114, 0115
 :tracks: English: index | German: de | Summary: summary | Notes: notes
@@ -15,15 +16,15 @@
 
 .. _kunstformen_der_natur-decade_03-plate_021:
 
-===========================================
-Plate 21. Acanthometra — Spiny Radiolarians
-===========================================
+========
+Plate 21
+========
 
-.. rubric:: Ernst Haeckel — Art Forms in Nature (1899–1904)
+.. rubric:: Tafel 21. Acanthometra — Stachelstrahlinge
 
 .. picture:: 0115.g1.jpg
-   :alt: Plate 21. Acanthometra — Spiny Radiolarians
-   :caption: Ernst Haeckel, Art Forms in Nature — Plate 21. Acanthometra — Spiny Radiolarians (lithography by Adolf Giltsch).
+   :alt: Plate 21: Acanthometra — Spiny Radiolarians
+   :caption: Ernst Haeckel, Art Forms in Nature — Plate 21: Acanthometra — Spiny Radiolarians (lithography by Adolf Giltsch).
 
 *Phylum of Protozoa; — Superclass of Rhizopoda (Root-Footed Protists); — Class of Radiolaria; — Legion of Actipylea (Acantharia); — Order of Acanthometra (Spiny Radiolarians).*
 

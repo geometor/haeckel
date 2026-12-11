@@ -1,7 +1,7 @@
 :order: 8
 :layout: book
 :type: notes
-:title: Notes — Four Tables: Systematic and Promorphological Surveys
+:title: Notes — Four Tables
 :breadcrumb_title: Notes
 :canonical_id: supplement-tables (Notes)
 :folio: 0588
@@ -10,9 +10,9 @@
 
 .. _kunstformen_der_natur-supplement-tables-notes:
 
-============================================================
-Notes — Four Tables: Systematic and Promorphological Surveys
-============================================================
+===================
+Notes — Four Tables
+===================
 
 **Archival Structure of the Four Concluding Tables (pp. 48–51)**
    Folios ``0588``–``0591`` (pp. 48–51, gathering signature ``7`` on p. 49 and ``7*`` on p. 51) form the analytical capstone of the 1904 *Supplement-Heft*:

@@ -1,7 +1,7 @@
 :order: 9
 :layout: book
 :type: notes
-:title: Notes — Plate 29. Tetracoralla — Four-Rayed Star Corals
+:title: Notes — Plate 29
 :breadcrumb_title: Notes
 :canonical_id: Tafel 29 (Notes)
 :folio: 0145
@@ -10,9 +10,9 @@
 
 .. _kunstformen_der_natur-decade_03-plate_029-notes:
 
-=======================================================
-Notes — Plate 29. Tetracoralla — Four-Rayed Star Corals
-=======================================================
+================
+Notes — Plate 29
+================
 
 Promorphology & Paleozoic Tetramerous Symmetry
 ----------------------------------------------

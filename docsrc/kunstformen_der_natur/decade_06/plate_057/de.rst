@@ -2,7 +2,8 @@
 :layout: book
 :type: de
 :language: de
-:title: Tafel 57. Cirripedia — Rankenkrebse
+:title: Tafel 57
+:subtitle: Cirripedia — Rankenkrebse
 :breadcrumb_title: Tafel 57
 :canonical_id: Tafel 57
 :original_id: Tafel 57
@@ -12,15 +13,15 @@
 
 .. _kunstformen_der_natur-decade_06-plate_057-de:
 
-===================================
-Tafel 57. Cirripedia — Rankenkrebse
-===================================
+========
+Tafel 57
+========
 
-.. rubric:: Kunstformen der Natur (Leipzig und Wien, Bibliographisches Institut, 1899–1904)
+.. rubric:: Kunstformen der Natur (1899–1904)
 
 .. picture:: 0303.g1.jpg
-   :alt: Tafel 57. Cirripedia — Rankenkrebse
-   :caption: Ernst Haeckel, Kunstformen der Natur — Tafel 57. Cirripedia — Rankenkrebse (Lithographie: Adolf Giltsch).
+   :alt: Tafel 57: Cirripedia — Rankenkrebse
+   :caption: Ernst Haeckel, Kunstformen der Natur — Tafel 57: Cirripedia — Rankenkrebse (Lithographie: Adolf Giltsch).
 
 .. note::
 

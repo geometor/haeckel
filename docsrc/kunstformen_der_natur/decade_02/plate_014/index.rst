@@ -2,11 +2,12 @@
 :layout: book
 :type: en
 :language: en
-:title: Plate 14. Peridinea — Armored Dinoflagellates
+:title: Plate 14
+:subtitle: Peridinea — Armored Dinoflagellates
 :breadcrumb_title: Plate 14
 :canonical_id: Tafel 14
 :original_id: Tafel 14
-:excerpt: Plate 14 presents eleven armored marine and freshwater dinoflagellates (Peridinea / Geißelhütchen) in precision monochrome stipple lithography by Adolf Giltsch, crowned by the sweeping arched horns of Ceratium tripos...
+:excerpt: Eleven armored marine and freshwater dinoflagellates featuring chiral girdle-furrows and the sweeping arched horns of Ceratium tripos.
 :folio: 0079
 :folios: 0079, 0080, 0081
 :tracks: English: index | German: de | Summary: summary | Notes: notes
@@ -15,19 +16,15 @@
 
 .. _kunstformen_der_natur-decade_02-plate_014:
 
-=============================================
-Plate 14. Peridinea — Armored Dinoflagellates
-=============================================
+========
+Plate 14
+========
 
-.. rubric:: Ernst Haeckel — Art Forms in Nature (1899–1904)
+.. rubric:: Tafel 14. Peridinea — Geißelhütchen
 
 .. picture:: 0081.g1.jpg
-   :alt: Plate 14. Peridinea — Armored Dinoflagellates
-   :caption: Ernst Haeckel, Art Forms in Nature — Plate 14. Peridinea — Armored Dinoflagellates (lithography by Adolf Giltsch).
-
-.. note::
-
-   Verbatim German archival transcription of text folios ``0079`` and ``0080`` (``0079.png``, ``0080.png``) is deferred (``transcription_blocked: true``); consult the preserved BHL archival scans and paleographic notes ``0079.notes.rst`` and ``0080.notes.rst`` directly. The complete English translation below is rendered directly from the archival scans ``0079.png`` and ``0080.png``.
+   :alt: Plate 14: Peridinea — Armored Dinoflagellates
+   :caption: Ernst Haeckel, Art Forms in Nature — Plate 14: Peridinea — Armored Dinoflagellates (lithography by Adolf Giltsch).
 
 *Phylum of the Protophyta (Urpflanzen); — Superclass of the Algettae (Algetten); — Class of the Mastigota (Geißelpflänzchen); — Order of the Peridinea or Dinoflagellata (Geißelhütchen).*
 

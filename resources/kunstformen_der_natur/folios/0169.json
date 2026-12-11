@@ -14,9 +14,19 @@
       "label": "Tafel 32",
       "caption": "Kunstformen der Natur, Tafel 32 (Adolf Giltsch, 1899–1904)",
       "publish_png": true,
-      "invert_png": false
+      "invert_png": false,
+      "bbox": [
+        83,
+        146,
+        971,
+        1348
+      ]
     }
   ],
   "unit": "decade_04/plate_032",
-  "transcription_blocked": false
+  "transcription_blocked": false,
+  "raw_size": [
+    1168,
+    1668
+  ]
 }

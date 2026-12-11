@@ -1,7 +1,7 @@
 :order: 9
 :layout: book
 :type: notes
-:title: Notes — Plate 79. Lacertilia — Lizards
+:title: Notes — Plate 79
 :breadcrumb_title: Notes
 :canonical_id: Tafel 79 (Notes)
 :folio: 0415
@@ -10,9 +10,9 @@
 
 .. _kunstformen_der_natur-decade_08-plate_079-notes:
 
-======================================
-Notes — Plate 79. Lacertilia — Lizards
-======================================
+================
+Notes — Plate 79
+================
 
 **Bilateral Tetrapod Symmetry (:math:`C_s`) & Integumentary Fan Deployments**
    Plate 79 illustrates how a single conservative bilateral vertebrate Bauplan (:math:`C_s`, :term:`Eudipleura / Zygopleura (Zweiseitig-Symmetrische)`) generates radically different sculptural silhouettes through localized outgrowths of the sagittal plane and lateral body flanks:

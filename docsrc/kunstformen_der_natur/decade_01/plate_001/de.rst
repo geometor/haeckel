@@ -2,7 +2,8 @@
 :layout: book
 :type: de
 :language: de
-:title: Tafel 1. Phaeodaria — Rohrstrahlinge
+:title: Tafel 1
+:subtitle: Phaeodaria — Rohrstrahlinge
 :breadcrumb_title: Tafel 1
 :canonical_id: Tafel 1
 :original_id: Tafel 1
@@ -12,15 +13,15 @@
 
 .. _kunstformen_der_natur-decade_01-plate_001-de:
 
-====================================
-Tafel 1. Phaeodaria — Rohrstrahlinge
-====================================
+=======
+Tafel 1
+=======
 
-.. rubric:: Kunstformen der Natur (Leipzig und Wien, Bibliographisches Institut, 1899–1904)
+.. rubric:: Kunstformen der Natur (1899–1904)
 
 .. picture:: 0017.g1.jpg
-   :alt: Tafel 1. Phaeodaria — Rohrstrahlinge
-   :caption: Ernst Haeckel, Kunstformen der Natur — Tafel 1. Phaeodaria — Rohrstrahlinge (Lithographie: Adolf Giltsch).
+   :alt: Tafel 1: Phaeodaria — Rohrstrahlinge
+   :caption: Ernst Haeckel, Kunstformen der Natur — Tafel 1: Phaeodaria — Rohrstrahlinge (Lithographie: Adolf Giltsch).
 
 .. note::
 

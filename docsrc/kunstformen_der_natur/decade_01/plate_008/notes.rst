@@ -1,7 +1,7 @@
 :order: 8
 :layout: book
 :type: notes
-:title: Notes — Plate 8. Discomedusae — Disc Medusae
+:title: Notes — Plate 8
 :breadcrumb_title: Notes
 :canonical_id: Tafel 8 (Notes)
 :folio: 0047
@@ -10,9 +10,9 @@
 
 .. _kunstformen_der_natur-decade_01-plate_008-notes:
 
-============================================
-Notes — Plate 8. Discomedusae — Disc Medusae
-============================================
+===============
+Notes — Plate 8
+===============
 
 **Nested Tetramerous-Octamerous Symmetry (C_4v -> C_8v -> C_16v)**
    Plate 8 offers a masterclass in Haeckelian radial nomenclature — perradial, interradial, and adradial coordinates — organized around the exact heteropolar fourfold group :math:`C_{4v}` (*Stauraxonia tetramera*, order 8 over :math:`\mathbb{Q}`) with binary radial harmonics:

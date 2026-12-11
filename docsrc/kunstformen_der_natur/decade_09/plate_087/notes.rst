@@ -1,7 +1,7 @@
 :order: 7
 :layout: book
 :type: notes
-:title: Notes — Plate 87. Teleostei — Bony Fishes
+:title: Notes — Plate 87
 :breadcrumb_title: Notes
 :canonical_id: Tafel 87 (Notes)
 :folio: 0463
@@ -10,9 +10,9 @@
 
 .. _kunstformen_der_natur-decade_09-plate_087-notes:
 
-=========================================
-Notes — Plate 87. Teleostei — Bony Fishes
-=========================================
+================
+Notes — Plate 87
+================
 
 **Promorphology & Dermal Coordinate Geometry (*Eudipleura* :math:`C_s` & Concentric-Radial Scale Nets)**
    Plate 87 is explicitly cataloged in Haeckel's vertebrate :term:`Eudipleura / Zygopleura (Zweiseitig-Symmetrische)` (:math:`C_s`, order 2) series alongside Plate 42 (*Ostracion*):

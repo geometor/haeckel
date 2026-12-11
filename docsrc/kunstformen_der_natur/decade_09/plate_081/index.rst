@@ -2,11 +2,12 @@
 :layout: book
 :type: en
 :language: en
-:title: Plate 81. Thalamophora — Chambered Foraminifera
+:title: Plate 81
+:subtitle: Thalamophora — Chambered Foraminifera
 :breadcrumb_title: Plate 81
 :canonical_id: Tafel 81
 :original_id: Tafel 81
-:excerpt: Plate 81 opens the Ninth Decade with twenty-two species of calcareous perforate Thalamophora (Kammerlinge / Foraminifera — not Radiolaria), rendered by Adolf Giltsch as luminous pearl-and-silver stippled forms floatin...
+:excerpt: Twenty-two perforate Foraminifera spanning radially fluted Lagena flasks and gnomonic chambered spirals to spur-wheels and pagoda chains.
 :folio: 0431
 :folios: 0431, 0432, 0433, 0435
 :tracks: English: index | German: de | Summary: summary | Notes: notes
@@ -15,15 +16,15 @@
 
 .. _kunstformen_der_natur-decade_09-plate_081:
 
-===============================================
-Plate 81. Thalamophora — Chambered Foraminifera
-===============================================
+========
+Plate 81
+========
 
-.. rubric:: Ernst Haeckel — Art Forms in Nature (1899–1904)
+.. rubric:: Tafel 81. Thalamophora — Kammerlinge
 
 .. picture:: 0435.g1.jpg
-   :alt: Plate 81. Thalamophora — Chambered Foraminifera
-   :caption: Ernst Haeckel, Art Forms in Nature — Plate 81. Thalamophora — Chambered Foraminifera (lithography by Adolf Giltsch).
+   :alt: Plate 81: Thalamophora — Chambered Foraminifera
+   :caption: Ernst Haeckel, Art Forms in Nature — Plate 81: Thalamophora — Chambered Foraminifera (lithography by Adolf Giltsch).
 
 *Phylum of the Protozoa (Urtiere); — Superclass of the Rhizopoda (Wurzelfüßer); — Class of the Thalamophora (Kammerlinge); — Legion of the Perforata or Foraminifera (Siebwandige).*
 

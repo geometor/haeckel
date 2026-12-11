@@ -14,9 +14,19 @@
       "label": "Tafel 3",
       "caption": "Kunstformen der Natur, Tafel 3 (Adolf Giltsch, 1899–1904)",
       "publish_png": true,
-      "invert_png": false
+      "invert_png": false,
+      "bbox": [
+        59,
+        139,
+        968,
+        1353
+      ]
     }
   ],
   "unit": "decade_01/plate_003",
-  "transcription_blocked": false
+  "transcription_blocked": false,
+  "raw_size": [
+    1155,
+    1668
+  ]
 }

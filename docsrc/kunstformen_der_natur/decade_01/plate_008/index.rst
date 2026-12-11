@@ -2,11 +2,12 @@
 :layout: book
 :type: en
 :language: en
-:title: Plate 8. Discomedusae — Disc Medusae
+:title: Plate 8
+:subtitle: Discomedusae — Disc Medusae
 :breadcrumb_title: Plate 8
 :canonical_id: Tafel 8
 :original_id: Tafel 8
-:excerpt: Plate 8 is among the most celebrated chromolithographs of Kunstformen der Natur, pairing the cascading slate-blue and crimson filaments of Desmonema Annasethe (Figs.
+:excerpt: Desmonema Annasethe, Floscula Promethea, and Chrysaora displaying nested fourfold oral arms, eightfold rhopalia, and sixteen marginal lobes.
 :folio: 0047
 :folios: 0047, 0048, 0049
 :tracks: English: index | German: de | Summary: summary | Notes: notes
@@ -15,15 +16,15 @@
 
 .. _kunstformen_der_natur-decade_01-plate_008:
 
-====================================
-Plate 8. Discomedusae — Disc Medusae
-====================================
+=======
+Plate 8
+=======
 
-.. rubric:: Ernst Haeckel — Art Forms in Nature (1899–1904)
+.. rubric:: Tafel 8. Discomedusae — Scheibenquallen
 
 .. picture:: 0049.g1.jpg
-   :alt: Plate 8. Discomedusae — Disc Medusae
-   :caption: Ernst Haeckel, Art Forms in Nature — Plate 8. Discomedusae — Disc Medusae (lithography by Adolf Giltsch).
+   :alt: Plate 8: Discomedusae — Disc Medusae
+   :caption: Ernst Haeckel, Art Forms in Nature — Plate 8: Discomedusae — Disc Medusae (lithography by Adolf Giltsch).
 
 *Phylum of the Cnidaria (Nesseltiere); — Class of the Acraspedae (Lappenquallen); — Order of the Discomedusae (Scheibenquallen); — Suborder of the Semostomae (Fahnenmündige).*
 

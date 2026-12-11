@@ -2,11 +2,12 @@
 :layout: book
 :type: en
 :language: en
-:title: Plate 97. Spirobranchia — Brachiopods
+:title: Plate 97
+:subtitle: Spirobranchia — Brachiopods
 :breadcrumb_title: Plate 97
 :canonical_id: Tafel 97
 :original_id: Tafel 97
-:excerpt: Plate 97 presents twenty-six fossil and living brachiopod views (Spirobranchia / Spiralkiemer) across eighteen species—spanning Paleozoic Dayia, Strophomena, Cyrtina, Spirifer, Rhynchonella, Atrypa, Spirigerina, and N...
+:excerpt: Twenty-six fossil and living brachiopod views contrasting dorsiventral shell symmetry with paired internal coiled spiralia helices.
 :folio: 0519
 :folios: 0519, 0520, 0521, 0523
 :tracks: English: index | German: de | Summary: summary | Notes: notes
@@ -15,15 +16,15 @@
 
 .. _kunstformen_der_natur-decade_10-plate_097:
 
-=====================================
-Plate 97. Spirobranchia — Brachiopods
-=====================================
+========
+Plate 97
+========
 
-.. rubric:: Ernst Haeckel — Art Forms in Nature (1899–1904)
+.. rubric:: Tafel 97. Spirobranchia — Spiralkiemer
 
 .. picture:: 0523.g1.jpg
-   :alt: Plate 97. Spirobranchia — Brachiopods
-   :caption: Ernst Haeckel, Art Forms in Nature — Plate 97. Spirobranchia — Brachiopods (lithography by Adolf Giltsch).
+   :alt: Plate 97: Spirobranchia — Brachiopods
+   :caption: Ernst Haeckel, Art Forms in Nature — Plate 97: Spirobranchia — Brachiopods (lithography by Adolf Giltsch).
 
 *Phylum of the Worm-Animals (Vermalia); — Superclass of the Bush-Worms (Prosopygia); — Class of the Spiral-Gills (Spirobranchia) or Arm-Footed Animals (Brachiopoda).*
 

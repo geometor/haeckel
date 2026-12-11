@@ -2,7 +2,8 @@
 :layout: book
 :type: de
 :language: de
-:title: Tafel 2. Thalamophora — Kammerlinge
+:title: Tafel 2
+:subtitle: Thalamophora — Kammerlinge
 :breadcrumb_title: Tafel 2
 :canonical_id: Tafel 2
 :original_id: Tafel 2
@@ -12,15 +13,15 @@
 
 .. _kunstformen_der_natur-decade_01-plate_002-de:
 
-===================================
-Tafel 2. Thalamophora — Kammerlinge
-===================================
+=======
+Tafel 2
+=======
 
-.. rubric:: Kunstformen der Natur (Leipzig und Wien, Bibliographisches Institut, 1899–1904)
+.. rubric:: Kunstformen der Natur (1899–1904)
 
 .. picture:: 0023.g1.jpg
-   :alt: Tafel 2. Thalamophora — Kammerlinge
-   :caption: Ernst Haeckel, Kunstformen der Natur — Tafel 2. Thalamophora — Kammerlinge (Lithographie: Adolf Giltsch).
+   :alt: Tafel 2: Thalamophora — Kammerlinge
+   :caption: Ernst Haeckel, Kunstformen der Natur — Tafel 2: Thalamophora — Kammerlinge (Lithographie: Adolf Giltsch).
 
 .. note::
 

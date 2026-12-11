@@ -2,11 +2,12 @@
 :layout: book
 :type: en
 :language: en
-:title: Plate 34. Melethallia — Colonial Green Algae
+:title: Plate 34
+:subtitle: Melethallia — Colonial Green Algae
 :breadcrumb_title: Plate 34
 :canonical_id: Tafel 34
 :original_id: Tafel 34
-:excerpt: Plate 34 (Melethallia — Gesellige Algetten) presents fifteen planar microscopic green algal colonies of the freshwater genus Pediastrum, rendered by Adolf Giltsch in crisp olive-green and coral-dotted chromolithograph...
+:excerpt: Fifteen planar green algal coenobia of Pediastrum demonstrating binary cellular replication in four-, eight-, and sixteen-rayed stars.
 :folio: 0177
 :folios: 0177, 0178, 0179
 :tracks: English: index | German: de | Summary: summary | Notes: notes
@@ -15,15 +16,15 @@
 
 .. _kunstformen_der_natur-decade_04-plate_034:
 
-============================================
-Plate 34. Melethallia — Colonial Green Algae
-============================================
+========
+Plate 34
+========
 
-.. rubric:: Ernst Haeckel — Art Forms in Nature (1899–1904)
+.. rubric:: Tafel 34. Melethallia — Gesellige Algetten
 
 .. picture:: 0179.g1.jpg
-   :alt: Plate 34. Melethallia — Colonial Green Algae
-   :caption: Ernst Haeckel, Art Forms in Nature — Plate 34. Melethallia — Colonial Green Algae (lithography by Adolf Giltsch).
+   :alt: Plate 34: Melethallia — Colonial Green Algae
+   :caption: Ernst Haeckel, Art Forms in Nature — Plate 34: Melethallia — Colonial Green Algae (lithography by Adolf Giltsch).
 
 *Phylum of the Protophyta (Urpflanzen); — Superclass of the Algettae (Zoosporata); — Class of the Melethallia (Coenobiotica); — Family of the Water-Nets (Hydrodictyea).*
 

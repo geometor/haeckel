@@ -2,7 +2,8 @@
 :layout: book
 :type: de
 :language: de
-:title: Tafel 89. Chelonia — Schildkröten
+:title: Tafel 89
+:subtitle: Chelonia — Schildkröten
 :breadcrumb_title: Tafel 89
 :canonical_id: Tafel 89
 :original_id: Tafel 89
@@ -12,15 +13,15 @@
 
 .. _kunstformen_der_natur-decade_09-plate_089-de:
 
-=================================
-Tafel 89. Chelonia — Schildkröten
-=================================
+========
+Tafel 89
+========
 
-.. rubric:: Kunstformen der Natur (Leipzig und Wien, Bibliographisches Institut, 1899–1904)
+.. rubric:: Kunstformen der Natur (1899–1904)
 
 .. picture:: 0475.g1.jpg
-   :alt: Tafel 89. Chelonia — Schildkröten
-   :caption: Ernst Haeckel, Kunstformen der Natur — Tafel 89. Chelonia — Schildkröten (Lithographie: Adolf Giltsch).
+   :alt: Tafel 89: Chelonia — Schildkröten
+   :caption: Ernst Haeckel, Kunstformen der Natur — Tafel 89: Chelonia — Schildkröten (Lithographie: Adolf Giltsch).
 
 .. note::
 

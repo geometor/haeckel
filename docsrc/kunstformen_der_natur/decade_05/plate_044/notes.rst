@@ -1,7 +1,7 @@
 :order: 4
 :layout: book
 :type: notes
-:title: Notes — Plate 44. Ammonitida — Ammonites
+:title: Notes — Plate 44
 :breadcrumb_title: Notes
 :canonical_id: Tafel 44 (Notes)
 :folio: 0227
@@ -10,9 +10,9 @@
 
 .. _kunstformen_der_natur-decade_05-plate_044-notes:
 
-========================================
-Notes — Plate 44. Ammonitida — Ammonites
-========================================
+================
+Notes — Plate 44
+================
 
 **Gnomonic Logarithmic Spirals & Bilateral Symmetry (:math:`C_s`)**
    Plate 44 is one of the mathematical cornerstones of *Kunstformen der Natur*, uniting discrete reflection symmetry with continuous scale-invariance:

@@ -1,7 +1,7 @@
 :order: 9
 :layout: book
 :type: notes
-:title: Notes — Plate 59. Siphonophorae — Colonial Jellyfishes
+:title: Notes — Plate 59
 :breadcrumb_title: Notes
 :canonical_id: Tafel 59 (Notes)
 :folio: 0311
@@ -10,9 +10,9 @@
 
 .. _kunstformen_der_natur-decade_06-plate_059-notes:
 
-======================================================
-Notes — Plate 59. Siphonophorae — Colonial Jellyfishes
-======================================================
+================
+Notes — Plate 59
+================
 
 **Nested Symmetries: Helical Phyllotaxis, Octamerous & Tetramerous Zooids**
    *Strobalia cupola* exemplifies Haeckel's modular superorganism architecture—a single swimming *Cormus* uniting thousands of specialized medusoid "persons" (*Arbeitsteilung / Ergonomia* and *Polymorphismus*) organized across nested symmetry hierarchies:

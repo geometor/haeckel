@@ -1,7 +1,7 @@
 :order: 7
 :layout: book
 :type: notes
-:title: Notes — Plate 17. Siphonophorae — Shield Siphonophores
+:title: Notes — Plate 17
 :breadcrumb_title: Notes
 :canonical_id: Tafel 17 (Notes)
 :folio: 0091
@@ -10,9 +10,9 @@
 
 .. _kunstformen_der_natur-decade_02-plate_017-notes:
 
-======================================================
-Notes — Plate 17. Siphonophorae — Shield Siphonophores
-======================================================
+================
+Notes — Plate 17
+================
 
 **Promorphology & Exact Octamerous Symmetry (C_8v over Q(sqrt(2)))**
    Plate 17 is one of the purest realizations of octamerous polar pyramidal symmetry (:math:`C_{8v}`, order 16, generated over :math:`\mathbb{Q}(\sqrt{2})` by rotation :math:`R_{\pi/4}` and sagittal mirror reflection) in the entire atlas (:term:`Stauraxonia (Kreuzachsige Grundformen)`):

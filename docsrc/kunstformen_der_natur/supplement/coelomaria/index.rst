@@ -2,22 +2,23 @@
 :layout: book
 :type: en
 :language: en
-:title: III.D. Art Forms of the Higher Animals (Coelomaria)
+:title: III.D. Coelomaria
+:subtitle: Art Forms of the Higher Animals
 :breadcrumb_title: III.D. Coelomaria
 :canonical_id: supplement-coelomaria
 :original_id: supplement-coelomaria
-:excerpt: Section III.D characterizes the higher animals (Coelomaria or Bilateria) by their distinct body cavity (Coeloma), vascular system, two-opening digestive tract, and primary bilateral (Centroplana / zygopleure) symmetry...
+:excerpt: Systematic survey of coelomate bilateral phyla from worms, echinoderms, mollusks, and arthropods to tetrapods and primates.
 :folio: 0568
 :folios: 0568, 0569, 0570, 0571, 0572, 0573, 0574, 0575, 0576, 0577, 0578, 0579, 0580, 0581, 0582, 0583, 0584, 0585, 0586, 0587
 :tracks: English: index | German: de | Summary: summary | Notes: notes
 
 .. _kunstformen_der_natur-supplement-coelomaria:
 
-===================================================
-III.D. Art Forms of the Higher Animals (Coelomaria)
-===================================================
+=================
+III.D. Coelomaria
+=================
 
-.. rubric:: Ernst Haeckel — Art Forms in Nature (1899–1904)
+.. rubric:: III.D. Die Kunstformen der Obertiere (Coelomaria)
 
 All higher animals, which we comprehend under the concept of *Obertiere* (*Coelomaria*), agree in possessing a body cavity (*Coeloma*)—that is, a spacious hollow chamber that encloses the intestinal canal and does not communicate with its cavity. Likewise, in higher animals there usually develops a distinct system of blood vessels that circulates through the body the nutritive fluid (blood) obtained by diffusion from the intestinal contents; only in a few of the lowest coelomate classes is this apparatus still absent, just as in all *Coelenteria*. A further important difference between the two groups consists in the fact that the higher animals (already at the lowest stages of vermalian organization) possess two intestinal openings, mouth and anus; where the anus is absent in individual groups, it has disappeared through regression. For the rest, the lowest and oldest forms of the *Coelomaria* (the rotifers, gastrotrichs) still join closely onto the older eddy-worms (*Turbellaria*); from these *Platodes* they have received their bilateral fundamental form and simple internal organization by inheritance.
 

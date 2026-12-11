@@ -1,7 +1,7 @@
 :order: 3
 :layout: book
 :type: notes
-:title: Notes — Plate 93. Mycetozoa — Slime Molds
+:title: Notes — Plate 93
 :breadcrumb_title: Notes
 :canonical_id: Tafel 93 (Notes)
 :folio: 0499
@@ -10,9 +10,9 @@
 
 .. _kunstformen_der_natur-decade_10-plate_093-notes:
 
-=========================================
-Notes — Plate 93. Mycetozoa — Slime Molds
-=========================================
+================
+Notes — Plate 93
+================
 
 Promorphological & Geometric Analysis
 -------------------------------------

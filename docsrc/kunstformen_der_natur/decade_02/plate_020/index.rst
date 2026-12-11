@@ -2,11 +2,12 @@
 :layout: book
 :type: en
 :language: en
-:title: Plate 20. Crinoidea — Sea Lilies
+:title: Plate 20
+:subtitle: Crinoidea — Sea Lilies
 :breadcrumb_title: Plate 20
 :canonical_id: Tafel 20
 :original_id: Tafel 20
-:excerpt: Plate 20 concludes the Second Delivery with three deep-sea stalked sea-lilies (Crinoidea / Palmensterne) drawn at natural size from the H.M.S.
+:excerpt: Three deep-sea stalked sea-lilies (Metacrinus, Pentacrinus) whose jointed columns sculpt interlocking five-rayed pentagonal star gears.
 :folio: 0103
 :folios: 0103, 0105
 :tracks: English: index | German: de | Summary: summary | Notes: notes
@@ -15,19 +16,15 @@
 
 .. _kunstformen_der_natur-decade_02-plate_020:
 
-================================
-Plate 20. Crinoidea — Sea Lilies
-================================
+========
+Plate 20
+========
 
-.. rubric:: Ernst Haeckel — Art Forms in Nature (1899–1904)
+.. rubric:: Tafel 20. Crinoidea — Palmensterne
 
 .. picture:: 0105.g1.jpg
-   :alt: Plate 20. Crinoidea — Sea Lilies
-   :caption: Ernst Haeckel, Art Forms in Nature — Plate 20. Crinoidea — Sea Lilies (lithography by Adolf Giltsch).
-
-.. note::
-
-   Verbatim German archival transcription of text folio ``0103`` (``0103.png``) is deferred (``transcription_blocked: true``); consult the preserved BHL archival scan ``0103.png`` and paleographic note ``0103.notes.rst`` directly. The complete English translation below is rendered directly from the archival scan ``0103.png``.
+   :alt: Plate 20: Crinoidea — Sea Lilies
+   :caption: Ernst Haeckel, Art Forms in Nature — Plate 20: Crinoidea — Sea Lilies (lithography by Adolf Giltsch).
 
 *Phylum of the Echinoderma (Sterntiere); — Class of the Crinoidea (Palmensterne oder Seelilien); — Legion of the Neocrinida (Moderne Palmensterne); — Order of the Canalicata (Pentacrinacea).*
 

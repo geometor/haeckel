@@ -1,7 +1,3 @@
-.. note::
-
-   Verbatim German archival transcription of text folios ``0087`` and ``0088`` (``0087.png``, ``0088.png``) is deferred (``transcription_blocked: true``); consult the preserved BHL archival scans and paleographic notes ``0087.notes.rst`` and ``0088.notes.rst`` directly. The complete English translation below is rendered directly from the archival scans ``0087.png`` and ``0088.png``.
-
 *Phylum of the Cnidaria (Nesseltiere); — Class of the Craspedotae (Schleierquallen); — Order of the Narcomedusae (Spangenquallen).*
 
 The clasp-medusae (*Narcomedusae*) form a distinctive order in the class of the Craspedotae or Hydromedusae, distinguished by the possession of free auditory clubs along the margin of the gelatinous umbrella and the development of the sexual organs in the lower stomach wall. The tentacles or catching threads issuing from the umbrella margin are not hollow and highly mobile as in most other medusae, but solid and stiff; they curve only slowly and are often beset with sensory hairs. The auditory clubs (Fig. 7) are likewise modified club-shaped tentacles from whose base delicate auditory hairs rise freely; they serve at the same time as organs of the sense of equilibrium.

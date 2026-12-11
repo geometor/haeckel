@@ -1,7 +1,7 @@
 :layout: book
 :type: summary
-:title: Summary — Sixth Decade (Tafeln 51–60)
-:canonical_id: Sixth Decade (Tafeln 51–60) (Summary)
+:title: Summary — Sixth Decade
+:canonical_id: Sixth Decade (Summary)
 :breadcrumb_title: Summary
 :folio: 0009
 :folios: 0009
@@ -9,9 +9,9 @@
 
 .. _kunstformen_der_natur-decade_06-summary:
 
-=====================================
-Summary — Sixth Decade (Tafeln 51–60)
-=====================================
+======================
+Summary — Sixth Decade
+======================
 
 *Sechste Lieferung* (1901) comprises Tafeln 51–60 of Ernst Haeckel's *Kunstformen der Natur*, lithographed in Jena by Adolf Giltsch.
 

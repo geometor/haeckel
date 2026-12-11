@@ -2,11 +2,12 @@
 :layout: book
 :type: en
 :language: en
-:title: Plate 79. Lacertilia — Lizards
+:title: Plate 79
+:subtitle: Lacertilia — Lizards
 :breadcrumb_title: Plate 79
 :canonical_id: Tafel 79
 :original_id: Tafel 79
-:excerpt: Plate 79 brings together eight extravagantly sculpted lizards (Lacertilia, Eidechsen) from Cameroon, Java, Mexico, Guiana, and Australia in two-tone terracotta and olive-slate lithography by Adolf Giltsch.
+:excerpt: Eight sculpted lizards celebrating bilateral vertebrate crests, rib-supported gliding airfoils, keratin armor, and Chlamydosaurus ruffs.
 :folio: 0415
 :folios: 0415, 0416, 0417
 :tracks: English: index | German: de | Summary: summary | Notes: notes
@@ -15,19 +16,15 @@
 
 .. _kunstformen_der_natur-decade_08-plate_079:
 
-==============================
-Plate 79. Lacertilia — Lizards
-==============================
+========
+Plate 79
+========
 
-.. rubric:: Ernst Haeckel — Art Forms in Nature (1899–1904)
+.. rubric:: Tafel 79. Lacertilia — Eidechsen
 
 .. picture:: 0417.g1.jpg
-   :alt: Plate 79. Lacertilia — Lizards
-   :caption: Ernst Haeckel, Art Forms in Nature — Plate 79. Lacertilia — Lizards (lithography by Adolf Giltsch).
-
-.. note::
-
-   Archival verbatim German transcription of the descriptive text leaves (folios ``0415.png`` and ``0416.png``) is deferred (``transcription_blocked: true``). Consult the preserved BHL archival scans and paleographic notes ``0415.notes.rst`` and ``0416.notes.rst`` alongside the faithful English translation below.
+   :alt: Plate 79: Lacertilia — Lizards
+   :caption: Ernst Haeckel, Art Forms in Nature — Plate 79: Lacertilia — Lizards (lithography by Adolf Giltsch).
 
 *Phylum of the Vertebrates (Vertebrata); — Superclass of the Jawed Vertebrates (Gnathostoma); — Class of the Reptiles (Reptilia); — Subclass of the Scaled Reptiles (Lepidosauria); — Order of the Lizards (Lacertilia).*
 

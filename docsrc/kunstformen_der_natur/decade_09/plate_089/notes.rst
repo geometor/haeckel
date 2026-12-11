@@ -1,7 +1,7 @@
 :order: 9
 :layout: book
 :type: notes
-:title: Notes — Plate 89. Chelonia — Turtles and Tortoises
+:title: Notes — Plate 89
 :breadcrumb_title: Notes
 :canonical_id: Tafel 89 (Notes)
 :folio: 0473
@@ -10,9 +10,9 @@
 
 .. _kunstformen_der_natur-decade_09-plate_089-notes:
 
-==================================================
-Notes — Plate 89. Chelonia — Turtles and Tortoises
-==================================================
+================
+Notes — Plate 89
+================
 
 **Promorphology & Carapace Polyhedral Tessellation (*Eudipleura* :math:`C_s` & Scute Geometry)**
    All seven chelonians belong to Haeckel's vertebrate :term:`Eudipleura / Zygopleura (Zweiseitig-Symmetrische)` (:math:`C_s`, order 2), yet the dorsal carapace introduces a striking secondary architectural geometry of doubly curved polygonal shells:

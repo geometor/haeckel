@@ -14,9 +14,19 @@
       "label": "Tafel 100",
       "caption": "Kunstformen der Natur, Tafel 100 (Adolf Giltsch, 1899–1904)",
       "publish_png": true,
-      "invert_png": false
+      "invert_png": false,
+      "bbox": [
+        78,
+        137,
+        972,
+        1359
+      ]
     }
   ],
   "unit": "decade_10/plate_100",
-  "transcription_blocked": false
+  "transcription_blocked": false,
+  "raw_size": [
+    1168,
+    1668
+  ]
 }

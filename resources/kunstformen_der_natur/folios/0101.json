@@ -14,9 +14,19 @@
       "label": "Tafel 19",
       "caption": "Kunstformen der Natur, Tafel 19 (Adolf Giltsch, 1899–1904)",
       "publish_png": true,
-      "invert_png": false
+      "invert_png": false,
+      "bbox": [
+        74,
+        134,
+        973,
+        1358
+      ]
     }
   ],
   "unit": "decade_02/plate_019",
-  "transcription_blocked": false
+  "transcription_blocked": false,
+  "raw_size": [
+    1168,
+    1668
+  ]
 }

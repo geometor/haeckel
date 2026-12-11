@@ -2,7 +2,8 @@
 :layout: book
 :type: de
 :language: de
-:title: Tafel 84. Diatomea — Schachtellinge
+:title: Tafel 84
+:subtitle: Diatomea — Schachtellinge
 :breadcrumb_title: Tafel 84
 :canonical_id: Tafel 84
 :original_id: Tafel 84
@@ -12,15 +13,15 @@
 
 .. _kunstformen_der_natur-decade_09-plate_084-de:
 
-===================================
-Tafel 84. Diatomea — Schachtellinge
-===================================
+========
+Tafel 84
+========
 
-.. rubric:: Kunstformen der Natur (Leipzig und Wien, Bibliographisches Institut, 1899–1904)
+.. rubric:: Kunstformen der Natur (1899–1904)
 
 .. picture:: 0451.g1.jpg
-   :alt: Tafel 84. Diatomea — Schachtellinge
-   :caption: Ernst Haeckel, Kunstformen der Natur — Tafel 84. Diatomea — Schachtellinge (Lithographie: Adolf Giltsch).
+   :alt: Tafel 84: Diatomea — Schachtellinge
+   :caption: Ernst Haeckel, Kunstformen der Natur — Tafel 84: Diatomea — Schachtellinge (Lithographie: Adolf Giltsch).
 
 .. note::
 

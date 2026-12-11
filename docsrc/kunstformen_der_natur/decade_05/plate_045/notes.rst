@@ -1,7 +1,7 @@
 :order: 5
 :layout: book
 :type: notes
-:title: Notes — Plate 45. Campanariae — Bell Polyps
+:title: Notes — Plate 45
 :breadcrumb_title: Notes
 :canonical_id: Tafel 45 (Notes)
 :folio: 0233
@@ -10,9 +10,9 @@
 
 .. _kunstformen_der_natur-decade_05-plate_045-notes:
 
-===========================================
-Notes — Plate 45. Campanariae — Bell Polyps
-===========================================
+================
+Notes — Plate 45
+================
 
 **Colonial Polymorphism, Metagenesis & Tetramerous Symmetry (:math:`C_{4v}`)**
    Plate 45 illustrates two fundamental morphological themes of Haeckel's *Generelle Morphologie* (1866)—*Cormus* (colonial individuality with physiological division of labor) and *Metagenesis* (alternation of sessile polyp and free-swimming medusa generations):

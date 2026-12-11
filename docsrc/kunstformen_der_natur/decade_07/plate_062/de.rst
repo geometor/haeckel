@@ -2,7 +2,8 @@
 :layout: book
 :type: de
 :language: de
-:title: Tafel 62. Nepenthaceae — Kannenpflanzen
+:title: Tafel 62
+:subtitle: Nepenthaceae — Kannenpflanzen
 :breadcrumb_title: Tafel 62
 :canonical_id: Tafel 62
 :original_id: Tafel 62
@@ -12,15 +13,15 @@
 
 .. _kunstformen_der_natur-decade_07-plate_062-de:
 
-=======================================
-Tafel 62. Nepenthaceae — Kannenpflanzen
-=======================================
+========
+Tafel 62
+========
 
-.. rubric:: Kunstformen der Natur (Leipzig und Wien, Bibliographisches Institut, 1899–1904)
+.. rubric:: Kunstformen der Natur (1899–1904)
 
 .. picture:: 0335.g1.jpg
-   :alt: Tafel 62. Nepenthaceae — Kannenpflanzen
-   :caption: Ernst Haeckel, Kunstformen der Natur — Tafel 62. Nepenthaceae — Kannenpflanzen (Lithographie: Adolf Giltsch).
+   :alt: Tafel 62: Nepenthaceae — Kannenpflanzen
+   :caption: Ernst Haeckel, Kunstformen der Natur — Tafel 62: Nepenthaceae — Kannenpflanzen (Lithographie: Adolf Giltsch).
 
 .. note::
 

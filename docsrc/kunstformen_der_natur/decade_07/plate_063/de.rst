@@ -2,7 +2,8 @@
 :layout: book
 :type: de
 :language: de
-:title: Tafel 63. Basimycetes — Schwammpilze
+:title: Tafel 63
+:subtitle: Basimycetes — Schwammpilze
 :breadcrumb_title: Tafel 63
 :canonical_id: Tafel 63
 :original_id: Tafel 63
@@ -12,15 +13,15 @@
 
 .. _kunstformen_der_natur-decade_07-plate_063-de:
 
-====================================
-Tafel 63. Basimycetes — Schwammpilze
-====================================
+========
+Tafel 63
+========
 
-.. rubric:: Kunstformen der Natur (Leipzig und Wien, Bibliographisches Institut, 1899–1904)
+.. rubric:: Kunstformen der Natur (1899–1904)
 
 .. picture:: 0339.g1.jpg
-   :alt: Tafel 63. Basimycetes — Schwammpilze
-   :caption: Ernst Haeckel, Kunstformen der Natur — Tafel 63. Basimycetes — Schwammpilze (Lithographie: Adolf Giltsch).
+   :alt: Tafel 63: Basimycetes — Schwammpilze
+   :caption: Ernst Haeckel, Kunstformen der Natur — Tafel 63: Basimycetes — Schwammpilze (Lithographie: Adolf Giltsch).
 
 .. note::
 

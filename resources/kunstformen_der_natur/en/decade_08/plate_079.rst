@@ -1,7 +1,3 @@
-.. note::
-
-   Archival verbatim German transcription of the descriptive text leaves (folios ``0415.png`` and ``0416.png``) is deferred (``transcription_blocked: true``). Consult the preserved BHL archival scans and paleographic notes ``0415.notes.rst`` and ``0416.notes.rst`` alongside the faithful English translation below.
-
 *Phylum of the Vertebrates (Vertebrata); — Superclass of the Jawed Vertebrates (Gnathostoma); — Class of the Reptiles (Reptilia); — Subclass of the Scaled Reptiles (Lepidosauria); — Order of the Lizards (Lacertilia).*
 
 The form-rich order of the lizards (*Lacertilia*) belongs to the oldest representatives of the amniotes (*Amniota*), that major division of the vertebrate phylum which encompasses its three most highly developed classes: reptiles, birds, and mammals. Fossilized primitive lizards (*Basilosaurus*) are already found in the sedimentary rocks of the Triassic period and join closely onto stem reptiles (*Tocosauria*) of the preceding Permian period, from whose transformation they arose. The *Tocosauria*, in turn, descend from the armored salamanders (*Stegocephala*) of the earlier Carboniferous period, the oldest known four-footed, land-dwelling vertebrates.

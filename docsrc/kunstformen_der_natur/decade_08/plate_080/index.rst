@@ -2,11 +2,12 @@
 :layout: book
 :type: en
 :language: en
-:title: Plate 80. Blastoidea — Blastoids
+:title: Plate 80
+:subtitle: Blastoidea — Blastoids
 :breadcrumb_title: Plate 80
 :canonical_id: Tafel 80
 :original_id: Tafel 80
-:excerpt: Plate 80 closes the Eighth Delivery with seventeen jewel-like projections of twelve extinct Paleozoic bud-stars (Blastoidea, Knospensterne) rendered in metallic silver-pewter and golden-ochre on velvet black by Adolf...
+:excerpt: Seventeen views of twelve Paleozoic blastoids crystallizing fivefold pentagonal pyramids (C_5v) alongside rare bilateral variants.
 :folio: 0419
 :folios: 0419, 0420, 0421, 0423
 :tracks: English: index | German: de | Summary: summary | Notes: notes
@@ -15,19 +16,15 @@
 
 .. _kunstformen_der_natur-decade_08-plate_080:
 
-================================
-Plate 80. Blastoidea — Blastoids
-================================
+========
+Plate 80
+========
 
-.. rubric:: Ernst Haeckel — Art Forms in Nature (1899–1904)
+.. rubric:: Tafel 80. Blastoidea — Knospensterne
 
 .. picture:: 0423.g1.jpg
-   :alt: Plate 80. Blastoidea — Blastoids
-   :caption: Ernst Haeckel, Art Forms in Nature — Plate 80. Blastoidea — Blastoids (lithography by Adolf Giltsch).
-
-.. note::
-
-   Archival verbatim German transcription of the descriptive text leaves (folios ``0419.png`` and ``0420.png``) is deferred (``transcription_blocked: true``). Consult the preserved BHL archival scans and paleographic notes ``0419.notes.rst`` and ``0420.notes.rst`` alongside the faithful English translation below.
+   :alt: Plate 80: Blastoidea — Blastoids
+   :caption: Ernst Haeckel, Art Forms in Nature — Plate 80: Blastoidea — Blastoids (lithography by Adolf Giltsch).
 
 *Phylum of the Echinoderms (Echinoderma); — Superclass of the Orocincta (Pentorchonia); — Class of the Bud-Stars or Blastoids (Blastoidea).*
 

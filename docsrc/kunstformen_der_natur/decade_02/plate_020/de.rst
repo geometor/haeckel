@@ -2,7 +2,8 @@
 :layout: book
 :type: de
 :language: de
-:title: Tafel 20. Crinoidea — Palmensterne
+:title: Tafel 20
+:subtitle: Crinoidea — Palmensterne
 :breadcrumb_title: Tafel 20
 :canonical_id: Tafel 20
 :original_id: Tafel 20
@@ -12,15 +13,15 @@
 
 .. _kunstformen_der_natur-decade_02-plate_020-de:
 
-==================================
-Tafel 20. Crinoidea — Palmensterne
-==================================
+========
+Tafel 20
+========
 
-.. rubric:: Kunstformen der Natur (Leipzig und Wien, Bibliographisches Institut, 1899–1904)
+.. rubric:: Kunstformen der Natur (1899–1904)
 
 .. picture:: 0105.g1.jpg
-   :alt: Tafel 20. Crinoidea — Palmensterne
-   :caption: Ernst Haeckel, Kunstformen der Natur — Tafel 20. Crinoidea — Palmensterne (Lithographie: Adolf Giltsch).
+   :alt: Tafel 20: Crinoidea — Palmensterne
+   :caption: Ernst Haeckel, Kunstformen der Natur — Tafel 20: Crinoidea — Palmensterne (Lithographie: Adolf Giltsch).
 
 .. note::
 

@@ -2,7 +2,8 @@
 :layout: book
 :type: de
 :language: de
-:title: Tafel 71. Stephoidea — Ringelstrahlinge
+:title: Tafel 71
+:subtitle: Stephoidea — Ringelstrahlinge
 :breadcrumb_title: Tafel 71
 :canonical_id: Tafel 71
 :original_id: Tafel 71
@@ -12,15 +13,15 @@
 
 .. _kunstformen_der_natur-decade_08-plate_071-de:
 
-=======================================
-Tafel 71. Stephoidea — Ringelstrahlinge
-=======================================
+========
+Tafel 71
+========
 
-.. rubric:: Kunstformen der Natur (Leipzig und Wien, Bibliographisches Institut, 1899–1904)
+.. rubric:: Kunstformen der Natur (1899–1904)
 
 .. picture:: 0379.g1.jpg
-   :alt: Tafel 71. Stephoidea — Ringelstrahlinge
-   :caption: Ernst Haeckel, Kunstformen der Natur — Tafel 71. Stephoidea — Ringelstrahlinge (Lithographie: Adolf Giltsch).
+   :alt: Tafel 71: Stephoidea — Ringelstrahlinge
+   :caption: Ernst Haeckel, Kunstformen der Natur — Tafel 71: Stephoidea — Ringelstrahlinge (Lithographie: Adolf Giltsch).
 
 .. note::
 

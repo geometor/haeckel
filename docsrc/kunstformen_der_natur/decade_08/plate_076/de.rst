@@ -2,7 +2,8 @@
 :layout: book
 :type: de
 :language: de
-:title: Tafel 76. Thoracostraca — Panzerkrebse
+:title: Tafel 76
+:subtitle: Thoracostraca — Panzerkrebse
 :breadcrumb_title: Tafel 76
 :canonical_id: Tafel 76
 :original_id: Tafel 76
@@ -12,15 +13,15 @@
 
 .. _kunstformen_der_natur-decade_08-plate_076-de:
 
-======================================
-Tafel 76. Thoracostraca — Panzerkrebse
-======================================
+========
+Tafel 76
+========
 
-.. rubric:: Kunstformen der Natur (Leipzig und Wien, Bibliographisches Institut, 1899–1904)
+.. rubric:: Kunstformen der Natur (1899–1904)
 
 .. picture:: 0405.g1.jpg
-   :alt: Tafel 76. Thoracostraca — Panzerkrebse
-   :caption: Ernst Haeckel, Kunstformen der Natur — Tafel 76. Thoracostraca — Panzerkrebse (Lithographie: Adolf Giltsch).
+   :alt: Tafel 76: Thoracostraca — Panzerkrebse
+   :caption: Ernst Haeckel, Kunstformen der Natur — Tafel 76: Thoracostraca — Panzerkrebse (Lithographie: Adolf Giltsch).
 
 .. note::
 

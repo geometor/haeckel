@@ -2,11 +2,12 @@
 :layout: book
 :type: en
 :language: en
-:title: Plate 64. Siphoneae — Giant Siphon Algae
+:title: Plate 64
+:subtitle: Siphoneae — Giant Siphon Algae
 :breadcrumb_title: Plate 64
 :canonical_id: Tafel 64
 :original_id: Tafel 64
-:excerpt: Plate 64 illustrates eleven siphonous giant green algae (Siphoneae, Riesen-Algetten) — multinucleate single-celled Caulerpa, Struvea, and calcified dasycladaceans (Neomeris, Acetabularia, Bornetella) — lithographed in...
+:excerpt: Eleven giant single-celled green algae including fourfold Neomeris sections, whorled Acetabularia parasols, and faceted Bornetella.
 :folio: 0341
 :folios: 0341, 0342, 0343
 :tracks: English: index | German: de | Summary: summary | Notes: notes
@@ -15,15 +16,15 @@
 
 .. _kunstformen_der_natur-decade_07-plate_064:
 
-========================================
-Plate 64. Siphoneae — Giant Siphon Algae
-========================================
+========
+Plate 64
+========
 
-.. rubric:: Ernst Haeckel — Art Forms in Nature (1899–1904)
+.. rubric:: Tafel 64. Siphoneae — Riesen-Algetten
 
 .. picture:: 0343.g1.jpg
-   :alt: Plate 64. Siphoneae — Giant Siphon Algae
-   :caption: Ernst Haeckel, Art Forms in Nature — Plate 64. Siphoneae — Giant Siphon Algae (lithography by Adolf Giltsch).
+   :alt: Plate 64: Siphoneae — Giant Siphon Algae
+   :caption: Ernst Haeckel, Art Forms in Nature — Plate 64: Siphoneae — Giant Siphon Algae (lithography by Adolf Giltsch).
 
 *Phylum of the Primeval Plants (Urpflanzen, Protophyta); — Superclass of the Algelles (Algetten, Zoosporatae); — Class of the Giant Algelles (Riesen-Algetten, Siphoneae).*
 

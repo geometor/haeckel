@@ -2,11 +2,12 @@
 :layout: book
 :type: en
 :language: en
-:title: Plate 31. Cyrtoidea — Flask Radiolarians
+:title: Plate 31
+:subtitle: Cyrtoidea — Flask Radiolarians
 :breadcrumb_title: Plate 31
 :canonical_id: Tafel 31
 :original_id: Tafel 31
-:excerpt: Plate 31 (Cyrtoidea — Flaschenstrahlinge) presents eleven microscopic siliceous lattice skeletons of flask-radiolarians (Nassellaria) engraved in luminous white-on-black monochrome lithography by Adolf Giltsch around...
+:excerpt: Eleven flask-radiolarian skeletons centered on Calocyclas monumentum, anchoring tetrahedral Nassellaria geometry (T_d) and Callimitra.
 :folio: 0161
 :folios: 0161, 0162, 0163, 0165
 :tracks: English: index | German: de | Summary: summary | Notes: notes
@@ -15,15 +16,15 @@
 
 .. _kunstformen_der_natur-decade_04-plate_031:
 
-========================================
-Plate 31. Cyrtoidea — Flask Radiolarians
-========================================
+========
+Plate 31
+========
 
-.. rubric:: Ernst Haeckel — Art Forms in Nature (1899–1904)
+.. rubric:: Tafel 31. Cyrtoidea — Flaschenstrahlinge
 
 .. picture:: 0165.g1.jpg
-   :alt: Plate 31. Cyrtoidea — Flask Radiolarians
-   :caption: Ernst Haeckel, Art Forms in Nature — Plate 31. Cyrtoidea — Flask Radiolarians (lithography by Adolf Giltsch).
+   :alt: Plate 31: Cyrtoidea — Flask Radiolarians
+   :caption: Ernst Haeckel, Art Forms in Nature — Plate 31: Cyrtoidea — Flask Radiolarians (lithography by Adolf Giltsch).
 
 *Phylum of the Protozoa (Urtiere); — Superclass of the Rhizopoda (Wurzelfüßer); — Class of the Radiolaria (Strahlinge); — Legion of the Nassellaria or Monopylea (Korbstrahlinge); — Order of the Cyrtoidea (Flaschenstrahlinge).*
 

@@ -1,7 +1,7 @@
 :order: 2
 :layout: book
 :type: notes
-:title: Notes — Plate 72. Muscinae — True Mosses
+:title: Notes — Plate 72
 :breadcrumb_title: Notes
 :canonical_id: Tafel 72 (Notes)
 :folio: 0381
@@ -10,9 +10,9 @@
 
 .. _kunstformen_der_natur-decade_08-plate_072-notes:
 
-========================================
-Notes — Plate 72. Muscinae — True Mosses
-========================================
+================
+Notes — Plate 72
+================
 
 **Axisymmetric Urns, Tetramerous Dehiscence & Botanical Phyllotaxis**
    Whereas most plates in *Kunstformen der Natur* isolate individual specimens against uniform dark or cream grounds, Plate 72 stages sixteen bryophyte taxa as a unified ecological micro-landscape. Underneath the picturesque woodland staging lies a clean repertoire of botanical symmetries:

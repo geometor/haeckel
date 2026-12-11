@@ -2,11 +2,12 @@
 :layout: book
 :type: en
 :language: en
-:title: Plate 89. Chelonia — Turtles and Tortoises
+:title: Plate 89
+:subtitle: Chelonia — Turtles and Tortoises
 :breadcrumb_title: Plate 89
 :canonical_id: Tafel 89
 :original_id: Tafel 89
-:excerpt: Plate 89 surveys seven marine, freshwater, and terrestrial chelonians (Chelonia / Schildkröten) rendered by Adolf Giltsch in a naturalistic earth-brown and sea-grey tinted lithograph spanning ocean surface to arid lan...
+:excerpt: Seven turtles and tortoises uniting vaulted bilateral vertebrate skeletons with polygonal dermal mosaics and faceted scute pyramids.
 :folio: 0473
 :folios: 0473, 0474, 0475
 :tracks: English: index | German: de | Summary: summary | Notes: notes
@@ -15,15 +16,15 @@
 
 .. _kunstformen_der_natur-decade_09-plate_089:
 
-==========================================
-Plate 89. Chelonia — Turtles and Tortoises
-==========================================
+========
+Plate 89
+========
 
-.. rubric:: Ernst Haeckel — Art Forms in Nature (1899–1904)
+.. rubric:: Tafel 89. Chelonia — Schildkröten
 
 .. picture:: 0475.g1.jpg
-   :alt: Plate 89. Chelonia — Turtles and Tortoises
-   :caption: Ernst Haeckel, Art Forms in Nature — Plate 89. Chelonia — Turtles and Tortoises (lithography by Adolf Giltsch).
+   :alt: Plate 89: Chelonia — Turtles and Tortoises
+   :caption: Ernst Haeckel, Art Forms in Nature — Plate 89: Chelonia — Turtles and Tortoises (lithography by Adolf Giltsch).
 
 *Phylum of the Vertebrates (Vertebrata); — Superclass of the Jawed Mouths (Gnathostoma); — Class of the Reptiles (Reptilia); — Legion of the Turtles and Tortoises (Chelonia).*
 

@@ -2,7 +2,8 @@
 :layout: book
 :type: de
 :language: de
-:title: Tafel 69. Hexacoralla — Sechsstrahlige Sternkorallen
+:title: Tafel 69
+:subtitle: Hexacoralla — Sechsstrahlige Sternkorallen
 :breadcrumb_title: Tafel 69
 :canonical_id: Tafel 69
 :original_id: Tafel 69
@@ -12,15 +13,15 @@
 
 .. _kunstformen_der_natur-decade_07-plate_069-de:
 
-====================================================
-Tafel 69. Hexacoralla — Sechsstrahlige Sternkorallen
-====================================================
+========
+Tafel 69
+========
 
-.. rubric:: Kunstformen der Natur (Leipzig und Wien, Bibliographisches Institut, 1899–1904)
+.. rubric:: Kunstformen der Natur (1899–1904)
 
 .. picture:: 0365.g1.jpg
-   :alt: Tafel 69. Hexacoralla — Sechsstrahlige Sternkorallen
-   :caption: Ernst Haeckel, Kunstformen der Natur — Tafel 69. Hexacoralla — Sechsstrahlige Sternkorallen (Lithographie: Adolf Giltsch).
+   :alt: Tafel 69: Hexacoralla — Sechsstrahlige Sternkorallen
+   :caption: Ernst Haeckel, Kunstformen der Natur — Tafel 69: Hexacoralla — Sechsstrahlige Sternkorallen (Lithographie: Adolf Giltsch).
 
 .. note::
 

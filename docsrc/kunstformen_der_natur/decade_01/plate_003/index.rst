@@ -2,11 +2,12 @@
 :layout: book
 :type: en
 :language: en
-:title: Plate 3. Ciliata — Ciliates
+:title: Plate 3
+:subtitle: Ciliata — Ciliates
 :breadcrumb_title: Plate 3
 :canonical_id: Tafel 3
 :original_id: Tafel 3
-:excerpt: Plate 3 presents fifteen planktonic and sessile ciliate protists (Ciliata / Wimperlinge) lithographed by Adolf Giltsch in soft sea-green and silvery-grey tones, pairing architectural tintinnid loricae (Codonella, Dict...
+:excerpt: Fifteen planktonic and sessile ciliate protists pairing architectural tintinnid loricae with colonial peritrich trees and spiral cilia.
 :folio: 0025
 :folios: 0025, 0026, 0027
 :tracks: English: index | German: de | Summary: summary | Notes: notes
@@ -15,15 +16,15 @@
 
 .. _kunstformen_der_natur-decade_01-plate_003:
 
-===========================
-Plate 3. Ciliata — Ciliates
-===========================
+=======
+Plate 3
+=======
 
-.. rubric:: Ernst Haeckel — Art Forms in Nature (1899–1904)
+.. rubric:: Tafel 3. Ciliata — Wimperlinge
 
 .. picture:: 0027.g1.jpg
-   :alt: Plate 3. Ciliata — Ciliates
-   :caption: Ernst Haeckel, Art Forms in Nature — Plate 3. Ciliata — Ciliates (lithography by Adolf Giltsch).
+   :alt: Plate 3: Ciliata — Ciliates
+   :caption: Ernst Haeckel, Art Forms in Nature — Plate 3: Ciliata — Ciliates (lithography by Adolf Giltsch).
 
 *Phylum of the Protozoa (Urtiere); — Superclass of the Infusoria (Infusionstiere); — Class of the Ciliata (Wimperlinge).*
 

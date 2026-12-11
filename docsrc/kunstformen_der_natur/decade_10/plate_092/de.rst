@@ -2,7 +2,8 @@
 :layout: book
 :type: de
 :language: de
-:title: Tafel 92. Filicinae — Laubfarne
+:title: Tafel 92
+:subtitle: Filicinae — Laubfarne
 :breadcrumb_title: Tafel 92
 :canonical_id: Tafel 92
 :original_id: Tafel 92
@@ -12,15 +13,15 @@
 
 .. _kunstformen_der_natur-decade_10-plate_092-de:
 
-===============================
-Tafel 92. Filicinae — Laubfarne
-===============================
+========
+Tafel 92
+========
 
-.. rubric:: Kunstformen der Natur (Leipzig und Wien, Bibliographisches Institut, 1899–1904)
+.. rubric:: Kunstformen der Natur (1899–1904)
 
 .. picture:: 0497.g1.jpg
-   :alt: Tafel 92. Filicinae — Laubfarne
-   :caption: Ernst Haeckel, Kunstformen der Natur — Tafel 92. Filicinae — Laubfarne (Lithographie: Adolf Giltsch).
+   :alt: Tafel 92: Filicinae — Laubfarne
+   :caption: Ernst Haeckel, Kunstformen der Natur — Tafel 92: Filicinae — Laubfarne (Lithographie: Adolf Giltsch).
 
 .. note::
 

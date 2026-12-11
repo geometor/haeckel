@@ -1,7 +1,7 @@
 :order: 1
 :layout: book
 :type: notes
-:title: Notes — Plate 81. Thalamophora — Chambered Foraminifera
+:title: Notes — Plate 81
 :breadcrumb_title: Notes
 :canonical_id: Tafel 81 (Notes)
 :folio: 0431
@@ -10,9 +10,9 @@
 
 .. _kunstformen_der_natur-decade_09-plate_081-notes:
 
-=======================================================
-Notes — Plate 81. Thalamophora — Chambered Foraminifera
-=======================================================
+================
+Notes — Plate 81
+================
 
 **Taxonomic Verification & Promorphological Symmetry**
    Despite occasional secondary misattributions of *Lagena* plates to siliceous radiolarians, archival Plate 81 belongs unambiguously to the calcareous perforate **Thalamophora (Foraminifera)** — directly continuing Plate 2 (*Globigerina*, *Foraminifera*) and Plate 12 (*Miliola*, *Eforaminia*). Promorphologically, the plate maps the transition from axial single-chambered tests (**Monothalamia**, Figs. 1–10) to gnomonic multi-chambered aggregates (**Polythalamia**, Figs. 11–22):

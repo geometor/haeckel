@@ -1,7 +1,7 @@
 :order: 4
 :layout: book
 :type: notes
-:title: Notes — Plate 54. Gamochonia — Tubular-Funnel Cephalopods
+:title: Notes — Plate 54
 :breadcrumb_title: Notes
 :canonical_id: Tafel 54 (Notes)
 :folio: 0285
@@ -10,9 +10,9 @@
 
 .. _kunstformen_der_natur-decade_06-plate_054-notes:
 
-=========================================================
-Notes — Plate 54. Gamochonia — Tubular-Funnel Cephalopods
-=========================================================
+================
+Notes — Plate 54
+================
 
 **Bilateral Symmetry, Secondary Radiality & the Nautilus Contrast**
    Plate 54 is a cornerstone of Haeckel's molluscan :term:`Promorphologie (Grundformenlehre)` and sits directly in the canonical *Eudipleura* (:math:`C_s`) series of ``geometor.haeckel.promorphology``. Unlike the spirally twisted gastropods of Plate 53 (:math:`C_1`), every cephalopod on Plate 54 preserves a crisp median sagittal mirror plane (:math:`C_s`, order 2) bisecting the paired eyes, heart-shaped dorsal fins, tubular funnel (*hyponome*), and paired tentacular arms. Yet Haeckel simultaneously dramatizes **secondary radial convergence**: viewed orally in *Octopus granulatus* (Fig. 5), the four paired bilateral arms fan out into an eightfold radiating crown (*strahliger Armkranz*) whose coiled tips spiral symmetrically in mirror-matched volutes—evoking octamerous radiality while remaining strictly anatomical *Eudipleura*.

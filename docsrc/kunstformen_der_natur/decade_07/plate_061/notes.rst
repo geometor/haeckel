@@ -1,7 +1,7 @@
 :order: 1
 :layout: book
 :type: notes
-:title: Notes — Plate 61. Phaeodaria — Tube Radiolarians
+:title: Notes — Plate 61
 :breadcrumb_title: Notes
 :canonical_id: Tafel 61 (Notes)
 :folio: 0327
@@ -10,9 +10,9 @@
 
 .. _kunstformen_der_natur-decade_07-plate_061-notes:
 
-================================================
-Notes — Plate 61. Phaeodaria — Tube Radiolarians
-================================================
+================
+Notes — Plate 61
+================
 
 **Geodesic Triangulation & Polyhedral Symmetry (I_h / Euler Dual)**
    Unlike Plate 1 (*Circogonia icosahedra*), Plate 61 does not depict a bare Platonic icosahedron; its geometric centerpiece is the deep-sea spherical phaeodarian *Sagenoscena stellata* (Figs. 9–10), whose opaline lattice sphere is built from triangular meshes grouped in hexagonal basal patches, each surmounted by a six-sided pyramidal "tent" and an axial tent-pole carrying an apical rayed sphere (*Strahlenkugel*). By the dual of the :term:`Euler–Goldberg Spherical Obstruction` (:math:`\sum_k (6 - k)\,V_k = 12` for a closed triangulation of :math:`S^2`), a closed spherical triangulation cannot consist solely of 6-valent hexagonal hubs — twelve 5-valent vertices are topologically required to close the sphere, placing *Sagenoscena* squarely within Haeckel's :term:`Centropolyeder (Endosphärisches Polyeder)` (:math:`I_h` / geodesic icosahedral scaffold).
@@ -28,15 +28,15 @@ Notes — Plate 61. Phaeodaria — Tube Radiolarians
 
 .. figure:: haeckel_circoporus_octahedrus.svg
    :class: euclid-graphic
-   :alt: Exact symbolic 3D polyhedral model for Plate 61. Phaeodaria — Tube Radiolarians
+   :alt: Exact symbolic 3D polyhedral model for Plate 61
 
-   Exact symbolic polyhedral reconstruction for Tafel 61. Phaeodaria — Rohrstrahlinge.
+   Exact symbolic polyhedral reconstruction for Tafel 61.
 
 .. figure:: haeckel_circorrhegma_dodecahedra.svg
    :class: euclid-graphic
-   :alt: Exact symbolic 3D polyhedral model for Plate 61. Phaeodaria — Tube Radiolarians
+   :alt: Exact symbolic 3D polyhedral model for Plate 61
 
-   Exact symbolic polyhedral reconstruction for Tafel 61. Phaeodaria — Rohrstrahlinge.
+   Exact symbolic polyhedral reconstruction for Tafel 61.
 
 .. container:: provenance-colophon
 

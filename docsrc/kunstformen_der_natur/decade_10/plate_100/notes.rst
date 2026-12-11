@@ -1,7 +1,7 @@
 :order: 10
 :layout: book
 :type: notes
-:title: Notes — Plate 100. Antilopina — Antelopes
+:title: Notes — Plate 100
 :breadcrumb_title: Notes
 :canonical_id: Tafel 100 (Notes)
 :folio: 0533
@@ -10,9 +10,9 @@
 
 .. _kunstformen_der_natur-decade_10-plate_100-notes:
 
-=========================================
-Notes — Plate 100. Antilopina — Antelopes
-=========================================
+=================
+Notes — Plate 100
+=================
 
 Promorphological & Geometric Analysis
 -------------------------------------

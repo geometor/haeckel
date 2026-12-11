@@ -2,11 +2,12 @@
 :layout: book
 :type: en
 :language: en
-:title: Plate 45. Campanariae — Bell Polyps
+:title: Plate 45
+:subtitle: Campanariae — Bell Polyps
 :breadcrumb_title: Plate 45
 :canonical_id: Tafel 45
 :original_id: Tafel 45
-:excerpt: Plate 45 portrays seven colonial thecate hydroids (Campanariae / Glockenpolypen, modern Leptothecata) and the free-swimming medusa Obelia lucifera (Fig.
+:excerpt: Seven colonial bell polyps alongside the tetramerous medusa Obelia lucifera illustrating metagenesis between branching hydroids and medusae.
 :folio: 0233
 :folios: 0233, 0234, 0235
 :tracks: English: index | German: de | Summary: summary | Notes: notes
@@ -15,15 +16,15 @@
 
 .. _kunstformen_der_natur-decade_05-plate_045:
 
-===================================
-Plate 45. Campanariae — Bell Polyps
-===================================
+========
+Plate 45
+========
 
-.. rubric:: Ernst Haeckel — Art Forms in Nature (1899–1904)
+.. rubric:: Tafel 45. Campanariae — Glockenpolypen
 
 .. picture:: 0235.g1.jpg
-   :alt: Plate 45. Campanariae — Bell Polyps
-   :caption: Ernst Haeckel, Art Forms in Nature — Plate 45. Campanariae — Bell Polyps (lithography by Adolf Giltsch).
+   :alt: Plate 45: Campanariae — Bell Polyps
+   :caption: Ernst Haeckel, Art Forms in Nature — Plate 45: Campanariae — Bell Polyps (lithography by Adolf Giltsch).
 
 *Phylum of the Cnidaria (Nesseltiere); — Superclass of the Hydrozoa (Hydratiere); — Class of the Hydroidea (Hydropolypen); — Order of the Campanariae (Glockenpolypen).*
 

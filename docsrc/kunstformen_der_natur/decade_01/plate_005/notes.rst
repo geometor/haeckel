@@ -1,7 +1,7 @@
 :order: 5
 :layout: book
 :type: notes
-:title: Notes — Plate 5. Calcispongiae — Calcareous Sponges
+:title: Notes — Plate 5
 :breadcrumb_title: Notes
 :canonical_id: Tafel 5 (Notes)
 :folio: 0033
@@ -10,9 +10,9 @@
 
 .. _kunstformen_der_natur-decade_01-plate_005-notes:
 
-===================================================
-Notes — Plate 5. Calcispongiae — Calcareous Sponges
-===================================================
+===============
+Notes — Plate 5
+===============
 
 **Triradiate Spicules (D_3h) & Cellular Prism Tilings**
    While the whole-colony branching habit of *Ascandra pinus* (Fig. 1) places Plate 5 canonically in Haeckel's *Anaxonia* (:math:`C_1`), its internal skeletal and histological geometry is among the most explicitly crystalline in the entire *Metazoa*:

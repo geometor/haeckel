@@ -2,11 +2,12 @@
 :layout: book
 :type: en
 :language: en
-:title: Plate 48. Stauromedusae — Goblet Medusae
+:title: Plate 48
+:subtitle: Stauromedusae — Goblet Medusae
 :breadcrumb_title: Plate 48
 :canonical_id: Tafel 48
 :original_id: Tafel 48
-:excerpt: Plate 48 presents four stalked and free-swimming goblet-medusae (Stauromedusae / Becherquallen, class Staurozoa) rendered by Adolf Giltsch in serene celadon-green tinted lithography without a tissue overlay.
+:excerpt: Four stalked goblet-medusae illustrating 45-degree phase rotation between perradial and interradial axes across C_4v and C_8v symmetries.
 :folio: 0247
 :folios: 0247, 0248, 0249
 :tracks: English: index | German: de | Summary: summary | Notes: notes
@@ -15,15 +16,15 @@
 
 .. _kunstformen_der_natur-decade_05-plate_048:
 
-========================================
-Plate 48. Stauromedusae — Goblet Medusae
-========================================
+========
+Plate 48
+========
 
-.. rubric:: Ernst Haeckel — Art Forms in Nature (1899–1904)
+.. rubric:: Tafel 48. Stauromedusae — Becherquallen
 
 .. picture:: 0249.g1.jpg
-   :alt: Plate 48. Stauromedusae — Goblet Medusae
-   :caption: Ernst Haeckel, Art Forms in Nature — Plate 48. Stauromedusae — Goblet Medusae (lithography by Adolf Giltsch).
+   :alt: Plate 48: Stauromedusae — Goblet Medusae
+   :caption: Ernst Haeckel, Art Forms in Nature — Plate 48: Stauromedusae — Goblet Medusae (lithography by Adolf Giltsch).
 
 *Phylum of the Cnidaria (Nesseltiere); — Class of the Acraspedae (Lappenquallen); — Order of the Stauromedusae (Becherquallen).*
 

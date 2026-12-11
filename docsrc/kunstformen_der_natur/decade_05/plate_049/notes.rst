@@ -1,7 +1,7 @@
 :order: 9
 :layout: book
 :type: notes
-:title: Notes — Plate 49. Actiniae — Sea Anemones
+:title: Notes — Plate 49
 :breadcrumb_title: Notes
 :canonical_id: Tafel 49 (Notes)
 :folio: 0251
@@ -10,9 +10,9 @@
 
 .. _kunstformen_der_natur-decade_05-plate_049-notes:
 
-=========================================
-Notes — Plate 49. Actiniae — Sea Anemones
-=========================================
+================
+Notes — Plate 49
+================
 
 **Biradial Oral Slit (:math:`D_{2h}` / :math:`C_{2v}`) Over Hexamerous Cycles (:math:`D_{6h}` / :math:`C_{6v}`)**
    In Haeckel's :term:`Promorphologie (Grundformenlehre)` (1866; *Supplement-Heft* 1904, Table 2) and ``geometor.haeckel.promorphology``, Plate 49 stands at the exact intersection of two symmetry classes—**biradial** ``amphithecta`` (:math:`D_{2h}`) and **hexamerous** ``stauraxonia_d6h`` (:math:`D_{6h}`):

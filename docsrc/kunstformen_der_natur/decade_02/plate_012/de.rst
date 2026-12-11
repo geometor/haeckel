@@ -2,7 +2,8 @@
 :layout: book
 :type: de
 :language: de
-:title: Tafel 12. Thalamophora — Kammerlinge
+:title: Tafel 12
+:subtitle: Thalamophora — Kammerlinge
 :breadcrumb_title: Tafel 12
 :canonical_id: Tafel 12
 :original_id: Tafel 12
@@ -12,15 +13,15 @@
 
 .. _kunstformen_der_natur-decade_02-plate_012-de:
 
-====================================
-Tafel 12. Thalamophora — Kammerlinge
-====================================
+========
+Tafel 12
+========
 
-.. rubric:: Kunstformen der Natur (Leipzig und Wien, Bibliographisches Institut, 1899–1904)
+.. rubric:: Kunstformen der Natur (1899–1904)
 
 .. picture:: 0073.g1.jpg
-   :alt: Tafel 12. Thalamophora — Kammerlinge
-   :caption: Ernst Haeckel, Kunstformen der Natur — Tafel 12. Thalamophora — Kammerlinge (Lithographie: Adolf Giltsch).
+   :alt: Tafel 12: Thalamophora — Kammerlinge
+   :caption: Ernst Haeckel, Kunstformen der Natur — Tafel 12: Thalamophora — Kammerlinge (Lithographie: Adolf Giltsch).
 
 .. note::
 

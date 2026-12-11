@@ -2,11 +2,12 @@
 :layout: book
 :type: en
 :language: en
-:title: Plate 37. Siphonophorae — Colonial Jellyfishes
+:title: Plate 37
+:subtitle: Siphonophorae — Colonial Jellyfishes
 :breadcrumb_title: Plate 37
 :canonical_id: Tafel 37
 :original_id: Tafel 37
-:excerpt: Plate 37 (Siphonophorae — Staatsquallen) devotes five finely shaded monochrome lithographic studies by Adolf Giltsch entirely to the colonial Indian Ocean physonect Discolabe quadrigata, drawn from life by Haeckel at...
+:excerpt: Five studies of the Ceylon siphonophore Discolabe quadrigata uniting a four-sided swimming tower with an eight-lobed siphon and spiral stem.
 :folio: 0189
 :folios: 0189, 0190, 0191
 :tracks: English: index | German: de | Summary: summary | Notes: notes
@@ -15,15 +16,15 @@
 
 .. _kunstformen_der_natur-decade_04-plate_037:
 
-==============================================
-Plate 37. Siphonophorae — Colonial Jellyfishes
-==============================================
+========
+Plate 37
+========
 
-.. rubric:: Ernst Haeckel — Art Forms in Nature (1899–1904)
+.. rubric:: Tafel 37. Siphonophorae — Staatsquallen
 
 .. picture:: 0191.g1.jpg
-   :alt: Plate 37. Siphonophorae — Colonial Jellyfishes
-   :caption: Ernst Haeckel, Art Forms in Nature — Plate 37. Siphonophorae — Colonial Jellyfishes (lithography by Adolf Giltsch).
+   :alt: Plate 37: Siphonophorae — Colonial Jellyfishes
+   :caption: Ernst Haeckel, Art Forms in Nature — Plate 37: Siphonophorae — Colonial Jellyfishes (lithography by Adolf Giltsch).
 
 *Phylum of the Cnidaria (Nesseltiere); — Class of the Siphonophorae (Staatsquallen); — Order of the Physonectae (Prachtquallen).*
 

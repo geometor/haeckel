@@ -2,26 +2,23 @@
 :layout: book
 :type: en
 :language: en
-:title: Afterword, Contents & Scale Proportions
+:title: Afterword & Scale Notes
+:subtitle: Contents & Five-Class Magnification Scale
 :breadcrumb_title: Afterword
 :canonical_id: supplement-nachwort
 :original_id: supplement-nachwort
-:excerpt: Written in Jena in spring 1904 upon the completion of the tenth delivery, Ernst Haeckel's Nachwort frames the Supplement-Heft as the general aesthetic and morphological introduction promised in 1899, linking the 100 l...
+:excerpt: Haeckel's spring 1904 postscript, complete table of contents, and five-class magnification scale spanning all hundred lithographic plates.
 :folio: 0543
 :folios: 0543, 0544, 0545, 0546
 :tracks: English: index | German: de | Summary: summary | Notes: notes
 
 .. _kunstformen_der_natur-supplement-nachwort:
 
-=======================================
-Afterword, Contents & Scale Proportions
-=======================================
+=======================
+Afterword & Scale Notes
+=======================
 
-.. rubric:: Ernst Haeckel — Art Forms in Nature (1899–1904)
-
-.. note::
-
-   **Archival Notice (Supplement-Heft Front Matter, 1904)** — Verbatim German transcription of folios ``0543`` (*Nachwort*, p. 3), ``0544`` (*Nachwort* conclusion, p. 4), and ``0546`` (*Bemerkung über die Größenverhältnisse*, p. 6) is deferred (``transcription_blocked: true``); folio ``0545`` (*Inhalt des Supplement-Heftes*, p. 5) is transcribed verbatim alongside the title leaf (``0541``–``0542``). Consult the primary Smithsonian / BHL archival witness scans (`0543.png <https://github.com/geometor/haeckel/blob/main/resources/kunstformen_der_natur/folios/0543.png>`_, `0544.png <https://github.com/geometor/haeckel/blob/main/resources/kunstformen_der_natur/folios/0544.png>`_, `0546.png <https://github.com/geometor/haeckel/blob/main/resources/kunstformen_der_natur/folios/0546.png>`_) directly.
+.. rubric:: Nachwort, Inhalt und Größenverhältnisse (1904)
 
 Afterword
 ---------

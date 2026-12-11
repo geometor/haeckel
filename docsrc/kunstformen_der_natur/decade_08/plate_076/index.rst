@@ -2,11 +2,12 @@
 :layout: book
 :type: en
 :language: en
-:title: Plate 76. Thoracostraca — Armored Crustaceans
+:title: Plate 76
+:subtitle: Thoracostraca — Armored Crustaceans
 :breadcrumb_title: Plate 76
 :canonical_id: Tafel 76
 :original_id: Tafel 76
-:excerpt: Plate 76 illustrates ten translucent planktonic larvae of malacostracan crustaceans (Thoracostraca: decapods and stomatopods) in crisp monochrome silver-white dark-ground lithography by Adolf Giltsch.
+:excerpt: Ten planktonic crustacean larvae tracing morphogenesis from axisymmetric gastraea and Nauplius to twenty-segment Alima gliders.
 :folio: 0403
 :folios: 0403, 0404, 0405
 :tracks: English: index | German: de | Summary: summary | Notes: notes
@@ -15,19 +16,15 @@
 
 .. _kunstformen_der_natur-decade_08-plate_076:
 
-=============================================
-Plate 76. Thoracostraca — Armored Crustaceans
-=============================================
+========
+Plate 76
+========
 
-.. rubric:: Ernst Haeckel — Art Forms in Nature (1899–1904)
+.. rubric:: Tafel 76. Thoracostraca — Panzerkrebse
 
 .. picture:: 0405.g1.jpg
-   :alt: Plate 76. Thoracostraca — Armored Crustaceans
-   :caption: Ernst Haeckel, Art Forms in Nature — Plate 76. Thoracostraca — Armored Crustaceans (lithography by Adolf Giltsch).
-
-.. note::
-
-   Archival verbatim German transcription of the descriptive text leaves (folios ``0403.png`` and ``0404.png``) is deferred (``transcription_blocked: true``). Consult the preserved BHL archival scans and paleographic notes ``0403.notes.rst`` and ``0404.notes.rst`` alongside the faithful English translation below.
+   :alt: Plate 76: Thoracostraca — Armored Crustaceans
+   :caption: Ernst Haeckel, Art Forms in Nature — Plate 76: Thoracostraca — Armored Crustaceans (lithography by Adolf Giltsch).
 
 *Phylum of the Jointed Animals (Articulata); — Superclass of the Crustaceans (Crustacea); — Class of the Higher Crustaceans (Caridonia); — Legion of the Armored Crustaceans (Thoracostraca).*
 

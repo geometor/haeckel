@@ -1,7 +1,7 @@
 :order: 10
 :layout: book
 :type: notes
-:title: Notes — Plate 30. Echinidea — Sea Urchins
+:title: Notes — Plate 30
 :breadcrumb_title: Notes
 :canonical_id: Tafel 30 (Notes)
 :folio: 0151
@@ -10,9 +10,9 @@
 
 .. _kunstformen_der_natur-decade_03-plate_030-notes:
 
-=========================================
-Notes — Plate 30. Echinidea — Sea Urchins
-=========================================
+================
+Notes — Plate 30
+================
 
 Promorphology & Ontogenetic Symmetry Transitions (:math:`C_s \to C_{5v} \to C_s \subset C_{5v}`)
 ------------------------------------------------------------------------------------------------

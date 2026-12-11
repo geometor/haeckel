@@ -2,7 +2,8 @@
 :layout: book
 :type: de
 :language: de
-:title: Tafel 47. Aspidonia — Schildtiere
+:title: Tafel 47
+:subtitle: Aspidonia — Schildtiere
 :breadcrumb_title: Tafel 47
 :canonical_id: Tafel 47
 :original_id: Tafel 47
@@ -12,15 +13,15 @@
 
 .. _kunstformen_der_natur-decade_05-plate_047-de:
 
-=================================
-Tafel 47. Aspidonia — Schildtiere
-=================================
+========
+Tafel 47
+========
 
-.. rubric:: Kunstformen der Natur (Leipzig und Wien, Bibliographisches Institut, 1899–1904)
+.. rubric:: Kunstformen der Natur (1899–1904)
 
 .. picture:: 0245.g1.jpg
-   :alt: Tafel 47. Aspidonia — Schildtiere
-   :caption: Ernst Haeckel, Kunstformen der Natur — Tafel 47. Aspidonia — Schildtiere (Lithographie: Adolf Giltsch).
+   :alt: Tafel 47: Aspidonia — Schildtiere
+   :caption: Ernst Haeckel, Kunstformen der Natur — Tafel 47: Aspidonia — Schildtiere (Lithographie: Adolf Giltsch).
 
 .. note::
 

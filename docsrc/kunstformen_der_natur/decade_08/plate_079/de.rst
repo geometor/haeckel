@@ -2,7 +2,8 @@
 :layout: book
 :type: de
 :language: de
-:title: Tafel 79. Lacertilia — Eidechsen
+:title: Tafel 79
+:subtitle: Lacertilia — Eidechsen
 :breadcrumb_title: Tafel 79
 :canonical_id: Tafel 79
 :original_id: Tafel 79
@@ -12,15 +13,15 @@
 
 .. _kunstformen_der_natur-decade_08-plate_079-de:
 
-================================
-Tafel 79. Lacertilia — Eidechsen
-================================
+========
+Tafel 79
+========
 
-.. rubric:: Kunstformen der Natur (Leipzig und Wien, Bibliographisches Institut, 1899–1904)
+.. rubric:: Kunstformen der Natur (1899–1904)
 
 .. picture:: 0417.g1.jpg
-   :alt: Tafel 79. Lacertilia — Eidechsen
-   :caption: Ernst Haeckel, Kunstformen der Natur — Tafel 79. Lacertilia — Eidechsen (Lithographie: Adolf Giltsch).
+   :alt: Tafel 79: Lacertilia — Eidechsen
+   :caption: Ernst Haeckel, Kunstformen der Natur — Tafel 79: Lacertilia — Eidechsen (Lithographie: Adolf Giltsch).
 
 .. note::
 

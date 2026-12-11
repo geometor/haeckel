@@ -2,11 +2,12 @@
 :layout: book
 :type: en
 :language: en
-:title: Plate 87. Teleostei — Bony Fishes
+:title: Plate 87
+:subtitle: Teleostei — Bony Fishes
 :breadcrumb_title: Plate 87
 :canonical_id: Tafel 87
 :original_id: Tafel 87
-:excerpt: Plate 87 sets four bizarre bony fishes (Pegasus chiropterus, Hippocampus antiquorum, Phyllopteryx eques, and Antennarius tridens) swimming inside an ornamental wreath of twelve magnified teleost scales (Teleostei / Kn...
+:excerpt: Four bony fishes—sea horse, sea dragon, sea moth, and frogfish—framed within a wreath of twelve radially and concentrically grooved scales.
 :folio: 0463
 :folios: 0463, 0464, 0465, 0467
 :tracks: English: index | German: de | Summary: summary | Notes: notes
@@ -15,15 +16,15 @@
 
 .. _kunstformen_der_natur-decade_09-plate_087:
 
-=================================
-Plate 87. Teleostei — Bony Fishes
-=================================
+========
+Plate 87
+========
 
-.. rubric:: Ernst Haeckel — Art Forms in Nature (1899–1904)
+.. rubric:: Tafel 87. Teleostei — Knochenfische
 
 .. picture:: 0467.g1.jpg
-   :alt: Plate 87. Teleostei — Bony Fishes
-   :caption: Ernst Haeckel, Art Forms in Nature — Plate 87. Teleostei — Bony Fishes (lithography by Adolf Giltsch).
+   :alt: Plate 87: Teleostei — Bony Fishes
+   :caption: Ernst Haeckel, Art Forms in Nature — Plate 87: Teleostei — Bony Fishes (lithography by Adolf Giltsch).
 
 *Phylum of the Vertebrates (Vertebrata); — Superclass of the Jawed Mouths (Gnathostoma); — Class of the Fishes (Pisces); — Subclass of the Bony Fishes (Teleostei).*
 

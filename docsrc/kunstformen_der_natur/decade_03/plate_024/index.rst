@@ -2,11 +2,12 @@
 :layout: book
 :type: en
 :language: en
-:title: Plate 24. Desmidiea — Desmids
+:title: Plate 24
+:subtitle: Desmidiea — Desmids
 :breadcrumb_title: Plate 24
 :canonical_id: Tafel 24
 :original_id: Tafel 24
-:excerpt: Tafel 24 presents thirteen unicellular freshwater desmid algae (Desmidiea / Zierdinge) spanning Staurastrum, Micrasterias, Spirotaenia, Closterium, and Euastrum, illustrating both semicell mitosis and spiny zygospore...
+:excerpt: Thirteen unicellular desmid algae spanning biradial Micrasterias and Euastrum discs, trigonal/tetragonal Staurastrum, and spiny zygospores.
 :folio: 0125
 :folios: 0125, 0126, 0127
 :tracks: English: index | German: de | Summary: summary | Notes: notes
@@ -15,15 +16,15 @@
 
 .. _kunstformen_der_natur-decade_03-plate_024:
 
-=============================
-Plate 24. Desmidiea — Desmids
-=============================
+========
+Plate 24
+========
 
-.. rubric:: Ernst Haeckel — Art Forms in Nature (1899–1904)
+.. rubric:: Tafel 24. Desmidiea — Zierdinge
 
 .. picture:: 0127.g1.jpg
-   :alt: Plate 24. Desmidiea — Desmids
-   :caption: Ernst Haeckel, Art Forms in Nature — Plate 24. Desmidiea — Desmids (lithography by Adolf Giltsch).
+   :alt: Plate 24: Desmidiea — Desmids
+   :caption: Ernst Haeckel, Art Forms in Nature — Plate 24: Desmidiea — Desmids (lithography by Adolf Giltsch).
 
 *Phylum of Primeval Plants (Protophyta); — Superclass of Algaria (Paulosporata); — Class of Cosmarieae (Desmidiacea).*
 

@@ -2,11 +2,12 @@
 :layout: book
 :type: en
 :language: en
-:title: Plate 67. Chiroptera — Bats
+:title: Plate 67
+:subtitle: Chiroptera — Bats
 :breadcrumb_title: Plate 67
 :canonical_id: Tafel 67
 :original_id: Tafel 67
-:excerpt: Plate 67 presents fifteen monochrome lithographic portraits of insectivorous bats (Chiroptera, Fledertiere) — spanning smooth-nosed Gymnorhina and leaf-nosed Phyllorhina — drawn in crisp graphite-grey stippling by Ado...
+:excerpt: Fifteen insectivorous bat portraits pairing patagial wingspans with symmetrically folded acoustic nose-leaves and giant ear pinnae.
 :folio: 0353
 :folios: 0353, 0354, 0355
 :tracks: English: index | German: de | Summary: summary | Notes: notes
@@ -15,15 +16,15 @@
 
 .. _kunstformen_der_natur-decade_07-plate_067:
 
-===========================
-Plate 67. Chiroptera — Bats
-===========================
+========
+Plate 67
+========
 
-.. rubric:: Ernst Haeckel — Art Forms in Nature (1899–1904)
+.. rubric:: Tafel 67. Chiroptera — Fledertiere
 
 .. picture:: 0355.g1.jpg
-   :alt: Plate 67. Chiroptera — Bats
-   :caption: Ernst Haeckel, Art Forms in Nature — Plate 67. Chiroptera — Bats (lithography by Adolf Giltsch).
+   :alt: Plate 67: Chiroptera — Bats
+   :caption: Ernst Haeckel, Art Forms in Nature — Plate 67: Chiroptera — Bats (lithography by Adolf Giltsch).
 
 *Phylum of the Vertebrates (Wirbeltiere, Vertebrata); — Superclass of the Jawed Vertebrates (Kiefermäuler, Gnathostoma); — Class of the Mammals (Säugetiere, Mammalia); — Subclass of the Placentals (Zottentiere, Placentalia); — Order of the Bats (Fledertiere, Chiroptera).*
 

@@ -2,11 +2,12 @@
 :layout: book
 :type: en
 :language: en
-:title: Plate 54. Gamochonia — Tubular-Funnel Cephalopods
+:title: Plate 54
+:subtitle: Gamochonia — Tubular-Funnel Cephalopods
 :breadcrumb_title: Plate 54
 :canonical_id: Tafel 54
 :original_id: Tafel 54
-:excerpt: Plate 54 presents five dibranchiate cephalopods of Haeckel's legion Gamochonia (Trichterkraken — tubular-funnel squids and octopuses), lithographed by Adolf Giltsch in warm terracotta-ochre, buff, and olive-sepia tone...
+:excerpt: Five dibranchiate cephalopods uniting bilateral body symmetry (C_s) with secondary eight- and tenfold radiating tentacle crowns.
 :folio: 0285
 :folios: 0285, 0286, 0287
 :tracks: English: index | German: de | Summary: summary | Notes: notes
@@ -15,15 +16,15 @@
 
 .. _kunstformen_der_natur-decade_06-plate_054:
 
-=================================================
-Plate 54. Gamochonia — Tubular-Funnel Cephalopods
-=================================================
+========
+Plate 54
+========
 
-.. rubric:: Ernst Haeckel — Art Forms in Nature (1899–1904)
+.. rubric:: Tafel 54. Gamochonia — Trichterkraken
 
 .. picture:: 0287.g1.jpg
-   :alt: Plate 54. Gamochonia — Tubular-Funnel Cephalopods
-   :caption: Ernst Haeckel, Art Forms in Nature — Plate 54. Gamochonia — Tubular-Funnel Cephalopods (lithography by Adolf Giltsch).
+   :alt: Plate 54: Gamochonia — Tubular-Funnel Cephalopods
+   :caption: Ernst Haeckel, Art Forms in Nature — Plate 54: Gamochonia — Tubular-Funnel Cephalopods (lithography by Adolf Giltsch).
 
 *Phylum of the Mollusca (Weichtiere); — Class of the Octopuses or Cuttlefishes (Cephalopoda); — Legion of the Gamochonia, with tubular funnel.*
 

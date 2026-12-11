@@ -1,7 +1,7 @@
 :order: 1
 :layout: book
 :type: notes
-:title: Notes — Plate 41. Acanthophracta — Marvel Radiolarians
+:title: Notes — Plate 41
 :breadcrumb_title: Notes
 :canonical_id: Tafel 41 (Notes)
 :folio: 0213
@@ -10,9 +10,9 @@
 
 .. _kunstformen_der_natur-decade_05-plate_041-notes:
 
-======================================================
-Notes — Plate 41. Acanthophracta — Marvel Radiolarians
-======================================================
+================
+Notes — Plate 41
+================
 
 **Müller's Icosacantha Law & Octahedral Point-Group Symmetry (:math:`O_h` / :math:`D_{4h}`)**
    Every specimen on Plate 41 is built from strontium-sulfate (*acanthin*, :math:`\text{SrSO}_4`, rather than opaline silica) arranged strictly according to **Johannes Müller's Law** (*Ikosakanthen-Gesetz*, 1858; cf. :ref:`person-muller-johannes`): twenty radial spines emerging from the central origin along five exact latitude circles across four meridian planes separated by :math:`45^\circ`:

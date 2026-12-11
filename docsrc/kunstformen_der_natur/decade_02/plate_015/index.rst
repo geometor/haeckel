@@ -2,11 +2,12 @@
 :layout: book
 :type: en
 :language: en
-:title: Plate 15. Fucoideae — Brown Seaweeds
+:title: Plate 15
+:subtitle: Fucoideae — Brown Seaweeds
 :breadcrumb_title: Plate 15
 :canonical_id: Tafel 15
 :original_id: Tafel 15
-:excerpt: Plate 15 portrays seven marine brown algae (Fucoideae / Brauntange) drawn from the North Pacific, Atlantic, Mediterranean, and Australian coasts in crisp monochrome sepia-grey botanical lithography by Adolf Giltsch.
+:excerpt: Seven marine brown seaweeds contrasting concentric Zonaria fans, helical Cutleria ribbons, perforated Thalassophyllum cones, and Turbinaria.
 :folio: 0083
 :folios: 0083, 0085
 :tracks: English: index | German: de | Summary: summary | Notes: notes
@@ -15,19 +16,15 @@
 
 .. _kunstformen_der_natur-decade_02-plate_015:
 
-====================================
-Plate 15. Fucoideae — Brown Seaweeds
-====================================
+========
+Plate 15
+========
 
-.. rubric:: Ernst Haeckel — Art Forms in Nature (1899–1904)
+.. rubric:: Tafel 15. Fucoideae — Brauntange
 
 .. picture:: 0085.g1.jpg
-   :alt: Plate 15. Fucoideae — Brown Seaweeds
-   :caption: Ernst Haeckel, Art Forms in Nature — Plate 15. Fucoideae — Brown Seaweeds (lithography by Adolf Giltsch).
-
-.. note::
-
-   Verbatim German archival transcription of text folio ``0083`` (``0083.png``) is deferred (``transcription_blocked: true``); consult the preserved BHL archival scan ``0083.png`` and paleographic note ``0083.notes.rst`` directly. The complete English translation below is rendered directly from the archival scan ``0083.png``.
+   :alt: Plate 15: Fucoideae — Brown Seaweeds
+   :caption: Ernst Haeckel, Art Forms in Nature — Plate 15: Fucoideae — Brown Seaweeds (lithography by Adolf Giltsch).
 
 *Phylum of the Algae (Tange); — Class of the Brown Algae (Fucoideae or Phaeophyceae / Brauntange).*
 

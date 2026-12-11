@@ -1,7 +1,7 @@
 :order: 4
 :layout: book
 :type: notes
-:title: Notes — III.A. Art Forms of the Unicellular Protists (Protista)
+:title: Notes — III.A. Protista
 :breadcrumb_title: Notes
 :canonical_id: supplement-protista (Notes)
 :folio: 0552
@@ -10,9 +10,9 @@
 
 .. _kunstformen_der_natur-supplement-protista-notes:
 
-===============================================================
-Notes — III.A. Art Forms of the Unicellular Protists (Protista)
-===============================================================
+=======================
+Notes — III.A. Protista
+=======================
 
 **The Radiolaria as Nature's Complete Stereometric Catalog**
    Covering folios ``0552``–``0557`` (pages 12–17), Section III.A maps 22 of the 100 plates onto Haeckel's fifteen protist classes—6 *Protophyta* plates (4, 14, 24, 34, 64, 84) and 16 *Protozoa* plates (1, 2, 3, 11, 12, 13, 21, 22, 31, 41, 51, 61, 71, 81, 91, 93). On folio ``0553`` and folio ``0555``, :ref:`person-haeckel` makes his celebrated geometric claim that the siliceous *Radiolaria* alone (>4,000 species) physically embody every stereometric form theoretical geometry can distinguish. The four legions on folio ``0556`` cleanly trace symmetry-breaking pathways across :term:`Promorphologie (Grundformenlehre)`:

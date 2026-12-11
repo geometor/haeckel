@@ -14,9 +14,19 @@
       "label": "Tafel 37",
       "caption": "Kunstformen der Natur, Tafel 37 (Adolf Giltsch, 1899–1904)",
       "publish_png": true,
-      "invert_png": false
+      "invert_png": false,
+      "bbox": [
+        68,
+        128,
+        982,
+        1364
+      ]
     }
   ],
   "unit": "decade_04/plate_037",
-  "transcription_blocked": false
+  "transcription_blocked": false,
+  "raw_size": [
+    1168,
+    1668
+  ]
 }

@@ -2,11 +2,12 @@
 :layout: book
 :type: en
 :language: en
-:title: Plate 42. Ostraciontes — Trunkfishes
+:title: Plate 42
+:subtitle: Ostraciontes — Trunkfishes
 :breadcrumb_title: Plate 42
 :canonical_id: Tafel 42
 :original_id: Tafel 42
-:excerpt: Plate 42 showcases four armored tropical trunkfishes or boxfishes (Ostraciontes / Kofferfische, modern Ostraciidae and Aracanidae) executed by Adolf Giltsch in warm ochre, burnt sienna, and terracotta chromolithograph...
+:excerpt: Four armored tropical trunkfishes combining bilateral vertebrate anatomy with quasi-planar hexagonal tessellations of bony scutes.
 :folio: 0219
 :folios: 0219, 0220, 0221
 :tracks: English: index | German: de | Summary: summary | Notes: notes
@@ -15,15 +16,15 @@
 
 .. _kunstformen_der_natur-decade_05-plate_042:
 
-====================================
-Plate 42. Ostraciontes — Trunkfishes
-====================================
+========
+Plate 42
+========
 
-.. rubric:: Ernst Haeckel — Art Forms in Nature (1899–1904)
+.. rubric:: Tafel 42. Ostraciontes — Kofferfische
 
 .. picture:: 0221.g1.jpg
-   :alt: Plate 42. Ostraciontes — Trunkfishes
-   :caption: Ernst Haeckel, Art Forms in Nature — Plate 42. Ostraciontes — Trunkfishes (lithography by Adolf Giltsch).
+   :alt: Plate 42: Ostraciontes — Trunkfishes
+   :caption: Ernst Haeckel, Art Forms in Nature — Plate 42: Ostraciontes — Trunkfishes (lithography by Adolf Giltsch).
 
 *Phylum of the Vertebrata (Wirbeltiere); — Superclass of the Gnathostoma (Kiefermäuler); — Class of the Pisces (Fische); — Subclass of the Teleostei (Knochenfische); — Order of the Plectognathi (Schnabelfische); — Family of the Sclerodermi (Harthautfische); — Subfamily of the Ostraciontes (Kofferfische).*
 

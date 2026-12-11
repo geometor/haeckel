@@ -1,7 +1,7 @@
 :order: 5
 :layout: book
 :type: notes
-:title: Notes — Plate 25. Sertulariae — Row-Polyps
+:title: Notes — Plate 25
 :breadcrumb_title: Notes
 :canonical_id: Tafel 25 (Notes)
 :folio: 0129
@@ -10,9 +10,9 @@
 
 .. _kunstformen_der_natur-decade_03-plate_025-notes:
 
-==========================================
-Notes — Plate 25. Sertulariae — Row-Polyps
-==========================================
+================
+Notes — Plate 25
+================
 
 Promorphology & Symmetry Analysis
 ---------------------------------

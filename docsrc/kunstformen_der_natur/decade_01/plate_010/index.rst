@@ -2,11 +2,12 @@
 :layout: book
 :type: en
 :language: en
-:title: Plate 10. Ophiodea — Brittle Stars
+:title: Plate 10
+:subtitle: Ophiodea — Brittle Stars
 :breadcrumb_title: Plate 10
 :canonical_id: Tafel 10
 :original_id: Tafel 10
-:excerpt: Plate 10 closes the First Delivery (Erste Lieferung) with nine sepia-tinted lithographs of brittle stars (Ophiodea / Schlangensterne) by Adolf Giltsch, crowned by the spiny pentagram of Ophiothrix capillaris (Fig.
+:excerpt: Nine brittle-star studies contrasting five-rayed adult Ophiothrix and Astroschema with the bilateral Pluteus larva before metamorphosis.
 :folio: 0057
 :folios: 0057, 0058, 0059
 :tracks: English: index | German: de | Summary: summary | Notes: notes
@@ -15,15 +16,15 @@
 
 .. _kunstformen_der_natur-decade_01-plate_010:
 
-==================================
-Plate 10. Ophiodea — Brittle Stars
-==================================
+========
+Plate 10
+========
 
-.. rubric:: Ernst Haeckel — Art Forms in Nature (1899–1904)
+.. rubric:: Tafel 10. Ophiodea — Schlangensterne
 
 .. picture:: 0059.g1.jpg
-   :alt: Plate 10. Ophiodea — Brittle Stars
-   :caption: Ernst Haeckel, Art Forms in Nature — Plate 10. Ophiodea — Brittle Stars (lithography by Adolf Giltsch).
+   :alt: Plate 10: Ophiodea — Brittle Stars
+   :caption: Ernst Haeckel, Art Forms in Nature — Plate 10: Ophiodea — Brittle Stars (lithography by Adolf Giltsch).
 
 *Phylum of the Echinoderma (Sterntiere); — Superclass of the Pentorchonia (Pygocincten); — Class of the Ophiodea (Schlangensterne); — Order of the Colophiura (Ophioctonien).*
 

@@ -2,11 +2,12 @@
 :layout: book
 :type: en
 :language: en
-:title: Plate 33. Bryozoa — Moss Animals
+:title: Plate 33
+:subtitle: Bryozoa — Moss Animals
 :breadcrumb_title: Plate 33
 :canonical_id: Tafel 33
 :original_id: Tafel 33
-:excerpt: Plate 33 (Bryozoa — Moostiere) assembles twenty-one magnified calcified skeletal dwellings (zooecia) and colonial fragments of marine cheilostome moss-animals rendered by Adolf Giltsch in high-contrast monochrome silv...
+:excerpt: Twenty-one marine cheilostome bryozoan skeletons transforming bilateral zooecia into quincuncial lattices and radial Cupularia rosettes.
 :folio: 0171
 :folios: 0171, 0172, 0173, 0175
 :tracks: English: index | German: de | Summary: summary | Notes: notes
@@ -15,15 +16,15 @@
 
 .. _kunstformen_der_natur-decade_04-plate_033:
 
-================================
-Plate 33. Bryozoa — Moss Animals
-================================
+========
+Plate 33
+========
 
-.. rubric:: Ernst Haeckel — Art Forms in Nature (1899–1904)
+.. rubric:: Tafel 33. Bryozoa — Moostiere
 
 .. picture:: 0175.g1.jpg
-   :alt: Plate 33. Bryozoa — Moss Animals
-   :caption: Ernst Haeckel, Art Forms in Nature — Plate 33. Bryozoa — Moss Animals (lithography by Adolf Giltsch).
+   :alt: Plate 33: Bryozoa — Moss Animals
+   :caption: Ernst Haeckel, Art Forms in Nature — Plate 33: Bryozoa — Moss Animals (lithography by Adolf Giltsch).
 
 *Phylum of the Vermalia (Wurmtiere); — Superclass of the Prosopygia (Buschwürmer); — Class of the Bryozoa (Moostiere); — Subclass of the Stelmatopoda (Kranzwirbler); — Order of the Cheilostomata (Lippenmündige).*
 

@@ -2,11 +2,12 @@
 :layout: book
 :type: en
 :language: en
-:title: Plate 82. Hepaticae — Liverworts
+:title: Plate 82
+:subtitle: Hepaticae — Liverworts
 :breadcrumb_title: Plate 82
 :canonical_id: Tafel 82
 :original_id: Tafel 82
-:excerpt: Plate 82 presents seventeen liverworts (Hepaticae / Lebermoose) spanning both thallose (Thallobryia, Figs.
+:excerpt: Seventeen liverworts pairing fourfold, fivefold, and nine-rayed radial archegoniophores of Marchantia and Lunularia with leafy shoots.
 :folio: 0437
 :folios: 0437, 0438, 0439
 :tracks: English: index | German: de | Summary: summary | Notes: notes
@@ -15,15 +16,15 @@
 
 .. _kunstformen_der_natur-decade_09-plate_082:
 
-================================
-Plate 82. Hepaticae — Liverworts
-================================
+========
+Plate 82
+========
 
-.. rubric:: Ernst Haeckel — Art Forms in Nature (1899–1904)
+.. rubric:: Tafel 82. Hepaticae — Lebermoose
 
 .. picture:: 0439.g1.jpg
-   :alt: Plate 82. Hepaticae — Liverworts
-   :caption: Ernst Haeckel, Art Forms in Nature — Plate 82. Hepaticae — Liverworts (lithography by Adolf Giltsch).
+   :alt: Plate 82: Hepaticae — Liverworts
+   :caption: Ernst Haeckel, Art Forms in Nature — Plate 82: Hepaticae — Liverworts (lithography by Adolf Giltsch).
 
 *Phylum of the Prothallial Plants (Diaphyta or Archegoniata); — Superclass of the Bryophytes (Bryophyta); — Class of the Liverworts (Hepaticae).*
 

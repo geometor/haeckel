@@ -2,22 +2,23 @@
 :layout: book
 :type: en
 :language: en
-:title: Four Tables: Systematic and Promorphological Surveys
+:title: Four Tables
+:subtitle: Systematic and Promorphological Surveys
 :breadcrumb_title: Four Tables
 :canonical_id: supplement-tables
 :original_id: supplement-tables
-:excerpt: The four concluding tables of the 1904 Supplement-Heft (pp.
+:excerpt: Systematic plate index, four-class Promorphological System (Table 2, p. 49), and synoptic taxonomy of Protista, Metaphyta, and Metazoa.
 :folio: 0588
 :folios: 0588, 0589, 0590, 0591
 :tracks: English: index | German: de | Summary: summary | Notes: notes
 
 .. _kunstformen_der_natur-supplement-tables:
 
-====================================================
-Four Tables: Systematic and Promorphological Surveys
-====================================================
+===========
+Four Tables
+===========
 
-.. rubric:: Ernst Haeckel — Art Forms in Nature (1899–1904)
+.. rubric:: Vier Tabellen: Systematische und Promorphologische Übersichten
 
 First Table: Arrangement of the Hundred Plates of "Art Forms in Nature" in the Systematic Sequence of the Classes
 -----------------------------------------------------------------------------------------------------------------

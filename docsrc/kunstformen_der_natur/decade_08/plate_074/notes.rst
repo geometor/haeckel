@@ -1,7 +1,7 @@
 :order: 4
 :layout: book
 :type: notes
-:title: Notes — Plate 74. Orchideae — Orchids
+:title: Notes — Plate 74
 :breadcrumb_title: Notes
 :canonical_id: Tafel 74 (Notes)
 :folio: 0391
@@ -10,9 +10,9 @@
 
 .. _kunstformen_der_natur-decade_08-plate_074-notes:
 
-=====================================
-Notes — Plate 74. Orchideae — Orchids
-=====================================
+================
+Notes — Plate 74
+================
 
 **Symmetry Breaking from :math:`C_{3v}` to :math:`C_s` (Zygomorphy)**
    Plate 74 provides one of :ref:`person-haeckel`'s most explicit phylogenetic demonstrations of group-theoretic symmetry reduction in :term:`Promorphologie (Grundformenlehre)`:

@@ -1,7 +1,7 @@
 :layout: book
 :type: summary
-:title: Summary — Third Decade (Tafeln 21–30)
-:canonical_id: Third Decade (Tafeln 21–30) (Summary)
+:title: Summary — Third Decade
+:canonical_id: Third Decade (Summary)
 :breadcrumb_title: Summary
 :folio: 0009
 :folios: 0009
@@ -9,9 +9,9 @@
 
 .. _kunstformen_der_natur-decade_03-summary:
 
-=====================================
-Summary — Third Decade (Tafeln 21–30)
-=====================================
+======================
+Summary — Third Decade
+======================
 
 *Dritte Lieferung* (1899) comprises Tafeln 21–30 of Ernst Haeckel's *Kunstformen der Natur*, lithographed in Jena by Adolf Giltsch.
 

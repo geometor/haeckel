@@ -3,6 +3,7 @@
 :type: de
 :language: de
 :title: Vorwort
+:subtitle: Jena, am 16. Februar 1899
 :breadcrumb_title: Vorwort
 :canonical_id: Vorwort
 :original_id: Vorwort
@@ -16,7 +17,7 @@
 Vorwort
 =======
 
-.. rubric:: Kunstformen der Natur (Leipzig und Wien, Bibliographisches Institut, 1899–1904)
+.. rubric:: Kunstformen der Natur · Erste Lieferung (1899)
 
 .. note::
 

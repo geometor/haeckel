@@ -1,7 +1,3 @@
-.. note::
-
-   Archival verbatim German transcription of the descriptive text leaves (folios ``0411.png`` and ``0412.png``) is deferred (``transcription_blocked: true``). Consult the preserved BHL archival scans and paleographic notes ``0411.notes.rst`` and ``0412.notes.rst`` alongside the faithful English translation below.
-
 *Phylum of the Cnidarians (Cnidaria); — Class of the Scyphomedusae or Lobe-Medusae (Acraspedae); — Order of the Box Jellyfishes or Cube-Medusae (Cubomedusae).*
 
 The cube-medusae (*Cubomedusae*) are on the whole rare animals, mostly inhabiting the deeper sea, related on the one hand to the pocket-medusae (*Peromedusae*, Plate 38) and on the other to the common disk-medusae (*Discomedusae*, Plates 8, 18, 28, 88, 98). They differ from both orders by the four-cornered form of their high-vaulted gelatinous umbrella; sometimes this is almost cube-shaped (Figs. 2, 5, 6) or four-sided prismatic (Fig. 8), sometimes more pyramidal (Fig. 3) or bell-shaped (Fig. 1). Along the lower margin of the umbrella, from which a thin marginal veil (*velarium*) hangs down, sit the four interradial *pedalia*, the bearers of the long, ringed, highly agile tentacles. Among the *Charybdeidae* (Figs. 3–8) the pedalia are simple, so only four tentacles are present; among the *Chirodropidae* (Figs. 1 and 2), by contrast, the four pedalia are hand-shaped, cleft into several fingers, and each finger bears a tentacle.

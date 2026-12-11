@@ -1,7 +1,3 @@
-.. note::
-
-   **Archival Notice (Supplement-Heft Front Matter, 1904)** — Verbatim German transcription of folios ``0543`` (*Nachwort*, p. 3), ``0544`` (*Nachwort* conclusion, p. 4), and ``0546`` (*Bemerkung über die Größenverhältnisse*, p. 6) is deferred (``transcription_blocked: true``); folio ``0545`` (*Inhalt des Supplement-Heftes*, p. 5) is transcribed verbatim alongside the title leaf (``0541``–``0542``). Consult the primary Smithsonian / BHL archival witness scans (`0543.png <https://github.com/geometor/haeckel/blob/main/resources/kunstformen_der_natur/folios/0543.png>`_, `0544.png <https://github.com/geometor/haeckel/blob/main/resources/kunstformen_der_natur/folios/0544.png>`_, `0546.png <https://github.com/geometor/haeckel/blob/main/resources/kunstformen_der_natur/folios/0546.png>`_) directly.
-
 Afterword
 ---------
 

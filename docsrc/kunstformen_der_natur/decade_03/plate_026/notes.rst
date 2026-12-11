@@ -1,7 +1,7 @@
 :order: 6
 :layout: book
 :type: notes
-:title: Notes — Plate 26. Trachomedusae — Club-Medusae
+:title: Notes — Plate 26
 :breadcrumb_title: Notes
 :canonical_id: Tafel 26 (Notes)
 :folio: 0133
@@ -10,9 +10,9 @@
 
 .. _kunstformen_der_natur-decade_03-plate_026-notes:
 
-==============================================
-Notes — Plate 26. Trachomedusae — Club-Medusae
-==============================================
+================
+Notes — Plate 26
+================
 
 Promorphology & Hexamerous Architecture
 ---------------------------------------

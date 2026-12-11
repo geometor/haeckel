@@ -2,11 +2,12 @@
 :layout: book
 :type: en
 :language: en
-:title: Plate 7. Siphonophorae — Colonial Jellyfishes
+:title: Plate 7
+:subtitle: Siphonophorae — Colonial Jellyfishes
 :breadcrumb_title: Plate 7
 :canonical_id: Tafel 7
 :original_id: Tafel 7
-:excerpt: Plate 7 renders three pelagic cystonect Siphonophorae (Staatsquallen) — Epibulia Ritteriana, Cystalia monogastrica, and Salacia polygastrica — in glowing amber, rose, and coral chromolithography by Adolf Giltsch to ex...
+:excerpt: Three pelagic cystonect siphonophores uniting octamerous pneumatophore medallions with fourfold gonophore clusters along sinuous stems.
 :folio: 0043
 :folios: 0043, 0044, 0045
 :tracks: English: index | German: de | Summary: summary | Notes: notes
@@ -15,15 +16,15 @@
 
 .. _kunstformen_der_natur-decade_01-plate_007:
 
-=============================================
-Plate 7. Siphonophorae — Colonial Jellyfishes
-=============================================
+=======
+Plate 7
+=======
 
-.. rubric:: Ernst Haeckel — Art Forms in Nature (1899–1904)
+.. rubric:: Tafel 7. Siphonophorae — Staatsquallen
 
 .. picture:: 0045.g1.jpg
-   :alt: Plate 7. Siphonophorae — Colonial Jellyfishes
-   :caption: Ernst Haeckel, Art Forms in Nature — Plate 7. Siphonophorae — Colonial Jellyfishes (lithography by Adolf Giltsch).
+   :alt: Plate 7: Siphonophorae — Colonial Jellyfishes
+   :caption: Ernst Haeckel, Art Forms in Nature — Plate 7: Siphonophorae — Colonial Jellyfishes (lithography by Adolf Giltsch).
 
 *Phylum of the Cnidaria (Nesseltiere); — Class of the Siphonophorae (Staatsquallen); — Order of the Cystonectae (Blasenquallen).*
 

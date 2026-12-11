@@ -2,7 +2,8 @@
 :layout: book
 :type: de
 :language: de
-:title: Tafel 38. Peromedusae — Taschenquallen
+:title: Tafel 38
+:subtitle: Peromedusae — Taschenquallen
 :breadcrumb_title: Tafel 38
 :canonical_id: Tafel 38
 :original_id: Tafel 38
@@ -12,15 +13,15 @@
 
 .. _kunstformen_der_natur-decade_04-plate_038-de:
 
-======================================
-Tafel 38. Peromedusae — Taschenquallen
-======================================
+========
+Tafel 38
+========
 
-.. rubric:: Kunstformen der Natur (Leipzig und Wien, Bibliographisches Institut, 1899–1904)
+.. rubric:: Kunstformen der Natur (1899–1904)
 
 .. picture:: 0195.g1.jpg
-   :alt: Tafel 38. Peromedusae — Taschenquallen
-   :caption: Ernst Haeckel, Kunstformen der Natur — Tafel 38. Peromedusae — Taschenquallen (Lithographie: Adolf Giltsch).
+   :alt: Tafel 38: Peromedusae — Taschenquallen
+   :caption: Ernst Haeckel, Kunstformen der Natur — Tafel 38: Peromedusae — Taschenquallen (Lithographie: Adolf Giltsch).
 
 .. note::
 

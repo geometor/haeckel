@@ -2,11 +2,12 @@
 :layout: book
 :type: en
 :language: en
-:title: Plate 66. Arachnida — Arachnids
+:title: Plate 66
+:subtitle: Arachnida — Arachnids
 :breadcrumb_title: Plate 66
 :canonical_id: Tafel 66
 :original_id: Tafel 66
-:excerpt: Plate 66 surveys fifteen Arachnida (Spinnentiere) — four microscopic moss-mite nymphs (Oribatidae), an amblypygid whip-spider (Phrynus), nine spiny and geometric orb-weavers (Arkys, Gasteracantha, Acrosoma, Epeira), a...
+:excerpt: Fifteen arachnids pairing bilateral armored orb-weaver abdomens and whip-spiders with concentric petaloid moss-mite nymphs.
 :folio: 0349
 :folios: 0349, 0350, 0351
 :tracks: English: index | German: de | Summary: summary | Notes: notes
@@ -15,15 +16,15 @@
 
 .. _kunstformen_der_natur-decade_07-plate_066:
 
-===============================
-Plate 66. Arachnida — Arachnids
-===============================
+========
+Plate 66
+========
 
-.. rubric:: Ernst Haeckel — Art Forms in Nature (1899–1904)
+.. rubric:: Tafel 66. Arachnida — Spinnentiere
 
 .. picture:: 0351.g1.jpg
-   :alt: Plate 66. Arachnida — Arachnids
-   :caption: Ernst Haeckel, Art Forms in Nature — Plate 66. Arachnida — Arachnids (lithography by Adolf Giltsch).
+   :alt: Plate 66: Arachnida — Arachnids
+   :caption: Ernst Haeckel, Art Forms in Nature — Plate 66: Arachnida — Arachnids (lithography by Adolf Giltsch).
 
 *Phylum of the Articulates (Gliedertiere, Articulata); — Superclass of the Tracheates (Luftrohrtiere, Tracheata); — Class of the Arachnids (Spinnentiere, Arachnida).*
 

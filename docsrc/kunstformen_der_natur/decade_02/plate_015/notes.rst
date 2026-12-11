@@ -1,7 +1,7 @@
 :order: 5
 :layout: book
 :type: notes
-:title: Notes — Plate 15. Fucoideae — Brown Seaweeds
+:title: Notes — Plate 15
 :breadcrumb_title: Notes
 :canonical_id: Tafel 15 (Notes)
 :folio: 0083
@@ -10,9 +10,9 @@
 
 .. _kunstformen_der_natur-decade_02-plate_015-notes:
 
-============================================
-Notes — Plate 15. Fucoideae — Brown Seaweeds
-============================================
+================
+Notes — Plate 15
+================
 
 **Promorphology & Botanical Growth Surfaces (Anaxonia, C_1)**
    As multicellular thallophytes lacking fixed global polyhedral or stauraxonic symmetry, the brown algae of Plate 15 belong globally to *Anaxonia* (:math:`C_1`) in Haeckel's :term:`Promorphologie (Grundformenlehre)`, yet illustrate four striking local differential-geometric growth forms:

@@ -1,7 +1,7 @@
 :order: 1
 :layout: book
 :type: notes
-:title: Notes — Plate 21. Acanthometra — Spiny Radiolarians
+:title: Notes — Plate 21
 :breadcrumb_title: Notes
 :canonical_id: Tafel 21 (Notes)
 :folio: 0113
@@ -10,9 +10,9 @@
 
 .. _kunstformen_der_natur-decade_03-plate_021-notes:
 
-===================================================
-Notes — Plate 21. Acanthometra — Spiny Radiolarians
-===================================================
+================
+Notes — Plate 21
+================
 
 Promorphology & Müller's Icosacantha Law
 ----------------------------------------

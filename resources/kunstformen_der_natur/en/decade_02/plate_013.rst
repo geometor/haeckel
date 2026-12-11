@@ -1,7 +1,3 @@
-.. note::
-
-   Verbatim German archival transcription of text folios ``0075`` and ``0076`` (``0075.png``, ``0076.png``) is deferred (``transcription_blocked: true``); consult the preserved BHL archival scans and paleographic notes ``0075.notes.rst`` and ``0076.notes.rst`` directly. The complete English translation below is rendered directly from the archival scans ``0075.png`` and ``0076.png``.
-
 *Phylum of the Protozoa (Urtiere); — Superclass of the Infusoria (Infusionstiere); — Class of the Flagellata (Geißlinge).*
 
 The body of the flagellates or whip-infusorians (*Flagellata*) consists of a simple cell that bears at one point of its body one or two, rarely more, flagella; these are swung like whips and serve in free-swimming forms for locomotion, and in sessile forms for creating eddies in the water, whereby nourishment and oxygen are brought to the body. Many flagellates live isolated as single cells (Figs. 4, 5), both in the sea and in fresh water; some also as parasites inside other organisms. Many other flagellates form delicate little stalks or cell-colonies (*Coenobia*); the cells living united upon these sit now freely in groups at the tips of branched stalks (Figs. 1–3), now dwell inside tubes or cup-shaped cases into whose shelter they can withdraw (Figs. 6–10).

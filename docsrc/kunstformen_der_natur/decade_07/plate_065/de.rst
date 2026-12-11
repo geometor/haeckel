@@ -2,7 +2,8 @@
 :layout: book
 :type: de
 :language: de
-:title: Tafel 65. Florideae — Rotalgen
+:title: Tafel 65
+:subtitle: Florideae — Rotalgen
 :breadcrumb_title: Tafel 65
 :canonical_id: Tafel 65
 :original_id: Tafel 65
@@ -12,15 +13,15 @@
 
 .. _kunstformen_der_natur-decade_07-plate_065-de:
 
-==============================
-Tafel 65. Florideae — Rotalgen
-==============================
+========
+Tafel 65
+========
 
-.. rubric:: Kunstformen der Natur (Leipzig und Wien, Bibliographisches Institut, 1899–1904)
+.. rubric:: Kunstformen der Natur (1899–1904)
 
 .. picture:: 0347.g1.jpg
-   :alt: Tafel 65. Florideae — Rotalgen
-   :caption: Ernst Haeckel, Kunstformen der Natur — Tafel 65. Florideae — Rotalgen (Lithographie: Adolf Giltsch).
+   :alt: Tafel 65: Florideae — Rotalgen
+   :caption: Ernst Haeckel, Kunstformen der Natur — Tafel 65: Florideae — Rotalgen (Lithographie: Adolf Giltsch).
 
 .. note::
 

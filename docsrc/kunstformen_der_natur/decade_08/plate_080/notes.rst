@@ -1,7 +1,7 @@
 :order: 10
 :layout: book
 :type: notes
-:title: Notes — Plate 80. Blastoidea — Blastoids
+:title: Notes — Plate 80
 :breadcrumb_title: Notes
 :canonical_id: Tafel 80 (Notes)
 :folio: 0419
@@ -10,9 +10,9 @@
 
 .. _kunstformen_der_natur-decade_08-plate_080-notes:
 
-========================================
-Notes — Plate 80. Blastoidea — Blastoids
-========================================
+================
+Notes — Plate 80
+================
 
 **Pentagonal Pyramidal Architecture (:math:`C_{5v}` over :math:`\mathbb{Q}(\phi)`) & Bilateral Symmetry Breaking**
    Every tenth plate in *Kunstformen der Natur* is devoted to *Echinoderma*, and Plate 80 showcases the extinct Paleozoic *Blastoidea* as miniature mineral-armored pentagonal vaults:

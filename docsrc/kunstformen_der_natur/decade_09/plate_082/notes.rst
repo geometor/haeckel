@@ -1,7 +1,7 @@
 :order: 2
 :layout: book
 :type: notes
-:title: Notes — Plate 82. Hepaticae — Liverworts
+:title: Notes — Plate 82
 :breadcrumb_title: Notes
 :canonical_id: Tafel 82 (Notes)
 :folio: 0437
@@ -10,9 +10,9 @@
 
 .. _kunstformen_der_natur-decade_09-plate_082-notes:
 
-========================================
-Notes — Plate 82. Hepaticae — Liverworts
-========================================
+================
+Notes — Plate 82
+================
 
 **Promorphological Symmetry (:math:`C_{4v}` Cruciate Dehiscence & :math:`C_{8v}` Stellate Receptacles)**
    Plate 82 illustrates how :term:`Stauraxonia (Kreuzachsige Grundformen)` radial symmetry recurs across non-vascular land plants in both gametophytic receptacles and sporophytic dehiscence:

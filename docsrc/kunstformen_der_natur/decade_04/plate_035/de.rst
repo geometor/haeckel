@@ -2,7 +2,8 @@
 :layout: book
 :type: de
 :language: de
-:title: Tafel 35. Hexactinellae — Glasschwämme
+:title: Tafel 35
+:subtitle: Hexactinellae — Glasschwämme
 :breadcrumb_title: Tafel 35
 :canonical_id: Tafel 35
 :original_id: Tafel 35
@@ -12,15 +13,15 @@
 
 .. _kunstformen_der_natur-decade_04-plate_035-de:
 
-======================================
-Tafel 35. Hexactinellae — Glasschwämme
-======================================
+========
+Tafel 35
+========
 
-.. rubric:: Kunstformen der Natur (Leipzig und Wien, Bibliographisches Institut, 1899–1904)
+.. rubric:: Kunstformen der Natur (1899–1904)
 
 .. picture:: 0183.g1.jpg
-   :alt: Tafel 35. Hexactinellae — Glasschwämme
-   :caption: Ernst Haeckel, Kunstformen der Natur — Tafel 35. Hexactinellae — Glasschwämme (Lithographie: Adolf Giltsch).
+   :alt: Tafel 35: Hexactinellae — Glasschwämme
+   :caption: Ernst Haeckel, Kunstformen der Natur — Tafel 35: Hexactinellae — Glasschwämme (Lithographie: Adolf Giltsch).
 
 .. note::
 

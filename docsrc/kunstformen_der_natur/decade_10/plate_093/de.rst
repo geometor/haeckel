@@ -2,7 +2,8 @@
 :layout: book
 :type: de
 :language: de
-:title: Tafel 93. Mycetozoa — Pilztiere
+:title: Tafel 93
+:subtitle: Mycetozoa — Pilztiere
 :breadcrumb_title: Tafel 93
 :canonical_id: Tafel 93
 :original_id: Tafel 93
@@ -12,15 +13,15 @@
 
 .. _kunstformen_der_natur-decade_10-plate_093-de:
 
-===============================
-Tafel 93. Mycetozoa — Pilztiere
-===============================
+========
+Tafel 93
+========
 
-.. rubric:: Kunstformen der Natur (Leipzig und Wien, Bibliographisches Institut, 1899–1904)
+.. rubric:: Kunstformen der Natur (1899–1904)
 
 .. picture:: 0503.g1.jpg
-   :alt: Tafel 93. Mycetozoa — Pilztiere
-   :caption: Ernst Haeckel, Kunstformen der Natur — Tafel 93. Mycetozoa — Pilztiere (Lithographie: Adolf Giltsch).
+   :alt: Tafel 93: Mycetozoa — Pilztiere
+   :caption: Ernst Haeckel, Kunstformen der Natur — Tafel 93: Mycetozoa — Pilztiere (Lithographie: Adolf Giltsch).
 
 .. note::
 

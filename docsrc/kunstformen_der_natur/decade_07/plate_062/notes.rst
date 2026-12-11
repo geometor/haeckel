@@ -1,7 +1,7 @@
 :order: 2
 :layout: book
 :type: notes
-:title: Notes — Plate 62. Nepenthaceae — Pitcher Plants
+:title: Notes — Plate 62
 :breadcrumb_title: Notes
 :canonical_id: Tafel 62 (Notes)
 :folio: 0333
@@ -10,9 +10,9 @@
 
 .. _kunstformen_der_natur-decade_07-plate_062-notes:
 
-===============================================
-Notes — Plate 62. Nepenthaceae — Pitcher Plants
-===============================================
+================
+Notes — Plate 62
+================
 
 **Bilateral Vessel Morphology & Foliar Metamorphosis (C_s)**
    Each mature trap of *Nepenthes melamphora* exemplifies :ref:`person-goethe`'s foliar metamorphosis carried to extreme functional specialization: the four sequential leaf segments (clasping blade-like base, cylindrical tendril, hollow ascidium/pitcher, and cordate hinged operculum) fold a single botanical organ into a bilaterally symmetric (:math:`C_s`, :term:`Eudipleura / Zygopleura (Zweiseitig-Symmetrische)`) biological vessel. A single sagittal median plane bisects the dorsal lid hinge, the striated elliptical collar (peristome), the waxy slip-zone, and the paired parallel fringed ventral wings (*Kämme*). Simultaneously, the climbing stem organizes these bilateral pitchers into radial-spiral foliar whorls.

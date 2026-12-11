@@ -1,7 +1,3 @@
-.. note::
-
-   Archival verbatim German transcription of the descriptive text leaves (folios ``0387.png`` and ``0388.png``) is deferred (``transcription_blocked: true``). Consult the preserved BHL archival scans and paleographic notes ``0387.notes.rst`` and ``0388.notes.rst`` alongside the faithful English translation below.
-
 *Phylum of the Fungi (Fungi or Mycetes); — Class of the Sac Fungi (Ascomycetes or Ascodiomycetes); — Legion of the Fruit-Capsule Fungi (Carpascodii).*
 
 The two great classes of fungi differ in that among the mushroom fungi (*Basimycetes*, Plate 63) the spores or reproductive cells arise by budding from a mother cell (*sporometra*) and rest freely upon basidia, whereas among the sac fungi (*Ascomycetes*) they arise by division of the spore mother cell and are enclosed inside spore-sacs or ascidia (*asci*). The largest portion of the ascomycetes belongs to the legion of the fruit-capsule fungi (*Carpascodii*); their spore-sacs contain a definite limited number of spores (mostly eight) and are enclosed inside special fruiting bodies, the capsule-shaped ascothecia. Three orders belong here, encompassing more than 10,000 species; many of them are very small, often microscopic, yet very important because as plant parasites they bring about ruinous diseases.

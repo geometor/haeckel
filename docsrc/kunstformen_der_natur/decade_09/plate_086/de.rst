@@ -2,7 +2,8 @@
 :layout: book
 :type: de
 :language: de
-:title: Tafel 86. Decapoda — Zehnfußkrebse
+:title: Tafel 86
+:subtitle: Decapoda — Zehnfußkrebse
 :breadcrumb_title: Tafel 86
 :canonical_id: Tafel 86
 :original_id: Tafel 86
@@ -12,15 +13,15 @@
 
 .. _kunstformen_der_natur-decade_09-plate_086-de:
 
-==================================
-Tafel 86. Decapoda — Zehnfußkrebse
-==================================
+========
+Tafel 86
+========
 
-.. rubric:: Kunstformen der Natur (Leipzig und Wien, Bibliographisches Institut, 1899–1904)
+.. rubric:: Kunstformen der Natur (1899–1904)
 
 .. picture:: 0461.g1.jpg
-   :alt: Tafel 86. Decapoda — Zehnfußkrebse
-   :caption: Ernst Haeckel, Kunstformen der Natur — Tafel 86. Decapoda — Zehnfußkrebse (Lithographie: Adolf Giltsch).
+   :alt: Tafel 86: Decapoda — Zehnfußkrebse
+   :caption: Ernst Haeckel, Kunstformen der Natur — Tafel 86: Decapoda — Zehnfußkrebse (Lithographie: Adolf Giltsch).
 
 .. note::
 

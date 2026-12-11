@@ -1,7 +1,7 @@
 :order: 7
 :layout: book
 :type: notes
-:title: Notes — Plate 97. Spirobranchia — Brachiopods
+:title: Notes — Plate 97
 :breadcrumb_title: Notes
 :canonical_id: Tafel 97 (Notes)
 :folio: 0519
@@ -10,9 +10,9 @@
 
 .. _kunstformen_der_natur-decade_10-plate_097-notes:
 
-=============================================
-Notes — Plate 97. Spirobranchia — Brachiopods
-=============================================
+================
+Notes — Plate 97
+================
 
 Promorphological & Geometric Analysis
 -------------------------------------

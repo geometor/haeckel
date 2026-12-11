@@ -2,7 +2,8 @@
 :layout: book
 :type: de
 :language: de
-:title: Tafel 37. Siphonophorae — Staatsquallen
+:title: Tafel 37
+:subtitle: Siphonophorae — Staatsquallen
 :breadcrumb_title: Tafel 37
 :canonical_id: Tafel 37
 :original_id: Tafel 37
@@ -12,15 +13,15 @@
 
 .. _kunstformen_der_natur-decade_04-plate_037-de:
 
-=======================================
-Tafel 37. Siphonophorae — Staatsquallen
-=======================================
+========
+Tafel 37
+========
 
-.. rubric:: Kunstformen der Natur (Leipzig und Wien, Bibliographisches Institut, 1899–1904)
+.. rubric:: Kunstformen der Natur (1899–1904)
 
 .. picture:: 0191.g1.jpg
-   :alt: Tafel 37. Siphonophorae — Staatsquallen
-   :caption: Ernst Haeckel, Kunstformen der Natur — Tafel 37. Siphonophorae — Staatsquallen (Lithographie: Adolf Giltsch).
+   :alt: Tafel 37: Siphonophorae — Staatsquallen
+   :caption: Ernst Haeckel, Kunstformen der Natur — Tafel 37: Siphonophorae — Staatsquallen (Lithographie: Adolf Giltsch).
 
 .. note::
 

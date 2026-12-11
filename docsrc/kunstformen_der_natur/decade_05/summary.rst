@@ -1,7 +1,7 @@
 :layout: book
 :type: summary
-:title: Summary — Fifth Decade (Tafeln 41–50)
-:canonical_id: Fifth Decade (Tafeln 41–50) (Summary)
+:title: Summary — Fifth Decade
+:canonical_id: Fifth Decade (Summary)
 :breadcrumb_title: Summary
 :folio: 0009
 :folios: 0009
@@ -9,9 +9,9 @@
 
 .. _kunstformen_der_natur-decade_05-summary:
 
-=====================================
-Summary — Fifth Decade (Tafeln 41–50)
-=====================================
+======================
+Summary — Fifth Decade
+======================
 
 *Fünfte Lieferung* (1900) comprises Tafeln 41–50 of Ernst Haeckel's *Kunstformen der Natur*, lithographed in Jena by Adolf Giltsch.
 

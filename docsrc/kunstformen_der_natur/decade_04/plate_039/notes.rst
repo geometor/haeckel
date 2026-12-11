@@ -1,7 +1,7 @@
 :order: 9
 :layout: book
 :type: notes
-:title: Notes — Plate 39. Gorgonida — Bark Corals
+:title: Notes — Plate 39
 :breadcrumb_title: Notes
 :canonical_id: Tafel 39 (Notes)
 :folio: 0197
@@ -10,9 +10,9 @@
 
 .. _kunstformen_der_natur-decade_04-plate_039-notes:
 
-=========================================
-Notes — Plate 39. Gorgonida — Bark Corals
-=========================================
+================
+Notes — Plate 39
+================
 
 **Promorphology & Octocorallan Modularity (:math:`C_{8v}` and Verticillate Whorls)**
 

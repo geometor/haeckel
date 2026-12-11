@@ -1,7 +1,3 @@
-.. note::
-
-   Verbatim German archival transcription of text folios ``0095`` and ``0096`` (``0095.png``, ``0096.png``) is deferred (``transcription_blocked: true``); consult the preserved BHL archival scans and paleographic notes ``0095.notes.rst`` and ``0096.notes.rst`` directly. The complete English translation below is rendered directly from the archival scans ``0095.png`` and ``0096.png``.
-
 *Phylum of the Cnidaria (Nesseltiere); — Class of the Acraspedae (Lappenquallen); — Order of the Discomedusae (Scheibenquallen); — Suborder of the Cannostomae (Rohrmündige).*
 
 The tube-mouthed medusae (*Cannostomae*) form the oldest of the three suborders of the disc-medusae or *Discomedusae*, characterized by the possession of a long mouth-tube arising below from the center of the umbrella. At its lower end this cylindrical or four-sided prismatic mouth-tube splits into four short, often ruffled lobes surrounding the four-cornered mouth-opening. Above, the mouth-tube leads into the central stomach cavity, in which four interradial gastric threads (*gastral filaments*, Fig. 5), or tufts of such digestive threads (Fig. 1), move freely. Outward from these lie four or eight rounded sexual glands in the lower stomach wall (Figs. 1, 2, and 9). The umbrella margin is split externally into 16 lobes; between these sit alternately eight adradial mobile tentacles and eight sensory clubs or rhopalia (four perradial and four interradial). Each sensory club is composed of an eye, an auditory vesicle, and an olfactory pit.

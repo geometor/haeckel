@@ -1,7 +1,7 @@
 :order: 3
 :layout: book
 :type: notes
-:title: Notes — Plate 13. Flagellata — Flagellates
+:title: Notes — Plate 13
 :breadcrumb_title: Notes
 :canonical_id: Tafel 13 (Notes)
 :folio: 0075
@@ -10,9 +10,9 @@
 
 .. _kunstformen_der_natur-decade_02-plate_013-notes:
 
-==========================================
-Notes — Plate 13. Flagellata — Flagellates
-==========================================
+================
+Notes — Plate 13
+================
 
 **Promorphology & Dendritic Coenobia (Anaxonia, C_1)**
    Canonically classified under *Anaxonia* (:math:`C_1`) in Haeckel's :term:`Promorphologie (Grundformenlehre)`, Plate 13 contrasts solitary asymmetric flagellates (*Trichomonas*, Fig. 4, with its helical undulating membrane; dividing *Tetramitus*, Fig. 5) against colonial *Coenobia* governed by recursive branching grammars:

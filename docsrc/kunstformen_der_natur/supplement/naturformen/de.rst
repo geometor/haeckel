@@ -3,6 +3,7 @@
 :type: de
 :language: de
 :title: I. Die Naturformen
+:subtitle: Das Plasma und die Zweckmäßigkeit der Naturformen
 :breadcrumb_title: I. Naturformen
 :canonical_id: supplement-naturformen
 :original_id: supplement-naturformen
@@ -16,7 +17,7 @@
 I. Die Naturformen
 ==================
 
-.. rubric:: Kunstformen der Natur (Leipzig und Wien, Bibliographisches Institut, 1899–1904)
+.. rubric:: Supplement-Heft · Erster Abschnitt (1904)
 
 .. note::
 

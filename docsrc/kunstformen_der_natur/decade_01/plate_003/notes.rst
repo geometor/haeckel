@@ -1,7 +1,7 @@
 :order: 3
 :layout: book
 :type: notes
-:title: Notes — Plate 3. Ciliata — Ciliates
+:title: Notes — Plate 3
 :breadcrumb_title: Notes
 :canonical_id: Tafel 3 (Notes)
 :folio: 0025
@@ -10,9 +10,9 @@
 
 .. _kunstformen_der_natur-decade_01-plate_003-notes:
 
-===================================
-Notes — Plate 3. Ciliata — Ciliates
-===================================
+===============
+Notes — Plate 3
+===============
 
 **Promorphology & Biomechanical Helices**
    Canonically classed under *Anaxonia* (:math:`C_1`) in Haeckel's :term:`Promorphologie (Grundformenlehre)`, the ciliates of Plate 3 demonstrate chiral motility and branching morphogenesis within single cells and unicellular *coenobia*: the left- or right-handed peristomial ciliary vortex of *Stentor polymorphus* (Fig. 7), the helical spring myoneme (spasmoneme) of *Vorticella convallaria* (Fig. 10) and *Carchesium polypinum* (Figs. 11–12), and the dichotomous vs. umbellate branching geometry contrasting *Carchesium*/*Epistylis* against *Zoothamnium arbuscula* (Figs. 14–15). In striking architectural counterpoint, the free-swimming marine tintinnids (Figs. 1–6) secrete bell- and dome-shaped loricae approaching rotational symmetry (:math:`C_{\infty v}` and heptagonal :math:`C_7` in *Dictyocysta templum*, Fig. 3).

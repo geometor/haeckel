@@ -2,7 +2,8 @@
 :layout: book
 :type: de
 :language: de
-:title: Vier Tabellen: Systematische und Promorphologische Übersichten
+:title: Vier Tabellen
+:subtitle: Systematische Tafelfolge und Promorphologisches System
 :breadcrumb_title: Vier Tabellen
 :canonical_id: supplement-tables
 :original_id: supplement-tables
@@ -12,11 +13,11 @@
 
 .. _kunstformen_der_natur-supplement-tables-de:
 
-==============================================================
-Vier Tabellen: Systematische und Promorphologische Übersichten
-==============================================================
+=============
+Vier Tabellen
+=============
 
-.. rubric:: Kunstformen der Natur (Leipzig und Wien, Bibliographisches Institut, 1899–1904)
+.. rubric:: Supplement-Heft · Tabellen I–IV (1904)
 
 Erste Tabelle: Ordnung der hundert Tafeln der „Kunstformen der Natur“ nach der systematischen Reihenfolge der Klassen.
 -----------------------------------------------------------------------------------------------------------------------

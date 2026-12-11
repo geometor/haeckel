@@ -2,7 +2,8 @@
 :layout: book
 :type: de
 :language: de
-:title: Tafel 58. Tineida — Motten
+:title: Tafel 58
+:subtitle: Tineida — Motten
 :breadcrumb_title: Tafel 58
 :canonical_id: Tafel 58
 :original_id: Tafel 58
@@ -12,15 +13,15 @@
 
 .. _kunstformen_der_natur-decade_06-plate_058-de:
 
-==========================
-Tafel 58. Tineida — Motten
-==========================
+========
+Tafel 58
+========
 
-.. rubric:: Kunstformen der Natur (Leipzig und Wien, Bibliographisches Institut, 1899–1904)
+.. rubric:: Kunstformen der Natur (1899–1904)
 
 .. picture:: 0309.g1.jpg
-   :alt: Tafel 58. Tineida — Motten
-   :caption: Ernst Haeckel, Kunstformen der Natur — Tafel 58. Tineida — Motten (Lithographie: Adolf Giltsch).
+   :alt: Tafel 58: Tineida — Motten
+   :caption: Ernst Haeckel, Kunstformen der Natur — Tafel 58: Tineida — Motten (Lithographie: Adolf Giltsch).
 
 .. note::
 

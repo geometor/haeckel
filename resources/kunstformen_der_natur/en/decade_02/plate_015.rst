@@ -1,7 +1,3 @@
-.. note::
-
-   Verbatim German archival transcription of text folio ``0083`` (``0083.png``) is deferred (``transcription_blocked: true``); consult the preserved BHL archival scan ``0083.png`` and paleographic note ``0083.notes.rst`` directly. The complete English translation below is rendered directly from the archival scan ``0083.png``.
-
 *Phylum of the Algae (Tange); — Class of the Brown Algae (Fucoideae or Phaeophyceae / Brauntange).*
 
 The brown seaweeds (*Brauntange*) form a richly varied main group of the algae that surpasses all other groups of aquatic plants both in considerable size and in massive development. Their color is usually brown, passing now more into leather-yellow and olive-green, now more into brownish-red and blackish-brown. All Fucoideae are marine dwellers, some species over 300 m long.

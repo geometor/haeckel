@@ -2,11 +2,12 @@
 :layout: book
 :type: en
 :language: en
-:title: Plate 69. Hexacoralla — Six-Rayed Star Corals
+:title: Plate 69
+:subtitle: Hexacoralla — Six-Rayed Star Corals
 :breadcrumb_title: Plate 69
 :canonical_id: Tafel 69
 :original_id: Tafel 69
-:excerpt: Plate 69 assembles twelve bleached calcareous skeletons of tropical Indo-Malayan stony corals (Hexacoralla, Sechsstrahlige Sternkorallen) in a densely sculptural monochrome dark-ground lithograph by Adolf Giltsch acco...
+:excerpt: Twelve stony hexacoral skeletons charting how sixfold radial calyces pack into polygonal honeycombs and pleated labyrinth valleys.
 :folio: 0361
 :folios: 0361, 0362, 0363, 0365
 :tracks: English: index | German: de | Summary: summary | Notes: notes
@@ -15,15 +16,15 @@
 
 .. _kunstformen_der_natur-decade_07-plate_069:
 
-=============================================
-Plate 69. Hexacoralla — Six-Rayed Star Corals
-=============================================
+========
+Plate 69
+========
 
-.. rubric:: Ernst Haeckel — Art Forms in Nature (1899–1904)
+.. rubric:: Tafel 69. Hexacoralla — Sechsstrahlige Sternkorallen
 
 .. picture:: 0365.g1.jpg
-   :alt: Plate 69. Hexacoralla — Six-Rayed Star Corals
-   :caption: Ernst Haeckel, Art Forms in Nature — Plate 69. Hexacoralla — Six-Rayed Star Corals (lithography by Adolf Giltsch).
+   :alt: Plate 69: Hexacoralla — Six-Rayed Star Corals
+   :caption: Ernst Haeckel, Art Forms in Nature — Plate 69: Hexacoralla — Six-Rayed Star Corals (lithography by Adolf Giltsch).
 
 *Phylum of the Cnidarians (Nesseltiere, Cnidaria); — Class of the Corals (Anthozoa); — Legion of the Star-Corals (Sternkorallen, Zoantharia); — Order of the Six-Rayed Star-Corals (Sechsstrahlige Sternkorallen, Hexacoralla).*
 

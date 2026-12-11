@@ -1,7 +1,7 @@
 :order: 6
 :layout: book
 :type: notes
-:title: Notes — Plate 56. Copepoda — Copepods
+:title: Notes — Plate 56
 :breadcrumb_title: Notes
 :canonical_id: Tafel 56 (Notes)
 :folio: 0295
@@ -10,9 +10,9 @@
 
 .. _kunstformen_der_natur-decade_06-plate_056-notes:
 
-=====================================
-Notes — Plate 56. Copepoda — Copepods
-=====================================
+================
+Notes — Plate 56
+================
 
 **Metameric Arithmetic & Hydrodynamic Drag Geometry**
    Plate 56 exemplifies arthropod **bilateral metamerism** (:term:`Eudipleura / Zygopleura (Zweiseitig-Symmetrische)`, :math:`C_s`) combined with serial translational repetition along the anteroposterior axis. Haeckel emphasizes the conservative numerical symmetry of the free-living copepod body plan: **15 primary metameres** partitioned symmetrically as :math:`5 + 5 + 5` across head (*caput*), thorax, and abdomen—a phylogenetic invariant maintained across more than a thousand species despite dramatic ecological divergence between pelagic plankton and parasitic "fish-lice."

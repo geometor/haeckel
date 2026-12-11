@@ -1,7 +1,3 @@
-.. note::
-
-   **Archival Notice (I. Die Naturformen, 1904)** — Verbatim German transcription of folios ``0547``–``0548`` (pp. 7–8) is deferred (``transcription_blocked: true``). Consult the primary Smithsonian / BHL archival witness scans (`0547.png <https://github.com/geometor/haeckel/blob/main/resources/kunstformen_der_natur/folios/0547.png>`_, `0548.png <https://github.com/geometor/haeckel/blob/main/resources/kunstformen_der_natur/folios/0548.png>`_) directly.
-
 Plasma (the Formative "Living Substance")
 -----------------------------------------
 

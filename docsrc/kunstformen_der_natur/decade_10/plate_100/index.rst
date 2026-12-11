@@ -2,11 +2,12 @@
 :layout: book
 :type: en
 :language: en
-:title: Plate 100. Antilopina — Antelopes
+:title: Plate 100
+:subtitle: Antilopina — Antelopes
 :breadcrumb_title: Plate 100
 :canonical_id: Tafel 100
 :original_id: Tafel 100
-:excerpt: Plate 100 closes Ernst Haeckel's 100-plate atlas Kunstformen der Natur with nine hollow-horned antelopes (Antilopina / Antilopen) rendered by Adolf Giltsch in finely stippled monochrome charcoal-grey lithography on cr...
+:excerpt: Nine hollow-horned antelopes closing the hundred-plate atlas with enantiomorphic helical, lyre, and scimitar horn space curves.
 :folio: 0533
 :folios: 0533, 0534, 0535
 :tracks: English: index | German: de | Summary: summary | Notes: notes
@@ -15,15 +16,15 @@
 
 .. _kunstformen_der_natur-decade_10-plate_100:
 
-=================================
-Plate 100. Antilopina — Antelopes
-=================================
+=========
+Plate 100
+=========
 
-.. rubric:: Ernst Haeckel — Art Forms in Nature (1899–1904)
+.. rubric:: Tafel 100. Antilopina — Antilopen
 
 .. picture:: 0535.g1.jpg
-   :alt: Plate 100. Antilopina — Antelopes
-   :caption: Ernst Haeckel, Art Forms in Nature — Plate 100. Antilopina — Antelopes (lithography by Adolf Giltsch).
+   :alt: Plate 100: Antilopina — Antelopes
+   :caption: Ernst Haeckel, Art Forms in Nature — Plate 100: Antilopina — Antelopes (lithography by Adolf Giltsch).
 
 *Phylum of the Vertebrates (Vertebrata); — Superclass of the Jaw-Mouthed Animals (Gnathostoma); — Class of the Mammals (Mammalia); — Subclass of the Placental Mammals (Placentalia); — Legion of the Hoofed Animals (Ungulata); — Order of the Even-Toed Ungulates (Artiodactyla); — Suborder of the Ruminants (Ruminantia); — Tribe of the Hollow-Horned Ruminants (Cavicornia); — Family of the Antelopes (Antilopina).*
 

@@ -2,11 +2,12 @@
 :layout: book
 :type: en
 :language: en
-:title: Plate 58. Tineida — Moths
+:title: Plate 58
+:subtitle: Tineida — Moths
 :breadcrumb_title: Plate 58
 :canonical_id: Tafel 58
 :original_id: Tafel 58
-:excerpt: Plate 58 magnifies six delicate microlepidopteran moths (Tineida and Pterophorida) together with four microscopic wing-scale insets (Figs.
+:excerpt: Six plume- and micro-moths with wing-scale insets demonstrating bilateral symmetry modulated into twenty-four- and ten-plumed fans.
 :folio: 0305
 :folios: 0305, 0306, 0307, 0309
 :tracks: English: index | German: de | Summary: summary | Notes: notes
@@ -15,15 +16,15 @@
 
 .. _kunstformen_der_natur-decade_06-plate_058:
 
-=========================
-Plate 58. Tineida — Moths
-=========================
+========
+Plate 58
+========
 
-.. rubric:: Ernst Haeckel — Art Forms in Nature (1899–1904)
+.. rubric:: Tafel 58. Tineida — Motten
 
 .. picture:: 0309.g1.jpg
-   :alt: Plate 58. Tineida — Moths
-   :caption: Ernst Haeckel, Art Forms in Nature — Plate 58. Tineida — Moths (lithography by Adolf Giltsch).
+   :alt: Plate 58: Tineida — Moths
+   :caption: Ernst Haeckel, Art Forms in Nature — Plate 58: Tineida — Moths (lithography by Adolf Giltsch).
 
 *Phylum of the Articulata (Gliedertiere); — Superclass of the Tracheata (Luftrohrtiere); — Class of the Insects (Insecta); — Order of the Butterflies and Moths (Lepidoptera); — Suborder of the Microlepidoptera (Kleinschmetterlinge); — Families of the Plume-Moths (Pterophorida, Figs. 1–3) and the True Moths (Tineida, Figs. 4–6).*
 

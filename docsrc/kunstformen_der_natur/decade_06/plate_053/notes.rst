@@ -1,7 +1,7 @@
 :order: 3
 :layout: book
 :type: notes
-:title: Notes — Plate 53. Ctenobranchia — Comb-Gilled Snails
+:title: Notes — Plate 53
 :breadcrumb_title: Notes
 :canonical_id: Tafel 53 (Notes)
 :folio: 0279
@@ -10,9 +10,9 @@
 
 .. _kunstformen_der_natur-decade_06-plate_053-notes:
 
-====================================================
-Notes — Plate 53. Ctenobranchia — Comb-Gilled Snails
-====================================================
+================
+Notes — Plate 53
+================
 
 **Helicospiral Geometry & Chiral Symmetry-Breaking**
    Haeckel opens the descriptive text of Plate 53 with a concise promorphological derivation of gastropod asymmetry: ancestral molluscan bilateral symmetry (:math:`C_s`) is broken by differential growth of left and right antimera together with :math:`180^\circ` visceral torsion (*Streponeurie*), reducing the shell's exact Euclidean point group to the trivial chiral group :math:`C_1` (*Anaxonia* / asymmetric helicospiral). Geometrically, however, the shell obeys strict continuous similarity symmetry—a three-dimensional logarithmic helicospiral (conchospiral) winding around a fixed axis (*Columella*), explicitly exposed by the longitudinal cutaway of *Fusus longicauda* (Fig. 6), which Haeckel likens to an ascending spiral staircase (*Wendeltreppe*). Periodic mantle-margin flares generate discrete rhythmic varices and spines spaced at regular angular intervals—most strikingly three-fold per whorl (:math:`120^\circ` steps) in *Murex tenuispinus* (Fig. 4) and *Murex inflatus* (Fig. 5), and polygonal star-flanges in *Calcar triumphans* (Fig. 1) and *Astralium imperiale* (Figs. 7–8).

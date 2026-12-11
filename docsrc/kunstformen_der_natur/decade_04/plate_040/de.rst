@@ -2,7 +2,8 @@
 :layout: book
 :type: de
 :language: de
-:title: Tafel 40. Asteridea — Seesterne
+:title: Tafel 40
+:subtitle: Asteridea — Seesterne
 :breadcrumb_title: Tafel 40
 :canonical_id: Tafel 40
 :original_id: Tafel 40
@@ -12,15 +13,15 @@
 
 .. _kunstformen_der_natur-decade_04-plate_040-de:
 
-===============================
-Tafel 40. Asteridea — Seesterne
-===============================
+========
+Tafel 40
+========
 
-.. rubric:: Kunstformen der Natur (Leipzig und Wien, Bibliographisches Institut, 1899–1904)
+.. rubric:: Kunstformen der Natur (1899–1904)
 
 .. picture:: 0205.g1.jpg
-   :alt: Tafel 40. Asteridea — Seesterne
-   :caption: Ernst Haeckel, Kunstformen der Natur — Tafel 40. Asteridea — Seesterne (Lithographie: Adolf Giltsch).
+   :alt: Tafel 40: Asteridea — Seesterne
+   :caption: Ernst Haeckel, Kunstformen der Natur — Tafel 40: Asteridea — Seesterne (Lithographie: Adolf Giltsch).
 
 .. note::
 

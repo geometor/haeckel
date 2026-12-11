@@ -2,11 +2,12 @@
 :layout: book
 :type: en
 :language: en
-:title: Plate 77. Siphonophorae — Calycophoran Siphonophores
+:title: Plate 77
+:subtitle: Siphonophorae — Calycophoran Siphonophores
 :breadcrumb_title: Plate 77
 :canonical_id: Tafel 77
 :original_id: Tafel 77
-:excerpt: Plate 77 depicts two Canary Islands calycophoran siphonophores—the smoothly rounded Praya galea (Figs.
+:excerpt: Two calycophoran siphonophores featuring the faceted five-sided prism, four-sided obelisk, and twelve-faceted bract of Bassia obeliscus.
 :folio: 0407
 :folios: 0407, 0408, 0409
 :tracks: English: index | German: de | Summary: summary | Notes: notes
@@ -15,19 +16,15 @@
 
 .. _kunstformen_der_natur-decade_08-plate_077:
 
-====================================================
-Plate 77. Siphonophorae — Calycophoran Siphonophores
-====================================================
+========
+Plate 77
+========
 
-.. rubric:: Ernst Haeckel — Art Forms in Nature (1899–1904)
+.. rubric:: Tafel 77. Siphonophorae — Staatsquallen
 
 .. picture:: 0409.g1.jpg
-   :alt: Plate 77. Siphonophorae — Calycophoran Siphonophores
-   :caption: Ernst Haeckel, Art Forms in Nature — Plate 77. Siphonophorae — Calycophoran Siphonophores (lithography by Adolf Giltsch).
-
-.. note::
-
-   Archival verbatim German transcription of the descriptive text leaves (folios ``0407.png`` and ``0408.png``) is deferred (``transcription_blocked: true``). Consult the preserved BHL archival scans and paleographic notes ``0407.notes.rst`` and ``0408.notes.rst`` alongside the faithful English translation below.
+   :alt: Plate 77: Siphonophorae — Calycophoran Siphonophores
+   :caption: Ernst Haeckel, Art Forms in Nature — Plate 77: Siphonophorae — Calycophoran Siphonophores (lithography by Adolf Giltsch).
 
 *Phylum of the Cnidarians (Cnidaria); — Class of the Siphonophores or State-Medusae (Siphonophorae); — Order of the Calycophorans or Cup-Medusae (Calyconectae).*
 

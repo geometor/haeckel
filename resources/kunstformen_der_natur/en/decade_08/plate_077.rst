@@ -1,7 +1,3 @@
-.. note::
-
-   Archival verbatim German transcription of the descriptive text leaves (folios ``0407.png`` and ``0408.png``) is deferred (``transcription_blocked: true``). Consult the preserved BHL archival scans and paleographic notes ``0407.notes.rst`` and ``0408.notes.rst`` alongside the faithful English translation below.
-
 *Phylum of the Cnidarians (Cnidaria); — Class of the Siphonophores or State-Medusae (Siphonophorae); — Order of the Calycophorans or Cup-Medusae (Calyconectae).*
 
 The order of the cup-medusae (*Calyconectae*) differs from all other siphonophores by the absence of the air-filled float (*physophore*). Their swimming locomotion is effected solely by the muscles of the medusa-shaped swimming bells (*nectocalyces*). Usually two large swimming bells stand at the apex of the elongated stem (*Diphyidae*); sometimes they lie one behind the other and differ greatly in size (Fig. 3), and sometimes they are nearly equal in size and stand opposite one another (Fig. 1). In other cases the swimming body (*nectosoma*) is formed by several swimming bells arranged in two rows (*Polyphyidae*).

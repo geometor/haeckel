@@ -1,7 +1,7 @@
 :order: 5
 :layout: book
 :type: notes
-:title: Notes — Plate 65. Florideae — Red Algae
+:title: Notes — Plate 65
 :breadcrumb_title: Notes
 :canonical_id: Tafel 65 (Notes)
 :folio: 0345
@@ -10,9 +10,9 @@
 
 .. _kunstformen_der_natur-decade_07-plate_065-notes:
 
-=======================================
-Notes — Plate 65. Florideae — Red Algae
-=======================================
+================
+Notes — Plate 65
+================
 
 **Morphological Diversity: Bilateral Fronds, Dichotomous Trees & Helical Ribbons (C_s)**
    Plate 65 functions as a morphological catalog of how multicellular red algae — lacking true vascular tissue, roots, or leaves — converge upon higher-plant and geometric archetypes:

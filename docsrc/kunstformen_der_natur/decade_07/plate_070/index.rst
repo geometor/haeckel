@@ -2,11 +2,12 @@
 :layout: book
 :type: en
 :language: en
-:title: Plate 70. Ophiodea — Brittle Stars
+:title: Plate 70
+:subtitle: Ophiodea — Brittle Stars
 :breadcrumb_title: Plate 70
 :canonical_id: Tafel 70
 :original_id: Tafel 70
-:excerpt: Plate 70 crowns Decade 7 with a celebrated white-on-black lithograph of seven brittle- and basket-stars (Ophiodea, Schlangensterne) by Adolf Giltsch, centered on the thousandfold dichotomously branching fractal rosett...
+:excerpt: Seven brittle- and basket-stars centered on the dichotomous fractal rosette of Astrophyton darwinium and fifteen-plate Hemipholis.
 :folio: 0367
 :folios: 0367, 0368, 0369
 :tracks: English: index | German: de | Summary: summary | Notes: notes
@@ -15,15 +16,15 @@
 
 .. _kunstformen_der_natur-decade_07-plate_070:
 
-==================================
-Plate 70. Ophiodea — Brittle Stars
-==================================
+========
+Plate 70
+========
 
-.. rubric:: Ernst Haeckel — Art Forms in Nature (1899–1904)
+.. rubric:: Tafel 70. Ophiodea — Schlangensterne
 
 .. picture:: 0369.g1.jpg
-   :alt: Plate 70. Ophiodea — Brittle Stars
-   :caption: Ernst Haeckel, Art Forms in Nature — Plate 70. Ophiodea — Brittle Stars (lithography by Adolf Giltsch).
+   :alt: Plate 70: Ophiodea — Brittle Stars
+   :caption: Ernst Haeckel, Art Forms in Nature — Plate 70: Ophiodea — Brittle Stars (lithography by Adolf Giltsch).
 
 *Phylum of the Echinoderms (Sterntiere, Echinoderma); — Superclass of the Pygorincta (Pentorchonia); — Class of the Brittle-Stars (Schlangensterne, Ophiodea); — Order of the Euryalonia (Cladophiura).*
 

@@ -2,11 +2,12 @@
 :layout: book
 :type: en
 :language: en
-:title: Plate 38. Peromedusae — Pouch Medusae
+:title: Plate 38
+:subtitle: Peromedusae — Pouch Medusae
 :breadcrumb_title: Plate 38
 :canonical_id: Tafel 38
 :original_id: Tafel 38
-:excerpt: Plate 38 (Peromedusae — Taschenquallen) celebrates deep-sea crown-jellies of the genus Periphylla (P.
+:excerpt: Deep-sea crown-jellies of Periphylla mirabilis and relatives demonstrating exact binary fourfold, eightfold, and sixteenfold sectoring.
 :folio: 0193
 :folios: 0193, 0194, 0195
 :tracks: English: index | German: de | Summary: summary | Notes: notes
@@ -15,15 +16,15 @@
 
 .. _kunstformen_der_natur-decade_04-plate_038:
 
-=====================================
-Plate 38. Peromedusae — Pouch Medusae
-=====================================
+========
+Plate 38
+========
 
-.. rubric:: Ernst Haeckel — Art Forms in Nature (1899–1904)
+.. rubric:: Tafel 38. Peromedusae — Taschenquallen
 
 .. picture:: 0195.g1.jpg
-   :alt: Plate 38. Peromedusae — Pouch Medusae
-   :caption: Ernst Haeckel, Art Forms in Nature — Plate 38. Peromedusae — Pouch Medusae (lithography by Adolf Giltsch).
+   :alt: Plate 38: Peromedusae — Pouch Medusae
+   :caption: Ernst Haeckel, Art Forms in Nature — Plate 38: Peromedusae — Pouch Medusae (lithography by Adolf Giltsch).
 
 *Phylum of the Cnidaria (Nesseltiere); — Class of the Acraspedae (Lappenquallen); — Order of the Peromedusae (Taschenquallen); — Family of the Periphyllidae (Blätterkranzquallen).*
 

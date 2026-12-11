@@ -14,9 +14,19 @@
       "label": "Tafel 75",
       "caption": "Kunstformen der Natur, Tafel 75 (Adolf Giltsch, 1899–1904)",
       "publish_png": true,
-      "invert_png": false
+      "invert_png": false,
+      "bbox": [
+        61,
+        135,
+        994,
+        1374
+      ]
     }
   ],
   "unit": "decade_08/plate_075",
-  "transcription_blocked": false
+  "transcription_blocked": false,
+  "raw_size": [
+    1168,
+    1668
+  ]
 }

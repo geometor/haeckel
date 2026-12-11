@@ -2,11 +2,12 @@
 :layout: book
 :type: en
 :language: en
-:title: Plate 4. Diatomea — Diatoms
+:title: Plate 4
+:subtitle: Diatomea — Diatoms
 :breadcrumb_title: Plate 4
 :canonical_id: Tafel 4
 :original_id: Tafel 4
-:excerpt: Plate 4 assembles twenty-two solitary siliceous Diatomea (Schachtellinge) rendered by Adolf Giltsch in crisp monochrome grey-sepia lithography resembling finely engraved astronomical or architectural rose-windows.
+:excerpt: Twenty-two solitary siliceous diatoms spanning trigonal, hexagonal, pentamerous, and biradial frustules resembling engraved rose windows.
 :folio: 0029
 :folios: 0029, 0031
 :tracks: English: index | German: de | Summary: summary | Notes: notes
@@ -15,15 +16,15 @@
 
 .. _kunstformen_der_natur-decade_01-plate_004:
 
-===========================
-Plate 4. Diatomea — Diatoms
-===========================
+=======
+Plate 4
+=======
 
-.. rubric:: Ernst Haeckel — Art Forms in Nature (1899–1904)
+.. rubric:: Tafel 4. Diatomea — Schachtellinge
 
 .. picture:: 0031.g1.jpg
-   :alt: Plate 4. Diatomea — Diatoms
-   :caption: Ernst Haeckel, Art Forms in Nature — Plate 4. Diatomea — Diatoms (lithography by Adolf Giltsch).
+   :alt: Plate 4: Diatomea — Diatoms
+   :caption: Ernst Haeckel, Art Forms in Nature — Plate 4: Diatomea — Diatoms (lithography by Adolf Giltsch).
 
 *Phylum of the Protophyta (Urpflanzen); — Superclass of the Algaria (Algarien); — Class of the Diatomea (Box- or Siliceous Algae / Schachtel- oder Kiesel-Algarien).*
 

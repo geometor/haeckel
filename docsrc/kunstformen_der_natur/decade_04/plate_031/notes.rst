@@ -1,7 +1,7 @@
 :order: 1
 :layout: book
 :type: notes
-:title: Notes — Plate 31. Cyrtoidea — Flask Radiolarians
+:title: Notes — Plate 31
 :breadcrumb_title: Notes
 :canonical_id: Tafel 31 (Notes)
 :folio: 0161
@@ -10,9 +10,9 @@
 
 .. _kunstformen_der_natur-decade_04-plate_031-notes:
 
-================================================
-Notes — Plate 31. Cyrtoidea — Flask Radiolarians
-================================================
+================
+Notes — Plate 31
+================
 
 **Promorphology & Exact Tetrahedral Geometry**
 
@@ -40,9 +40,9 @@ Adolf Giltsch's black-ground lithography suppresses chromatic ornament entirely 
 
 .. figure:: haeckel_callimitra_carolotae.svg
    :class: euclid-graphic
-   :alt: Exact symbolic 3D polyhedral model for Plate 31. Cyrtoidea — Flask Radiolarians
+   :alt: Exact symbolic 3D polyhedral model for Plate 31
 
-   Exact symbolic polyhedral reconstruction for Tafel 31. Cyrtoidea — Flaschenstrahlinge.
+   Exact symbolic polyhedral reconstruction for Tafel 31.
 
 .. container:: provenance-colophon
 

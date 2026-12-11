@@ -2,7 +2,8 @@
 :layout: book
 :type: de
 :language: de
-:title: Tafel 42. Ostraciontes — Kofferfische
+:title: Tafel 42
+:subtitle: Ostraciontes — Kofferfische
 :breadcrumb_title: Tafel 42
 :canonical_id: Tafel 42
 :original_id: Tafel 42
@@ -12,15 +13,15 @@
 
 .. _kunstformen_der_natur-decade_05-plate_042-de:
 
-=====================================
-Tafel 42. Ostraciontes — Kofferfische
-=====================================
+========
+Tafel 42
+========
 
-.. rubric:: Kunstformen der Natur (Leipzig und Wien, Bibliographisches Institut, 1899–1904)
+.. rubric:: Kunstformen der Natur (1899–1904)
 
 .. picture:: 0221.g1.jpg
-   :alt: Tafel 42. Ostraciontes — Kofferfische
-   :caption: Ernst Haeckel, Kunstformen der Natur — Tafel 42. Ostraciontes — Kofferfische (Lithographie: Adolf Giltsch).
+   :alt: Tafel 42: Ostraciontes — Kofferfische
+   :caption: Ernst Haeckel, Kunstformen der Natur — Tafel 42: Ostraciontes — Kofferfische (Lithographie: Adolf Giltsch).
 
 .. note::
 

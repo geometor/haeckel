@@ -2,11 +2,12 @@
 :layout: book
 :type: en
 :language: en
-:title: Plate 19. Pennatulida — Sea Pens
+:title: Plate 19
+:subtitle: Pennatulida — Sea Pens
 :breadcrumb_title: Plate 19
 :canonical_id: Tafel 19
 :original_id: Tafel 19
-:excerpt: Plate 19 depicts ten deep- and shallow-water sea pens (Pennatulida / Federkorallen, order Octocoralla) in warm sepia monochrome lithography by Adolf Giltsch, framed by the sweeping whiplash curve of Stylatula Finmarch...
+:excerpt: Ten sea pens uniting octamerous eight-tentacled polyps with bilateral feather and reniform colonial stems around Stylatula and Umbellula.
 :folio: 0099
 :folios: 0099, 0100, 0101
 :tracks: English: index | German: de | Summary: summary | Notes: notes
@@ -15,19 +16,15 @@
 
 .. _kunstformen_der_natur-decade_02-plate_019:
 
-================================
-Plate 19. Pennatulida — Sea Pens
-================================
+========
+Plate 19
+========
 
-.. rubric:: Ernst Haeckel — Art Forms in Nature (1899–1904)
+.. rubric:: Tafel 19. Pennatulida — Federkorallen
 
 .. picture:: 0101.g1.jpg
-   :alt: Plate 19. Pennatulida — Sea Pens
-   :caption: Ernst Haeckel, Art Forms in Nature — Plate 19. Pennatulida — Sea Pens (lithography by Adolf Giltsch).
-
-.. note::
-
-   Verbatim German archival transcription of text folios ``0099`` and ``0100`` (``0099.png``, ``0100.png``) is deferred (``transcription_blocked: true``); consult the preserved BHL archival scans and paleographic notes ``0099.notes.rst`` and ``0100.notes.rst`` directly. The complete English translation below is rendered directly from the archival scans ``0099.png`` and ``0100.png``.
+   :alt: Plate 19: Pennatulida — Sea Pens
+   :caption: Ernst Haeckel, Art Forms in Nature — Plate 19: Pennatulida — Sea Pens (lithography by Adolf Giltsch).
 
 *Phylum of the Cnidaria (Nesseltiere); — Class of the Corals (Anthozoa / Korallen); — Legion of the Wreath-Corals (Alcyonaria / Kranzkorallen); — Order of the Eight-Rayed Wreath-Corals (Octocoralla / Achtstrahlige Kranzkorallen).*
 

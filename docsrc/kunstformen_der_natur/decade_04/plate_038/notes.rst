@@ -1,7 +1,7 @@
 :order: 8
 :layout: book
 :type: notes
-:title: Notes — Plate 38. Peromedusae — Pouch Medusae
+:title: Notes — Plate 38
 :breadcrumb_title: Notes
 :canonical_id: Tafel 38 (Notes)
 :folio: 0193
@@ -10,9 +10,9 @@
 
 .. _kunstformen_der_natur-decade_04-plate_038-notes:
 
-=============================================
-Notes — Plate 38. Peromedusae — Pouch Medusae
-=============================================
+================
+Notes — Plate 38
+================
 
 **Promorphology & Exact Tetramerous Radial Hierarchy (:math:`C_{4v}`)**
 

@@ -2,7 +2,8 @@
 :layout: book
 :type: de
 :language: de
-:title: Tafel 15. Fucoideae — Brauntange
+:title: Tafel 15
+:subtitle: Fucoideae — Brauntange
 :breadcrumb_title: Tafel 15
 :canonical_id: Tafel 15
 :original_id: Tafel 15
@@ -12,15 +13,15 @@
 
 .. _kunstformen_der_natur-decade_02-plate_015-de:
 
-================================
-Tafel 15. Fucoideae — Brauntange
-================================
+========
+Tafel 15
+========
 
-.. rubric:: Kunstformen der Natur (Leipzig und Wien, Bibliographisches Institut, 1899–1904)
+.. rubric:: Kunstformen der Natur (1899–1904)
 
 .. picture:: 0085.g1.jpg
-   :alt: Tafel 15. Fucoideae — Brauntange
-   :caption: Ernst Haeckel, Kunstformen der Natur — Tafel 15. Fucoideae — Brauntange (Lithographie: Adolf Giltsch).
+   :alt: Tafel 15: Fucoideae — Brauntange
+   :caption: Ernst Haeckel, Kunstformen der Natur — Tafel 15: Fucoideae — Brauntange (Lithographie: Adolf Giltsch).
 
 .. note::
 

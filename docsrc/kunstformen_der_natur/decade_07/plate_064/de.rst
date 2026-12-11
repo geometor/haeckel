@@ -2,7 +2,8 @@
 :layout: book
 :type: de
 :language: de
-:title: Tafel 64. Siphoneae — Riesen-Algetten
+:title: Tafel 64
+:subtitle: Siphoneae — Riesen-Algetten
 :breadcrumb_title: Tafel 64
 :canonical_id: Tafel 64
 :original_id: Tafel 64
@@ -12,15 +13,15 @@
 
 .. _kunstformen_der_natur-decade_07-plate_064-de:
 
-=====================================
-Tafel 64. Siphoneae — Riesen-Algetten
-=====================================
+========
+Tafel 64
+========
 
-.. rubric:: Kunstformen der Natur (Leipzig und Wien, Bibliographisches Institut, 1899–1904)
+.. rubric:: Kunstformen der Natur (1899–1904)
 
 .. picture:: 0343.g1.jpg
-   :alt: Tafel 64. Siphoneae — Riesen-Algetten
-   :caption: Ernst Haeckel, Kunstformen der Natur — Tafel 64. Siphoneae — Riesen-Algetten (Lithographie: Adolf Giltsch).
+   :alt: Tafel 64: Siphoneae — Riesen-Algetten
+   :caption: Ernst Haeckel, Kunstformen der Natur — Tafel 64: Siphoneae — Riesen-Algetten (Lithographie: Adolf Giltsch).
 
 .. note::
 

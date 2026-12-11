@@ -2,7 +2,8 @@
 :layout: book
 :type: de
 :language: de
-:title: Tafel 5. Calcispongiae — Kalkschwämme
+:title: Tafel 5
+:subtitle: Calcispongiae — Kalkschwämme
 :breadcrumb_title: Tafel 5
 :canonical_id: Tafel 5
 :original_id: Tafel 5
@@ -12,15 +13,15 @@
 
 .. _kunstformen_der_natur-decade_01-plate_005-de:
 
-=====================================
-Tafel 5. Calcispongiae — Kalkschwämme
-=====================================
+=======
+Tafel 5
+=======
 
-.. rubric:: Kunstformen der Natur (Leipzig und Wien, Bibliographisches Institut, 1899–1904)
+.. rubric:: Kunstformen der Natur (1899–1904)
 
 .. picture:: 0037.g1.jpg
-   :alt: Tafel 5. Calcispongiae — Kalkschwämme
-   :caption: Ernst Haeckel, Kunstformen der Natur — Tafel 5. Calcispongiae — Kalkschwämme (Lithographie: Adolf Giltsch).
+   :alt: Tafel 5: Calcispongiae — Kalkschwämme
+   :caption: Ernst Haeckel, Kunstformen der Natur — Tafel 5: Calcispongiae — Kalkschwämme (Lithographie: Adolf Giltsch).
 
 .. note::
 

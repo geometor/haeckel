@@ -1,7 +1,7 @@
 :order: 1
 :layout: book
 :type: notes
-:title: Notes — Plate 1. Phaeodaria — Tube Radiolarians
+:title: Notes — Plate 1
 :breadcrumb_title: Notes
 :canonical_id: Tafel 1 (Notes)
 :folio: 0015
@@ -10,9 +10,9 @@
 
 .. _kunstformen_der_natur-decade_01-plate_001-notes:
 
-===============================================
-Notes — Plate 1. Phaeodaria — Tube Radiolarians
-===============================================
+===============
+Notes — Plate 1
+===============
 
 **Exact Polyhedral Geometry (I_h over Q(phi))**
    *Circogonia icosahedra* (Fig. 1) is the canonical biological exemplar of Haeckel's :term:`Centropolyeder (Endosphärisches Polyeder)` — an exact regular icosahedron (:math:`V = 12`, :math:`E = 30`, :math:`F = 20`) whose twelve hollow radial spines coincide with the twelve icosahedral vertices defined over the golden field :math:`\mathbb{Q}(\phi)` (:math:`\phi = (1 + \sqrt{5})/2`). Its full symmetry is the non-crystallographic icosahedral group :math:`I_h` of order 120 (impossible in any 3D periodic mineral lattice by the :term:`Crystallographic Restriction Theorem`). In Rational Trigonometry, adjacent faces of the regular icosahedron meet at the exact dihedral spread :math:`s = 4/9` (corresponding to :math:`\cos\theta = -\sqrt{5}/3`). Notice the fine biological symmetry-breaking noted by Haeckel: one triangular face opens into a six-toothed oral aperture (Fig. 1a), reducing the exact symmetry from :math:`I_h` to a polar subgroup while retaining the Platonic scaffold.
@@ -27,9 +27,9 @@ Notes — Plate 1. Phaeodaria — Tube Radiolarians
 
 .. figure:: haeckel_circogonia_icosahedra.svg
    :class: euclid-graphic
-   :alt: Exact symbolic 3D polyhedral model for Plate 1. Phaeodaria — Tube Radiolarians
+   :alt: Exact symbolic 3D polyhedral model for Plate 1
 
-   Exact symbolic polyhedral reconstruction for Tafel 1. Phaeodaria — Rohrstrahlinge.
+   Exact symbolic polyhedral reconstruction for Tafel 1.
 
 .. container:: provenance-colophon
 

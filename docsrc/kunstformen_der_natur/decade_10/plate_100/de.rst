@@ -2,7 +2,8 @@
 :layout: book
 :type: de
 :language: de
-:title: Tafel 100. Antilopina — Antilopen
+:title: Tafel 100
+:subtitle: Antilopina — Antilopen
 :breadcrumb_title: Tafel 100
 :canonical_id: Tafel 100
 :original_id: Tafel 100
@@ -12,15 +13,15 @@
 
 .. _kunstformen_der_natur-decade_10-plate_100-de:
 
-=================================
-Tafel 100. Antilopina — Antilopen
-=================================
+=========
+Tafel 100
+=========
 
-.. rubric:: Kunstformen der Natur (Leipzig und Wien, Bibliographisches Institut, 1899–1904)
+.. rubric:: Kunstformen der Natur (1899–1904)
 
 .. picture:: 0535.g1.jpg
-   :alt: Tafel 100. Antilopina — Antilopen
-   :caption: Ernst Haeckel, Kunstformen der Natur — Tafel 100. Antilopina — Antilopen (Lithographie: Adolf Giltsch).
+   :alt: Tafel 100: Antilopina — Antilopen
+   :caption: Ernst Haeckel, Kunstformen der Natur — Tafel 100: Antilopina — Antilopen (Lithographie: Adolf Giltsch).
 
 .. note::
 

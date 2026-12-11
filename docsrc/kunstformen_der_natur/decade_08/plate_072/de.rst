@@ -2,7 +2,8 @@
 :layout: book
 :type: de
 :language: de
-:title: Tafel 72. Muscinae — Laubmoose
+:title: Tafel 72
+:subtitle: Muscinae — Laubmoose
 :breadcrumb_title: Tafel 72
 :canonical_id: Tafel 72
 :original_id: Tafel 72
@@ -12,15 +13,15 @@
 
 .. _kunstformen_der_natur-decade_08-plate_072-de:
 
-==============================
-Tafel 72. Muscinae — Laubmoose
-==============================
+========
+Tafel 72
+========
 
-.. rubric:: Kunstformen der Natur (Leipzig und Wien, Bibliographisches Institut, 1899–1904)
+.. rubric:: Kunstformen der Natur (1899–1904)
 
 .. picture:: 0385.g1.jpg
-   :alt: Tafel 72. Muscinae — Laubmoose
-   :caption: Ernst Haeckel, Kunstformen der Natur — Tafel 72. Muscinae — Laubmoose (Lithographie: Adolf Giltsch).
+   :alt: Tafel 72: Muscinae — Laubmoose
+   :caption: Ernst Haeckel, Kunstformen der Natur — Tafel 72: Muscinae — Laubmoose (Lithographie: Adolf Giltsch).
 
 .. note::
 

@@ -2,11 +2,12 @@
 :layout: book
 :type: en
 :language: en
-:title: Plate 46. Anthomedusae — Flower Medusae
+:title: Plate 46
+:subtitle: Anthomedusae — Flower Medusae
 :breadcrumb_title: Plate 46
 :canonical_id: Tafel 46
 :original_id: Tafel 46
-:excerpt: Plate 46 showcases five jewel-like flower-medusae (Anthomedusae / Blumenquallen, order Anthoathecata) rendered by Adolf Giltsch in luminous carmine-crimson and pearlescent silver-grey chromolithography without a tissu...
+:excerpt: Five jewel-like Anthomedusae flower-medusae tracing conserved tetramerous cruciform symmetry (C_4v) and graceful biradial reduction.
 :folio: 0237
 :folios: 0237, 0238, 0239
 :tracks: English: index | German: de | Summary: summary | Notes: notes
@@ -15,15 +16,15 @@
 
 .. _kunstformen_der_natur-decade_05-plate_046:
 
-=======================================
-Plate 46. Anthomedusae — Flower Medusae
-=======================================
+========
+Plate 46
+========
 
-.. rubric:: Ernst Haeckel — Art Forms in Nature (1899–1904)
+.. rubric:: Tafel 46. Anthomedusae — Blumenquallen
 
 .. picture:: 0239.g1.jpg
-   :alt: Plate 46. Anthomedusae — Flower Medusae
-   :caption: Ernst Haeckel, Art Forms in Nature — Plate 46. Anthomedusae — Flower Medusae (lithography by Adolf Giltsch).
+   :alt: Plate 46: Anthomedusae — Flower Medusae
+   :caption: Ernst Haeckel, Art Forms in Nature — Plate 46: Anthomedusae — Flower Medusae (lithography by Adolf Giltsch).
 
 *Phylum of the Cnidaria (Nesseltiere); — Class of the Craspedotae (Schleierquallen); — Order of the Anthomedusae (Blumenquallen).*
 

@@ -2,7 +2,8 @@
 :layout: book
 :type: de
 :language: de
-:title: Tafel 78. Cubomedusae — Würfelquallen
+:title: Tafel 78
+:subtitle: Cubomedusae — Würfelquallen
 :breadcrumb_title: Tafel 78
 :canonical_id: Tafel 78
 :original_id: Tafel 78
@@ -12,15 +13,15 @@
 
 .. _kunstformen_der_natur-decade_08-plate_078-de:
 
-=====================================
-Tafel 78. Cubomedusae — Würfelquallen
-=====================================
+========
+Tafel 78
+========
 
-.. rubric:: Kunstformen der Natur (Leipzig und Wien, Bibliographisches Institut, 1899–1904)
+.. rubric:: Kunstformen der Natur (1899–1904)
 
 .. picture:: 0413.g1.jpg
-   :alt: Tafel 78. Cubomedusae — Würfelquallen
-   :caption: Ernst Haeckel, Kunstformen der Natur — Tafel 78. Cubomedusae — Würfelquallen (Lithographie: Adolf Giltsch).
+   :alt: Tafel 78: Cubomedusae — Würfelquallen
+   :caption: Ernst Haeckel, Kunstformen der Natur — Tafel 78: Cubomedusae — Würfelquallen (Lithographie: Adolf Giltsch).
 
 .. note::
 

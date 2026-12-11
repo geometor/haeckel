@@ -2,7 +2,8 @@
 :layout: book
 :type: de
 :language: de
-:title: Tafel 27. Ctenophorae — Kammquallen
+:title: Tafel 27
+:subtitle: Ctenophorae — Kammquallen
 :breadcrumb_title: Tafel 27
 :canonical_id: Tafel 27
 :original_id: Tafel 27
@@ -12,15 +13,15 @@
 
 .. _kunstformen_der_natur-decade_03-plate_027-de:
 
-===================================
-Tafel 27. Ctenophorae — Kammquallen
-===================================
+========
+Tafel 27
+========
 
-.. rubric:: Kunstformen der Natur (Leipzig und Wien, Bibliographisches Institut, 1899–1904)
+.. rubric:: Kunstformen der Natur (1899–1904)
 
 .. picture:: 0139.g1.jpg
-   :alt: Tafel 27. Ctenophorae — Kammquallen
-   :caption: Ernst Haeckel, Kunstformen der Natur — Tafel 27. Ctenophorae — Kammquallen (Lithographie: Adolf Giltsch).
+   :alt: Tafel 27: Ctenophorae — Kammquallen
+   :caption: Ernst Haeckel, Kunstformen der Natur — Tafel 27: Ctenophorae — Kammquallen (Lithographie: Adolf Giltsch).
 
 .. note::
 

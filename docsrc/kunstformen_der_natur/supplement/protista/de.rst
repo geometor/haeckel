@@ -2,7 +2,8 @@
 :layout: book
 :type: de
 :language: de
-:title: III.A. Die Kunstformen der Zellinge (Protista)
+:title: III.A. Protista (Zellinge)
+:subtitle: Die Kunstformen der einzelligen Protophyten und Protozoen
 :breadcrumb_title: III.A. Protista
 :canonical_id: supplement-protista
 :original_id: supplement-protista
@@ -12,11 +13,11 @@
 
 .. _kunstformen_der_natur-supplement-protista-de:
 
-==============================================
-III.A. Die Kunstformen der Zellinge (Protista)
-==============================================
+==========================
+III.A. Protista (Zellinge)
+==========================
 
-.. rubric:: Kunstformen der Natur (Leipzig und Wien, Bibliographisches Institut, 1899–1904)
+.. rubric:: Supplement-Heft · Dritter Abschnitt A (1904)
 
 .. note::
 

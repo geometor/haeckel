@@ -2,11 +2,12 @@
 :layout: book
 :type: en
 :language: en
-:title: Plate 12. Thalamophora — Chambered Foraminifera (Miliolida)
+:title: Plate 12
+:subtitle: Thalamophora — Chambered Foraminifera (Miliolida)
 :breadcrumb_title: Plate 12
 :canonical_id: Tafel 12
 :original_id: Tafel 12
-:excerpt: Plate 12 forms the imperforate counterpart to Plate 2, showcasing seventeen porcelaneous marine Thalamophora (Miliolida / Kammerlinge) lithographed by Adolf Giltsch in warm sepia and opaque white highlights over a fla...
+:excerpt: Seventeen imperforate porcelaneous Miliolida tracing gnomonic chamber spirals from Cornuspira and Miliola to flaring Peneroplis fans.
 :folio: 0071
 :folios: 0071, 0072, 0073
 :tracks: English: index | German: de | Summary: summary | Notes: notes
@@ -15,19 +16,15 @@
 
 .. _kunstformen_der_natur-decade_02-plate_012:
 
-===========================================================
-Plate 12. Thalamophora — Chambered Foraminifera (Miliolida)
-===========================================================
+========
+Plate 12
+========
 
-.. rubric:: Ernst Haeckel — Art Forms in Nature (1899–1904)
+.. rubric:: Tafel 12. Thalamophora — Kammerlinge
 
 .. picture:: 0073.g1.jpg
-   :alt: Plate 12. Thalamophora — Chambered Foraminifera (Miliolida)
-   :caption: Ernst Haeckel, Art Forms in Nature — Plate 12. Thalamophora — Chambered Foraminifera (Miliolida) (lithography by Adolf Giltsch).
-
-.. note::
-
-   Verbatim German archival transcription of text folios ``0071`` and ``0072`` (``0071.png``, ``0072.png``) is deferred (``transcription_blocked: true``); consult the preserved BHL archival scans and paleographic notes ``0071.notes.rst`` and ``0072.notes.rst`` directly. The complete English translation below is rendered directly from the archival scans ``0071.png`` and ``0072.png``.
+   :alt: Plate 12: Thalamophora — Chambered Foraminifera (Miliolida)
+   :caption: Ernst Haeckel, Art Forms in Nature — Plate 12: Thalamophora — Chambered Foraminifera (Miliolida) (lithography by Adolf Giltsch).
 
 *Phylum of the Protozoa (Urtiere); — Superclass of the Rhizopoda (Wurzelfüßer); — Class of the Thalamophora (Kammerlinge); — Legion of the Imperforata (Eforaminia / Dichtwandige); — Family of the Miliolida.*
 

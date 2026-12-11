@@ -1,7 +1,7 @@
 :order: 1
 :layout: book
 :type: notes
-:title: Notes — Plate 71. Stephoidea — Ring Radiolarians
+:title: Notes — Plate 71
 :breadcrumb_title: Notes
 :canonical_id: Tafel 71 (Notes)
 :folio: 0377
@@ -10,9 +10,9 @@
 
 .. _kunstformen_der_natur-decade_08-plate_071-notes:
 
-================================================
-Notes — Plate 71. Stephoidea — Ring Radiolarians
-================================================
+================
+Notes — Plate 71
+================
 
 **Exact Orthogonal-Ring & Cubic Geometry (O_h over Q)**
    Plate 71 is one of the cleanest geometric progressions in *Kunstformen der Natur*, advancing explicitly by the dimensionality of orthogonal siliceous hoops:

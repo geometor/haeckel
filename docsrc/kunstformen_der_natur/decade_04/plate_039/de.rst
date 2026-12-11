@@ -2,7 +2,8 @@
 :layout: book
 :type: de
 :language: de
-:title: Tafel 39. Gorgonida — Rindenkorallen
+:title: Tafel 39
+:subtitle: Gorgonida — Rindenkorallen
 :breadcrumb_title: Tafel 39
 :canonical_id: Tafel 39
 :original_id: Tafel 39
@@ -12,15 +13,15 @@
 
 .. _kunstformen_der_natur-decade_04-plate_039-de:
 
-====================================
-Tafel 39. Gorgonida — Rindenkorallen
-====================================
+========
+Tafel 39
+========
 
-.. rubric:: Kunstformen der Natur (Leipzig und Wien, Bibliographisches Institut, 1899–1904)
+.. rubric:: Kunstformen der Natur (1899–1904)
 
 .. picture:: 0201.g1.jpg
-   :alt: Tafel 39. Gorgonida — Rindenkorallen
-   :caption: Ernst Haeckel, Kunstformen der Natur — Tafel 39. Gorgonida — Rindenkorallen (Lithographie: Adolf Giltsch).
+   :alt: Tafel 39: Gorgonida — Rindenkorallen
+   :caption: Ernst Haeckel, Kunstformen der Natur — Tafel 39: Gorgonida — Rindenkorallen (Lithographie: Adolf Giltsch).
 
 .. note::
 

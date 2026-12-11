@@ -19,6 +19,7 @@ together with exact symbolic proofs of:
 
 from __future__ import annotations
 
+import xml.etree.ElementTree as ET
 from dataclasses import dataclass
 
 import sympy as sp
@@ -461,6 +462,167 @@ def prove_crystallographic_restriction() -> CrystallographicRestrictionProof:
     )
 
 
+_SVG_NS = "http://www.w3.org/2000/svg"
+ET.register_namespace("", _SVG_NS)
+
+_UNIFIED_SVG_CSS = """
+    :root, .geometor-svg {
+      --geom-fg: #1e3a8a;
+      --geom-bg: #ffffff;
+      --geom-accent: #416fa9;
+      --geom-assert: #16a34a;
+      --geom-coincide: #f59e0b;
+      --geom-muted: #94a3b8;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root, .geometor-svg {
+        --geom-fg: #93c5fd;
+        --geom-bg: #0f172a;
+        --geom-muted: #64748b;
+      }
+    }
+    html[data-theme="dark"] .geometor-svg {
+      --geom-fg: #93c5fd;
+      --geom-bg: #0f172a;
+      --geom-muted: #64748b;
+    }
+    .geometor-svg, .euclid-graphic, .geom-label {
+      font-family: 'Fira Sans Condensed', 'Fira Sans', sans-serif;
+      font-weight: 700;
+      font-style: normal;
+    }
+    .poly-stroke {
+      stroke: var(--geom-fg);
+      stroke-linejoin: round;
+      stroke-linecap: round;
+    }
+    .poly-hidden {
+      stroke: var(--geom-muted);
+      stroke-dasharray: 3 3;
+      stroke-width: 1.0;
+      opacity: 0.55;
+      fill: none;
+    }
+    .poly-gold {
+      fill: var(--geom-coincide);
+      fill-opacity: 0.30;
+      stroke: #b45309;
+      stroke-width: 2.5;
+      stroke-linejoin: round;
+    }
+"""
+
+
+def _line_to_midpoint_path(elem: ET.Element) -> ET.Element:
+    """Convert a 2-point ``<line>`` into a canonical 3-vertex midpoint ``<path>``."""
+    x1 = float(elem.attrib["x1"])
+    y1 = float(elem.attrib["y1"])
+    x2 = float(elem.attrib["x2"])
+    y2 = float(elem.attrib["y2"])
+    mx = (x1 + x2) / 2.0
+    my = (y1 + y2) / 2.0
+    attrib = {
+        k: v
+        for k, v in elem.attrib.items()
+        if k not in {"x1", "y1", "x2", "y2"}
+    }
+    attrib["d"] = f"M {x1:.2f} {y1:.2f} L {mx:.2f} {my:.2f} L {x2:.2f} {y2:.2f}"
+    return ET.Element(f"{{{_SVG_NS}}}path", attrib)
+
+
+def _append_tick_marker(defs: ET.Element, marker_id: str, offsets: tuple[float, ...]) -> None:
+    """Append a standard ``#geom-tick-*`` midpoint marker to ``<defs>``."""
+    marker = ET.SubElement(
+        defs,
+        f"{{{_SVG_NS}}}marker",
+        {
+            "id": marker_id,
+            "viewBox": "-6 -6 12 12",
+            "refX": "0",
+            "refY": "0",
+            "markerWidth": "10",
+            "markerHeight": "10",
+            "orient": "auto",
+            "markerUnits": "userSpaceOnUse",
+        },
+    )
+    for dx in offsets:
+        ET.SubElement(
+            marker,
+            f"{{{_SVG_NS}}}line",
+            {
+                "x1": f"{dx:g}",
+                "y1": "-4",
+                "x2": f"{dx:g}",
+                "y2": "4",
+                "stroke": "var(--geom-assert)",
+                "stroke-width": "1.6",
+                "stroke-linecap": "round",
+            },
+        )
+
+
+def _normalize_radiolarian_svg(svg_text: str, *, graphic_id: str) -> str:
+    """Normalize ``render_solid_svg`` output to GEOMETOR 5-layer ``--geom-*`` SVG spec."""
+    src_root = ET.fromstring(svg_text)
+    view_box = src_root.attrib.get("viewBox", "0 0 520 480")
+    width = src_root.attrib.get("width", "520")
+    height = src_root.attrib.get("height", "480")
+
+    root = ET.Element(
+        f"{{{_SVG_NS}}}svg",
+        {
+            "viewBox": view_box,
+            "width": width,
+            "height": height,
+            "class": "geometor-svg euclid-graphic",
+            "data-coord-space": "math",
+            "data-graphic-id": graphic_id,
+        },
+    )
+    style_el = ET.SubElement(root, f"{{{_SVG_NS}}}style")
+    style_el.text = _UNIFIED_SVG_CSS
+
+    defs_el = ET.SubElement(root, f"{{{_SVG_NS}}}defs")
+    _append_tick_marker(defs_el, "geom-tick-1", (0.0,))
+    _append_tick_marker(defs_el, "geom-tick-2", (-1.8, 1.8))
+    _append_tick_marker(defs_el, "geom-tick-3", (-3.2, 0.0, 3.2))
+
+    graphics_layer = ET.SubElement(
+        root, f"{{{_SVG_NS}}}g", {"data-layer": "graphics", "id": "graphics"}
+    )
+    ET.SubElement(
+        root,
+        f"{{{_SVG_NS}}}g",
+        {"data-layer": "highlights", "id": "highlights", "style": "pointer-events: none;"},
+    )
+    ET.SubElement(root, f"{{{_SVG_NS}}}g", {"data-layer": "elements", "id": "elements"})
+    ET.SubElement(root, f"{{{_SVG_NS}}}g", {"data-layer": "points", "id": "points"})
+    ET.SubElement(root, f"{{{_SVG_NS}}}g", {"data-layer": "labels", "id": "labels"})
+
+    for child in src_root:
+        tag = child.tag.split("}", 1)[-1]
+        cid = child.attrib.get("id", "")
+        if tag == "g" and cid == "hidden-edges":
+            hidden_g = ET.SubElement(
+                graphics_layer, f"{{{_SVG_NS}}}g", {"id": "hidden-edges"}
+            )
+            for item in child:
+                itag = item.tag.split("}", 1)[-1]
+                if itag == "line":
+                    hidden_g.append(_line_to_midpoint_path(item))
+                else:
+                    hidden_g.append(item)
+        elif tag == "g" and cid == "faces":
+            faces_g = ET.SubElement(graphics_layer, f"{{{_SVG_NS}}}g", {"id": "faces"})
+            for item in child:
+                item.attrib.pop("stroke", None)
+                faces_g.append(item)
+
+    ET.indent(root, space="  ")
+    return ET.tostring(root, encoding="unicode")
+
+
 def render_radiolarian_svg(
     key: str,
     *,
@@ -481,14 +643,15 @@ def render_radiolarian_svg(
         graphic_id: Optional SVG ``data-graphic-id`` attribute.
 
     Returns:
-        Valid XML SVG string with ``class="euclid-graphic"``.
+        Valid XML SVG string with ``class="geometor-svg euclid-graphic"``.
     """
     solid = build_radiolarian_solid(key, hollow=hollow)
     gid = graphic_id or f"haeckel-{key.replace('_', '-')}"
-    return render_solid_svg(
+    raw_svg = render_solid_svg(
         solid,
         yaw_deg=yaw_deg,
         pitch_deg=pitch_deg,
         style=style,
         graphic_id=gid,
     )
+    return _normalize_radiolarian_svg(raw_svg, graphic_id=gid)

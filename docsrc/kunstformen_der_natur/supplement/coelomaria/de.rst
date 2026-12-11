@@ -2,7 +2,8 @@
 :layout: book
 :type: de
 :language: de
-:title: III.D. Die Kunstformen der Obertiere (Coelomaria)
+:title: III.D. Coelomaria (Obertiere)
+:subtitle: Wurmtiere, Sterntiere, Weichtiere, Glieder- und Wirbeltiere
 :breadcrumb_title: III.D. Coelomaria
 :canonical_id: supplement-coelomaria
 :original_id: supplement-coelomaria
@@ -12,11 +13,11 @@
 
 .. _kunstformen_der_natur-supplement-coelomaria-de:
 
-=================================================
-III.D. Die Kunstformen der Obertiere (Coelomaria)
-=================================================
+=============================
+III.D. Coelomaria (Obertiere)
+=============================
 
-.. rubric:: Kunstformen der Natur (Leipzig und Wien, Bibliographisches Institut, 1899–1904)
+.. rubric:: Supplement-Heft · Dritter Abschnitt D (1904)
 
 .. note::
 

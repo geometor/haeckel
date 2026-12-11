@@ -1,7 +1,7 @@
 :order: 5
 :layout: book
 :type: notes
-:title: Notes — Plate 35. Hexactinellae — Glass Sponges
+:title: Notes — Plate 35
 :breadcrumb_title: Notes
 :canonical_id: Tafel 35 (Notes)
 :folio: 0181
@@ -10,9 +10,9 @@
 
 .. _kunstformen_der_natur-decade_04-plate_035-notes:
 
-===============================================
-Notes — Plate 35. Hexactinellae — Glass Sponges
-===============================================
+================
+Notes — Plate 35
+================
 
 **Promorphology & Exact Octahedral–Cubic Lattice Geometry**
 

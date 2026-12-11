@@ -14,9 +14,19 @@
       "label": "Elfte Lieferung — Supplement Cover (1904)",
       "caption": "Kunstformen der Natur, Elfte Lieferung (Supplement-Heft, 1904)",
       "publish_png": true,
-      "invert_png": false
+      "invert_png": false,
+      "bbox": [
+        54,
+        132,
+        1035,
+        1407
+      ]
     }
   ],
   "unit": null,
-  "transcription_blocked": false
+  "transcription_blocked": false,
+  "raw_size": [
+    1168,
+    1668
+  ]
 }

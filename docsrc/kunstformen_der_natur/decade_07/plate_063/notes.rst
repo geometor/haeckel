@@ -1,7 +1,7 @@
 :order: 3
 :layout: book
 :type: notes
-:title: Notes — Plate 63. Basimycetes — Basidiomycete Fungi
+:title: Notes — Plate 63
 :breadcrumb_title: Notes
 :canonical_id: Tafel 63 (Notes)
 :folio: 0337
@@ -10,9 +10,9 @@
 
 .. _kunstformen_der_natur-decade_07-plate_063-notes:
 
-===================================================
-Notes — Plate 63. Basimycetes — Basidiomycete Fungi
-===================================================
+================
+Notes — Plate 63
+================
 
 **Heteropolar Radial Architecture & Polygonal Meshes (C_8v / C_6v)**
    Plate 63 showcases how fungal turgor-driven morphogenesis spontaneously generates the same radial point groups (:term:`Stauraxonia (Kreuzachsige Grundformen)`) and fenestrated polyhedral cages encountered in marine radiolaria (Plates 1, 61) and anthozoans:

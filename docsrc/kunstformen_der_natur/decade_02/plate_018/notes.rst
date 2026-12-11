@@ -1,7 +1,7 @@
 :order: 8
 :layout: book
 :type: notes
-:title: Notes — Plate 18. Discomedusae — Disc Medusae (Cannostomae)
+:title: Notes — Plate 18
 :breadcrumb_title: Notes
 :canonical_id: Tafel 18 (Notes)
 :folio: 0095
@@ -10,9 +10,9 @@
 
 .. _kunstformen_der_natur-decade_02-plate_018-notes:
 
-===========================================================
-Notes — Plate 18. Discomedusae — Disc Medusae (Cannostomae)
-===========================================================
+================
+Notes — Plate 18
+================
 
 **Promorphology & Three-Order Radial Hierarchy (C_4v to C_16v)**
    Plate 18 provides the clearest anatomical diagram in *Kunstformen der Natur* of Haeckel's hierarchical classification of radial axes within tetramerous :term:`Stauraxonia (Kreuzachsige Grundformen)` (:math:`C_{4v}`, exact over :math:`\mathbb{Q}`):

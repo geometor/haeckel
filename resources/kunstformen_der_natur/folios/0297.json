@@ -14,9 +14,19 @@
       "label": "Tafel 56",
       "caption": "Kunstformen der Natur, Tafel 56 (Adolf Giltsch, 1899–1904)",
       "publish_png": true,
-      "invert_png": false
+      "invert_png": false,
+      "bbox": [
+        70,
+        132,
+        989,
+        1370
+      ]
     }
   ],
   "unit": "decade_06/plate_056",
-  "transcription_blocked": false
+  "transcription_blocked": false,
+  "raw_size": [
+    1168,
+    1668
+  ]
 }

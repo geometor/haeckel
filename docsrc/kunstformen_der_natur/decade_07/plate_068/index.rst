@@ -2,11 +2,12 @@
 :layout: book
 :type: en
 :language: en
-:title: Plate 68. Batrachia — Frogs
+:title: Plate 68
+:subtitle: Batrachia — Frogs
 :breadcrumb_title: Plate 68
 :canonical_id: Tafel 68
 :original_id: Tafel 68
-:excerpt: Plate 68 depicts ten ground and tree frogs (Batrachia / Anura, Frösche) in a richly modeled olive-umber pictorial lithograph by Adolf Giltsch, showcasing dramatic adaptive variations of the pentadactyl tetrapod body p...
+:excerpt: Ten ground and tree frogs showcasing adaptive pentadactyl variation and chevron-aligned dorsal brood symmetry in Hylodes lineatus.
 :folio: 0357
 :folios: 0357, 0358, 0359
 :tracks: English: index | German: de | Summary: summary | Notes: notes
@@ -15,15 +16,15 @@
 
 .. _kunstformen_der_natur-decade_07-plate_068:
 
-===========================
-Plate 68. Batrachia — Frogs
-===========================
+========
+Plate 68
+========
 
-.. rubric:: Ernst Haeckel — Art Forms in Nature (1899–1904)
+.. rubric:: Tafel 68. Batrachia — Frösche
 
 .. picture:: 0359.g1.jpg
-   :alt: Plate 68. Batrachia — Frogs
-   :caption: Ernst Haeckel, Art Forms in Nature — Plate 68. Batrachia — Frogs (lithography by Adolf Giltsch).
+   :alt: Plate 68: Batrachia — Frogs
+   :caption: Ernst Haeckel, Art Forms in Nature — Plate 68: Batrachia — Frogs (lithography by Adolf Giltsch).
 
 *Phylum of the Vertebrates (Wirbeltiere, Vertebrata); — Superclass of the Jawed Vertebrates (Kiefermäuler, Gnathostoma); — Class of the Amphibians (Lurche, Amphibia); — Subclass of the Smooth Amphibians (Nacktlurche, Lissamphibia); — Legion of the Frogs (Frösche, Batrachia) or Tailless Amphibians (Anura, Ecaudata); — Orders of the Ground Frogs (Ranacea) and Tree Frogs (Hylacea).*
 

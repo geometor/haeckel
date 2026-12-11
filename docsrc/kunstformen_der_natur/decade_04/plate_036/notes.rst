@@ -1,7 +1,7 @@
 :order: 6
 :layout: book
 :type: notes
-:title: Notes — Plate 36. Leptomedusae — Sun Jellies
+:title: Notes — Plate 36
 :breadcrumb_title: Notes
 :canonical_id: Tafel 36 (Notes)
 :folio: 0185
@@ -10,9 +10,9 @@
 
 .. _kunstformen_der_natur-decade_04-plate_036-notes:
 
-============================================
-Notes — Plate 36. Leptomedusae — Sun Jellies
-============================================
+================
+Notes — Plate 36
+================
 
 **Promorphology & Polymerous Binary Doubling**
 

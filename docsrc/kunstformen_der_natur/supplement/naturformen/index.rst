@@ -3,10 +3,11 @@
 :type: en
 :language: en
 :title: I. Natural Forms
+:subtitle: Plasma, Morphogenesis, and Teleology
 :breadcrumb_title: I. Natural Forms
 :canonical_id: supplement-naturformen
 :original_id: supplement-naturformen
-:excerpt: Part I (Die Naturformen) lays the biophysical and philosophical foundation of Kunstformen der Natur by synthesizing four nineteenth-century revolutions—the cell theory (1838), plasma theory (1858), theory of descent (...
+:excerpt: Biophysical synthesis of cell, plasma, descent, and protist theories grounding organic form-building in macromolecular plasma activity.
 :folio: 0547
 :folios: 0547, 0548
 :tracks: English: index | German: de | Summary: summary | Notes: notes
@@ -17,11 +18,7 @@
 I. Natural Forms
 ================
 
-.. rubric:: Ernst Haeckel — Art Forms in Nature (1899–1904)
-
-.. note::
-
-   **Archival Notice (I. Die Naturformen, 1904)** — Verbatim German transcription of folios ``0547``–``0548`` (pp. 7–8) is deferred (``transcription_blocked: true``). Consult the primary Smithsonian / BHL archival witness scans (`0547.png <https://github.com/geometor/haeckel/blob/main/resources/kunstformen_der_natur/folios/0547.png>`_, `0548.png <https://github.com/geometor/haeckel/blob/main/resources/kunstformen_der_natur/folios/0548.png>`_) directly.
+.. rubric:: I. Die Naturformen
 
 Plasma (the Formative "Living Substance")
 -----------------------------------------

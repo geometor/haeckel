@@ -1,7 +1,7 @@
 :order: 3
 :layout: book
 :type: notes
-:title: Notes — Plate 83. Lichenes — Lichens
+:title: Notes — Plate 83
 :breadcrumb_title: Notes
 :canonical_id: Tafel 83 (Notes)
 :folio: 0441
@@ -10,9 +10,9 @@
 
 .. _kunstformen_der_natur-decade_09-plate_083-notes:
 
-====================================
-Notes — Plate 83. Lichenes — Lichens
-====================================
+================
+Notes — Plate 83
+================
 
 **Promorphology & Morphogenesis (*Anaxonia* :math:`C_1`, Radial Diffusion Fronts & Tiered Verticils)**
    As compound symbiotic thallophytes, lichens fall globally under Haeckel's :term:`Promorphologie (Grundformenlehre)` class of **Anaxonia** (:math:`C_1`), lacking fixed skeletal crystal axes, yet Plate 83 deliberately isolates three recurring geometric growth regimes:

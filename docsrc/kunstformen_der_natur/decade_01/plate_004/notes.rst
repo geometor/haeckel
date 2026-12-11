@@ -1,7 +1,7 @@
 :order: 4
 :layout: book
 :type: notes
-:title: Notes — Plate 4. Diatomea — Diatoms
+:title: Notes — Plate 4
 :breadcrumb_title: Notes
 :canonical_id: Tafel 4 (Notes)
 :folio: 0029
@@ -10,9 +10,9 @@
 
 .. _kunstformen_der_natur-decade_01-plate_004-notes:
 
-===================================
-Notes — Plate 4. Diatomea — Diatoms
-===================================
+===============
+Notes — Plate 4
+===============
 
 **Dihedral Frustule Symmetry (D_3h, D_6h, and D_nh)**
    Haeckel explicitly enumerates the geometric fundamental forms (*geometrische Grundformen*) displayed across Plate 4's two-valved silica pillboxes (*epitheca* / *hypotheca*):

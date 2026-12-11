@@ -2,22 +2,23 @@
 :layout: book
 :type: en
 :language: en
-:title: III.C. Art Forms of the Lower Animals (Coelenteria)
+:title: III.C. Coelenteria
+:subtitle: Art Forms of the Lower Animals
 :breadcrumb_title: III.C. Coelenteria
 :canonical_id: supplement-coelenteria
 :original_id: supplement-coelenteria
-:excerpt: Section III.C introduces multicellular tissue-forming animals (Metazoa) from the ancestral monaxial Gastraea archetype and divides them into acoelomate lower animals (Coelenteria) and coelomate higher animals (Coeloma...
+:excerpt: Zoological survey of Gastraeades, sponges, thirty Cnidaria plates, and flatworms linking life-cycle transitions to radial symmetry.
 :folio: 0561
 :folios: 0561, 0562, 0563, 0564, 0565, 0566, 0567
 :tracks: English: index | German: de | Summary: summary | Notes: notes
 
 .. _kunstformen_der_natur-supplement-coelenteria:
 
-===================================================
-III.C. Art Forms of the Lower Animals (Coelenteria)
-===================================================
+==================
+III.C. Coelenteria
+==================
 
-.. rubric:: Ernst Haeckel — Art Forms in Nature (1899–1904)
+.. rubric:: III.C. Die Kunstformen der Niedertiere (Coelenteria)
 
 The multicellular and tissue-forming animals, which we group together as tissue animals (*Metazoa*), differ essentially and thoroughly from the unicellular primitive animals (*Protozoa*) in that it is not the single cell that determines the character and form of the animal organism, but rather the tissue—that is, the firm union of many social cells combined into a higher unity. The various vital activities of the *Metazoa* are therefore mediated not by organelles—that is, parts of a single cell—but rather by organs, that is, by definitely shaped and ordered multicellular body parts composed of different tissues. In the organism of the higher tissue animals the number and diversity of these organs are very great, since here, in consequence of far-reaching division of labor, numerous distinct body parts have developed highly manifold functions and forms. At the older and lower stages of development, by contrast, we still find very simple relations in the differentiation of tissues and organs; the simplest of all occur in the *Gastraeades*.
 

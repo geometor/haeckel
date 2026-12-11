@@ -29,7 +29,7 @@ from geometor.haeckel.radiolaria import (
 
 def test_version_and_cli() -> None:
     """Verify semantic version and clean zero-argument CLI execution."""
-    assert __version__ == "0.1.0"
+    assert __version__ == "0.1.1"
     assert run([]) == 0
 
 
@@ -68,14 +68,20 @@ def test_radiolarian_solids_and_svgs(tmp_path: Path) -> None:
     assert ico.num_vertices > 12
 
     svg = render_radiolarian_svg("circogonia_icosahedra")
-    assert "euclid-graphic" in svg
+    assert "geometor-svg euclid-graphic" in svg
+    assert 'data-coord-space="math"' in svg
+    for layer in ("graphics", "highlights", "elements", "points", "labels"):
+        assert f'data-layer="{layer}"' in svg
+    assert "--geom-fg" in svg
+    assert 'id="geom-tick-1"' in svg
     assert "<script" not in svg.lower()
 
     written = generate_companion_svgs(tmp_path)
     assert len(written) == len(PLATE_SVG_SPECS)
     for path in written:
         text = path.read_text(encoding="utf-8")
-        assert "euclid-graphic" in text
+        assert "geometor-svg euclid-graphic" in text
+        assert "--geom-fg" in text
         assert "<script" not in text.lower()
 
 

@@ -2,7 +2,8 @@
 :layout: book
 :type: de
 :language: de
-:title: Tafel 73. Ascomycetes — Schlauchpilze
+:title: Tafel 73
+:subtitle: Ascomycetes — Schlauchpilze
 :breadcrumb_title: Tafel 73
 :canonical_id: Tafel 73
 :original_id: Tafel 73
@@ -12,15 +13,15 @@
 
 .. _kunstformen_der_natur-decade_08-plate_073-de:
 
-=====================================
-Tafel 73. Ascomycetes — Schlauchpilze
-=====================================
+========
+Tafel 73
+========
 
-.. rubric:: Kunstformen der Natur (Leipzig und Wien, Bibliographisches Institut, 1899–1904)
+.. rubric:: Kunstformen der Natur (1899–1904)
 
 .. picture:: 0389.g1.jpg
-   :alt: Tafel 73. Ascomycetes — Schlauchpilze
-   :caption: Ernst Haeckel, Kunstformen der Natur — Tafel 73. Ascomycetes — Schlauchpilze (Lithographie: Adolf Giltsch).
+   :alt: Tafel 73: Ascomycetes — Schlauchpilze
+   :caption: Ernst Haeckel, Kunstformen der Natur — Tafel 73: Ascomycetes — Schlauchpilze (Lithographie: Adolf Giltsch).
 
 .. note::
 

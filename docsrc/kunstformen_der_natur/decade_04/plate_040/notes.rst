@@ -1,7 +1,7 @@
 :order: 10
 :layout: book
 :type: notes
-:title: Notes — Plate 40. Asteridea — Sea Stars
+:title: Notes — Plate 40
 :breadcrumb_title: Notes
 :canonical_id: Tafel 40 (Notes)
 :folio: 0203
@@ -10,9 +10,9 @@
 
 .. _kunstformen_der_natur-decade_04-plate_040-notes:
 
-=======================================
-Notes — Plate 40. Asteridea — Sea Stars
-=======================================
+================
+Notes — Plate 40
+================
 
 **Promorphology & The :math:`C_s \to C_{5v}` Metamorphic Symmetry Transition**
 

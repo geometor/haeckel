@@ -2,7 +2,8 @@
 :layout: book
 :type: de
 :language: de
-:title: Tafel 36. Leptomedusae — Faltenquallen
+:title: Tafel 36
+:subtitle: Leptomedusae — Faltenquallen
 :breadcrumb_title: Tafel 36
 :canonical_id: Tafel 36
 :original_id: Tafel 36
@@ -12,15 +13,15 @@
 
 .. _kunstformen_der_natur-decade_04-plate_036-de:
 
-======================================
-Tafel 36. Leptomedusae — Faltenquallen
-======================================
+========
+Tafel 36
+========
 
-.. rubric:: Kunstformen der Natur (Leipzig und Wien, Bibliographisches Institut, 1899–1904)
+.. rubric:: Kunstformen der Natur (1899–1904)
 
 .. picture:: 0187.g1.jpg
-   :alt: Tafel 36. Leptomedusae — Faltenquallen
-   :caption: Ernst Haeckel, Kunstformen der Natur — Tafel 36. Leptomedusae — Faltenquallen (Lithographie: Adolf Giltsch).
+   :alt: Tafel 36: Leptomedusae — Faltenquallen
+   :caption: Ernst Haeckel, Kunstformen der Natur — Tafel 36: Leptomedusae — Faltenquallen (Lithographie: Adolf Giltsch).
 
 .. note::
 

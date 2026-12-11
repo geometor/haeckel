@@ -1,7 +1,7 @@
 :order: 7
 :layout: book
 :type: notes
-:title: Notes — Plate 7. Siphonophorae — Colonial Jellyfishes
+:title: Notes — Plate 7
 :breadcrumb_title: Notes
 :canonical_id: Tafel 7 (Notes)
 :folio: 0043
@@ -10,9 +10,9 @@
 
 .. _kunstformen_der_natur-decade_01-plate_007-notes:
 
-=====================================================
-Notes — Plate 7. Siphonophorae — Colonial Jellyfishes
-=====================================================
+===============
+Notes — Plate 7
+===============
 
 **Octamerous Pneumatophores (C_8v) & Colonial Polymorphism**
    Plate 7 illustrates two complementary morphological principles in Haeckel's comparative zoology:

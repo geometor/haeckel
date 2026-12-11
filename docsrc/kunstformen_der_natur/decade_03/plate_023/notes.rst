@@ -1,7 +1,7 @@
 :order: 3
 :layout: book
 :type: notes
-:title: Notes — Plate 23. Bryozoa — Moss Animals
+:title: Notes — Plate 23
 :breadcrumb_title: Notes
 :canonical_id: Tafel 23 (Notes)
 :folio: 0121
@@ -10,9 +10,9 @@
 
 .. _kunstformen_der_natur-decade_03-plate_023-notes:
 
-========================================
-Notes — Plate 23. Bryozoa — Moss Animals
-========================================
+================
+Notes — Plate 23
+================
 
 Promorphology & Symmetry Analysis
 ---------------------------------

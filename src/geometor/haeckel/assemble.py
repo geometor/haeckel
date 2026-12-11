@@ -299,12 +299,16 @@ def _plate_lead_block(
     fname = f"{main_fid}.g1.jpg"
     pnum = unit.get("plate_num")
     if lang == "de":
-        title = str(unit.get("title_de") or f"Tafel {pnum}").strip()
-        cap = f"Ernst Haeckel, Kunstformen der Natur — {title} (Lithographie: Adolf Giltsch)."
+        base = str(unit.get("title_de") or f"Tafel {pnum}").strip()
+        sub = str(unit.get("subtitle_de") or "").strip()
+        label = f"{base}: {sub}" if sub else base
+        cap = f"Ernst Haeckel, Kunstformen der Natur — {label} (Lithographie: Adolf Giltsch)."
     else:
-        title = str(unit.get("title_en") or f"Plate {pnum}").strip()
-        cap = f"Ernst Haeckel, Art Forms in Nature — {title} (lithography by Adolf Giltsch)."
-    return _render_plate_picture_block(fname, alt_text=title, caption=cap), fname
+        base = str(unit.get("title_en") or f"Plate {pnum}").strip()
+        sub = str(unit.get("subtitle_en") or "").strip()
+        label = f"{base}: {sub}" if sub else base
+        cap = f"Ernst Haeckel, Art Forms in Nature — {label} (lithography by Adolf Giltsch)."
+    return _render_plate_picture_block(fname, alt_text=label, caption=cap), fname
 
 
 def compile_unit_de_rst(
@@ -326,6 +330,11 @@ def compile_unit_de_rst(
     order = int(unit["order"])
     canonical_id = str(unit["canonical_id"])
     title_de = str(unit["title_de"]).strip()
+    subtitle_de = str(unit.get("subtitle_de") or "").strip()
+    rubric_de = str(
+        unit.get("rubric_de")
+        or "Kunstformen der Natur (Leipzig und Wien, Bibliographisches Institut, 1899–1904)"
+    ).strip()
     breadcrumb_de = str(unit.get("breadcrumb_de") or canonical_id).strip()
     folios: list[str] = [str(f) for f in unit["folios"]]
     text_folios: list[str] = [str(f) for f in (unit.get("text_folios") or folios)]
@@ -406,6 +415,7 @@ def compile_unit_de_rst(
             ("type", "de"),
             ("language", "de"),
             ("title", title_de),
+            ("subtitle", subtitle_de),
             ("breadcrumb_title", breadcrumb_de),
             ("canonical_id", canonical_id),
             ("original_id", canonical_id),
@@ -419,10 +429,7 @@ def compile_unit_de_rst(
         fm_str,
         f".. _{anchor_de}:",
         _rst_overlined_h1(title_de),
-        (
-            ".. rubric:: Kunstformen der Natur "
-            "(Leipzig und Wien, Bibliographisches Institut, 1899–1904)"
-        ),
+        f".. rubric:: {rubric_de}",
     ]
     if body_joined:
         parts.append(body_joined)
@@ -723,6 +730,10 @@ def assemble_edition(
         order = int(unit["order"])
         canonical_id = str(unit["canonical_id"])
         title_en = str(unit["title_en"]).strip()
+        subtitle_en = str(unit.get("subtitle_en") or "").strip()
+        rubric_en = str(
+            unit.get("rubric_en") or "Ernst Haeckel — Art Forms in Nature (1899–1904)"
+        ).strip()
         title_de = str(unit["title_de"]).strip()
         breadcrumb_en = str(unit.get("breadcrumb_en") or canonical_id).strip()
         folios = [str(f) for f in unit["folios"]]
@@ -775,6 +786,7 @@ def assemble_edition(
             ("type", "en"),
             ("language", "en"),
             ("title", title_en),
+            ("subtitle", subtitle_en),
             ("breadcrumb_title", breadcrumb_en),
             ("canonical_id", canonical_id),
             ("original_id", canonical_id),
@@ -791,7 +803,7 @@ def assemble_edition(
             en_fm,
             f".. _{anchor_base}:",
             _rst_overlined_h1(title_en),
-            ".. rubric:: Ernst Haeckel — Art Forms in Nature (1899–1904)",
+            f".. rubric:: {rubric_en}",
         ]
         if en_lead_pic:
             en_parts.append(en_lead_pic)

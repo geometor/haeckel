@@ -1,7 +1,7 @@
 :order: 6
 :layout: book
 :type: notes
-:title: Notes — Plate 96. Chaetopoda — Bristle Worms
+:title: Notes — Plate 96
 :breadcrumb_title: Notes
 :canonical_id: Tafel 96 (Notes)
 :folio: 0515
@@ -10,9 +10,9 @@
 
 .. _kunstformen_der_natur-decade_10-plate_096-notes:
 
-============================================
-Notes — Plate 96. Chaetopoda — Bristle Worms
-============================================
+================
+Notes — Plate 96
+================
 
 Promorphological & Geometric Analysis
 -------------------------------------

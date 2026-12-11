@@ -2,7 +2,8 @@
 :layout: book
 :type: de
 :language: de
-:title: Tafel 85. Ascidiae — Seescheiden
+:title: Tafel 85
+:subtitle: Ascidiae — Seescheiden
 :breadcrumb_title: Tafel 85
 :canonical_id: Tafel 85
 :original_id: Tafel 85
@@ -12,15 +13,15 @@
 
 .. _kunstformen_der_natur-decade_09-plate_085-de:
 
-================================
-Tafel 85. Ascidiae — Seescheiden
-================================
+========
+Tafel 85
+========
 
-.. rubric:: Kunstformen der Natur (Leipzig und Wien, Bibliographisches Institut, 1899–1904)
+.. rubric:: Kunstformen der Natur (1899–1904)
 
 .. picture:: 0457.g1.jpg
-   :alt: Tafel 85. Ascidiae — Seescheiden
-   :caption: Ernst Haeckel, Kunstformen der Natur — Tafel 85. Ascidiae — Seescheiden (Lithographie: Adolf Giltsch).
+   :alt: Tafel 85: Ascidiae — Seescheiden
+   :caption: Ernst Haeckel, Kunstformen der Natur — Tafel 85: Ascidiae — Seescheiden (Lithographie: Adolf Giltsch).
 
 .. note::
 

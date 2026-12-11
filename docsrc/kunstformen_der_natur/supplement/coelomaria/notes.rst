@@ -1,7 +1,7 @@
 :order: 7
 :layout: book
 :type: notes
-:title: Notes — III.D. Art Forms of the Higher Animals (Coelomaria)
+:title: Notes — III.D. Coelomaria
 :breadcrumb_title: Notes
 :canonical_id: supplement-coelomaria (Notes)
 :folio: 0568
@@ -10,9 +10,9 @@
 
 .. _kunstformen_der_natur-supplement-coelomaria-notes:
 
-===========================================================
-Notes — III.D. Art Forms of the Higher Animals (Coelomaria)
-===========================================================
+=========================
+Notes — III.D. Coelomaria
+=========================
 
 **Archival Pagination & Gathering Marks**
    Section III.D (*D. Die Kunstformen der Obertiere (Coelomaria)*) opens in the lower-left column of folio ``0568`` (p. 28, immediately below the conclusion of *C. 4) Plattentiere*) and runs through folio ``0587`` (p. 47), spanning twenty continuous leaves across gatherings ``5`` (p. 33, ``5*`` on p. 35) and ``6`` (p. 41, ``6*`` on p. 43).

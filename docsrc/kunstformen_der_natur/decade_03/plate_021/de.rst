@@ -2,7 +2,8 @@
 :layout: book
 :type: de
 :language: de
-:title: Tafel 21. Acanthometra — Stachelstrahlinge
+:title: Tafel 21
+:subtitle: Acanthometra — Stachelstrahlinge
 :breadcrumb_title: Tafel 21
 :canonical_id: Tafel 21
 :original_id: Tafel 21
@@ -12,15 +13,15 @@
 
 .. _kunstformen_der_natur-decade_03-plate_021-de:
 
-==========================================
-Tafel 21. Acanthometra — Stachelstrahlinge
-==========================================
+========
+Tafel 21
+========
 
-.. rubric:: Kunstformen der Natur (Leipzig und Wien, Bibliographisches Institut, 1899–1904)
+.. rubric:: Kunstformen der Natur (1899–1904)
 
 .. picture:: 0115.g1.jpg
-   :alt: Tafel 21. Acanthometra — Stachelstrahlinge
-   :caption: Ernst Haeckel, Kunstformen der Natur — Tafel 21. Acanthometra — Stachelstrahlinge (Lithographie: Adolf Giltsch).
+   :alt: Tafel 21: Acanthometra — Stachelstrahlinge
+   :caption: Ernst Haeckel, Kunstformen der Natur — Tafel 21: Acanthometra — Stachelstrahlinge (Lithographie: Adolf Giltsch).
 
 .. note::
 

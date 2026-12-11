@@ -2,7 +2,8 @@
 :layout: book
 :type: de
 :language: de
-:title: III.C. Die Kunstformen der Niedertiere (Coelenteria)
+:title: III.C. Coelenteria (Niedertiere)
+:subtitle: Gastraeaden, Schwämme, Nesseltiere und Plattentiere
 :breadcrumb_title: III.C. Coelenteria
 :canonical_id: supplement-coelenteria
 :original_id: supplement-coelenteria
@@ -12,11 +13,11 @@
 
 .. _kunstformen_der_natur-supplement-coelenteria-de:
 
-====================================================
-III.C. Die Kunstformen der Niedertiere (Coelenteria)
-====================================================
+================================
+III.C. Coelenteria (Niedertiere)
+================================
 
-.. rubric:: Kunstformen der Natur (Leipzig und Wien, Bibliographisches Institut, 1899–1904)
+.. rubric:: Supplement-Heft · Dritter Abschnitt C (1904)
 
 .. note::
 

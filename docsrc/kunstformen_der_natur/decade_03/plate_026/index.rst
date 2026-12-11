@@ -2,11 +2,12 @@
 :layout: book
 :type: en
 :language: en
-:title: Plate 26. Trachomedusae — Club-Medusae
+:title: Plate 26
+:subtitle: Trachomedusae — Club-Medusae
 :breadcrumb_title: Plate 26
 :canonical_id: Tafel 26
 :original_id: Tafel 26
-:excerpt: Tafel 26 showcases three hexamerous proboscis-medusae of the trachomedusan family Geryonidae (Carmaris Giltschi, Carmarina hastata, and Geryones elephas), including developmental larvae and the signature species dedic...
+:excerpt: Three hexamerous Geryonidae club-medusae—including Carmaris Giltschi—with sixfold tentacles, floral oral lips, and centripetal canals.
 :folio: 0133
 :folios: 0133, 0134, 0135
 :tracks: English: index | German: de | Summary: summary | Notes: notes
@@ -15,15 +16,15 @@
 
 .. _kunstformen_der_natur-decade_03-plate_026:
 
-======================================
-Plate 26. Trachomedusae — Club-Medusae
-======================================
+========
+Plate 26
+========
 
-.. rubric:: Ernst Haeckel — Art Forms in Nature (1899–1904)
+.. rubric:: Tafel 26. Trachomedusae — Kolbenquallen
 
 .. picture:: 0135.g1.jpg
-   :alt: Plate 26. Trachomedusae — Club-Medusae
-   :caption: Ernst Haeckel, Art Forms in Nature — Plate 26. Trachomedusae — Club-Medusae (lithography by Adolf Giltsch).
+   :alt: Plate 26: Trachomedusae — Club-Medusae
+   :caption: Ernst Haeckel, Art Forms in Nature — Plate 26: Trachomedusae — Club-Medusae (lithography by Adolf Giltsch).
 
 *Phylum of Nettle-Animals (Cnidaria); — Class of Veiled Medusae (Craspedotae); — Order of Club-Medusae (Trachomedusae); — Family of Proboscis-Medusae (Geryonidae).*
 

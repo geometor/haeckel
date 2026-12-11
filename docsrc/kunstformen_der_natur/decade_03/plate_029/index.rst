@@ -2,11 +2,12 @@
 :layout: book
 :type: en
 :language: en
-:title: Plate 29. Tetracoralla — Four-Rayed Star Corals
+:title: Plate 29
+:subtitle: Tetracoralla — Four-Rayed Star Corals
 :breadcrumb_title: Plate 29
 :canonical_id: Tafel 29
 :original_id: Tafel 29
-:excerpt: Tafel 29 depicts fifteen extinct Paleozoic four-rayed star corals (Tetracoralla / Rugosa, plus the tabulate Alveolites) from Silurian, Devonian, and Carboniferous strata, spanning solitary horn corals (Omphyma, Zaphre...
+:excerpt: Fifteen extinct Paleozoic tetracorals including square Goniophyllum and solitary horn corals exhibiting fourfold and bilateral septa.
 :folio: 0145
 :folios: 0145, 0146, 0147, 0149
 :tracks: English: index | German: de | Summary: summary | Notes: notes
@@ -15,15 +16,15 @@
 
 .. _kunstformen_der_natur-decade_03-plate_029:
 
-===============================================
-Plate 29. Tetracoralla — Four-Rayed Star Corals
-===============================================
+========
+Plate 29
+========
 
-.. rubric:: Ernst Haeckel — Art Forms in Nature (1899–1904)
+.. rubric:: Tafel 29. Tetracoralla — Vierstrahlige Sternkorallen
 
 .. picture:: 0149.g1.jpg
-   :alt: Plate 29. Tetracoralla — Four-Rayed Star Corals
-   :caption: Ernst Haeckel, Art Forms in Nature — Plate 29. Tetracoralla — Four-Rayed Star Corals (lithography by Adolf Giltsch).
+   :alt: Plate 29: Tetracoralla — Four-Rayed Star Corals
+   :caption: Ernst Haeckel, Art Forms in Nature — Plate 29: Tetracoralla — Four-Rayed Star Corals (lithography by Adolf Giltsch).
 
 *Phylum of Nettle-Animals (Cnidaria); — Class of Corals (Anthozoa); — Legion of Star Corals (Zoantharia); — Order of Four-Rayed Star Corals (Tetracoralla).*
 

@@ -2,7 +2,8 @@
 :layout: book
 :type: de
 :language: de
-:title: Tafel 45. Campanariae — Glockenpolypen
+:title: Tafel 45
+:subtitle: Campanariae — Glockenpolypen
 :breadcrumb_title: Tafel 45
 :canonical_id: Tafel 45
 :original_id: Tafel 45
@@ -12,15 +13,15 @@
 
 .. _kunstformen_der_natur-decade_05-plate_045-de:
 
-======================================
-Tafel 45. Campanariae — Glockenpolypen
-======================================
+========
+Tafel 45
+========
 
-.. rubric:: Kunstformen der Natur (Leipzig und Wien, Bibliographisches Institut, 1899–1904)
+.. rubric:: Kunstformen der Natur (1899–1904)
 
 .. picture:: 0235.g1.jpg
-   :alt: Tafel 45. Campanariae — Glockenpolypen
-   :caption: Ernst Haeckel, Kunstformen der Natur — Tafel 45. Campanariae — Glockenpolypen (Lithographie: Adolf Giltsch).
+   :alt: Tafel 45: Campanariae — Glockenpolypen
+   :caption: Ernst Haeckel, Kunstformen der Natur — Tafel 45: Campanariae — Glockenpolypen (Lithographie: Adolf Giltsch).
 
 .. note::
 

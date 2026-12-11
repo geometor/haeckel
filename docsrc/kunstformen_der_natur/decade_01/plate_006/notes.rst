@@ -1,7 +1,7 @@
 :order: 6
 :layout: book
 :type: notes
-:title: Notes — Plate 6. Tubulariae — Tubular Polyps
+:title: Notes — Plate 6
 :breadcrumb_title: Notes
 :canonical_id: Tafel 6 (Notes)
 :folio: 0039
@@ -10,9 +10,9 @@
 
 .. _kunstformen_der_natur-decade_01-plate_006-notes:
 
-============================================
-Notes — Plate 6. Tubulariae — Tubular Polyps
-============================================
+===============
+Notes — Plate 6
+===============
 
 **Tetramerous Stauraxonia (C_4v) & Alternating Life Cycles**
    Plate 6 is Haeckel's visual demonstration of hydrozoan *metagenesis* — the generational oscillation between a sessile radial polyp and a free-swimming tetramerous medusa. The canonical symmetry group is :math:`C_{4v}` (*Stauraxonia tetramera*, order 8 over :math:`\mathbb{Q}`):

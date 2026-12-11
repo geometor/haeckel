@@ -14,9 +14,19 @@
       "label": "Erste Lieferung — Title Cover (1899)",
       "caption": "Kunstformen der Natur, Erste Lieferung cover (Bibliographisches Institut, 1899)",
       "publish_png": true,
-      "invert_png": false
+      "invert_png": false,
+      "bbox": [
+        53,
+        127,
+        1032,
+        1405
+      ]
     }
   ],
   "unit": null,
-  "transcription_blocked": false
+  "transcription_blocked": false,
+  "raw_size": [
+    1162,
+    1668
+  ]
 }

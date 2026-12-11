@@ -1,7 +1,7 @@
 :order: 4
 :layout: book
 :type: notes
-:title: Notes — Plate 14. Peridinea — Armored Dinoflagellates
+:title: Notes — Plate 14
 :breadcrumb_title: Notes
 :canonical_id: Tafel 14 (Notes)
 :folio: 0079
@@ -10,9 +10,9 @@
 
 .. _kunstformen_der_natur-decade_02-plate_014-notes:
 
-=====================================================
-Notes — Plate 14. Peridinea — Armored Dinoflagellates
-=====================================================
+================
+Notes — Plate 14
+================
 
 **Promorphology & Helical Armor Geometry (Anaxonia, C_1)**
    Unlike the bivalved silica boxes of Plate 4 (*Diatomea*), armored *Peridinea* assemble polygonal cellulose *thecae* into strongly heteropolar, slightly chiral shells belonging to Haeckel's *Anaxonia* (:math:`C_1`) with approximate sagittal plane tendencies (:term:`Eudipleura / Zygopleura (Zweiseitig-Symmetrische)`):
