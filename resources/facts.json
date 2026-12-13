@@ -1,0 +1,806 @@
+{
+  "schema_version": "geometor.facts.v1",
+  "repo": "haeckel",
+  "author": "Ernst Haeckel",
+  "works": [
+    {
+      "slug": "kunstformen_der_natur",
+      "title": "Kunstformen der Natur (100 Illustrationstafeln mit beschreibendem Text & Supplement-Heft)",
+      "year": "1899-1904"
+    },
+    {
+      "slug": "generelle_morphologie",
+      "title": "Generelle Morphologie der Organismen, Band I (Viertes Buch: Allgemeine Grundformenlehre / Promorphologie)",
+      "year": "1866"
+    },
+    {
+      "slug": "challenger_radiolaria",
+      "title": "Report on the Radiolaria Collected by H.M.S. Challenger during the Years 1873–1876 (Zoology Vol. XVIII)",
+      "year": "1887"
+    },
+    {
+      "slug": "die_radiolarien",
+      "title": "Die Radiolarien (Rhizopoda Radiaria): Eine Monographie",
+      "year": "1862"
+    }
+  ],
+  "facts": [
+    {
+      "id": "HAE-PM-01",
+      "work": "generelle_morphologie",
+      "locus": "Book IV, Chs. 12–15 (pp. 375–574); Supplement-Heft, Tabelle 2 (p. 49)",
+      "kind": "taxonomy",
+      "title": "Four-Class Promorphological System of Organic Fundamental Forms",
+      "enunciation": "All organic and inorganic natural bodies are mathematically classified by the geometric dimension of their symmetry center—whether a point (Centrostigma), a straight principal axis (Centraxonia), a sagittal median plane (Centroplana), or absent (Centraporia)—subdivided by axis equality and polar differentiation into six subclasses and nine orders corresponding directly to finite orthogonal point groups.",
+      "field_or_domain": "O(3) / Finite point groups",
+      "invariants": [
+        "Four classes: Centrostigma (point), Centraxonia (line), Centroplana (plane), Centraporia (absent)",
+        "Six subclasses: Homaxonia, Polyaxonia, Monaxonia, Stauraxonia, Triaxonia, Anaxonia",
+        "All 10 canonical Schoenflies generators satisfy M^T M = I_3 and det(M) in {+1, -1}"
+      ],
+      "uses": [],
+      "concordant_with": [
+        "polyhedra:point_groups",
+        "thompson:on_growth_and_form:ch9",
+        "kepler:strena_de_nive_sexangula"
+      ],
+      "verifier": "geometor.haeckel.promorphology:get_promorphology_catalog",
+      "tags": [
+        "promorphology",
+        "grundformen",
+        "schoenflies",
+        "symmetry",
+        "taxonomy"
+      ]
+    },
+    {
+      "id": "HAE-PM-02",
+      "work": "kunstformen_der_natur",
+      "locus": "Supplement-Heft, Tabelle 2 (Order 2); Tafel 1",
+      "kind": "definition",
+      "title": "Endospheric Polyhedron (Centropolyeder / Phatnosphaera)",
+      "enunciation": "An endospheric fundamental form (Centropolyeder or faceted sphere, Phatnosphaera) is a polyaxial organic skeleton whose vertices all lie upon a single concentric spherical surface, dividing the body through a central point by finitely many equal axes and symmetry planes.",
+      "field_or_domain": "Q / Q(phi) / S^2",
+      "invariants": [
+        "Geometric center is a single point (Stigma centrale)",
+        "All polyhedral vertices lie at constant circumradius quadrance Q_R on S^2",
+        "Realizes tetrahedral (T_d), octahedral/cubic (O_h), and icosahedral/dodecahedral (I_h) groups"
+      ],
+      "uses": [
+        "HAE-PM-01"
+      ],
+      "concordant_with": [
+        "polyhedra:platonic_solids",
+        "euclid:elements_xiii_13_18",
+        "pacioli:corpora_vacua"
+      ],
+      "verifier": "geometor.haeckel.promorphology:get_promorphology_class",
+      "tags": [
+        "centropolyeder",
+        "phatnosphaera",
+        "platonic",
+        "radiolaria",
+        "definition"
+      ]
+    },
+    {
+      "id": "HAE-PM-03",
+      "work": "kunstformen_der_natur",
+      "locus": "Supplement-Heft, Grundformen (pp. 7–11) & Tabelle 2 (Order 1)",
+      "kind": "definition",
+      "title": "Holospheric Primordial Sphere (Holosphaera)",
+      "enunciation": "The smooth sphere (Holosphaera, Homaxonia Order 1) is the ontogenetic and phylogenetic primordial fundamental form of structureless Monera (Chromacea), unicellular ovum and radiolarian plasma spheres (Actissa, Thalassicolla), and single-layered free-swimming coenobia (Volvox), admitting infinitely many equal axes and cutting planes through its point center.",
+      "field_or_domain": "SO(3) / O(3) on S^2",
+      "invariants": [
+        "Continuous spherical symmetry group O(3)",
+        "Infinitely many equal axes and diametral symplanes through Stigma centrale",
+        "Constant radial distance on S^2 prior to symmetry breaking"
+      ],
+      "uses": [
+        "HAE-PM-01"
+      ],
+      "concordant_with": [
+        "thompson:on_growth_and_form:ch5_cells",
+        "kepler:harmonices_mundi"
+      ],
+      "verifier": null,
+      "tags": [
+        "holosphaera",
+        "monera",
+        "coenobia",
+        "blastula",
+        "sphere"
+      ]
+    },
+    {
+      "id": "HAE-PM-04",
+      "work": "kunstformen_der_natur",
+      "locus": "Supplement-Heft, Inorganic vs. Organic Fundamental Forms; Tafel 1, Fig. 1",
+      "kind": "theorem",
+      "title": "Crystallographic Restriction Contrast Between Mineral Lattices and Floating Plankton",
+      "enunciation": "A periodic 3D Bravais crystal lattice forces every proper rotational symmetry matrix R of order n to be conjugate into GL(3, Z) with integer trace tr(R) = 1 + 2 cos(2 pi / n) in Z, restricting inorganic crystals to rotational orders n in {1, 2, 3, 4, 6}. By contrast, fivefold rotation yields tr(R_5) = 1 + 2 cos(2 pi / 5) = phi not in Z, explaining why icosahedral (I_h) and pentamerous (C_5v) symmetries appear freely in floating radiolarians and organisms unconstrained by spatial crystal packing.",
+      "field_or_domain": "Q(phi) / GL(3, Z)",
+      "invariants": [
+        "Allowed crystallographic rotation orders: {1, 2, 3, 4, 6}",
+        "tr(R_5) = 1 + 2 cos(2 pi / 5) = phi = (1 + sqrt(5)) / 2 not in Z",
+        "2 cos(2 pi / 5) = phi^(-1) = (sqrt(5) - 1) / 2"
+      ],
+      "uses": [
+        "HAE-PM-02"
+      ],
+      "concordant_with": [
+        "polyhedra:icosahedral_group",
+        "kepler:strena_de_nive_sexangula",
+        "thompson:on_growth_and_form:ch9"
+      ],
+      "verifier": "geometor.haeckel.radiolaria:prove_crystallographic_restriction",
+      "tags": [
+        "crystallographic-restriction",
+        "golden-ratio",
+        "icosahedral",
+        "theorem",
+        "symmetry"
+      ]
+    },
+    {
+      "id": "HAE-PM-05",
+      "work": "kunstformen_der_natur",
+      "locus": "Supplement-Heft, Tabelle 2 (Orders 5–6); Tafeln 4, 8, 10, 18, 20, 28, 38, 40, 48, 88, 98",
+      "kind": "taxonomy",
+      "title": "Stauraxonia Cross-Axial Pyramidal and Bipyramidal Radial Forms",
+      "enunciation": "Stauraxonia (Centraxonia Subclass IV) are defined by one vertical principal axis (Protaxon) intersected by n definite horizontal transverse axes producing regular polygonal cross-sections—either isopolar bipyramids (D_nh, such as D_6h diatoms and hexacorals) or heteropolar pyramids (C_nv, such as C_4v and C_8v medusae and C_5v echinoderms).",
+      "field_or_domain": "Q / Q(sqrt(2)) / Q(sqrt(3)) / Q(phi, sqrt(phi+2))",
+      "invariants": [
+        "C_4v order = 8 over Q",
+        "C_5v order = 10 over Q(phi, sqrt(phi+2))",
+        "C_8v order = 16 over Q(sqrt(2))",
+        "D_6h order = 24 over Q(sqrt(3))"
+      ],
+      "uses": [
+        "HAE-PM-01"
+      ],
+      "concordant_with": [
+        "polyhedra:dihedral_pyramidal_groups",
+        "thompson:on_growth_and_form:ch6"
+      ],
+      "verifier": "geometor.haeckel.promorphology:generate_point_group",
+      "tags": [
+        "stauraxonia",
+        "radial-symmetry",
+        "medusae",
+        "echinoderms",
+        "diatoms"
+      ]
+    },
+    {
+      "id": "HAE-PM-06",
+      "work": "kunstformen_der_natur",
+      "locus": "Supplement-Heft, Tabelle 2; Tafeln 27 (Ctenophorae), 49 (Actiniaria), 84 (Pennales)",
+      "kind": "taxonomy",
+      "title": "Amphithecta Biradial Symmetry (D_2h)",
+      "enunciation": "Amphithecta (biradial or two-rayed symmetric forms) possess two mutually perpendicular sagittal and transverse symmetry planes of unequal axis lengths, realizing the dihedral group D_2h (order 8 over Q) exemplified by comb jellies (Ctenophora), sea anemones (Actiniaria), and pennate diatoms.",
+      "field_or_domain": "Q / D_2h",
+      "invariants": [
+        "Schoenflies group D_2h of order 8 over Q",
+        "Generators: rotation_matrix_z(2), reflection_matrix_x(), reflection_matrix_z()",
+        "Two perpendicular unequal cross-axes in the equatorial plane"
+      ],
+      "uses": [
+        "HAE-PM-01"
+      ],
+      "concordant_with": [
+        "polyhedra:dihedral_d2h"
+      ],
+      "verifier": "geometor.haeckel.promorphology:get_promorphology_class",
+      "tags": [
+        "amphithecta",
+        "biradial",
+        "ctenophora",
+        "diatoms",
+        "d2h"
+      ]
+    },
+    {
+      "id": "HAE-PM-07",
+      "work": "kunstformen_der_natur",
+      "locus": "Supplement-Heft, Tabelle 2 (Class III Centroplana, Order 8); Tafeln 44, 54, 67, 74, 87, 99, 100",
+      "kind": "taxonomy",
+      "title": "Eudipleura / Zygopleura Bilateral Symmetry (C_s)",
+      "enunciation": "Centroplana (Triaxonia / Eudipleura) have a geometric center consisting of a single sagittal median plane defined by three mutually perpendicular directive axes (allopolar longitudinal and dorsoventral axes, isopolar lateral axis), yielding reflection group C_s (order 2 over Q) across higher animals (Coelomaria) and zygomorphic flowers (Orchideae).",
+      "field_or_domain": "Q / C_s",
+      "invariants": [
+        "Schoenflies group C_s of order 2 over Q",
+        "Single sagittal mirror plane (reflection_matrix_x)",
+        "Three orthogonal directive axes (Euthyna): two allopolar, one isopolar"
+      ],
+      "uses": [
+        "HAE-PM-01"
+      ],
+      "concordant_with": [
+        "thompson:on_growth_and_form:ch17_coordinates"
+      ],
+      "verifier": "geometor.haeckel.promorphology:get_promorphology_class",
+      "tags": [
+        "eudipleura",
+        "zygopleura",
+        "bilateral",
+        "centroplana",
+        "taxonomy"
+      ]
+    },
+    {
+      "id": "HAE-PM-08",
+      "work": "kunstformen_der_natur",
+      "locus": "Supplement-Heft, Tabelle 2 (Class IV Centraporia, Order 9); Tafeln 2, 3, 5, 13",
+      "kind": "taxonomy",
+      "title": "Anaxonia / Centraporia Axisless Irregular Forms (C_1)",
+      "enunciation": "Centraporia (Anaxonia, Irregularia) possess no geometric center, fixed axes, or mirror planes, realizing the trivial symmetry group C_1 (order 1 over Q) across amoeboid protists, asymmetric calcisponges (Tafel 5), and asymmetric gastropod/ciliate forms.",
+      "field_or_domain": "Q / C_1",
+      "invariants": [
+        "Schoenflies trivial group C_1 of order 1 over Q",
+        "Zero non-trivial symmetry axes or symplanes"
+      ],
+      "uses": [
+        "HAE-PM-01"
+      ],
+      "concordant_with": [
+        "polyhedra:trivial_group"
+      ],
+      "verifier": "geometor.haeckel.promorphology:get_promorphology_class",
+      "tags": [
+        "anaxonia",
+        "centraporia",
+        "asymmetry",
+        "spongiae",
+        "taxonomy"
+      ]
+    },
+    {
+      "id": "HAE-KF-01",
+      "work": "kunstformen_der_natur",
+      "locus": "Tafel 1, Fig. 1 (Kunstformen der Natur); Challenger Report Plate 117, Fig. 1",
+      "kind": "construction",
+      "title": "Circogonia icosahedra — Hollow Regular Icosahedral Phaeodarian Skeleton",
+      "enunciation": "The siliceous skeleton of Circogonia icosahedra (0.7 mm diameter) forms a vacuated regular endospheric icosahedron with V = 12 vertices, E = 30 edges, and F = 20 equilateral triangular faces bearing twelve hollow radial spines at the vertices, realizing full non-crystallographic icosahedral symmetry I_h (order 120) over Q(phi) with exact dihedral spread s = 4/9.",
+      "field_or_domain": "Q(phi)",
+      "invariants": [
+        "V = 12, E = 30, F = 20, Euler characteristic chi = V - E + F = 2",
+        "Schoenflies symmetry group I_h, order = 120 over Q(phi)",
+        "Exact Rational Trigonometry dihedral spread s = 4/9",
+        "12 hollow radial vertex spines tipped with 5 teeth"
+      ],
+      "uses": [
+        "HAE-PM-02",
+        "HAE-PM-04"
+      ],
+      "concordant_with": [
+        "polyhedra:icosahedron",
+        "euclid:elements_xiii_16",
+        "pacioli:icosahedron_vacuum",
+        "thompson:on_growth_and_form:ch9"
+      ],
+      "verifier": "geometor.haeckel.radiolaria:build_radiolarian_solid",
+      "tags": [
+        "phaeodaria",
+        "circogonia",
+        "icosahedron",
+        "tafel-1",
+        "rational-trigonometry"
+      ]
+    },
+    {
+      "id": "HAE-KF-02",
+      "work": "challenger_radiolaria",
+      "locus": "Challenger Report Plate 117, Fig. 3 (Kunstformen Tafeln 1 & 61 lineage)",
+      "kind": "construction",
+      "title": "Circorrhegma dodecahedra — Hollow Regular Dodecahedral Phaeodarian Skeleton",
+      "enunciation": "The hollow siliceous shell of Circorrhegma dodecahedra forms the polar dual of Circogonia icosahedra: a vacuated regular endospheric dodecahedron with V = 20 vertices, E = 30 edges, and F = 12 regular pentagonal faces over Q(phi), realizing symmetry group I_h (order 120) and exact dihedral spread s = 4/5.",
+      "field_or_domain": "Q(phi)",
+      "invariants": [
+        "V = 20, E = 30, F = 12, Euler characteristic chi = V - E + F = 2",
+        "Schoenflies symmetry group I_h, order = 120 over Q(phi)",
+        "Exact Rational Trigonometry dihedral spread s = 4/5",
+        "Polar dual polyhedron to Circogonia icosahedra"
+      ],
+      "uses": [
+        "HAE-PM-02",
+        "HAE-PM-04",
+        "HAE-KF-01"
+      ],
+      "concordant_with": [
+        "polyhedra:dodecahedron",
+        "euclid:elements_xiii_17",
+        "pacioli:dodecahedron_vacuum",
+        "thompson:on_growth_and_form:ch9"
+      ],
+      "verifier": "geometor.haeckel.radiolaria:build_radiolarian_solid",
+      "tags": [
+        "phaeodaria",
+        "circorrhegma",
+        "dodecahedron",
+        "dual",
+        "rational-trigonometry"
+      ]
+    },
+    {
+      "id": "HAE-KF-03",
+      "work": "challenger_radiolaria",
+      "locus": "Challenger Report Plate 117, Fig. 2 (Kunstformen Tafeln 1 & 61 lineage)",
+      "kind": "construction",
+      "title": "Circoporus octahedrus — Hollow Regular Octahedral Phaeodarian Skeleton",
+      "enunciation": "The siliceous skeleton of Circoporus octahedrus constructs a vacuated regular octahedron over Q with V = 6 vertices, E = 12 edges, and F = 8 equilateral triangular faces bearing six hollow tubular spines along the three orthogonal Cartesian axes, realizing octahedral symmetry O_h (order 48) and exact dihedral spread s = 8/9.",
+      "field_or_domain": "Q",
+      "invariants": [
+        "V = 6, E = 12, F = 8, Euler characteristic chi = V - E + F = 2",
+        "Schoenflies symmetry group O_h, order = 48 over Q",
+        "Exact Rational Trigonometry dihedral spread s = 8/9",
+        "6 orthogonal tubular radial spines along +/-x, +/-y, +/-z"
+      ],
+      "uses": [
+        "HAE-PM-02"
+      ],
+      "concordant_with": [
+        "polyhedra:octahedron",
+        "euclid:elements_xiii_14",
+        "thompson:on_growth_and_form:ch9"
+      ],
+      "verifier": "geometor.haeckel.radiolaria:build_radiolarian_solid",
+      "tags": [
+        "phaeodaria",
+        "circoporus",
+        "octahedron",
+        "rational-trigonometry",
+        "oh"
+      ]
+    },
+    {
+      "id": "HAE-KF-04",
+      "work": "kunstformen_der_natur",
+      "locus": "Tafel 91, Fig. 2 (Hexancistra quadricuspis); Challenger Report Plate 24 (Hexacontium asteracanthion)",
+      "kind": "construction",
+      "title": "Hexacontium / Hexancistra — Concentric Triaxial Cubic-Octahedral Spumellaria",
+      "enunciation": "Concentric spherical medullary and cortical siliceous lattice shells in Cubosphaerida (Hexacontium asteracanthion and Hexancistra quadricuspis) are anchored by six equal radial spines arranged in opposite pairs along three mutually perpendicular Cartesian diameters, realizing dual cubic/octahedral symmetry O_h (order 48 over Q) with hexahedral face structure (V = 8, E = 12, F = 6, dihedral spread s = 1).",
+      "field_or_domain": "Q",
+      "invariants": [
+        "Dual hexahedron/cube combinatorics: V = 8, E = 12, F = 6, chi = 2",
+        "Schoenflies symmetry group O_h, order = 48 over Q",
+        "Exact dihedral spread s = 1 (orthogonal cubic faces)",
+        "6 spines along three mutually orthogonal diameters (+/-x, +/-y, +/-z)"
+      ],
+      "uses": [
+        "HAE-PM-02",
+        "HAE-KF-03"
+      ],
+      "concordant_with": [
+        "polyhedra:hexahedron",
+        "euclid:elements_xiii_15"
+      ],
+      "verifier": "geometor.haeckel.radiolaria:build_radiolarian_solid",
+      "tags": [
+        "spumellaria",
+        "cubosphaerida",
+        "hexacontium",
+        "hexancistra",
+        "tafel-91"
+      ]
+    },
+    {
+      "id": "HAE-KF-05",
+      "work": "kunstformen_der_natur",
+      "locus": "Tafel 31 (Cyrtoidea); Challenger Report Plate 63, Fig. 1",
+      "kind": "theorem",
+      "title": "Callimitra carolotae — Maraldi–Plateau Tetrahedral Soap-Film Equilibrium",
+      "enunciation": "The siliceous lattice wings and four central spines of Callimitra carolotae realize the capillary soap-film equilibrium of a regular tetrahedron centered at the origin: any two central vertex rays meet with exact cosine -1/3 and Rational Trigonometry spread s = 8/9 (approx. 109 deg 28 min 16 sec), matching the tetrahedral dihedral spread s = 8/9 over Q under symmetry group T_d (order 24).",
+      "field_or_domain": "Q",
+      "invariants": [
+        "V = 4, E = 6, F = 4, Euler characteristic chi = 2",
+        "Schoenflies symmetry group T_d, order = 24 over Q",
+        "Central vertex cosine cos(theta) = -1/3",
+        "Maraldi-Plateau vertex spread s = 1 - (-1/3)^2 = 8/9",
+        "Tetrahedral dihedral spread s = 8/9"
+      ],
+      "uses": [
+        "HAE-PM-02"
+      ],
+      "concordant_with": [
+        "polyhedra:tetrahedron",
+        "euclid:elements_xiii_13",
+        "thompson:on_growth_and_form:ch9_plateau_angle"
+      ],
+      "verifier": "geometor.haeckel.radiolaria:prove_plateau_tetrahedral_angle",
+      "tags": [
+        "nassellaria",
+        "callimitra",
+        "plateau",
+        "maraldi-angle",
+        "tafel-31"
+      ]
+    },
+    {
+      "id": "HAE-KF-06",
+      "work": "challenger_radiolaria",
+      "locus": "Challenger Report (Aulonia hexagona); Kunstformen Tafeln 61 & 91 (Phaeosphaeria / Sphaeroidea)",
+      "kind": "theorem",
+      "title": "Aulonia hexagona — Euler–Goldberg Spherical Hexagonal Obstruction",
+      "enunciation": "For any closed trivalent polyhedral mesh on a topological sphere (V - E + F = 2 and 3V = 2E, as in siliceous hexagonal-mesh radiolarian shells like Aulonia hexagona or Astrosphaera), multiplying Euler's relation by 6 yields the exact face-defect identity sum_{k >= 3} (6 - k) F_k = 12. Consequently, a closed sphere composed exclusively of hexagons (F_k = 0 for k != 6) yields 0 != 12 and is topologically impossible; any trivalent pentagon-hexagon cage forces exactly F_5 = 12 pentagons regardless of F_6.",
+      "field_or_domain": "Z / Topological sphere S^2",
+      "invariants": [
+        "V - E + F = 2 and 3V = 2E",
+        "sum_{k >= 3} (6 - k) F_k = 12",
+        "Pure hexagonal mesh defect sum = 0 != 12",
+        "Minimum pentagons in a (5,6)-trivalent cage: F_5 = 12 (Goldberg F_6 = 10*(T - 1))"
+      ],
+      "uses": [
+        "HAE-PM-02"
+      ],
+      "concordant_with": [
+        "polyhedra:goldberg_polyhedra",
+        "thompson:on_growth_and_form:ch9_aulonia_hexagona"
+      ],
+      "verifier": "geometor.haeckel.radiolaria:prove_euler_goldberg_obstruction",
+      "tags": [
+        "aulonia",
+        "euler-characteristic",
+        "goldberg",
+        "topology",
+        "theorem"
+      ]
+    },
+    {
+      "id": "HAE-KF-07",
+      "work": "kunstformen_der_natur",
+      "locus": "Tafel 21 (Acanthometra) & Tafel 41 (Acanthophracta)",
+      "kind": "law",
+      "title": "Icosacantha Law of Twenty Acantharian Radial Spines",
+      "enunciation": "In the legion Acantharia (Actipylea), the twenty acanthin radial spines radiating from the unicellular center follow Müller's positional rule (Icosacantha Law): four spines lie on the equatorial circle, eight lie on the two polar circles within the same two mutually perpendicular meridian planes, and eight lie on the two tropical circles within a second pair of perpendicular meridian planes rotated 45 deg in azimuth—leaving the principal polar axis entirely spineless and realizing D_4h / O_h spine coordination.",
+      "field_or_domain": "Q(sqrt(2)) / S^2",
+      "invariants": [
+        "Total main radial spines N = 20: 4 equatorial + 8 polar + 8 tropical",
+        "4 spines per latitude circle across 5 latitude circles (equator, +/-tropics, +/-polar circles)",
+        "Polar and equatorial meridian planes intersect tropical meridian planes at 45 deg",
+        "0 spines along the vertical principal axis (Protaxon)"
+      ],
+      "uses": [
+        "HAE-PM-05"
+      ],
+      "concordant_with": [
+        "polyhedra:octahedral_symmetry",
+        "thompson:on_growth_and_form:ch9_acantharia"
+      ],
+      "verifier": null,
+      "tags": [
+        "acantharia",
+        "icosacantha-law",
+        "tafel-21",
+        "tafel-41",
+        "law"
+      ]
+    },
+    {
+      "id": "HAE-KF-08",
+      "work": "kunstformen_der_natur",
+      "locus": "Tafel 11 (Discoidea), Tafel 51 (Sphaerellaria), Tafel 91 (Spumellaria)",
+      "kind": "observation",
+      "title": "Spumellaria Axial-Deformation Cascade (Sphaeroidea to Larcoidea)",
+      "enunciation": "Across the four orders of Spumellaria (Tafeln 11, 51, 91), the symmetry of the siliceous lattice shell follows the continuous metric deformation of the central capsule's three orthogonal axes: equal axes produce spherical Sphaeroidea (O_h), elongation of one axis produces uniaxial prolate Prunoidea (D_{infty h}), shortening of one axis produces oblate discoid Discoidea (D_{infty h} / D_{nh}), and three unequal orthogonal axes produce triaxial lentelliptical Larcoidea (Tholoma metallasson, D_2h).",
+      "field_or_domain": "O_h -> D_{infty h} -> D_2h",
+      "invariants": [
+        "a = b = c: Sphaeroidea (spherical)",
+        "c > a = b: Prunoidea (prolate ellipsoidal / cylindrical)",
+        "c < a = b: Discoidea (oblate lenticular / discoid)",
+        "a != b != c: Larcoidea (triaxial orthorhombic D_2h)"
+      ],
+      "uses": [
+        "HAE-PM-01",
+        "HAE-PM-06"
+      ],
+      "concordant_with": [
+        "thompson:on_growth_and_form:ch9"
+      ],
+      "verifier": null,
+      "tags": [
+        "spumellaria",
+        "symmetry-breaking",
+        "tafel-11",
+        "tafel-91",
+        "larcoidea"
+      ]
+    },
+    {
+      "id": "HAE-KF-09",
+      "work": "kunstformen_der_natur",
+      "locus": "Tafel 1, Tafel 61 (Figs. 9–12), Tafel 91 (Figs. 2, 4, 8, 10)",
+      "kind": "observation",
+      "title": "Nested Concentric Vacuated Lattice Architecture (Medullary and Cortical Shells)",
+      "enunciation": "Multiple radiolarian lineages (Spumellaria and Phaeodaria) construct concentric nested hollow lattice spheres—inner medullary shells enclosed within outer cortical shells connected by radial rods or tubular spines—maximizing surface-to-volume flotation and mechanical rigidity with minimal siliceous mass (Corpus Vacuum).",
+      "field_or_domain": "Q / Q(phi) / Nested S^2",
+      "invariants": [
+        "Nested concentric shell radii ratios (r_medullary < r_cortical)",
+        "Radial struts transmit tensile/compressive load across calymma layers",
+        "Minimal-mass fenestrated architecture (Corpus Vacuum)"
+      ],
+      "uses": [
+        "HAE-KF-01",
+        "HAE-KF-04"
+      ],
+      "concordant_with": [
+        "pacioli:corpora_vacua",
+        "polyhedra:vacuate"
+      ],
+      "verifier": "geometor.haeckel.radiolaria:build_radiolarian_solid",
+      "tags": [
+        "corpus-vacuum",
+        "medullary-shell",
+        "flotation",
+        "tafel-61",
+        "tafel-91"
+      ]
+    },
+    {
+      "id": "HAE-KF-10",
+      "work": "kunstformen_der_natur",
+      "locus": "Tafel 4 & Tafel 84 (Diatomea)",
+      "kind": "observation",
+      "title": "Two-Valved Pillbox Frustules and Polygonal Valve Symmetries of Diatomea",
+      "enunciation": "Unicellular Diatomea construct bipartite siliceous shells in which a larger lid-valve (Deckelklappe) overlaps a smaller box-valve (Schachtelklappe) along a girdle band (Gürtelband), partitioning valve plans into bilateral-biradial pennate boats (Navicula, Pinnularia, D_2h/C_s), triradiate prisms (Triceratium digitale, D_3h), tetraradiate stars (Auliscus crucifer, D_4h), pentaradiate stars (Triceratium pentacrinus, D_5h), and multiradiate centric discs (Actinoptychus, Asterolampra).",
+      "field_or_domain": "D_2h / D_3h / D_4h / D_5h / D_nh",
+      "invariants": [
+        "Overlapping bipartite valve architecture: Deckelklappe > Schachtelklappe",
+        "Distinct horizontal valve view vs. vertical girdle view",
+        "Polygonal centric rotational orders n in {2, 3, 4, 5, 6, ...}"
+      ],
+      "uses": [
+        "HAE-PM-05",
+        "HAE-PM-06"
+      ],
+      "concordant_with": [
+        "thompson:on_growth_and_form:ch9",
+        "kepler:strena_de_nive_sexangula"
+      ],
+      "verifier": null,
+      "tags": [
+        "diatomea",
+        "frustule",
+        "tafel-4",
+        "tafel-84",
+        "symmetry"
+      ]
+    },
+    {
+      "id": "HAE-KF-11",
+      "work": "kunstformen_der_natur",
+      "locus": "Tafel 8 (Desmonema), Tafel 38 (Periphylla), Tafel 78 (Charybdea), Tafel 98 (Aurelia)",
+      "kind": "observation",
+      "title": "Tetramerous (C_4v) and Octamerous (C_8v) Radial Symmetry in Medusae",
+      "enunciation": "Scyphozoan and cubozoan medusae exhibit canonical heteropolar Stauraxonia symmetry (C_4v of order 8, subdividing binary-radially to C_8v of order 16 and 16-lobed umbrellas): four perradial oral arms alternate at 45 deg with four interradial gonads, flanked by 8 or 16 adradial tentacle bundles, radial nutritive canals, and marginal sensory rhopalia.",
+      "field_or_domain": "Q / Q(sqrt(2)) / C_4v & C_8v",
+      "invariants": [
+        "Heteropolar oral-aboral principal axis (Protaxon)",
+        "4 perradial oral arms alternating by 45 deg with 4 interradial gonads",
+        "Binary radial subdivision series: 4 -> 8 -> 16 -> 32 marginal lobes"
+      ],
+      "uses": [
+        "HAE-PM-05"
+      ],
+      "concordant_with": [
+        "thompson:on_growth_and_form:ch6"
+      ],
+      "verifier": "geometor.haeckel.promorphology:get_promorphology_class",
+      "tags": [
+        "medusae",
+        "cnidaria",
+        "c4v",
+        "c8v",
+        "tafel-8",
+        "tafel-38"
+      ]
+    },
+    {
+      "id": "HAE-KF-12",
+      "work": "kunstformen_der_natur",
+      "locus": "Tafel 40 (Asteridea), Tafel 10 (Ophiodea), Tafel 20 (Crinoidea), Tafel 90 (Cystoidea), Tafel 95 (Amphoridea)",
+      "kind": "law",
+      "title": "Ontogenetic Symmetry Jump from Bilateral Astrolarva (C_s) to Pentaradial Astrozoon (C_5v)",
+      "enunciation": "Across the phylum Echinoderma, free-swimming microscopic larvae (Scaphularia, Bipinnaria, Brachiolaria) exhibit strict bilateral symmetry (C_s, order 2) with paired ciliated bands before undergoing radical metamorphosis into the five-rayed Pentapalmar stage and sexually mature pentaradial Astrozoon (C_5v, order 10 over Q(phi, sqrt(phi+2))), exemplifying a discrete jump between non-isomorphic promorphological classes.",
+      "field_or_domain": "Q (C_s) -> Q(phi, sqrt(phi+2)) (C_5v)",
+      "invariants": [
+        "Larval symmetry group: C_s (order 2 over Q)",
+        "Adult symmetry group: C_5v (order 10 over Q(phi, sqrt(phi+2)))",
+        "5-fold Anthodium ambulacral rosette formed anew at metamorphosis"
+      ],
+      "uses": [
+        "HAE-PM-04",
+        "HAE-PM-05",
+        "HAE-PM-07"
+      ],
+      "concordant_with": [
+        "thompson:on_growth_and_form:ch17_coordinates",
+        "kepler:harmonices_mundi"
+      ],
+      "verifier": "geometor.haeckel.promorphology:get_promorphology_class",
+      "tags": [
+        "echinoderma",
+        "asteridea",
+        "metamorphosis",
+        "pentaradial",
+        "tafel-40"
+      ]
+    },
+    {
+      "id": "HAE-KF-13",
+      "work": "kunstformen_der_natur",
+      "locus": "Tafel 44 (Ammonitida), Tafel 2 & Tafel 12 (Thalamophora), Tafel 54 (Cephalopoda)",
+      "kind": "observation",
+      "title": "Planispiral Gnomonic Coiling and Fractal Septal Sutures in Ammonitida",
+      "enunciation": "The chambered calcareous shells of fossil Ammonitida (Tafel 44) and living Nautilus coil as planispiral equiangular (logarithmic) spirals about a sagittal symmetry plane (C_s), partitioned by hydrostatic septa whose junctions with the shell wall fold into intricately ramified lobes and saddles (ammonitic suture lines).",
+      "field_or_domain": "Logarithmic spiral r(theta) = a exp(b theta) / C_s",
+      "invariants": [
+        "Self-similar gnomonic chamber expansion along planispiral curve",
+        "Sagittal plane symmetry C_s across dorsal/ventral coil",
+        "Ramified fractal-like septal lobe-and-saddle suture boundaries"
+      ],
+      "uses": [
+        "HAE-PM-07"
+      ],
+      "concordant_with": [
+        "thompson:on_growth_and_form:ch11_equiangular_spiral",
+        "phyllotaxis:logarithmic_spiral"
+      ],
+      "verifier": null,
+      "tags": [
+        "ammonites",
+        "logarithmic-spiral",
+        "gnomon",
+        "suture-fractal",
+        "tafel-44"
+      ]
+    },
+    {
+      "id": "HAE-KF-14",
+      "work": "kunstformen_der_natur",
+      "locus": "Tafel 94 (Coniferae, esp. Figs. 1, 10, 11, 13: Araucaria, Sequoya, Cupressus, Pinus serotina)",
+      "kind": "observation",
+      "title": "Fibonacci Parastichy Strobilation in Coniferae Cones",
+      "enunciation": "Woody conifer seed cones (strobi of Araucaria, Sequoya, Pinus serotina) arrange lignified carpels around a cylindrical or ovoid axis in dense interlocking counter-rotating parastichy spirals obeying consecutive Fibonacci ratios (5:8, 8:13, 13:21) generated by the irrational golden divergence angle 2 pi / phi^2 (approx. 137.508 deg).",
+      "field_or_domain": "Q(phi) / Cylindrical phyllotaxis lattice",
+      "invariants": [
+        "Golden divergence angle alpha = 2 pi / phi^2 = 2 pi (2 - phi)",
+        "Counter-rotating parastichy counts form consecutive Fibonacci pairs (F_n, F_{n+1})",
+        "Polygonal peltate scale packing in Cupressus (8–10 shields)"
+      ],
+      "uses": [
+        "HAE-PM-04"
+      ],
+      "concordant_with": [
+        "phyllotaxis:fibonacci_strobilation",
+        "phyllotaxis:golden_angle",
+        "thompson:on_growth_and_form:ch14_phyllotaxis",
+        "kepler:strena_de_nive_sexangula"
+      ],
+      "verifier": null,
+      "tags": [
+        "coniferae",
+        "phyllotaxis",
+        "fibonacci",
+        "golden-angle",
+        "tafel-94"
+      ]
+    },
+    {
+      "id": "HAE-KF-15",
+      "work": "kunstformen_der_natur",
+      "locus": "Tafel 52 (Platycerium), Tafel 92 (Filicinae: Alsophila, Asplenium nidus), Tafel 94 Fig. 9 (Ginkgo biloba)",
+      "kind": "observation",
+      "title": "Self-Similar Multipinnate Fronds, Circinate Croziers, and Dichotomous Venation",
+      "enunciation": "Pteridophyte tree ferns (Alsophila, Tafel 92) and archaic gymnosperms (Ginkgo biloba, Tafel 94 Fig. 9) unite three botanical geometries: self-similar fractal-like multipinnate frond subdivision, logarithmic spiral uncoiling of juvenile leaf tips (circinate vernation), and open dichotomous fan-shaped leaf venation contrasting with reticulate angiosperm networks.",
+      "field_or_domain": "Self-similar branching / Logarithmic spiral / C_s",
+      "invariants": [
+        "Hierarchical self-similarity across frond pinnae and pinnules",
+        "Logarithmic spiral curvature in circinate crozier vernation",
+        "Bifurcating dichotomous vascular venation in Ginkgo biloba"
+      ],
+      "uses": [
+        "HAE-PM-07"
+      ],
+      "concordant_with": [
+        "phyllotaxis:spiral_rosettes",
+        "thompson:on_growth_and_form:ch11_equiangular_spiral"
+      ],
+      "verifier": null,
+      "tags": [
+        "filicinae",
+        "ginkgo",
+        "ferns",
+        "dichotomy",
+        "tafel-92"
+      ]
+    },
+    {
+      "id": "HAE-KF-16",
+      "work": "kunstformen_der_natur",
+      "locus": "Tafel 42 (Ostraciontes) & Tafel 89 (Chelonia)",
+      "kind": "observation",
+      "title": "Polygonal Carapace Tessellations Over Bilateral Vertebrate Bodies",
+      "enunciation": "Armored trunkfishes (Ostracion cornutus, Tafel 42) and geometric tortoises (Testudo geometrica, Tafel 89) enclose a strictly bilateral vertebrate body plan (Eudipleura, C_s) within a rigid dermal carapace assembled as a quasi-planar tessellation of individual hexagonal and pentagonal sculpted scutes exhibiting local D_6h or D_5h radial growth ornamentation.",
+      "field_or_domain": "C_s global / Local polygonal tiling",
+      "invariants": [
+        "Global sagittal symmetry C_s of the vertebrate chassis",
+        "Local hexagonal (D_6h) and pentagonal (D_5h) scute tessellation across curved armor",
+        "Average vertex valence ~3 in closed dermal shield packings"
+      ],
+      "uses": [
+        "HAE-PM-07",
+        "HAE-KF-06"
+      ],
+      "concordant_with": [
+        "thompson:on_growth_and_form:ch9",
+        "polyhedra:tessellation"
+      ],
+      "verifier": null,
+      "tags": [
+        "ostracion",
+        "chelonia",
+        "tessellation",
+        "hexagons",
+        "tafel-42",
+        "tafel-89"
+      ]
+    },
+    {
+      "id": "HAE-KF-17",
+      "work": "kunstformen_der_natur",
+      "locus": "Supplement-Heft, Fundamental Forms of Coenobia (pp. 7–8)",
+      "kind": "observation",
+      "title": "Biogenetic Recapitulation of the Spherical Coenobium (Blastaea)",
+      "enunciation": "Free-swimming spherical cell societies (coenobia such as Volvox and Halosphaera) arrange uniform cells into a single monolayer over a gelatinous sphere (Holosphaera); by Haeckel's biogenetic law, Metazoa recapitulate this ancestral spherical form (Blastaea) when the cleaving morula secretes central fluid to form the spherical monolayered blastula.",
+      "field_or_domain": "S^2 / Spherical monolayer",
+      "invariants": [
+        "Spherical single-cell monolayer topology (genus g = 0, S^2)",
+        "Invariant blastula developmental phase bridging Protista and Metazoa"
+      ],
+      "uses": [
+        "HAE-PM-03"
+      ],
+      "concordant_with": [
+        "thompson:on_growth_and_form:ch5_cells"
+      ],
+      "verifier": null,
+      "tags": [
+        "coenobia",
+        "blastula",
+        "biogenetic-law",
+        "volvox",
+        "supplement"
+      ]
+    },
+    {
+      "id": "HAE-KF-18",
+      "work": "kunstformen_der_natur",
+      "locus": "Tafeln 9, 19, 29, 39, 49, 69 (Corallia: Hexacoralla, Octocoralla, Tetracoralla)",
+      "kind": "observation",
+      "title": "Symmetry Number Dichotomy Across Coral Orders (4, 6, and 8)",
+      "enunciation": "Haeckel's six coral plates distinguish strict discrete rotational orders across anthozoan subclasses: Octocoralla (Gorgonia, Pennatula, Tafeln 19 & 39) exhibit invariant 8-fold pinnate tentacle crowns (C_8v / D_8h), Tetracoralla (Cyathophyllum, Tafel 29) organize septa in 4-fold quadrants, and Hexacoralla (Heliactis, Maeandrina, Tafeln 9, 49, 69) multiply radial septa and tentacles strictly in multiples of 6 (6, 12, 24, 48, ...).",
+      "field_or_domain": "Q / Q(sqrt(2)) / Q(sqrt(3))",
+      "invariants": [
+        "Octocoralla: invariant 8 pinnate tentacles (C_8v, order 16 over Q(sqrt(2)))",
+        "Hexacoralla: cyclic septum multiples 6 * 2^k (D_6h base over Q(sqrt(3)))",
+        "Tetracoralla: 4-quadrant septal insertion (C_4v / D_4h)"
+      ],
+      "uses": [
+        "HAE-PM-05"
+      ],
+      "concordant_with": [
+        "thompson:on_growth_and_form:ch6"
+      ],
+      "verifier": "geometor.haeckel.promorphology:get_promorphology_class",
+      "tags": [
+        "corallia",
+        "hexacoralla",
+        "octocoralla",
+        "tetracoralla",
+        "tafel-39",
+        "tafel-49"
+      ]
+    }
+  ]
+}
